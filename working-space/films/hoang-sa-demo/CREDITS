@@ -1,0 +1,6 @@
+Hoàng Sa (demo), Stick-figure Explainer. Everything drawn in code (canvas), no stock footage, no generated images.
+Voice: Microsoft Edge TTS (vi-VN-HoaiMyNeural), online service; check Microsoft's terms before commercial use. TEST VOICE ONLY.
+Music and sound: synthesized with numpy (core/audio/sfx.py of the Lemo-Opuscar library, MIT); no sample libraries.
+Font: Be Vietnam Pro (SemiBold, Medium), SIL OFL 1.1, https://github.com/google/fonts/tree/main/ofl/bevietnampro
+Rig and style grammar: Lemo-Opuscar "Stick-figure Explainer" STYLE.md (docs CC BY-NC 4.0; code MIT).
+Narration text is a placeholder and has NOT been fact-checked.

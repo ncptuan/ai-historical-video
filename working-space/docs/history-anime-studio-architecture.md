@@ -1,1228 +1,283 @@
-# HistoryAnime Studio — Architecture & Technical Design
+# AI Historical Video — Kiến trúc và quyết định
 
-> **Document version:** 0.1.0  
-> **Status:** Initial architecture proposal  
-> **Purpose:** Product and engineering blueprint for an automated 2D anime-style historical video production pipeline.
+> **Phiên bản:** 0.2.0 (thay thế bản 0.1.0 do ChatGPT dựng)
+> **Trạng thái:** Đã có demo chạy được (Hoàng Sa, 36 giây). Chưa chốt chi phí token và chưa có workflow kịch bản.
+> **Dành cho:** chủ kênh và các agent làm việc trong repo này.
+> **Tên file** vẫn là `history-anime-studio-architecture.md` cho khỏi gãy link. Kênh không còn nhắm phong cách anime, có thể đổi tên sau.
 
 ---
 
-## 1. Product Overview
+## 1. Tóm tắt quyết định
 
-HistoryAnime Studio turns a historical narration script into a reviewed, rendered vertical 2D anime-style video.
-
-The target workflow is:
-
-1. Submit a script.
-2. Analyze the narrative and extract historical entities and claims.
-3. Generate a scene-by-scene storyboard.
-4. Create a per-video character bible and visual references.
-5. Generate scene illustrations.
-6. Generate narration audio and align it to the script.
-7. Build a frame-accurate timeline.
-8. Render the video.
-9. Review, revise, and export the final MP4.
-
-The system should automate most production work while preserving human approval at important checkpoints.
-
-### 1.1 Initial output target
-
-| Property | Initial target |
+| Chủ đề | Quyết định |
 |---|---|
-| Content | Historical explainers and narrated stories |
-| Visual style | Full-colour 2D anime |
-| Character consistency | Within one video |
-| Aspect ratio | 9:16 |
-| Resolution | 1080 × 1920 |
-| Frame rate | 30 FPS |
-| Duration | 8–10 minutes |
-| Initial scene count | Approximately 50–80 visual scenes; determined by narrative beats, not a hard limit |
-| Rendering | MP4, H.264 |
-| Subtitle | Burned-in subtitle, with optional separate subtitle file |
-| Animation | Static illustrations with camera movement, transitions, layered/parallax motion where available |
-| Human involvement | Review storyboard, characters, images, and final preview; edit or regenerate individual scenes |
+| Quy mô | Công cụ cá nhân chạy trên máy, không phải SaaS. **Không** dashboard, DB, queue, S3, nhiều worker. |
+| Mô hình làm việc | Giống `AI_voice_project`: file text vào, file ra, mỗi bước là một skill hoặc một script, người duyệt ở vài điểm cố định. |
+| Hình ảnh | Hoạt hình 2D **vẽ bằng code**, minh hoạ đúng nội dung từng câu. Không cần giống anime. |
+| Dựng video | Giao cho thư viện [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar), cài tại `~/lemo-opuscar`. |
+| Độ dài | Mỗi lần dựng 30–60 giây. Tập dài chia **chương**, dựng riêng rồi ghép. |
+| Định dạng | Dọc 9:16 (1080×1920, 30 fps) cho TikTok/Shorts. Bản ngang 16:9 làm sau. |
+| Giọng đọc và phụ đề | Giọng **tiếng Việt** (ElevenLabs, như dự án cũ), phụ đề **tiếng Anh** (bản dịch, có bước duyệt riêng). edge-tts chỉ để thử. |
+| Hợp đồng giữa các bước | Xem [pipeline-spec.md](pipeline-spec.md): định dạng file, cổng duyệt, checklist review, đo token. |
+| Phần ta tự làm | Ý tưởng, research có nguồn, kịch bản, duyệt, giọng đọc, bàn giao cho lemo, ghép chương. Đây mới là lợi thế của kênh. |
 
-The first prototype should be much smaller: 60–90 seconds with approximately 8–12 scenes.
-
-### 1.2 Product principles
-
-- **Story-driven:** Every image must illustrate a meaningful narrative beat.
-- **Historically responsible:** Claims and uncertain details must be traceable and must not be silently invented.
-- **Consistent within a project:** Character appearance, costume, and art direction should remain stable throughout one video.
-- **Audio-led timing:** Scene timing should follow the final narration audio, not arbitrary fixed durations.
-- **Reviewable:** Users can approve, reject, edit, or regenerate individual assets.
-- **Reproducible:** Store prompts, model identifiers, workflow versions, seeds, references, and generation settings.
-- **Provider-independent:** AI providers must be replaceable through adapters.
-- **Incremental:** A change to one scene should not force regeneration of the entire project.
+Bản 0.1.0 (monorepo Next.js, PostgreSQL, Redis/BullMQ, MinIO, ComfyUI, 8 worker) **bị bỏ**. Nó giải quyết bài toán của một sản phẩm nhiều người dùng, còn kênh này chỉ cần một dây chuyền cho một người.
 
 ---
 
-## 2. High-Level Architecture
+## 2. Mục tiêu và ràng buộc
 
-```text
-                         HISTORY ANIME STUDIO
-                    Dashboard / Project Management
-                                  |
-                                  v
-                           Backend API
-                                  |
-                         Project Orchestrator
-                                  |
-             +--------------------+--------------------+
-             |                    |                    |
-             v                    v                    v
-       Script Analyzer     Character Engine     Storyboard Engine
-             |                    |                    |
-             +--------------------+--------------------+
-                                  |
-                                  v
-                           Human Review Gate
-                                  |
-                                  v
-                           Image Generation
-                         ComfyUI / Image APIs
-                                  |
-                                  v
-                         Visual Quality Control
-                                  |
-                                  v
-                           Human Review Gate
-                                  |
-                   +--------------+--------------+
-                   |                             |
-                   v                             v
-             Audio Generation              Asset Storage
-                   |
-                   v
-             Audio Alignment
-                   |
-                   v
-             Timeline Builder
-                   |
-                   v
-             Remotion Renderer
-                   |
-                   v
-             FFmpeg Validation / Encoding
-                   |
-                   v
-                Final MP4
-```
+**Mục tiêu**
+- Kể chuyện lịch sử **chính xác** trên TikTok và YouTube, hình minh hoạ 2D khớp từng câu đọc.
+- Mỗi tập có thể sản xuất lặp lại được, người duyệt chỉ cần xem kịch bản và phim cuối.
 
-### 2.1 Recommended technology stack
+**Ràng buộc**
+- Mỗi claim lịch sử phải có nguồn truy được. Chỗ còn tranh cãi phải được đánh dấu, không viết như chắc chắn.
+- Nhân vật và phong cách phải nhất quán trong cả kênh (cùng một style, cùng bảng màu, cùng font).
+- Chi phí token mỗi tập phải biết trước khi mở rộng (xem mục 8).
+- Kênh cần **quy tắc bản đồ riêng**. Demo hiện chọn cách không vẽ bản đồ nào. Quyết định này thuộc về chủ kênh (mục 9).
 
-| Layer | Recommended technology | Responsibility |
+---
+
+## 3. Bài học từ dự án cũ (`AI_voice_project`) và cách tái dùng
+
+Dự án cũ chạy tốt vì đơn giản. Đường dẫn gốc: `/Users/tuanngo/Documents/Work/github/ai_postcast_english_learning/AI_voice_project`.
+
+| Thành phần dự án cũ | Làm gì | Dùng lại cho kênh lịch sử |
 |---|---|---|
-| Main language | TypeScript | Shared application language |
-| Backend | Node.js | API and orchestration |
-| Dashboard | Next.js + React | Project and asset review |
-| Video renderer | Remotion | Programmatic video composition |
-| Image generation | ComfyUI | Local or hosted image workflows |
-| Image provider fallback | Image-generation API adapter | Alternative generation/editing provider |
-| TTS | ElevenLabs or OpenAI TTS | Narration generation |
-| Audio alignment | WhisperX or equivalent aligner | Word/segment timestamps |
-| Video processing | FFmpeg | Encoding, muxing, validation |
-| Database | PostgreSQL | Project metadata and state |
-| Queue | Redis + BullMQ | Background jobs and retries |
-| Object storage | S3-compatible storage / MinIO | Images, audio, renders |
-| Validation | Zod or JSON Schema | Runtime contract validation |
-| Monorepo tooling | pnpm workspaces; Turborepo optional | Package and task management |
+| `working_space/rules/*.md` (`program-framework`, `scenario_rule`, `narron`, `narron-podcast`) | Luật viết một tập: khung tập, cách phát triển câu chuyện, giọng host, chất lượng chung | **Viết bộ rule tương ứng cho lịch sử** (xem 4.1). Giữ cách tổ chức "mỗi rule một việc, trỏ chéo nhau". Nội dung viết lại hoàn toàn. |
+| `working_space/courses/*/planning.md` | Bảng các tập và chủ đề | Thành bảng **kế hoạch tập** (chủ đề, thời kỳ, góc kể, trạng thái). |
+| `working_space/idea/*.md` | Brainstorm ý tưởng | Giữ nguyên cách làm, đặt trong `working-space/idea/`. |
+| Skill `create_new_episodes` | Tạo tập mới từ kế hoạch | Thành skill viết **research → kịch bản** của một tập. |
+| Skill `review_from_listeners_perspective`, `narron-listener-review`, `recheck-listener-review` | Duyệt từ góc người nghe | Thành duyệt **kịch bản từ góc người xem** và **fact-check độc lập**. |
+| Skill `apply-self-review`, `narron-naturalness` | Tự duyệt rồi sửa, kiểm tra độ tự nhiên | Giữ cho kịch bản (giọng kể không máy móc). |
+| Skill `create_video_and_thumbnails`, `narron-thumbnail`, `narron-video` | Dựng video và thumbnail | Phần video **thay bằng lemo-opuscar**. Thumbnail giữ cách làm cũ. |
+| `dialogue/render_dialogue.py` | Chia kịch bản thành request ElevenLabs, ghép mp3 | Tái dùng cho giọng đọc, sửa cho **một người kể** thay vì hai người thoại. Cần `ffmpeg`. |
+| `animation/common/align_cues.py` | Lấy timing từng câu | Tái dùng ý tưởng để ra `cues.json` (hoặc dùng thời lượng từng câu như demo). |
+| `animation/common/render_episode.mjs`, `render_video.py` | Dựng video từ sprite cố định | **Không dùng.** Cách vẽ sprite cố định chỉ hợp cảnh hai người ngồi nói chuyện, không hợp lịch sử (mỗi cảnh một bối cảnh). |
+| `chanel_management/{youtube,tiktok,facebook}` | Mô tả, link, thumbnail từng tập | Giữ cấu trúc, đổi tên kênh. |
 
-Use provider adapters so the application does not depend directly on one vendor's SDK.
-
----
-
-## 3. Repository Structure
-
-Recommended monorepo:
-
-```text
-history-anime-studio/
-├── apps/
-│   ├── web/                         # Next.js dashboard
-│   ├── api/                         # Backend API
-│   └── renderer/                    # Remotion compositions
-│
-├── packages/
-│   ├── shared/                      # Shared types, enums, utilities
-│   ├── schemas/                     # Project/storyboard/timeline schemas
-│   ├── storyboard/                  # Scene segmentation and validation
-│   ├── character-engine/            # Character bible and references
-│   ├── prompt-engine/               # Prompt construction and templates
-│   ├── timeline-engine/             # Audio-to-scene timing
-│   ├── animation-presets/           # Camera and transition presets
-│   ├── provider-adapters/            # LLM, image, and TTS adapters
-│   └── asset-management/            # Storage abstraction and metadata
-│
-├── workers/
-│   ├── script-worker/
-│   ├── storyboard-worker/
-│   ├── character-worker/
-│   ├── image-worker/
-│   ├── audio-worker/
-│   ├── alignment-worker/
-│   ├── qc-worker/
-│   └── render-worker/
-│
-├── workflows/
-│   └── comfyui/
-│       ├── anime-character.json
-│       ├── anime-scene.json
-│       └── anime-scene-reference.json
-│
-├── configs/
-│   ├── style-presets/
-│   │   └── colored-anime.json
-│   ├── render-presets/
-│   │   └── vertical-1080x1920.json
-│   └── providers.example.json
-│
-├── docs/
-│   ├── architecture.md
-│   ├── data-model.md
-│   ├── provider-contracts.md
-│   └── operations.md
-│
-├── tests/
-│   ├── schemas/
-│   ├── storyboard/
-│   ├── timeline/
-│   └── rendering/
-│
-├── infra/
-│   ├── docker/
-│   └── compose/
-│
-├── .env.example
-├── package.json
-├── pnpm-workspace.yaml
-├── docker-compose.yml
-└── README.md
-```
-
-Do not create every package immediately. Start with the smallest vertical slice and add packages as responsibilities become real.
+**Cần chỉnh khi chuyển sang lịch sử**
+- Podcast cũ là **hội thoại** hai nhân vật, đầu ra là kịch bản dạng `Narron: / Kelvin:`. Kênh mới là **một người kể**, kịch bản là các câu liền mạch chia theo chương.
+- Dự án cũ tập trung vào chất lượng ngôn ngữ (cấp độ A1–C2). Kênh mới tập trung vào **độ chính xác và nguồn**.
 
 ---
 
-## 4. Core Modules
+## 4. Kiến trúc
 
-### 4.1 Script Analyzer
+Ba tầng. Mỗi bước đọc file của bước trước và ghi file ra thư mục tập.
 
-**Input:** Original script, language, target duration, project style, optional historical sources.
-
-**Responsibilities:**
-
-1. Parse the script while preserving its original order and wording.
-2. Identify narrative sections: introduction, context, events, conflict, consequences, conclusion.
-3. Extract people, places, dates, organizations, objects, and historical claims.
-4. Identify visual opportunities and narrative beats.
-5. Mark uncertain or disputed historical details.
-6. Produce structured analysis for the storyboard generator.
-
-**Important constraints:**
-
-- Do not rewrite or omit narration unless explicitly requested.
-- Preserve source-script references for every generated scene.
-- Separate documented facts from interpretation, legend, and uncertainty.
-- Do not invent precise costumes, architecture, objects, or dates when evidence is missing.
-- Flag claims that need human fact-checking.
-
-Suggested output:
-
-```json
-{
-  "analysis_version": "1.0",
-  "sections": [
-    {
-      "section_id": "section_01",
-      "title": "Historical background",
-      "source_script_range": {
-        "start": 0,
-        "end": 420
-      },
-      "summary": "Introduces the political situation.",
-      "visual_opportunities": ["visual_beat_001"]
-    }
-  ],
-  "entities": {
-    "characters": ["julius_caesar"],
-    "locations": ["ancient_rome"],
-    "events": ["caesar_assassination"]
-  },
-  "historical_claims": [
-    {
-      "claim_id": "claim_001",
-      "claim": "The event took place in 44 BC.",
-      "confidence": "high",
-      "evidence": [],
-      "review_required": false
-    }
-  ],
-  "review_flags": []
-}
+```
+ TẦNG 1: BIÊN TẬP (ta tự làm, chạy bằng Claude Code skill)
+ ý tưởng → research có nguồn → fact-check độc lập → kịch bản → duyệt người xem → CHỐT
+                                                                                   │
+ TẦNG 2: ÂM THANH (tái dùng dự án cũ)                                              ▼
+ script.txt → chia chương ≈ 45–60 s → ElevenLabs (một lần cho cả tập) → voice.mp3 → cắt theo chương
+                                                                                   │
+ TẦNG 3: HÌNH VÀ DỰNG (lemo-opuscar)                                               ▼
+ mỗi chương: voice + script + style cố định → lemo-opuscar → chuong_NN.mp4
+ ghép các chương bằng ffmpeg → tap.mp4 → thumbnail, mô tả → đăng
 ```
 
-The `source_script_range` format should be defined consistently in the implementation (character offsets, token offsets, or stable paragraph IDs). Stable paragraph IDs are preferable when scripts are edited.
+### 4.1 Tầng 1: biên tập (trọng tâm của kênh)
 
-### 4.2 Storyboard Engine
+| Bước | Đầu ra | Ghi chú |
+|---|---|---|
+| Ý tưởng | dòng trong `kế hoạch tập` | Chủ đề, thời kỳ, góc kể, vì sao người xem quan tâm. |
+| Research | `research.md` | Mỗi claim kèm URL nguồn và trích dẫn gốc. Gắn nhãn: *chắc chắn / có tranh cãi / truyền thuyết*. |
+| Fact-check độc lập | `factcheck.md` | Một lượt riêng, không đọc script, chỉ kiểm tra lại từng claim. |
+| Kịch bản | `script.txt` | Hook ở 3 giây đầu. Chỉ dùng claim trong `research.md`. Mỗi chương một ý. |
+| Duyệt | `review.md` | Duyệt từ góc người xem (có chán không, có hiểu không), và đối chiếu claim với nguồn. |
+| **Chốt (người duyệt)** | — | Bạn đọc `research.md` và `script.txt` một lần. Đây là cổng duy nhất bắt buộc trước khi tốn tiền giọng và token video. |
 
-The storyboard engine converts the analyzed script into visual scenes.
+**Bộ rule cần viết** (đặt trong `working-space/rules/`, theo kiểu dự án cũ):
+- `history-channel.md`: chất lượng chung, giọng kể, những điều không được làm (bịa chi tiết, đặt lời vào miệng nhân vật thật mà không có nguồn).
+- `history-episode-framework.md`: khung một tập (hook, bối cảnh, diễn biến, hệ quả, kết nối với hôm nay), chia chương.
+- `history-sourcing.md`: thế nào là nguồn đủ tốt, ưu tiên nguồn gốc, cách ghi nhãn tranh cãi.
+- `history-visual-rules.md`: quy tắc hình (mục 6.3), quy tắc bản đồ.
 
-A **scene** represents a visual beat, not necessarily a paragraph or sentence. One narration passage may require multiple scenes; one illustration may cover multiple narration sentences.
+### 4.2 Tầng 2: âm thanh
 
-Each scene should define:
+- Một giọng kể cố định cho cả kênh (chọn ở ElevenLabs, lưu `voices.json` như dự án cũ).
+- Thu **cả tập một lần** rồi cắt theo chương để giọng liền mạch. Chia cắt theo câu, không cắt giữa câu.
+- Kiểm tra tự động bằng Whisper của lemo (`asr_check.py`) **không dùng được cho tiếng Việt** (chỉ hỗ trợ Anh, Trung, Nhật, Hàn). Tiếng Việt phải nghe lại bằng tay hoặc dùng bộ kiểm tra khác (chưa chọn).
 
-- Scene ID and order.
-- Source narration segment(s).
-- Visual description.
-- Shot type and camera angle.
-- Mood, lighting, and composition.
-- Characters and environment.
-- Historical constraints.
-- Image-generation prompt inputs.
-- Proposed motion and transition.
-- Review status.
+### 4.3 Tầng 3: hình và dựng
 
-The engine should estimate scene count from the script's narrative density and the desired visual pacing. Do not enforce a fixed number of seconds per image.
+Xem mục 6. Tóm lại: mỗi chương là một lần chạy lemo, cùng một style, đầu ra mp4 có tiếng. Ghép bằng ffmpeg.
 
-### 4.3 Character Engine
+---
 
-Character consistency is required within each video, not across all future videos.
-
-For every recurring character, create a project-scoped Character Bible:
-
-- Character ID and display name.
-- Historical identity and any fictionalized interpretation.
-- Age appearance.
-- Face, hair, eyes, build, and distinguishing features.
-- Primary and alternate clothing.
-- Accessories.
-- Palette and visual style.
-- Approved reference images.
-- Prompt constraints.
-- Approval and version status.
-
-Recommended reference assets:
-
-- Portrait/front view.
-- Three-quarter view.
-- Full body.
-- Important costume details.
-- Optional expression sheet.
-
-Once approved, the Character Bible should be treated as locked. Scene prompts may change pose, expression, camera, lighting, and environment, but should not casually alter defining features or costume.
-
-Potential ComfyUI techniques to evaluate:
-
-- IP-Adapter for visual reference conditioning.
-- FaceID where suitable and permitted.
-- LoRA for characters that need stronger consistency after initial testing.
-- ControlNet for pose, composition, or structural guidance.
-
-Do not assume these techniques guarantee identity consistency. Add visual review and regeneration.
-
-### 4.4 Prompt Engine
-
-The prompt engine should construct prompts from structured inputs rather than asking the LLM to produce an unconstrained prompt from scratch each time.
-
-Prompt inputs:
-
-- Global art direction.
-- Character Bible entries.
-- Scene visual description.
-- Historical period and location.
-- Camera and composition.
-- Mood and lighting.
-- Required objects and costume.
-- Negative constraints.
-- Reference-image identifiers.
-
-Store the final prompt and all generation parameters with the resulting asset.
-
-Example prompt structure:
+## 5. Cấu trúc thư mục đề xuất
 
 ```text
-GLOBAL STYLE:
-Cinematic full-colour 2D anime illustration, coherent line art,
-detailed painted background, dramatic but historically grounded lighting.
-
-CHARACTER:
-Use the approved Julius Caesar reference. Preserve facial structure,
-short receding grey hair, age appearance, and approved Roman clothing.
-
-SCENE:
-Wide establishing view of the Roman Senate interior.
-
-COMPOSITION:
-Vertical 9:16 framing. Main architectural subject remains inside
-the central safe area. Clear foreground, midground, and background.
-
-HISTORICAL CONSTRAINTS:
-Use the project's approved historical references. Do not add
-anachronistic objects or modern elements.
-
-AVOID:
-Text, captions, watermarks, logos, extra fingers, malformed faces,
-unrequested costume changes, inconsistent character features.
+ai-historical-video/
+├── working-space/
+│   ├── docs/                       # tài liệu này
+│   ├── rules/                      # rule viết tập (mục 4.1)
+│   ├── idea/                       # brainstorm
+│   ├── planning.md                 # bảng kế hoạch tập
+│   ├── style/                      # "My style" của kênh: palette, font, nhân vật (xem 6.4)
+│   ├── episodes/
+│   │   └── 001-ten-tap/
+│   │       ├── research.md         # claim + nguồn
+│   │       ├── factcheck.md
+│   │       ├── script.txt          # kịch bản đã chốt
+│   │       ├── chapters.json       # chia chương: id, câu, thời điểm
+│   │       ├── voice/              # ElevenLabs: voice.mp3 + từng chương
+│   │       ├── chapters/NN/        # project lemo của chương (index.html, mix.py, build.sh)
+│   │       ├── final/              # tap.mp4, tap.srt, thumbnail
+│   │       └── publish/            # mô tả YouTube, TikTok
+│   └── films/hoang-sa-demo/        # demo đã làm (giữ làm tham chiếu)
+└── skills/                         # skill của repo (bmad đã cài)
 ```
 
-### 4.5 Image Generation Engine
+Thư viện `lemo-opuscar` **không** nằm trong repo: nó ở `~/lemo-opuscar`, mỗi project chương trỏ tới đó qua biến `LIB` (như `build.sh` của demo).
 
-Recommended primary integration: ComfyUI.
+---
 
-Typical flow:
+## 6. Giai đoạn video: lemo-opuscar
 
-1. Receive a validated scene-generation request.
-2. Resolve the selected workflow and model.
-3. Resolve approved character reference assets.
-4. Submit workflow to ComfyUI.
-5. Track execution through queue/status or WebSocket.
-6. Retrieve output image.
-7. Store the image and generation metadata.
-8. Run automated QC.
-9. Mark the asset for review or regeneration.
+### 6.1 Nó là gì (và không phải là gì)
 
-Use an `ImageProvider` interface so ComfyUI can later be replaced or supplemented.
+lemo-opuscar là **skill của Claude Code**, không phải công cụ render. Agent tự đạo diễn, rồi **viết code vẽ riêng cho từng phim** (canvas render từng frame, ffmpeg ghép, nhạc tổng hợp bằng code). Có 99 style. Không dùng model video, không dùng footage stock.
 
-Example contract:
+- License: phim làm ra thuộc về chủ kênh, kể cả dùng thương mại, không cần ghi credit. Nhạc mẫu, font và dữ liệu bên thứ ba giữ license riêng (ghi trong `CREDITS`).
+- Yêu cầu máy: Node 20+, ffmpeg 7+, Python 3.11+.
+- Cài thư viện: `sh ~/lemo-opuscar/plugin/skills/lemo-opuscar/scripts/setup.sh deps voice` (đã chạy xong trên máy này). Cài dạng plugin Claude Code là **tuỳ chọn**, chưa làm.
 
-```typescript
-export interface ImageProvider {
-  generate(
-    request: ImageGenerationRequest
-  ): Promise<ImageGenerationResult>;
+### 6.2 Cách dùng cho kênh
 
-  edit(
-    request: ImageEditRequest
-  ): Promise<ImageGenerationResult>;
-}
-```
+Ta không dùng nguyên quy trình hỏi đáp của lemo, mà **bàn giao** cho nó đầu vào đã chốt:
+1. `script.txt` của chương (đã duyệt) và `voice` của chương (ElevenLabs).
+2. Style cố định của kênh (mục 6.4).
+3. Quy tắc hình riêng của kênh (mục 6.3).
+4. Yêu cầu kỹ thuật: 1080×1920, 30 fps, phụ đề tiếng Việt, −14 LUFS.
 
-Do not hard-code model names or workflow IDs in the storyboard package. Keep them in provider configuration.
+Agent dựng đọc `DIRECTOR.md`, `TECHNIQUE.md` và `STYLE.md` của style, viết treatment, viết `index.html` và `mix.py`, render, rồi tự kiểm tra. Lemo cho phép dùng giọng có sẵn thay vì TTS của nó.
 
-### 4.6 Audio Engine
+### 6.3 Quy tắc hình cần chốt cho kênh
 
-Audio generation and audio alignment are separate responsibilities.
+- **Bản đồ**: được vẽ. Bản đồ có Việt Nam phải có quần đảo Hoàng Sa và Trường Sa (tên tiếng Việt). Mục §13 trong `DIRECTOR.md` của lemo viết cho bản đồ theo góc nhìn Trung Quốc (ví dụ vẽ đường chín đoạn khi Biển Đông trong khung), **không áp dụng cho kênh này**. Dữ liệu bản đồ mặc định (Natural Earth, OpenStreetMap) không vẽ theo góc nhìn Việt Nam; cần dùng bản biến thể theo góc nhìn Việt Nam hoặc tự vẽ, và phải xác minh trước. Chi tiết ở [pipeline-spec.md](pipeline-spec.md), mục 7. Demo Hoàng Sa chưa dùng bản đồ (chỉ sơ đồ).
+- **Nhân vật thật**: không vẽ khuôn mặt cụ thể của nhân vật lịch sử khi không có nguồn. Dùng người que hoặc biểu tượng.
+- **Nhãn trên hình**: hình mang tính sơ đồ phải ghi rõ "sơ đồ minh hoạ, không theo tỉ lệ" (demo đã làm vậy).
+- **Style hợp chủ đề**: tránh style mang dấu ấn văn hoá không liên quan (ví dụ ink-wash, papercut, shadow-puppet là phong cách Trung Hoa) khi kể lịch sử Việt Nam.
 
-**TTS stage:**
+### 6.4 Chọn style và độ nhất quán giữa các chương
 
-- Generate narration from the approved script.
-- Preserve paragraph/sentence IDs.
-- Store voice ID, model, settings, and provider metadata.
-- Check duration and basic audio integrity.
+Demo dùng `stick-explainer` (người que, một màu nhấn đỏ cam, giấy kem). Các style khác đáng thử cho lịch sử, **chưa thử**: `map-explainer`, `comic-history` (cần công cụ tạo ảnh, ✦), `engraving`, `woodcut`, `isometric-picture-book`.
 
-**Alignment stage:**
+Rủi ro chính khi ghép chương là **hình trôi giữa các chương**, vì mỗi chương do agent vẽ lại. Biện pháp dự kiến:
+- Dùng tính năng "My style" của lemo để khoá palette, font, quy tắc, lưu ở `working-space/style/`.
+- Tái dùng mã vẽ chung (bộ khung người que, thuyền, nền) thay vì viết lại mỗi chương. **Chưa kiểm chứng** chất lượng khi tái dùng (lemo khuyên chống việc chỉ thay nội dung vào demo).
 
-- Align the approved transcript to the generated audio.
-- Prefer forced alignment when the exact transcript is known.
-- Produce word-level or segment-level timestamps.
-- Check for missing or unusually long segments.
-- Use the final audio duration as the source of truth for timeline construction.
+---
 
-Potential tools: ElevenLabs, OpenAI TTS, WhisperX, or equivalent providers. Verify current API features, pricing, and commercial-use terms before choosing.
+## 7. Demo Hoàng Sa (đã làm)
 
-### 4.7 Quality Control Engine
+Vị trí: `working-space/films/hoang-sa-demo/` (xem `hoang-sa-demo.mp4`, `TREATMENT.md`, `build.sh`).
 
-QC should be split into independent checks:
-
-| QC category | Checks |
+| Mục | Giá trị |
 |---|---|
-| Character | Face, hair, clothing, accessories, identity consistency |
-| Visual | Scene matches narration, composition, artifacts, aspect ratio |
-| Historical | Period plausibility, anachronisms, unsupported details |
-| Audio | Duration, silence, clipping, missing or incorrect speech |
-| Timeline | No gaps, overlaps, missing assets, invalid frame ranges |
-| Render | Correct dimensions, FPS, codec, duration, audio stream |
+| Style | `stick-explainer`, vẽ hoàn toàn bằng code |
+| Định dạng | 1080×1920, 30 fps, 36 giây, −14 LUFS |
+| Giọng | edge-tts `vi-VN-HoaiMyNeural` (chỉ để thử) |
+| Nội dung | Đoàn người ra thuyền, nhặt đồ trên đảo, nối tay thành chuỗi 9 người truyền đồ về bờ |
+| Kịch bản | Giả định để thử video, **chưa kiểm chứng lịch sử, không được đăng** |
+| Thời gian chạy máy | Render 39 giây (3 worker, máy của chủ kênh) |
+| Đánh giá của chủ kênh | Đạt khoảng 80% yêu cầu, sẽ cải thiện sau |
 
-Automated QC is a triage system, not proof of correctness. Important historical claims and ambiguous images require human review.
+**Điểm yếu đã biết:** người que nhỏ trong khung dọc, nhiều giấy trống ở trên và dưới, cảnh đoàn người trên đảo hơi rối (đứng chồng các ụ đảo).
 
-### 4.8 Timeline Engine
-
-The timeline engine converts approved scenes and aligned audio into frame-accurate renderer instructions.
-
-Responsibilities:
-
-- Map narration segments to scene timing.
-- Resolve scene start/end times.
-- Convert seconds to frames.
-- Ensure valid transitions and no unintended gaps.
-- Place subtitles.
-- Place music and sound effects.
-- Apply camera motion presets.
-- Produce renderer-independent timeline data.
-
-At 30 FPS:
-
-```text
-frame = round(seconds * 30)
-```
-
-Use one consistent rounding policy throughout the application. Define whether scene intervals are inclusive or half-open; half-open intervals `[startFrame, endFrame)` are recommended.
-
-### 4.9 Animation Renderer
-
-Recommended renderer: Remotion.
-
-Initial effects:
-
-- Slow zoom in/out.
-- Pan left/right/up/down.
-- Static hold.
-- Crossfade/dissolve.
-- Hard cut.
-- Flash/impact transition.
-- Vignette or subtle atmospheric overlay.
-- Subtitle and keyword emphasis.
-- Narration, background music, and sound effects.
-
-Later enhancement: 2.5D parallax using separately generated or segmented foreground, character, and background layers.
-
-Do not require AI video generation in the initial product. The initial product is a narrated illustrated animation made from still images and code-driven motion.
-
-### 4.10 Export and Validation
-
-Use Remotion for composition/rendering and FFmpeg for encoding or post-processing where appropriate.
-
-Validate:
-
-- File exists and is readable.
-- Video dimensions are correct.
-- Frame rate is correct.
-- Audio stream exists.
-- Duration is within expected tolerance.
-- No accidental black/silent sections.
-- Codec and container meet export requirements.
-
-Keep the original render and final encoded file separately when useful for debugging.
+**Build lại:** `sh working-space/films/hoang-sa-demo/build.sh` (cần `LIB=~/lemo-opuscar`).
 
 ---
 
-## 5. Data Contracts
+## 8. Chi phí token (chưa đo)
 
-All module boundaries must use validated, versioned contracts. Use Zod or JSON Schema and generate TypeScript types where practical.
+Chưa có số liệu đáng tin. Những gì đã biết:
+- Repo lemo tự ghi: mỗi phim khoảng 30–60 phút agent và "khá nhiều token". `DIRECTOR.md` ghi: trên 2–3 phút thì thời gian và token tăng nhiều lần.
+- Chi phí chạy máy rất nhỏ (render 36 giây mất 39 giây). Token nằm ở việc agent đọc hướng dẫn (khoảng 15–25 nghìn token mỗi lần), viết code vẽ (vài trăm dòng đến vài nghìn dòng) và các vòng xem ảnh để sửa.
+- Phiên làm demo **không** phải phép đo sạch: có lẫn việc tìm hiểu repo, trao đổi, và mình rút gọn vài bước (không dùng nhạc mẫu, bộ khung đơn giản).
 
-Recommended primary documents:
+**Cách đo cho đúng:** trước khi bắt đầu một chương mới, ghi số `/cost` hoặc `/usage`; chạy cả quy trình; ghi lại sau khi xong. Chạy ít nhất 3 chương rồi lấy trung bình. Một tập 10 phút bằng khoảng 10–12 chương, nên chi phí tập ≈ 10–12 × chi phí chương, trừ khi tái dùng mã vẽ chung làm giảm được.
 
-1. `project.json`
-2. `characters.json`
-3. `storyboard.json`
-4. `audio.json`
-5. `timeline.json`
-6. `render-manifest.json`
-
-### 5.1 Project JSON example
-
-```json
-{
-  "schema_version": "1.0",
-  "project_id": "hist_001",
-  "title": "The Fall of Julius Caesar",
-  "language": "en",
-  "format": {
-    "aspect_ratio": "9:16",
-    "width": 1080,
-    "height": 1920,
-    "fps": 30
-  },
-  "style": {
-    "visual_style": "colored_anime",
-    "art_direction": "cinematic_historical_anime",
-    "color_palette": "warm_historical",
-    "character_consistency": "within_video"
-  },
-  "target_duration_seconds": 600,
-  "status": "script_analysis"
-}
-```
-
-### 5.2 Character JSON example
-
-```json
-{
-  "schema_version": "1.0",
-  "project_id": "hist_001",
-  "characters": [
-    {
-      "character_id": "julius_caesar",
-      "name": "Julius Caesar",
-      "historical_identity": true,
-      "age_appearance": 55,
-      "physical_features": {
-        "hair": "short, receding grey hair",
-        "eyes": "dark brown",
-        "face": "mature Roman features"
-      },
-      "clothing": {
-        "primary": "project-approved Roman clothing",
-        "accessories": ["laurel wreath"]
-      },
-      "personality_visual_cues": [
-        "confident posture",
-        "authoritative expression"
-      ],
-      "reference_assets": {
-        "portrait": "projects/hist_001/characters/julius_caesar/portrait.png",
-        "three_quarter": "projects/hist_001/characters/julius_caesar/three_quarter.png",
-        "full_body": "projects/hist_001/characters/julius_caesar/full_body.png"
-      },
-      "approved": true,
-      "version": 1
-    }
-  ]
-}
-```
-
-Historical appearance should be marked as evidence-based, interpretive, or uncertain. A visual design is not automatically a verified historical reconstruction.
-
-### 5.3 Storyboard JSON example
-
-```json
-{
-  "schema_version": "1.0",
-  "project_id": "hist_001",
-  "storyboard_version": 1,
-  "scenes": [
-    {
-      "scene_id": "scene_001",
-      "order": 1,
-      "scene_type": "establishing_shot",
-      "source_segments": ["paragraph_001", "sentence_001"],
-      "narration": {
-        "text": "In 44 BC, Rome was at the height of its power."
-      },
-      "visual": {
-        "description": "A grand view of ancient Rome.",
-        "shot_type": "wide_shot",
-        "camera_angle": "high_angle",
-        "mood": "majestic",
-        "lighting": "warm_sunset",
-        "composition_notes": "Keep the city skyline readable in vertical framing."
-      },
-      "characters": [],
-      "environment": {
-        "location_id": "ancient_rome",
-        "period": "44_BC"
-      },
-      "historical_constraints": [
-        "Use approved architectural references.",
-        "Avoid anachronistic buildings and objects."
-      ],
-      "image": {
-        "prompt": "Cinematic full-colour anime illustration of ancient Rome...",
-        "status": "pending",
-        "asset_id": null
-      },
-      "animation": {
-        "effect": "slow_zoom_in",
-        "intensity": 0.12,
-        "transition_out": "crossfade"
-      },
-      "review": {
-        "status": "pending",
-        "notes": []
-      }
-    }
-  ]
-}
-```
-
-### 5.4 Audio JSON example
-
-```json
-{
-  "schema_version": "1.0",
-  "project_id": "hist_001",
-  "narration": {
-    "asset_id": "audio_narration_001",
-    "file": "audio/narration.wav",
-    "provider": "configured_tts_provider",
-    "voice_id": "configured_voice",
-    "duration_seconds": 598.5
-  },
-  "alignment": {
-    "provider": "whisperx",
-    "transcript_version": 1,
-    "segments": [
-      {
-        "segment_id": "sentence_001",
-        "text": "In 44 BC, Rome was at the height of its power.",
-        "start_seconds": 0.0,
-        "end_seconds": 7.8,
-        "words": []
-      }
-    ]
-  }
-}
-```
-
-### 5.5 Timeline JSON example
-
-```json
-{
-  "schema_version": "1.0",
-  "project_id": "hist_001",
-  "fps": 30,
-  "duration_frames": 17955,
-  "audio": {
-    "narration": "audio/narration.wav",
-    "music": "audio/music.wav"
-  },
-  "scenes": [
-    {
-      "scene_id": "scene_001",
-      "start_frame": 0,
-      "end_frame": 234,
-      "asset_id": "image_scene_001",
-      "motion": {
-        "type": "zoom_in",
-        "from_scale": 1.0,
-        "to_scale": 1.12
-      },
-      "transition_out": {
-        "type": "crossfade",
-        "duration_frames": 12
-      }
-    }
-  ],
-  "subtitles": []
-}
-```
-
-The examples are illustrative contracts, not complete production schemas. Add required fields, enums, constraints, IDs, and migration rules before implementation.
+**Việc cần làm trước khi nhân rộng:** đo, rồi quyết định có nuôi nổi một tập mỗi tuần không.
 
 ---
 
-## 6. API and Provider Contracts
+## 9. Độ chính xác lịch sử
 
-### 6.1 Internal API proposal
+Đây là phần khó nhất và không có repo nào làm sẵn. Cách làm đề xuất:
 
-| Method | Endpoint | Purpose |
+1. Mỗi claim ghi trong `research.md` theo mẫu: `claim | nhãn (chắc chắn / tranh cãi / truyền thuyết) | nguồn URL | trích dẫn gốc`.
+2. Script **chỉ** dùng claim có nhãn *chắc chắn*; claim *tranh cãi* phải được kể như tranh cãi ("theo X…, theo Y…").
+3. Lượt fact-check độc lập chạy với bản `research.md`, không biết kịch bản.
+4. Người duyệt đọc `research.md` một lần trước khi dựng.
+5. Chủ đề nhạy cảm chính trị (như Hoàng Sa): nguồn phải đa dạng (tư liệu gốc, nghiên cứu học thuật), và chủ kênh quyết định cách thể hiện. Hình sơ đồ luôn ghi rõ là minh hoạ.
+
+Lemo có sẵn quy ước `FACTS.md` (mỗi claim kèm nguồn) cho phim dùng dữ liệu thật. Có thể dùng chung định dạng.
+
+---
+
+## 10. Rủi ro
+
+| Rủi ro | Mức | Giảm thiểu |
 |---|---|---|
-| POST | `/api/projects` | Create project |
-| GET | `/api/projects/:id` | Get project |
-| POST | `/api/projects/:id/script-analysis` | Start script analysis |
-| POST | `/api/projects/:id/storyboard` | Generate storyboard |
-| GET | `/api/projects/:id/storyboard` | Get storyboard |
-| PATCH | `/api/projects/:id/scenes/:sceneId` | Edit a scene |
-| POST | `/api/projects/:id/characters` | Create/update character |
-| POST | `/api/projects/:id/scenes/:sceneId/generate-image` | Generate or regenerate image |
-| POST | `/api/projects/:id/review` | Submit review decisions |
-| POST | `/api/projects/:id/audio` | Generate narration |
-| POST | `/api/projects/:id/alignment` | Align transcript |
-| POST | `/api/projects/:id/render` | Start render |
-| GET | `/api/jobs/:jobId` | Get job status |
-| GET | `/api/projects/:id/exports` | List exports |
-
-Use authentication, authorization, request validation, rate limits, and project ownership checks before exposing these endpoints beyond a local prototype.
-
-### 6.2 Provider adapter principles
-
-Create interfaces for:
-
-- `LLMProvider`
-- `ImageProvider`
-- `TTSProvider`
-- `AlignmentProvider`
-- `StorageProvider`
-
-Example image provider:
-
-```typescript
-export interface ImageProvider {
-  generate(
-    request: ImageGenerationRequest
-  ): Promise<ImageGenerationResult>;
-
-  edit(
-    request: ImageEditRequest
-  ): Promise<ImageGenerationResult>;
-}
-```
-
-Provider-specific payloads should stay inside adapter implementations. Shared packages should only depend on provider-neutral request and result types.
-
-### 6.3 ComfyUI integration
-
-Typical integration:
-
-1. Load a versioned workflow template.
-2. Inject prompt, seed, model, dimensions, and reference inputs.
-3. Submit the workflow to ComfyUI.
-4. Track execution through its queue/status mechanisms.
-5. Retrieve generated output.
-6. Store the output and metadata.
-
-Do not let an LLM write arbitrary ComfyUI workflow JSON and execute it without validation. Use approved workflow templates with explicitly allowed input fields.
-
-### 6.4 Remotion integration
-
-Renderer input should be a validated render manifest derived from the timeline.
-
-The renderer should not call LLM, image-generation, or TTS APIs. It should render approved assets deterministically.
+| Token mỗi tập quá cao | Cao | Đo sớm (mục 8), tái dùng mã vẽ, chọn style đơn giản |
+| Hình lệch giữa các chương | Trung bình | "My style", mã vẽ chung, kiểm tra ghép 2 chương trước |
+| Kết quả không tất định (chạy lại ra phim hơi khác) | Trung bình | Khoá build của chương đã duyệt, không dựng lại nếu không cần |
+| Sai lịch sử | Cao | Mục 9, cổng duyệt bắt buộc |
+| Lemo thay đổi lớn ở bản sau | Thấp | Ghim phiên bản (commit) của `~/lemo-opuscar` cho kênh |
+| Quy tắc bản đồ của lemo xung đột với góc nhìn kênh | Đã gặp | Mục 6.3, không vẽ bản đồ, quy tắc riêng |
+| Giọng edge-tts có điều khoản thương mại riêng | Trung bình | Dùng ElevenLabs cho bản đăng |
+| Không kiểm tra giọng tiếng Việt tự động | Thấp | Nghe tay, hoặc tìm bộ kiểm tra khác |
+| Ghép chương: nhịp, âm thanh nối không mượt | Chưa kiểm chứng | Thêm đuôi tĩnh 0,5 giây, crossfade âm thanh khi ghép |
 
 ---
 
-## 7. Job Orchestration and State Management
+## 11. Phương án đã cân nhắc
 
-Use BullMQ with Redis for asynchronous tasks.
-
-Suggested job types:
-
-```text
-script.analyze
-storyboard.generate
-character.reference.generate
-image.generate
-image.qc
-audio.generate
-audio.align
-timeline.build
-video.render
-video.validate
-```
-
-Each job should include:
-
-- `job_id`
-- `project_id`
-- `entity_id` (scene, character, or render ID)
-- `input_version`
-- `attempt`
-- `idempotency_key`
-- `created_at`
-
-Suggested project states:
-
-```text
-draft
-script_analysis
-storyboard_review
-character_review
-image_generation
-image_review
-audio_generation
-audio_alignment
-timeline_build
-rendering
-render_review
-completed
-failed
-cancelled
-```
-
-Suggested asset states:
-
-```text
-pending
-queued
-processing
-generated
-qc_pending
-needs_review
-approved
-rejected
-failed
-superseded
-```
-
-### 7.1 Retry and recovery
-
-- Retry transient network and provider errors with bounded exponential backoff.
-- Do not retry invalid input indefinitely.
-- Store provider error details without leaking API secrets.
-- Make jobs idempotent.
-- Persist completed assets before marking jobs successful.
-- Allow an operator to retry a single failed scene.
-- Avoid rerunning successful upstream jobs when downstream steps fail.
-
-### 7.2 Concurrency
-
-Concurrency must be provider- and resource-aware.
-
-- Limit ComfyUI generation concurrency based on GPU memory and model requirements.
-- Respect API rate limits.
-- Separate CPU-heavy alignment/render tasks from GPU image tasks.
-- Allow queued jobs to wait without occupying a worker process unnecessarily.
-- Track per-provider cost and usage.
+| Phương án | Kết luận |
+|---|---|
+| Kiến trúc SaaS của bản 0.1.0 (Next.js, Postgres, Redis, MinIO, 8 worker) | Bỏ. Quá lớn cho một kênh. |
+| Sprite cố định của dự án cũ (`render_episode.mjs`) | Bỏ cho video lịch sử. Chỉ hợp cảnh hội thoại cố định. |
+| [Remotion `template-prompt-to-video`](https://github.com/remotion-dev/template-prompt-to-video) | Chưa dùng. Là hướng dự phòng nếu cần video 8–10 phút liền mạch với ảnh AI, rẻ token hơn nhưng hình kém ăn khớp nội dung. |
+| Ảnh AI cho từng cảnh | Chưa dùng. Ảnh đẹp, đa dạng nhưng nhân vật dễ lệch giữa các cảnh và tốn tiền ảnh. Có thể kết hợp sau (lemo có style cần công cụ tạo ảnh). |
+| Các repo "chủ đề ra video" (MoneyPrinter, ShortGPT, short-video-maker, OpenMontage) | Không dùng làm lõi. Chúng ghép footage stock, khó bám sát nội dung từng câu lịch sử. |
+| Cài lemo dạng plugin Claude Code | Tuỳ chọn. Hiện dùng thư viện trực tiếp. |
 
 ---
 
-## 8. Asset Storage and Versioning
+## 12. Việc tiếp theo
 
-Use PostgreSQL for metadata and an S3-compatible object store for binary assets.
+**Trước tiên (rẻ, quyết định hướng đi)**
+1. Đo token: dựng thêm 2 chương từ cùng một kịch bản ngắn, ghi `/cost` trước và sau mỗi chương (mục 8).
+2. Thử **ghép 2 chương** và xem độ lệch hình, độ mượt âm thanh.
+3. Cải thiện demo: nhân vật to hơn, bố cục dọc, đảo gọn hơn.
 
-Suggested asset metadata:
+**Sau đó**
+4. Viết bộ rule biên tập (mục 4.1), dựa trên `rules/` của dự án cũ.
+5. Viết skill: `research → factcheck → script → review` cho tập lịch sử.
+6. Chuyển giọng đọc sang ElevenLabs (tái dùng `render_dialogue.py`, sửa cho một người kể).
+7. Chốt style của kênh (thử 2–3 style trên cùng một chương) và lưu "My style".
+8. Chạy trọn một tập thật, từ ý tưởng đến file đăng.
 
-```json
-{
-  "asset_id": "image_scene_001",
-  "project_id": "hist_001",
-  "asset_type": "scene_image",
-  "storage_key": "projects/hist_001/scenes/scene_001/image_v1.png",
-  "mime_type": "image/png",
-  "width": 1024,
-  "height": 1536,
-  "content_hash": "sha256:...",
-  "generation": {
-    "provider": "comfyui",
-    "model": "configured_model",
-    "workflow_version": "anime_scene_v1",
-    "seed": 123456,
-    "prompt_version": 1,
-    "reference_asset_ids": []
-  },
-  "created_at": "2026-01-01T00:00:00Z"
-}
-```
-
-Rules:
-
-- Never overwrite an approved asset silently.
-- New generations create new asset versions.
-- Store content hashes for deduplication and caching.
-- Preserve the render manifest used for every export.
-- Keep project data portable; avoid storing only provider-specific opaque identifiers.
-
-### 8.1 Cache key
-
-A generation cache key should include all meaningful inputs:
-
-```text
-hash(
-  normalized_prompt +
-  provider +
-  model +
-  workflow_version +
-  seed +
-  dimensions +
-  generation_settings +
-  reference_asset_hashes
-)
-```
-
-If any relevant input changes, generate a new key.
+**Câu hỏi còn mở**
+- Người dựng chương: Claude hay Grok? README của lemo khuyến cáo model khác có thể không tái tạo style tốt. Cần thử cùng một chương với hai model (xem spec, mục 9).
+- Tần suất ra tập và ngân sách token chấp nhận được mỗi tập.
+- Có đăng cả bản ngang 16:9 không?
 
 ---
 
-## 9. Dashboard Requirements
-
-The dashboard should provide four core areas.
-
-### 9.1 Project Overview
-
-- Project title and status.
-- Script and target duration.
-- Total scenes.
-- Generated/approved/rejected images.
-- Audio status.
-- Render status.
-- Estimated and actual provider usage/cost.
-
-### 9.2 Storyboard Review
-
-- Scene list and thumbnail grid.
-- Narration text per scene.
-- Visual description and prompt editor.
-- Approve/reject controls.
-- Regenerate image.
-- Select an existing alternative.
-- Edit scene duration or motion preset.
-- Bulk approve scenes that pass QC.
-
-### 9.3 Character Manager
-
-- Character reference gallery.
-- Character Bible editor.
-- Lock/unlock approved design.
-- Regenerate reference sheets.
-- Show scenes using each character.
-
-### 9.4 Video Preview
-
-- Vertical preview.
-- Playback and timeline navigation.
-- Scene-level selection.
-- Subtitle preview.
-- Audio level checks.
-- Render draft.
-- Approve final export.
-
-The dashboard should prioritize exceptions: scenes with failed generation, low QC confidence, historical uncertainty, or missing assets should be easy to find.
-
----
-
-## 10. Animation Design
-
-### 10.1 Initial motion presets
-
-```text
-static_hold
-slow_zoom_in
-slow_zoom_out
-pan_left
-pan_right
-pan_up
-pan_down
-subtle_camera_drift
-crossfade
-hard_cut
-flash_cut
-impact_shake
-```
-
-Use restrained motion. Excessive zoom and transitions can make a narrated historical video feel like a slideshow template.
-
-### 10.2 Safe composition
-
-For vertical 9:16:
-
-- Keep important faces and objects away from extreme edges.
-- Reserve subtitle-safe space near the lower portion of the frame.
-- Avoid placing essential visual information behind platform UI overlays.
-- Crop or recompose images intentionally; do not blindly stretch them.
-
-### 10.3 Parallax — later phase
-
-For selected scenes, support layers:
-
-- Background.
-- Midground.
-- Character.
-- Foreground.
-
-Move layers at different rates to create subtle depth. This should be an optional scene capability, not a requirement for every image.
-
----
-
-## 11. Historical Accuracy and Editorial Safety
-
-Historical content requires more than image similarity.
-
-For each important claim, preserve:
-
-- Claim text.
-- Source or reference.
-- Confidence or evidence status.
-- Whether the claim is disputed.
-- Human review decision.
-
-For visual reconstruction, distinguish:
-
-- Documented historical detail.
-- Reasonable visual interpretation.
-- Unknown or speculative detail.
-
-Do not present invented dialogue, clothing details, exact facial appearance, or disputed events as established fact. If the script itself contains a questionable claim, flag it rather than silently reinforcing it through imagery.
-
-The system should support a human editorial checkpoint before final rendering.
-
----
-
-## 12. Testing and Observability
-
-### 12.1 Tests
-
-- Schema validation tests.
-- Storyboard source-coverage tests.
-- Timeline frame-boundary tests.
-- Provider adapter contract tests.
-- Retry/idempotency tests.
-- Renderer snapshot tests.
-- End-to-end test with a short sample script.
-
-Important automated checks:
-
-- Every narration segment is represented in the timeline.
-- Every scene has an approved image before final render.
-- Every referenced asset exists.
-- Scene frame ranges are valid.
-- No unintended timeline gaps or overlaps.
-- Final render dimensions and FPS match project settings.
-
-### 12.2 Observability
-
-Track:
-
-- Job duration and failure rate.
-- Image generation latency.
-- Regeneration rate per scene.
-- Provider/API usage and cost.
-- GPU utilization and memory where applicable.
-- Render duration.
-- Failed exports.
-- Human rejection rate by scene type.
-
-Use structured logs with `project_id`, `job_id`, and `scene_id`. Never log API keys or sensitive credentials.
-
----
-
-## 13. Development Roadmap
-
-Build a working vertical slice before implementing the entire platform.
-
-### Phase 1 — Core Animation Engine
-
-- Create the monorepo.
-- Build a Remotion composition.
-- Accept a simple JSON manifest.
-- Render still images with camera movement.
-- Add narration audio and subtitles.
-- Add transitions.
-- Export a 60–90 second MP4.
-
-**Exit criterion:** A small JSON project with 8–12 images reliably renders to a playable vertical video.
-
-### Phase 2 — Image Pipeline
-
-- Integrate ComfyUI.
-- Create versioned anime workflows.
-- Add prompt templates.
-- Add character reference inputs.
-- Add generation queue and retries.
-- Save generated assets and metadata.
-- Add image review.
-
-**Exit criterion:** The system can generate, store, review, and replace individual scene images.
-
-### Phase 3 — Script and Storyboard Intelligence
-
-- Add LLM provider adapter.
-- Build script analysis.
-- Extract entities and historical claims.
-- Generate scene segmentation.
-- Generate Character Bible.
-- Generate storyboard JSON.
-- Validate narration coverage and source traceability.
-
-**Exit criterion:** A script can be transformed into an editable storyboard without losing or silently rewriting narration.
-
-### Phase 4 — Audio and Full Pipeline
-
-- Integrate TTS.
-- Align transcript to audio.
-- Build frame-accurate timeline.
-- Connect all jobs through BullMQ.
-- Add render validation.
-- Add failure recovery.
-
-**Exit criterion:** An approved storyboard can run through audio, timeline, render, and export with minimal manual intervention.
-
-### Phase 5 — Production Dashboard and Scaling
-
-- Project management.
-- Character manager.
-- Storyboard review.
-- Video preview.
-- Bulk approval.
-- Version history.
-- Cost tracking.
-- Multi-project queue and monitoring.
-
-**Exit criterion:** The system can be operated through the dashboard without manually editing project files.
-
----
-
-## 14. Cost and Provider Strategy
-
-Separate subscription costs from API and infrastructure costs.
-
-A consumer subscription to an AI assistant does not automatically provide API usage for an application. The production pipeline should use API credentials and billing for the providers it integrates.
-
-Recommended initial strategy:
-
-- Use one strong LLM API for script analysis and storyboard generation.
-- Use ComfyUI locally or on rented GPU infrastructure for image generation.
-- Select one TTS provider and keep it behind an adapter.
-- Use local/self-hosted PostgreSQL and Redis during development.
-- Use object storage when asset volume grows.
-- Measure cost per approved image and per finished video before scaling.
-
-Do not commit to expensive subscriptions or GPU infrastructure until a short prototype establishes the actual throughput and visual quality.
-
----
-
-## 15. GitHub Dependencies to Evaluate
-
-These are candidate repositories and official project resources. Verify current maintenance, license, compatibility, and API behavior before adopting or pinning versions.
-
-| Project | Role | Repository |
-|---|---|---|
-| Remotion | Programmatic video rendering | https://github.com/remotion-dev/remotion |
-| ComfyUI | Node-based image generation workflows | https://github.com/Comfy-Org/ComfyUI |
-| BullMQ | Background jobs and queues | https://github.com/taskforcesh/bullmq |
-| WhisperX | Speech recognition and alignment | https://github.com/m-bain/whisperX |
-| Motion Canvas | Optional advanced 2D animation | https://github.com/motion-canvas/motion-canvas |
-
-Useful documentation:
-
-- Remotion: https://www.remotion.dev/docs/
-- ComfyUI: https://docs.comfy.org/
-- BullMQ: https://docs.bullmq.io/
-- WhisperX: https://github.com/m-bain/whisperX
-
-Check each project's license and commercial-use conditions before using it in a monetized production system. In particular, Remotion has its own licensing terms; do not assume it is OSI-style open source.
-
----
-
-## 16. Initial Implementation Backlog
-
-Recommended order for the first development sprint:
-
-1. Initialize `pnpm` monorepo with TypeScript.
-2. Create shared project, scene, asset, and timeline types.
-3. Add runtime validation with Zod.
-4. Create a minimal Remotion renderer.
-5. Define a render-manifest JSON fixture with 8–12 scenes.
-6. Add image positioning and camera motion presets.
-7. Add narration audio and subtitle support.
-8. Render a 60–90 second sample.
-9. Add automated checks for output dimensions, FPS, duration, and audio stream.
-10. Only after this works, add ComfyUI integration.
-
-### Definition of done for the first prototype
-
-- [ ] A project can be represented entirely by validated JSON.
-- [ ] Each scene can reference a local image asset.
-- [ ] Scene timing is frame-accurate.
-- [ ] At least three camera motion presets work.
-- [ ] At least two transition types work.
-- [ ] Narration audio is synchronized.
-- [ ] Subtitles render correctly.
-- [ ] A vertical MP4 is produced.
-- [ ] A failed scene can be replaced without rebuilding the project data.
-- [ ] The render can be reproduced from its manifest and asset versions.
-
----
-
-## 17. Non-Goals for Version 1
-
-Do not build these features until the core pipeline is reliable:
-
-- AI-generated continuous video clips.
-- Full character rigging or frame-by-frame animation.
-- Automatic LoRA training for every character.
-- Complex 2.5D parallax on every scene.
-- Fully autonomous historical fact verification.
-- Multi-user enterprise permissions.
-- Mobile editing application.
-- Automatic publishing to TikTok or other social platforms.
-
-These features may be added later, but they should not delay the first reliable end-to-end video.
-
----
-
-## 18. Final Architecture Decision
-
-For Version 1, build a **data-driven, modular production pipeline**:
-
-- TypeScript/Node.js for orchestration.
-- Next.js for the review dashboard.
-- PostgreSQL for metadata.
-- Redis/BullMQ for background jobs.
-- ComfyUI for image generation.
-- A TTS provider behind an adapter.
-- WhisperX or an equivalent aligner for timing.
-- Remotion for deterministic video composition.
-- FFmpeg for validation and encoding.
-- S3-compatible storage for assets.
-
-The first milestone is not a fully autonomous 10-minute video. It is a reliable 60–90 second video generated from structured data. Once that vertical slice works, extend the same architecture to full-length 8–10 minute productions.
+## 13. Phụ lục: lệnh và vị trí
+
+| Việc | Lệnh / vị trí |
+|---|---|
+| Thư viện lemo | `~/lemo-opuscar` (clone nông, đã cài gói core và voice) |
+| Cập nhật thư viện | `sh ~/lemo-opuscar/plugin/skills/lemo-opuscar/scripts/setup.sh` |
+| Build demo | `sh working-space/films/hoang-sa-demo/build.sh` |
+| Ảnh xem trước | `node ~/lemo-opuscar/core/render/still.mjs <thư mục> <giây…> --size 1080x1920 --out <thư mục ảnh>` |
+| Giọng edge-tts (thử) | `~/lemo-opuscar/.venv/bin/python ~/lemo-opuscar/core/tts/tts_zh.py lines.json out/voice` |
+| Dự án cũ | `/Users/tuanngo/Documents/Work/github/ai_postcast_english_learning/AI_voice_project` |
+| Tài liệu lemo | `~/lemo-opuscar/DIRECTOR.md`, `TECHNIQUE.md`, `core/README.md`, `styles/<style>/STYLE.md` |
