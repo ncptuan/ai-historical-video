@@ -1,15 +1,14 @@
 Narrator: [curious] Bạn nghĩ chiếc đồng hồ nhựa Swatch chiếm bao nhiêu phần doanh thu của cả tập đoàn?
 Narrator: [steady] Hãng gọi Swatch là tia lửa của cả ngành. Một sử gia Thụy Sĩ, Pierre-Yves Donzé, đem số liệu ra đo.
-Narrator: [steady] Ông lấy số liệu của hải quan Thụy Sĩ, mục xuất khẩu đồng hồ phi kim loại, mà phần lớn là Swatch.
+Narrator: [steady] Ông lấy số xuất khẩu đồng hồ vỏ nhựa và các loại không phải kim loại. Phần lớn trong đó là Swatch.
+Narrator: [clear] Bạn cứ giữ con số bạn vừa nghĩ một nhịp.
 Narrator: [steady] So với doanh thu của cả tập đoàn, mục này trung bình chiếm mười sáu phần trăm, trong những năm từ một chín tám lăm đến một chín chín mươi.
 Narrator: [clear] Đó là tỷ lệ của cả mục, không phải doanh thu riêng của Swatch.
 Narrator: [steady] Mục này lớn lên rất nhanh. Chỉ trong vài năm đầu thập niên tám mươi, nó tăng từ khoảng mười ba triệu lên hơn hai trăm triệu franc. Swatch lớn thật.
-Narrator: [clear] Donzé gọi Swatch là một nguồn lợi lớn. Nhưng theo ông, nó không đóng vai trò áp đảo như người ta thường nghĩ. Theo mình, đó là kết luận về tỷ trọng, chưa phải về tầm quan trọng.
-Narrator: [unsure] Phép đo này có giới hạn, và chính ông nói rõ. Mục hải quan gồm cả vài hãng khác, nên con số có thể cao hơn Swatch thật.
-Narrator: [unsure] Nhưng nó không gồm Swatch bán ngay trong Thụy Sĩ, và không gồm Swatch kim loại, nên cũng có thể thấp hơn.
-Narrator: [steady] Ông ước phần của các hãng khác là rất nhỏ. Ông cũng nói con số này chỉ khớp một cách rất không hoàn hảo với doanh thu thật của Swatch.
-Narrator: [steady] Tỷ lệ ấy đạt đỉnh khoảng hai mươi ba phần trăm vào nửa đầu thập niên chín mươi. Rồi nó xuống dưới mười phần trăm từ năm một chín chín chín.
-Narrator: [serious] Từ đó Donzé kết luận: khoảng ba phần tư đến bốn phần năm doanh thu của tập đoàn trong hai thập niên ấy đến từ nơi khác, không phải từ chiếc đồng hồ nhựa nổi tiếng.
-Narrator: [curious] Vậy Swatch có cứu ngành không? Phần đo là của Donzé. Còn kết luận là chỗ mình phải nói theo mình.
+Narrator: [clear] Donzé gọi Swatch là một nguồn lợi lớn. Nhưng theo ông, nó không đóng vai trò áp đảo như người ta thường nghĩ. Con số nói Swatch không chiếm phần lớn. Nó chưa nói Swatch không quan trọng.
+Narrator: [unsure] Số của Donzé không hoàn hảo: nó có thể hơi cao, có thể hơi thấp, và ông nói rõ giới hạn.
+Narrator: [steady] Ở mức trung bình, cứ mười đồng, chỉ một đến hai đồng là từ chiếc đồng hồ nhựa. Tám đồng còn lại từ nơi khác.
+Narrator: [steady] Tỷ lệ ấy đạt đỉnh khoảng hai mươi ba phần trăm vào nửa đầu thập niên chín mươi.
+Narrator: [curious] Vậy Swatch có cứu ngành không? Phần số liệu là của Donzé. Phần kết luận là của mình.
 Narrator: [steady] Theo mình, con số này đủ để nghi ngờ câu Swatch cứu cả ngành. Nhưng chưa đủ để nói Swatch vô nghĩa. Nó lớn lên rất nhanh, và một sử gia gọi nó là nguồn lợi lớn.
 Narrator: [quiet] Vậy nếu không phải chiếc Swatch, thì là việc gì? Donzé nói then chốt nằm ở chỗ khác: hợp lý hoá sản xuất, và một chiến lược thương hiệu mới.

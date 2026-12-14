@@ -1,15 +1,13 @@
-Narrator: [serious] Trang lịch sử của chính tập đoàn Swatch Group gọi chiếc đồng hồ Swatch là tia lửa đầu tiên cho đà đi lên của cả ngành đồng hồ Thụy Sĩ.
-Narrator: [serious] Họ gắn nó với chiến lược của Nicolas Hayek năm một chín tám ba. Đó là lời của hãng.
-Narrator: [curious] Nhưng đài SRF từng đăng ảnh toà nhà ETA ở Grenchen, nơi làm ra chiếc Swatch. Hai người đứng trước toà nhà được ghi chú là người phát minh ra Swatch. Cả hai là kỹ sư, không phải Hayek.
+Narrator: [serious] Hãng Swatch nói chiếc đồng hồ nhựa của họ cứu cả ngành đồng hồ Thụy Sĩ. Họ gắn nó với ông Hayek, người hãng hay nhắc.
+Narrator: [curious] Nhưng theo đài SRF, hai người được ghi là người phát minh đứng trước nhà máy ETA ở Grenchen. Đó là hai kỹ sư, Elmar Mock và Jacques Müller. Không phải Hayek.
 Narrator: [steady] Vậy ai làm ra chiếc Swatch? Mình quay lại năm một chín tám ba. Hai tập đoàn lỗ nặng vừa hợp nhất, và Hayek khi đó mới chỉ là cố vấn của các ngân hàng.
-Narrator: [clear] Chiếc Swatch là một chiếc đồng hồ quartz vỏ nhựa. Nó chỉ có năm mươi mốt linh kiện, và được làm ở ETA, tại Grenchen.
-Narrator: [steady] Theo một cuốn sách năm hai nghìn không trăm mười sáu, ý tưởng đến từ hai kỹ sư. Một người tên Elmar Mock. Người kia tên Jacques Müller.
-Narrator: [steady] Dự án của họ mang tên Vulgaris. Ernst Thomke, người phụ trách sản xuất đồng hồ trong ban điều hành của nhóm, là người nhận ý tưởng ấy.
-Narrator: [steady] Còn Hayek, theo Donzé, vẫn là cố vấn của hội đồng quản trị cho đến năm một chín tám sáu. Ban điều hành khi ấy có bốn người, do ông Pierre Arnold chủ trì.
-Narrator: [steady] Năm một chín tám lăm, Hayek cùng một nhóm nhà đầu tư mua đa số vốn của nhóm. Nhưng năm ông nhận ghế điều hành thì các nguồn lệch nhau.
-Narrator: [wry] Trang lịch sử của hãng ghi một chín tám lăm. Còn từ điển lịch sử Thụy Sĩ, Donzé, và cả trang người sáng lập của chính hãng ghi một chín tám sáu. Hai trang của cùng một hãng không khớp nhau.
-Narrator: [steady] Năm Swatch ra đời cũng chưa thống nhất. Donzé và SRF ghi một chín tám ba. Từ điển lịch sử Thụy Sĩ ghi một chín tám hai. Theo mình, hai nguồn đứng cùng nhau nên mình nghiêng về một chín tám ba.
-Narrator: [clear] Donzé còn gọi chuyện này là huyền thoại Swatch. Theo ông, chuyện kể rằng Hayek tung ra một chiếc đồng hồ rẻ, thứ các chủ hãng cũ không tin, rồi nhờ đó cứu ngành, là một huyền thoại.
-Narrator: [curious] Vậy công của chiếc Swatch thuộc về ai? Về nhóm Mock và Müller dưới quyền Thomke, hay về chiến lược Hayek như hãng kể?
-Narrator: [steady] Theo mình, người làm ra chiếc đồng hồ nên được ghi tên trước. Còn Hayek góp gì cho nó, tư liệu mình có không nói rõ. Bạn thì sao?
-Narrator: [serious] Còn hãng thì vẫn gọi chiếc Swatch là tia lửa của cả ngành.
+Narrator: [clear] Chiếc Swatch là một chiếc đồng hồ quartz vỏ nhựa. Nó chỉ có năm mươi mốt linh kiện, và được làm ở chính nhà máy ấy.
+Narrator: [steady] Theo một cuốn sách năm hai nghìn không trăm mười sáu, ý tưởng đến từ Mock và Müller. Dự án của họ mang tên Vulgaris.
+Narrator: [steady] Ernst Thomke là người nhận ý tưởng ấy và đẩy nó vào sản xuất.
+Narrator: [steady] Hayek từ người cố vấn thành người nắm quyền của nhóm. Năm một chín tám lăm, ông cùng một nhóm nhà đầu tư mua đa số vốn.
+Narrator: [steady] Chiếc Swatch, mình lấy năm một chín tám ba, vì Donzé và đài SRF cùng ghi năm đó. Còn ghế điều hành của Hayek, các nguồn lệch nhau một năm, mình không đi sâu.
+Narrator: [clear] Việc đầu tiên ông làm sau khi nắm quyền, tư liệu mình có không nói.
+Narrator: [clear] Donzé gọi chuyện Hayek tung ra một chiếc đồng hồ rẻ, thứ các chủ hãng cũ không tin, rồi nhờ đó cứu ngành, là một huyền thoại.
+Narrator: [curious] Câu hỏi chỗ này là về người. Vậy công của chiếc Swatch thuộc về ai? Về Mock và Müller dưới quyền Thomke, hay về chiến lược Hayek như hãng kể?
+Narrator: [steady] Theo mình, người làm ra chiếc đồng hồ nên được ghi tên trước. Còn Hayek góp gì cho chính chiếc đồng hồ ấy, tư liệu mình có không nói rõ. Bạn thì sao?
+Narrator: [curious] Vậy nếu Swatch không phải lời giải, thì nó chiếm bao nhiêu thật? Có con số, và nó làm mình bất ngờ.
