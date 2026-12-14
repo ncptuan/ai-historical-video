@@ -1,14 +1,12 @@
 # Review kịch bản PS-01 — nghe như người xem lần đầu
 
-Đã nghe 5 chương theo thứ tự (section_01 → section_05), chỉ dựa vào lời thoại. Không đọc research, factcheck, evidence, outline, trace hay rules. Không có tệp nào được đính kèm.
+Đã review 5 chương (section_01–05), mỗi chương nghe theo thứ tự, không quay lại. Không mở research, factcheck, evidence, outline, trace hay rules.
 
-## Mình nghe được câu chuyện này
+## Câu chuyện như mình nghe được
 
-1. Một tập đoàn đồng hồ Thụy Sĩ sụp từ 12 triệu chiếc xuống 2 triệu. Các ngân hàng mắc nợ trong cả hai nhóm lớn, nên họ họp kín ở Interlaken và chọn hợp nhất hai nhóm thành một. Cổ đông cũ mất 90% vốn.
-2. Câu chuyện quen thuộc là chiếc Swatch của Hayek cứu cả ngành. Theo sử gia Donzé thì không đúng. Người làm ra Swatch là Mock và Müller, và mục đồng hồ nhựa chỉ chiếm trung bình 16% doanh thu.
-3. Theo Donzé, then chốt là cắt mẫu (Omega từ hơn 1.600 xuống 284) và gom việc làm máy về ETA. Omega có lãi lại năm 1986. Người dẫn nghiêng về cách đọc này nhưng nói rõ chưa phải bằng chứng.
-
-Nếu ba dòng này không khớp ý chủ kênh, vấn đề nằm ở lỗi số 1 và số 2 bên dưới.
+1. Đầu thập niên 80, ngành đồng hồ Thụy Sĩ lỗ nặng. Hai nhóm lớn (nhóm Omega, nhóm Longines) cạn vốn, và ngân hàng bị kẹt vì nợ nằm ở cả hai.
+2. Ngân hàng chọn phương án "Mönch": hợp nhất hai nhóm, đổi nợ thành vốn, cổ đông cũ mất 90%. Hayek từ cố vấn ngân hàng thành người nắm quyền năm 1985. Swatch do hai kỹ sư làm ra, không phải Hayek.
+3. Theo Donzé, Swatch chỉ khoảng 16% doanh thu. Việc cắt mẫu (Omega từ 1.600 xuống 284) và gom làm máy về ETA mới là thứ giúp Omega có lãi năm 1986. Đây là cách đọc của narrator, không phải bằng chứng chắc.
 
 ## Điểm
 
@@ -16,147 +14,153 @@ Nếu ba dòng này không khớp ý chủ kênh, vấn đề nằm ở lỗi s�
 |---|---|
 | **Tổng** | **6,5** |
 | Hook | 7 |
-| Dễ theo dõi | 6 |
-| Nhịp | 6 |
-| Bài học và tranh luận | 7,5 |
-| Giọng | 6,5 |
+| Dễ theo (clarity) | 5,5 |
+| Nhịp (pace) | 5,5 |
+| Bài học và điểm tranh luận | 7 |
+| Giọng kể (voice) | 5,5 |
 
-**Tổng 6,5.** Cấu trúc tốt: mỗi chương có một câu hỏi, và phần trung thực rất sạch. Ba thứ kéo điểm xuống:
-- Người nghe không được cho biết "câu chuyện quen thuộc" là gì cho tới tận cuối chương 2.
-- Phần kết không nói ngành đi tiếp ra sao, và Hayek biến mất khỏi đoạn giải quyết.
-- Giọng như một bản báo cáo về nguồn ("theo X", "mình chưa thấy nguồn nào") chứ chưa như người kể chuyện.
+**Tổng 6,5.** Cái khung hay: có con số gây sốc ở đầu, có câu hỏi đặt người nghe vào ghế ngân hàng, có mẹo "nhớ con số 1.600" được trả đúng chỗ, và narrator luôn tách số liệu của sử gia với ý kiến của mình. Điểm bị kéo xuống vì ba thứ:
+- Người nghe bị lạc ở vài chỗ tên và nhóm chưa được đặt.
+- Chương 2–4 như bài thuyết trình số liệu, thiếu người và thiếu đáy.
+- Cuối tập không đóng lại cái hook mở ra.
 
-Sửa xong lỗi 1–6 thì lên khoảng 8.
+Sửa 1–8 trong danh sách dưới đây thì lên khoảng 8.
 
-**Hook (7).** Dòng mở "Năm 1974… bán hơn mười hai triệu chiếc. Tám năm sau, chỉ còn khoảng hai triệu" cho người nghe cả ai, cái gì và vì sao quan trọng trong 10 giây. Nhưng "câu chuyện người ta kể… phần lớn là sai" lơ lửng, vì người nghe chưa biết câu chuyện nào.
+## Theo từng chương
 
-**Độ dài.** Ước tính từ số từ: chương 1 khoảng 556 từ, chương 2 khoảng 398, chương 3 khoảng 358, chương 4 khoảng 364, chương 5 khoảng 430. Chương 2, 3 và 4 dưới mức 420 từ. Chương nào cũng cắt được ở ranh giới câu.
+- **Chương 1 (556 từ).** Mở được, có đáy (ngành mất việc, mất vốn) và có điểm tranh luận ("cứu hay để chìm?"). Cuối chương kéo sang chương sau tốt. Lỗi chính: nhóm Omega và nhóm Longines được đặt tên quá muộn và quá vội (lỗi 1).
+- **Chương 2 (373 từ).** Mở độc lập được. Có câu hỏi công bằng với cổ đông cũ, cuối chương kéo sang Swatch. Nhưng đây là chương tài chính khô nhất: nhiều "theo SRF", có hai chỗ người nghe không đặt được (lỗi 3, 4), và thiếu một con người nào đó để bám.
+- **Chương 3 (387 từ).** Mở độc lập được, có điểm tranh luận rõ ("công của Swatch thuộc về ai?") và đánh dấu "theo mình" đúng. Lỗi: dồn tên (lỗi 9) và không có đáy.
+- **Chương 4 (370 từ).** Cách "hỏi bạn đoán trước rồi mới tiết lộ" hay, nhưng thuật ngữ "mục" làm người nghe lạc (lỗi 5, 6), và pha tiết lộ bị chôn (lỗi 11).
+- **Chương 5 (420 từ).** Cú xoay (1.600 → 284, có lãi) cảm được. Nhưng chương lặp một ý ba lần, chồng các câu rào, và tập kết thúc mà không đóng vòng (lỗi 7, 8, 10).
 
 ## Danh sách lỗi (nặng nhất trước)
 
-Nhãn: **[HIỂU]** là làm người nghe không theo được. **[GIỌNG]** chỉ làm câu cứng.
+**[Hỏng hiểu] = người nghe không đặt được. [Cứng] = chỉ làm câu cứng.**
 
-**1. [HIỂU] Chương 1 không bao giờ nói "câu chuyện quen thuộc" là gì.**
-- Dòng: "…câu chuyện người ta kể về việc nó sống lại, theo một sử gia, phần lớn là sai."
-- Hỏng ở đâu: người nghe chưa biết Swatch. Cái tên này chỉ xuất hiện lần đầu ở câu cuối chương 2 ("chiếc đồng hồ nhựa Swatch, nó ra đời lúc nào?"). Cả chương 1 và 2 thiếu mục tiêu để người nghe so sánh, nên cú "huyền thoại" ở chương 1 đáp vào khoảng trống.
-- Thay bằng: "Câu chuyện người ta hay kể là một chiếc đồng hồ nhựa tên Swatch đã cứu cả ngành. Theo một sử gia, phần lớn chuyện đó là sai."
+### 1. [Hỏng hiểu] Chương 1 — nhóm được nhắc trước khi được giới thiệu
+> "Năm một chín bảy bốn, một tập đoàn đồng hồ Thụy Sĩ bán hơn mười hai triệu chiếc… Đó là nhóm Omega, nhóm giữ Omega và Tissot."
 
-**2. [HIỂU] Phần kết không có kết thúc, và Hayek biến mất.**
-- Dòng: "Ngành sau đó đi tiếp thế nào, mình chưa có số cho cả ngành."
-- Hỏng ở đâu: người nghe không kể lại được "rồi sao". Không biết tập đoàn hợp nhất ra sao, Hayek làm gì sau năm 1985. Ai quyết định cắt mẫu cũng không được nói ("Omega cắt mẫu" ở thể chủ động mà không có chủ thể). Người nghe được hứa "câu chuyện sống lại" rồi bị bỏ giữa chừng.
-- Thay bằng: một câu cho kết cục đã biết, ví dụ tập đoàn thành Swatch Group và Hayek đứng đầu, nếu nguồn cho phép. Nếu không, nói thẳng: "Phần còn lại mình không kể được bằng số, nhưng đây là cái đã đổi: một hãng 1.600 mẫu thành 284 mẫu, và lần đầu có lãi." Thêm một câu "ai ra quyết định cắt", hoặc nói rõ chưa rõ ai.
+"Một tập đoàn" không tên ở 15 giây đầu. Câu 2 nhảy sang "cả ngành". Câu 3 mới nói "đó là nhóm Omega", lúc này chữ "nhóm" chưa có nghĩa gì. Ngay sau đó "nhóm Omega" lại lẫn với hãng Omega. Người nghe không biết 12 triệu là của ai, lỗ của ai.
+**Thay:** đặt tên ngay câu 1: "Năm 1974, nhóm Omega, chủ của Omega và Tissot, bán hơn mười hai triệu chiếc đồng hồ. Tám năm sau, còn khoảng hai triệu." Sau đó mới nói "cả ngành suýt biến mất". Một câu giải thích "nhóm" = công ty mẹ, "Omega" = một hãng trong nhóm.
 
-**3. [HIỂU] Chương 5 mở bằng "con số mình nhờ bạn nhớ từ đầu".**
-- Dòng: "Hãy nhớ con số mình nhờ bạn nhớ từ đầu… hơn một nghìn sáu trăm mẫu… Từ một nghìn sáu trăm, năm 1985 còn 850, năm sau còn 284."
-- Hỏng ở đâu: "từ đầu" là bốn chương trước. Người xem chỉ nghe chương này thì không biết gì. Ba con số dồn trong một dòng, và cú rơi từ 1.600 xuống 284, đáng lẽ là cảnh mạnh nhất, trôi qua như số liệu.
-- Thay bằng: "Hồi đầu mình có nhờ bạn nhớ con số 1.600: đó là số mẫu đồng hồ của riêng Omega." Rồi tách thành nhịp: "Năm 1985, còn 850. Năm 1986, còn 284."
+### 2. [Hỏng hiểu] Chương 1 — "quartz" chưa từng được giải thích
+> "Câu trả lời quen thuộc là đồng hồ quartz của Nhật."
 
-**4. [HIỂU] "Đổi nợ thành vốn" không được giải thích, trong khi cả câu hỏi tranh luận của chương 2 dựa vào nó.**
-- Dòng: "Ngân hàng xoá một phần nợ, và đổi thêm gần bốn trăm triệu franc nợ thành vốn của nhóm."
-- Hỏng ở đâu: người nghe không biết cổ đông cũ mất 90% là vì đâu, nên câu hỏi "có công bằng không?" mất chỗ đứng.
-- Thay bằng: "Phần nợ còn lại, ngân hàng thôi đòi tiền, đổi lại họ thành chủ của một phần công ty. Chủ cũ bị pha loãng: giữ chưa đến một phần mười."
+Người nghe không có hình, không biết quartz là gì. Cả lập luận "quartz chỉ làm nặng thêm" dựa vào đó.
+**Thay:** "đồng hồ quartz, loại chạy bằng pin, của Nhật". Câu kế "Quay lại một chút, về cuối thập niên sáu mươi" cũng nên có câu đặt chỗ: "Để xem quartz có phải thủ phạm không, mình lùi về năm 1969."
 
-**5. [HIỂU] Dòng nói về tranh cãi bất công bị lơ lửng.**
-- Dòng: "Có tranh cãi rằng… bất công cho nhóm Longines. Đài SRF kiểm lại: phép tính của lập luận ấy sai, và tác giả thừa nhận."
-- Hỏng ở đâu: người nghe không biết "phép tính nào", "tác giả nào". Họ chỉ nhớ có một lập luận sai, nên ngay sau đó câu hỏi "có công bằng không" nghe như bị bỏ rơi.
-- Thay bằng: "Có người từng tính rằng nhóm Longines bị thiệt hơn nhóm Omega. Đài SRF tính lại, thấy phép tính đó sai, và chính người viết đã nhận. Nhưng câu hỏi công bằng vẫn còn đó."
+### 3. [Hỏng hiểu] Chương 2 — số phận sáu triệu của nhà nước
+> "Sáu triệu franc của nhà nước, sau hợp nhất, mỏng đến mức gần như chẳng còn trọng lượng."
 
-**6. [HIỂU] Chương 3 nhảy 1983 sang 1985 mà không có lời đặt chỗ.**
-- Dòng: "Hayek từ người cố vấn thành người nắm quyền của tập đoàn hợp nhất. Năm 1985, ông cùng một nhóm nhà đầu tư mua đa số vốn."
-- Hỏng ở đâu: cú chuyển từ cố vấn của ngân hàng sang chủ là bước ngoặt của cả câu chuyện, mà người nghe chỉ nhận một câu. Không có "tại sao", không có cảm giác một người leo lên. (Mốc 1985 và chi tiết mua đa số: cần honesty-check.)
-- Thay bằng: "Hai năm sau, người cố vấn của ngân hàng không còn làm cố vấn nữa. Năm 1985, Hayek cùng nhóm đầu tư mua đa số vốn, và ông thành người cầm lái." Nếu nguồn không có thêm gì, nói thẳng là mình chỉ biết kết quả.
+Hình ảnh mơ hồ. Người nghe không biết nhà nước đã mất tiền, bị loãng, hay còn giữ cổ phần nhỏ.
+**Thay:** nói thẳng điều xảy ra bằng một câu thường ngày, ví dụ "Nhà nước có sáu triệu franc trong đó; sau hợp nhất, phần đó chỉ còn là một lát rất nhỏ." Cần honesty-check xem "lát rất nhỏ" có đúng với nguồn không.
 
-**7. [HIỂU] Sử dụng "ETA" trước khi giải thích nó.**
-- Dòng: "…hai kỹ sư ở nhà máy ETA…" (chương 3, dòng 2). Mãi dòng 4 mới có "xưởng làm bộ máy đồng hồ ở Grenchen".
-- Hỏng ở đâu: người nghe nghe "ETA" mà không biết nó là gì và có thuộc tập đoàn hợp nhất không. Sang chương 5 ETA là nhân vật chính của đợt gom máy.
-- Thay bằng: ngay lần đầu: "ETA, xưởng làm bộ máy đồng hồ của tập đoàn."
+### 4. [Hỏng hiểu] Chương 2 — "có người" và "người viết" không có danh tính
+> "Có người từng tính rằng cuộc hợp nhất này thiệt cho nhóm Longines. SRF tính lại, thấy phép tính đó sai, và chính người viết đã nhận."
 
-**8. [HIỂU] Dòng nối chương 4 ở giữa trống số năm.**
-- Dòng: "Chỉ trong vài năm đầu thập niên tám mươi, nó tăng từ khoảng mười ba triệu lên hơn hai trăm triệu franc."
-- Hỏng ở đâu: dòng trước nói 1985–1990, dòng này nói "đầu thập niên tám mươi" mà không có mốc. Người nghe không đặt được mốc thời gian. Cần honesty-check xem mốc có đúng không.
-- Thay bằng: nói rõ từ năm nào đến năm nào.
+Người nghe không biết ai tính, tính ở đâu, người viết nào. Chuyện này cũng là đoạn kéo chậm nhất chương, không phục vụ mạch đang kể.
+**Thay:** hoặc cắt, hoặc gọi tên: "Một bài báo từng tính rằng vụ này thiệt cho Longines. Sau này chính SRF tính lại, và tác giả bài đó nhận là tính sai." Nếu không có tên nguồn rõ thì cắt.
 
-**9. [HIỂU] Chương 5 nhắc "Longines giao hẳn cho ETA năm 1988" như một lời bào chữa.**
-- Dòng: "Longines đi cùng con đường ấy, chậm hơn: đến năm 1988… Omega có lãi năm 1986, trước khi Longines gom xong."
-- Hỏng ở đâu: đây là chú thích của người viết, không phải của người xem. Lại thêm một mốc ngay trước kết luận, chặn cú rơi.
-- Thay bằng: cắt gọn còn một câu, hoặc bỏ phần Longines: "Longines làm theo, chậm hơn mấy năm."
+### 5. [Hỏng hiểu] Chương 4 — "mục" là gì?
+> "Ông lấy số xuất khẩu đồng hồ vỏ nhựa và các loại không phải kim loại… So với doanh thu của cả tập đoàn, mục này trung bình chiếm…"
 
-**10. [GIỌNG] Quá nhiều "mình chưa thấy nguồn nào nói rõ" và "theo X".**
-- Dòng ví dụ: "Bản phân tích ấy viết gì, mình chưa tìm được." / "Ý ấy ra đời trước hay sau cuộc họp, mình chưa thấy nguồn nào nói rõ." / "Hayek góp gì… mình chưa thấy nguồn nào nói rõ."
-- Hỏng ở đâu: nó xuất hiện ít nhất sáu lần trong năm chương. Mỗi lần có lý, nhưng gộp lại nghe như một người đang đọc biên bản kiểm nguồn. "Theo đài SRF" cũng lặp nhiều mà SRF chưa bao giờ được giới thiệu là gì.
-- Thay bằng: giữ một lần ở chỗ nó thay đổi kết luận (chương 5), còn lại chuyển thành một câu kể: "Ý của việc hợp nhất đến từ Hayek, nhưng bao giờ thì không ai ghi lại." Giới thiệu SRF một lần: "đài truyền hình Thụy Sĩ SRF".
+Nghe bằng tai, "số xuất khẩu… các loại không phải kim loại" là một câu bảng biểu. Rồi "mục", "cả mục", "mục xuất khẩu" lặp bốn lần mà không bao giờ nói mục là gì. Không dùng "nhóm" để thay vì sẽ đụng nhóm Omega, nhóm Longines.
+**Thay:** "Ông lấy toàn bộ đồng hồ xuất khẩu có vỏ nhựa, loại mà Swatch chiếm phần lớn. Mình gọi nó là hàng đồng hồ nhựa." Sau đó dùng đúng cụm "hàng đồng hồ nhựa" cho cả chương, kể cả câu "Đó là tỷ lệ của cả hàng đồng hồ nhựa, không phải của riêng Swatch".
 
-**11. [GIỌNG] Phần đầu chương 1 là chuỗi số không có người.**
-- Dòng: từ "Số mười hai triệu xuống hai triệu là của sử gia…" đến "mất sạch phần vốn của chủ", rồi Seiko 1969, 1979.
-- Hỏng ở đâu: khoảng tám dòng, chín số, chưa có một con người nào. Nhịp bị kéo ở chỗ người nghe còn chưa có lý do thương ai.
-- Thay bằng: bỏ dòng "Số mười hai triệu xuống hai triệu là của…" (chuyển nguồn xuống một mệnh đề). Thay dòng 90 nghìn việc làm bằng một con người: "Có chừng chín mươi nghìn người làm đồng hồ ở Thụy Sĩ. Mười năm sau, hơn một nửa mất việc."
+### 6. [Hỏng hiểu] Chương 4 — câu "số này là ước tính" quá đặc
+> "Mục này gồm cả hãng khác nên có thể hơi cao, nhưng không gồm Swatch bán trong Thụy Sĩ nên cũng có thể hơi thấp."
 
-**12. [GIỌNG] Chương 2 lặp lại phần cuối chương 1.**
-- Dòng: "Cuộc họp tháng Một năm 1983 ấy diễn ra tại khách sạn… Hai nhóm đồng hồ lớn nhất đang lỗ, nhóm Omega và nhóm Longines, cùng nợ ngân hàng."
-- Hỏng ở đâu: ba dòng đầu nhắc lại đúng những gì chương 1 vừa nói. Người nghe liền mạch sẽ thấy chậm. Nhưng nếu chương nào cũng phải tự đứng được thì giữ một dòng là đủ.
-- Thay bằng: gộp thành một dòng và vào thẳng "Eiger, Jungfrau và Mönch".
+Hai vế ngược chiều trong một hơi, nghe một lần là rối.
+**Thay:** "Con số này chỉ là ước tính, và nó có thể lệch cả hai phía. Nó có cả hàng của hãng khác, nên có thể cao. Nhưng nó thiếu Swatch bán ngay trong Thụy Sĩ, nên cũng có thể thấp."
 
-**13. [GIỌNG] Sơ sài ở dòng kết chương 1: "mình chỉ biết rõ một".**
-- Dòng: "Trong ba phương án ấy, mình chỉ biết rõ một. Họ chọn cái nào, mình kể tiếp ngay."
-- Hỏng ở đâu: "mình chỉ biết rõ một" làm cái hồi hộp xẹp xuống và nghe như thú nhận. Vế sau lại hứa lấy ngay.
-- Thay bằng: "Ba phương án, ba cái tên núi. Họ chọn cái nào?"
+### 7. [Hỏng hiểu] Chương 5 — dây Hayek bị bỏ lửng
+> "Ai chính thức ra quyết định cắt, mình chưa thấy nguồn nào nói rõ."
 
-**14. [GIỌNG] Chương 2 và 5 dùng sigle và "tên pháp lý" không dùng lại.**
-- Dòng: "Nhóm Omega có tên pháp lý là SSIH, nhóm Longines là ASUAG."
-- Hỏng ở đâu: hai sigle này không bao giờ xuất hiện lại. Nghe một lần thì chỉ làm đầy tai.
-- Thay bằng: bỏ. Hoặc giữ cho tới khi cần.
+Chương 3 đã nói Hayek nắm quyền năm 1985, đúng năm bắt đầu cắt mẫu. Người nghe tự hỏi ngay "vậy là Hayek làm?", và chương 5 không đóng. Câu "chưa thấy nguồn nào nói rõ" nghe như lời trong ghi chú.
+**Thay:** nối với người đã quen: "Năm đó Hayek vừa lên nắm quyền. Mình không có nguồn nào nói ông là người ký quyết định cắt, nên mình không dám gán cho ông."
 
-**15. [GIỌNG] Câu hedging chương 4 mơ hồ.**
-- Dòng: "Số của Donzé không hoàn hảo: có thể hơi cao, có thể hơi thấp, và ông nói rõ giới hạn."
-- Hỏng ở đâu: người nghe không biết giới hạn là gì nên câu này chỉ làm họ lo mà không có thông tin.
-- Thay bằng: "Số này là ước tính, vì không có hãng nào tách riêng doanh thu Swatch. Nhưng nó đủ cho thấy cỡ."
+### 8. [Hỏng hiểu] Cuối tập — không đóng lại cái hook
+Hook hứa: 12 triệu → 2 triệu chiếc, ngành suýt biến mất, "cứu ngành" là huyền thoại. Chương 5 chỉ cho một hãng (Omega) có lãi năm 1986. Câu hỏi "ngành đã thoát chưa" không được trả lời, kể cả câu "Phần còn lại của ngành mình không kể được bằng số" cũng chỉ nói là không biết, không nói điều người xem cần. Tập kết thúc trên câu hỏi cho khán giả, không có câu khép lại.
+**Thay:** thêm một câu khép trước câu hỏi cuối, nói đúng phần mình biết: "Một hãng có lãi chưa phải cả ngành hồi sinh. Nhưng nó cho thấy lối thoát đầu tiên không đến từ một chiếc đồng hồ nhựa." Nếu có số bán ra sau 1986 trong research thì dùng để quay về con số hook. Cần honesty-check câu khép.
 
-**16. [GIỌNG] Kết luận chương 5 lặp "theo mình, mình nghiêng".**
-- Dòng: "Theo Donzé… giúp hãng có lãi… Theo mình, mình nghiêng về cách đọc đó hơn là…"
-- Hỏng ở đâu: hai "theo" liền nhau và "theo mình, mình" vụng. Câu kết nghe như đang nói chuyện với kiểm toán.
-- Thay bằng: "Donzé đọc là cắt mẫu và gom máy giúp Omega có lãi. Mình nghiêng về cách đọc đó."
+### 9. [Hỏng hiểu nhẹ] Chương 3 — dồn tên và hai chi tiết treo
+> "Ý tưởng, theo một cuốn sách viết về chiếc đồng hồ này, là của Mock và Müller. Mock và Müller đặt tên cho dự án này là Vulgaris."
+> "Ernst Thomke, người phụ trách sản xuất đồng hồ của tập đoàn hợp nhất…"
 
-**17. [GIỌNG] "Chết mòn / Sống được là nhờ" nói mạnh hơn bằng chứng.**
-- Dòng: "Cố có mặt ở mọi nơi thì chết mòn. Sống được là nhờ dám cắt bớt và tập trung."
-- Hỏng ở đâu: ngay trước đó chính người dẫn nói chỉ có một hãng và một nguồn. Câu kết nghe như quy luật. Người nghe sẽ lặp lại nó như sự thật.
-- Thay bằng: "Theo mình, bài học là thế này: đừng bán mọi thứ cho mọi người. Omega cắt từ 1.600 mẫu xuống 284, và năm đó có lãi."
+Sáu dòng có Hayek, Mock, Müller, Thomke, Donzé, SRF. Tên Vulgaris không có đích đến, "dự án này" chưa nói là dự án nào, "một cuốn sách" không rõ sách nào, và Mock và Müller bị nói hai lần liền.
+**Thay:** gộp một câu: "Ý tưởng là của hai kỹ sư Mock và Müller, và họ gọi nó là Vulgaris. Ông sếp Thomke thấy nó và đẩy vào sản xuất." Nếu Vulgaris không phục vụ gì thì bỏ. Nếu muốn giữ cuốn sách, gọi tên sách.
 
-**18. [GIỌNG] Chương 3 có nhiều dòng tên người liên tiếp và không có khó khăn.**
-- Dòng: từ "Ý tưởng, theo một cuốn sách…" đến "Thomke… đẩy nó vào sản xuất".
-- Hỏng ở đâu: Mock, Müller, Vulgaris, Thomke trong bốn dòng, không có trở ngại, không có khoảnh khắc. Đây là chương có ít kịch tính nhất. Chương lại ngắn (358 từ), nên muốn kéo dài thì thêm cảnh chứ không thêm tên.
-- Thay bằng: hoặc một khoảnh khắc thật nếu nguồn có (hai kỹ sư xin làm, bị từ chối, Thomke nhận), hoặc gộp chương 3 với chương 4 thành một chương đủ độ dài.
+### 10. [Cứng] Chương 5 — một ý nói ba lần, rào chồng rào
+> Dòng 4: "Theo Donzé, việc giảm số mẫu là điều cho phép hãng làm được vậy."
+> Dòng 9: "Donzé đọc là việc Omega cắt mẫu và gom sản xuất máy về ETA giúp hãng có lãi…"
+> Dòng 12–13: "một hãng từ một nghìn sáu trăm mẫu còn hai trăm tám mươi bốn mẫu, và có lãi trở lại… Omega cắt từ một nghìn sáu trăm mẫu xuống hai trăm tám mươi bốn…"
 
-**19. [GIỌNG] Câu tranh luận chương 3 hơi nhẹ.**
-- Dòng: "Vậy công của chiếc Swatch thuộc về ai?"
-- Hỏng ở đâu: cái cược thấp. Người nghe không bị buộc chọn gì. Ghi tên ai trước cũng chẳng đổi quyết định nào.
-- Thay bằng: kéo về quyết định: "Nếu ngân hàng không hợp nhất hai nhóm, hai kỹ sư này có còn xưởng để làm Swatch không?"
+Sau cú xoay ở dòng 2–3, người nghe nghe lại cùng một ý, xen giữa là bốn câu rào liên tiếp ("mình không có số nào tách", "chỉ có một hãng và một nguồn", "chưa chứng minh", "trùng thời điểm"). Giọng thành bản ghi chú kiểm chứng.
+**Thay:** nói rào một lần, gọn, kiểu người kể: "Mình chỉ có một hãng và một nguồn, nên đây là cách đọc, không phải bằng chứng. Có lãi cùng năm với đợt cắt chưa chắc là nguyên nhân." Rồi chuyển thẳng sang bài học, bỏ phần nhắc lại 1.600 → 284 một lần nữa.
 
-**20. [GIỌNG] "Hợp lý hoá sản xuất" ở cuối chương 4.**
-- Dòng: "hợp lý hoá sản xuất, tức cắt bớt mẫu và gom việc làm máy về một chỗ."
-- Hỏng ở đâu: từ sách vở. May là câu giải nghĩa đi liền.
-- Thay bằng: bỏ vế đầu: "một chuyện nghe không ăn ảnh: cắt bớt mẫu, gom việc làm máy về một chỗ."
+### 11. [Cứng] Chương 4 — pha tiết lộ bị chôn
+> "So với doanh thu của cả tập đoàn, mục này trung bình chiếm mười sáu phần trăm, trong những năm từ một chín tám lăm đến năm chín mươi."
 
-**21. [GIỌNG] "Một chín chín mươi" nghe vấp.**
-- Dòng: "từ một chín tám lăm đến một chín chín mươi".
-- Hỏng ở đâu: khi đọc ra tai, "một chín chín mươi" khó tách thành năm. Cần kiểm lại cách đọc năm với người lồng tiếng.
-- Thay bằng: "từ năm tám lăm đến năm chín mươi", sau khi đã nói "một chín" ở trước.
+Hai dòng trước đó nhờ người nghe "giữ con số một nhịp". Lúc ra, con số nằm giữa câu và bị khoảng năm tháng đè lên. Không có nhịp. Rồi câu "cứ một trăm đồng… mười sáu đồng" nói lại đúng con số ấy lần nữa, tới tận cuối.
+**Thay:** tách ra: "Con số là mười sáu phần trăm." (nghỉ) "Đó là trung bình các năm từ 1985 đến 1990." Sau đó câu "một trăm đồng" thì giữ, vì nó cho hình ảnh, nhưng bỏ chỗ lặp trước.
 
-**Cần honesty-check, không kết luận ở đây:**
-- Chương 5 nói mục máy ETA "gần 18% … ngang với cả mảng nhựa" trong khi chương 4 nói mảng nhựa trung bình 16%. Người nghe sẽ thấy hai số khác nhau; kiểm lại phép so sánh.
-- Mốc 13 triệu → 200 triệu franc ở chương 4 (lỗi 8).
-- Mốc Hayek mua đa số vốn năm 1985 (lỗi 6).
+### 12. [Cứng] Chương 1 — đoạn Hayek đọc như văn bản hành chính
+> "Văn bản liên bang chỉ ghi rằng công ty Hayek Engineering được giao phân tích nhóm ấy. Bản phân tích ấy viết gì thì chưa rõ."
 
-## Bài học và tranh luận
+Cũng "Theo con số chính phủ công bố, đến cuối năm 1982, nhóm Longines lỗ đến mức mất sạch phần vốn của chủ." "Phần vốn của chủ" cứng.
+**Thay:** "Ngân hàng nhờ một nhà tư vấn ở Zurich, Nicolas Hayek, xem xét nhóm Longines. Ông ấy phân tích ra sao thì mình không biết. Chỉ cần nhớ cái tên này." Và: "đến cuối 1982, nhóm Longines lỗ đến mức vốn của chủ không còn đồng nào."
 
-- **Bài học (mình viết từ kịch bản):** "Hãng có 1.600 mẫu thì lỗ; cắt còn 284 và gom việc làm máy về một chỗ thì có lãi trở lại: đừng cố bán mọi thứ cho mọi người." Câu này nghe được, nhưng nó mới hiện ra ở chương 5. Câu lời của kịch bản ("chết mòn") mạnh hơn bằng chứng (lỗi 17).
-- **Điểm thấp và bước ngoặt:** điểm thấp có thật (cổ đông mất 90%, nửa số việc làm mất), bước ngoặt là Omega có lãi năm 1986. Bước ngoặt đang bị nén thành hai dòng ngắn. Nên cho nó thời gian.
-- **Tranh luận:** chương 1 (cứu hay để chìm), 2 (công bằng hay không), 4 (đoán 16%), 5 (dám cắt xuống 284 không) đều ổn và đều được đánh dấu rõ là ý của người dẫn. Chương 3 yếu (lỗi 19).
-- **Hài:** không có, và không cần. Không có đoạn nào giễu người thua.
+### 13. [Cứng] Chương 1 — lặp thừa
+> "Trên bàn có ba phương án, đặt tên theo ba ngọn núi. Ba phương án, ba cái tên núi. Họ chọn cái nào?"
 
-## Những gì đang tốt, nên giữ khi cắt
+Câu giữa lặp lại câu trước, không thêm gì.
+**Thay:** bỏ câu giữa. Cũng câu "Seiko thì ngược lại: làm hàng loạt, kể cả hàng cao cấp" mở ra đối lập nhưng không bao giờ được trả. Nên nối vào một câu "Seiko làm ít kiểu mà bán nhiều, còn Omega làm nhiều kiểu mà bán ít" nếu nguồn cho phép, hoặc bỏ.
 
-- **Câu hỏi đoán số ở chương 4** ("Bạn nghĩ chiếc Swatch chiếm bao nhiêu phần?" rồi "cứ một trăm đồng… mười sáu đồng"). Đây là chỗ người nghe chủ động nhất, và phép đổi sang "một trăm đồng" là chỗ dễ hiểu nhất của cả tập. Cắt gọn thì giữ nguyên hai ý này.
-- **"Phần số liệu là của Donzé. Phần kết luận là của mình."** Nó tách sự thật khỏi ý kiến bằng một câu nghe tự nhiên. Đây là cách làm đúng cho cả kênh.
-- **"Hai việc trùng thời điểm vẫn có thể chỉ là hai việc."** Câu duy nhất trong tập nói được ý "tương quan không phải nhân quả" bằng lời kể chuyện. Mất nó thì kết luận chương 5 nghe như phán quyết.
-- **"Tất cả dưới một chiếc áo thầy tu"** (Mönch). Hình ảnh duy nhất đáng nhớ của chương 2, đừng để nó bị cắt cùng phần nhắc lại ở lỗi 12.
-- **Câu hỏi đặt mình vào chỗ ngân hàng** ở cuối chương 1 và **câu "nhớ giúp mình con số 1.600"**: hai mối nối giữa các chương. Nếu sửa lỗi 3, giữ cả hai, chỉ đổi cách nhắc.
+### 14. [Cứng] Chương 2 — ba kịch bản nhưng chỉ nghe một
+> "Trên bàn là ba kịch bản, tên mã Eiger, Jungfrau và Mönch."
+
+Người nghe được hứa một lựa chọn, nhưng chỉ biết một phương án. Eiger và Jungfrau là gì thì không nói, nên chuyện "họ chọn cái nào" không có sức nặng. Nếu research không có hai cái kia thì nói thẳng một câu "hai phương án còn lại, mình không biết nội dung", đừng để người nghe tự đợi. Câu "Mönch nghĩa là hợp nhất hai nhóm ấy… họ chọn phương án này" đã đủ ý, và chương 1 đừng hứa quá.
+
+### 15. [Cứng] Chương 2 — "không giấu rủi ro. Nhưng…"
+> "Hội đồng Liên bang… không giấu rủi ro. Nhưng họ gọi vụ hợp nhất là 'có lẽ là lối thoát duy nhất'…"
+
+Chữ "Nhưng" đặt ngược. Và "Hội đồng Liên bang, tức cơ quan điều hành của chính phủ" nghe như chú thích.
+**Thay:** "Chính phủ nhận là có rủi ro, nhưng gọi đây là 'có lẽ là lối thoát duy nhất' cho hai doanh nghiệp, và là cơ hội giữ cả ngành cùng nhiều việc làm."
+
+### 16. [Cứng] Cuối chương 2 và chương 3 — hai câu hỏi, hứa sai chỗ
+> Chương 2: "Ai sẽ điều hành nó? Và chiếc đồng hồ nhựa Swatch, nó ra đời lúc nào?"
+> Chương 3 đầu: "Hãng Swatch nói chiếc đồng hồ nhựa của họ cứu cả ngành…"
+
+Chương 3 không trả lời "ai điều hành" đúng như hứa (chỉ có một dòng cho Hayek, 1985) và đi hẳn sang "ai làm ra Swatch". Nên chọn một câu hỏi. Cuối chương 3 "Vậy nếu Swatch không phải lời giải" nói như đã chốt, trong khi chương 4 mới đi đo.
+**Thay:** cuối chương 2: "Ai làm ra chiếc Swatch, và ai nhận công?" Cuối chương 3: "Vậy Swatch thật sự chiếm bao nhiêu? Có con số, và nó làm mình bất ngờ."
+
+### 17. [Cứng] Chương 5 — bài học và câu hỏi cuối lệch với dữ liệu
+> "bài học là thế này: đừng bán mọi thứ cho mọi người."
+> "Nếu hãng của bạn có một nghìn sáu trăm mẫu, bạn có dám cắt xuống hai trăm tám mươi bốn không?"
+
+Dữ liệu nói về cắt mẫu và gom việc chung, nhưng câu bài học là về chọn khách hàng. Và không ai nghe có hãng 1.600 mẫu, nên câu hỏi cuối khó đặt mình vào.
+Bài học mà mình rút ra được từ script: *"Cứu một hãng bắt đầu từ việc bỏ bớt cái mình bán và gom lại cái mình làm chung, không nhất thiết từ một sản phẩm ăn khách."* Nếu người viết không rút ra được câu này như một người nghe, thì bài học chưa hạ cánh.
+**Thay:** "Theo mình, bài học là: bỏ bớt trước, rồi mới nghĩ đến sản phẩm mới." Và câu hỏi cuối: "Trong chỗ bạn làm, món nào đang được giữ chỉ vì đã quen?"
+
+### 18. Nhịp — ba chương giữa ngắn, thiếu người, thiếu đáy
+Chương 2 (373), 3 (387), 4 (370 từ) dưới mốc 420–800, và cả ba là số liệu hoặc quyết định tài chính, thiếu một người cảm được. Chỉ chương 1 có đáy (mất việc, mất vốn) và chương 5 có cú xoay. Chương 2–4 nên có một nhân vật hay một khoảnh khắc người nghe cảm được, đừng thêm ở dạng bịa:
+- Chương 2: một cổ đông cũ nhìn vốn còn một phần mười, hoặc người trong phòng họp ở Interlaken.
+- Chương 3: khoảnh khắc Hayek từ cố vấn thành chủ.
+- Chương 4: một người làm đồng hồ ở ETA.
+Chỉ dùng nếu research có. Nếu không có, thà kể thêm một câu về "cái giá" bằng lời của người nghe (kiểu "bạn nghĩ sao") hơn là kéo dài số liệu. Mọi đoạn đều tách được ở ranh câu, nên không có đoạn nào không cắt được.
+
+## Cần honesty-check (không kết luận ở đây)
+- Chương 2: "gần bốn trăm triệu franc", "chín phần mười vốn", "sáu triệu franc".
+- Chương 4–5: 16%, 23%, "gần mười tám phần trăm… ngang với cả mảng đồng hồ nhựa". Hai tỷ lệ gần nhau (16% trung bình, 18% riêng 1986) nên cần xác nhận khoảng so sánh.
+- Chương 3: "Swatch ra đời năm 1983" và "Hayek mua đa số vốn năm 1985".
+
+## Nghe cho kỹ: không có lỗi "cần hình"
+Không có câu nào đòi người nghe nhìn ("như bạn thấy", "ở đây", "nhìn vào"). Câu "một chuyện nghe không ăn ảnh" là thành ngữ, không cần hình, nên để nguyên.
+
+## Cái đang chạy tốt, đừng cắt
+- **Mẹo "nhớ con số 1.600"** ở chương 1 và trả ở chương 5. Đây là sợi dây xuyên tập. Nếu cắt chương 1 cho ngắn, giữ lại câu "Nhớ giúp mình con số một nghìn sáu trăm… Mình sẽ quay lại với nó."
+- **Câu hỏi đặt người nghe vào ghế** ("Bạn sẽ cứu, hay để chìm?", "Bạn nghĩ chiếc Swatch chiếm bao nhiêu?"). Đây là thứ giữ người nghe trong chương số liệu.
+- **Ranh giới "số liệu của Donzé, kết luận của mình"** ở chương 4 và "theo mình" ở chương 3, 5. Đây là điểm trung thực mà cũng là điểm giọng kể rõ nhất. Đừng gộp vào đoạn rào chung khi sửa lỗi 10.
+- **"Mönch là thầy tu… tất cả dưới một chiếc áo thầy tu"** ở chương 2: chi tiết nhớ được duy nhất của chương.
+- **"Hai năm sau, người cố vấn của ngân hàng không còn làm cố vấn nữa"** ở chương 3: một câu ngắn kể cả bước ngoặt về người.
