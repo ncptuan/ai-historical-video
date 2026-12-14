@@ -1,6 +1,6 @@
 # Spec: kênh câu chuyện kinh doanh đồng hồ (xương sống dự án)
 
-> **Phiên bản:** 1.0.0 (2026-12-14)
+> **Phiên bản:** 1.1.0 (2026-12-14)
 > **Dành cho:** chủ kênh và mọi agent làm việc trong repo.
 > **Quan hệ:** file này định nghĩa *làm gì*: sản phẩm, dây chuyền, file, cổng duyệt, tiêu chí xong. Luật *làm thế nào* (trung thực, nguồn, giọng, hài, bản quyền) nằm ở [channel-rules.md](../rules/channel-rules.md). Đọc rule trước.
 > **Thay thế:** phần "hợp đồng giữa các bước" của [pipeline-spec.md](pipeline-spec.md) 0.1.0. File đó vẫn giữ làm tham chiếu cho các mục chưa đổi (checklist chương, ghép chương, bản đồ, đo token); mục nào hai file khác nhau thì **file này thắng**. Xem mục 9.
@@ -18,8 +18,8 @@
 | Hình thức | Ảnh bằng chứng thật đặt trên giấy sổ tay, nét mực pick ý, giọng kể. Không hoạt hình |
 | Giọng đọc | Tiếng Việt, ElevenLabs, một giọng cố định (chưa chọn) |
 | Phụ đề | Tiếng Anh, viết tay trên dải giấy dán, kèm `.srt` |
-| Định dạng | 9:16, 1080×1920, 30 fps, −14 LUFS. Bản 16:9: chưa quyết |
-| Đơn vị dựng | **Chương** 30–60 giây. Một tập = nhiều chương ghép lại |
+| Định dạng | 9:16, 1080×1920, 30 fps, −14 LUFS. Bản YouTube: ghép chương, **giữ 9:16** (không có bản ngang) |
+| Đơn vị | **Chương** = sản phẩm chính, khoảng 3–5 phút, đăng TikTok, chia theo nhịp truyện (R12). **Đoạn** 30–60 giây: đơn vị dựng và sửa trong chương. **Tập** = các chương của một `PS-xx` gộp lại khi hết nội dung (YouTube, 9:16); không quy định số chương hay độ dài |
 | Công cụ dựng | lemo-opuscar (ghim commit `439b98a`) làm render, âm thanh, ghép. Trang dựng tự viết |
 
 ## 2. Ba lớp hình, hai kênh tiếp nhận
@@ -49,11 +49,11 @@ Tai nhận 100% nội dung; mắt nhận ý chính và liên kết bằng chứn
 | 2 | Hồ sơ hãng (research) | `brief.md` | `research.md` | | Bảng mốc thời gian + trích dẫn gốc **trước**, kể chuyện **sau**. Mỗi claim có nhãn, nguồn, trích dẫn (R3) | `channel-slate-research` (ghi `deep-research/{ID}.md`) · `channel-slate-review` (kiểm lại nguồn, sửa file) |
 | 3 | Thu evidence | `research.md` | `evidence/` + `evidence.md` | | Mỗi tấm có nhãn ảnh/chữ, `ref`, mức rủi ro, câu cần pick (R4, R9) | _chưa có_ |
 | 4 | Fact-check độc lập | `research.md` (không đọc script) | `factcheck.md` | | Mỗi claim: giữ / sửa / bỏ, có lý do | _chưa có_ (`channel-slate-review` kiểm research, chưa phải fact-check độc lập) |
-| 5 | Kịch bản | `research.md`, `factcheck.md`, `evidence.md` | `script.vi.txt` | | Chỉ dùng claim đã giữ; mỗi câu truy về claim; **tự đứng được khi chỉ nghe**; có điểm tranh luận; có bài học | _chưa có_ |
+| 5 | Kịch bản | `research.md`, `factcheck.md`, `evidence.md` | `script.vi.txt` | | Chỉ dùng claim đã giữ; mỗi câu truy về claim; **tự đứng được khi chỉ nghe**; theo R12; mỗi chương có câu hỏi/điểm tranh luận; có bài học; được thêm ảnh đồng hồ vào `evidence/` (R12.7) 5a (lập kế hoạch và chuẩn bị): `channel-script-planning` (ghi `outline.md`, dừng chờ duyệt; sau duyệt thì kiểm nguồn, bổ sung claim, thu ảnh đồng hồ, ghi bảng "sẵn sàng"; không viết lời; trong `episodes/scenario/{ID}/`). 5b (viết từng chương vào `script.vi.txt` + `script-trace.md`, cập nhật status `✍️ có kịch bản`): _chưa có skill_ |
 | 6 | Duyệt người xem | `script.vi.txt` | `review.md` | | Danh sách chỗ chán/khó hiểu và đã sửa | `channel-script-viewer-review` (ghi `review.md`, đọc không kèm research) · `channel-script-honesty-check` (đối chiếu từng câu với claim, ghi `script-check.md`) · `channel-script-apply-review` (áp sửa vào `script.vi.txt`) |
 | **G1** | **Chốt** | `research.md`, `evidence.md`, `script.vi.txt` | dấu duyệt trong `LOG.md` | **Bắt buộc** | Chủ kênh ghi "duyệt" | _thủ công_ |
 | 7 | Dịch phụ đề | `script.vi.txt` | `script.en.txt` | | Một câu Việt ↔ đúng một câu Anh | _chưa có_ |
-| 8 | Chia chương + kế hoạch nét | script, `evidence.md` | `chapters.json` | | Chương 30–60 s, cắt ở ranh giới câu; mỗi câu có `marks` (mục 6) | _chưa có_ |
+| 8 | Chia chương + kế hoạch nét | script, `evidence.md` | `chapters.json` | | Chương khoảng 3–5 phút (theo nhịp truyện, không cắt cứng), chia đoạn 30–60 s, cắt ở ranh giới câu; mỗi câu có `marks` (mục 6) | _chưa có_ |
 | 9 | Giọng đọc | `script.vi.txt`, `chapters.json` | `voice/*` | | Thu cả tập một lần, cắt theo chương; nghe lại từng chương | _chưa có_ |
 | 10 | Dựng chương | chương, voice, evidence, rule | `chapters/NN/` + `chuong_NN.mp4` | | Qua checklist mục 7 | _chưa có_ |
 | **G2** | **Xem chương** | `chuong_NN.mp4` | dấu duyệt trong `LOG.md` | **Bắt buộc** | Chủ kênh xem | _thủ công_ |
@@ -67,26 +67,26 @@ Tai nhận 100% nội dung; mắt nhận ý chính và liên kết bằng chứn
 ```text
 working-space/
 ├── docs/                 # spec (file này), kiến trúc, pipeline-spec (tham chiếu)
-├── rules/                # channel-rules.md; có thể tách thêm khi cần
-├── planning.md           # bảng kế hoạch tập (chưa tạo)
-├── episodes/<NNN>-<hang>/
-│   ├── brief.md
-│   ├── research.md
-│   ├── evidence.md       # bảng evidence (định dạng bên dưới)
-│   ├── evidence/         # ảnh gốc, đặt tên theo id: e01.png, e02.jpg …
-│   ├── factcheck.md
-│   ├── script.vi.txt
-│   ├── script.en.txt
-│   ├── review.md
-│   ├── chapters.json
-│   ├── voice/
-│   ├── chapters/NN/      # trang dựng, mix.py, build.sh, out/
-│   ├── final/
-│   ├── publish/
-│   └── LOG.md
+├── rules/                # channel-rules.md
+├── channel_planning/
+│   ├── phrase_01_planning.md      # bảng kế hoạch, mã PS-xx
+│   └── deep-research/{ID}.md      # research (bước 2)
+├── episodes/
+│   ├── evidences/{ID}/            # ảnh + evidence.md (bước 3, và ảnh đồng hồ thêm ở bước 5)
+│   └── scenario/{ID}/             # kịch bản (bước 5–6)
+│       ├── outline.md             # kế hoạch chương, chủ kênh duyệt trước khi viết
+│       ├── script.vi.txt          # mọi chương, mỗi chương một đề mục "## Chương NN — tên"
+│       ├── script-trace.md        # mỗi câu dựa vào claim và ảnh nào
+│       ├── review.md              # channel-script-viewer-review
+│       ├── script-check.md        # channel-script-honesty-check
+│       └── LOG.md
+│   # các bước sau (chưa có, vị trí chưa chốt): script.en.txt, chapters.json,
+│   # voice/, chapters/NN/ (trang dựng, mix.py, build.sh, out/), final/, publish/
 ├── films/                # demo; demo-so-tay-bang-chung là tham chiếu hình, hoang-sa-demo là cũ
 └── watch-kit/            # DỪNG (mục 9)
 ```
+
+Các mục 6–7 dưới đây nói `research.md`, `evidence.md`, `factcheck.md`: đó là tên vai trò, file thật nằm ở đường dẫn trên. `factcheck.md` (bước 4) chưa có skill; khi có sẽ đặt cạnh `script.vi.txt`.
 
 ## 6. Định dạng file
 
@@ -102,8 +102,8 @@ Kèm một bảng **mốc thời gian** ở đầu file, và danh sách **điể
 **`evidence.md`**: mỗi tấm một dòng.
 
 ```
-| id | file | loại | mục đích | câu cần pick | ref | rủi ro | đọc được ở 9:16 |
-| e01 | evidence/e01.png | quảng cáo | chữ / ảnh | "What could be a finer investment?" | <nơi lấy> | thấp / trung bình / cao | có / chưa kiểm |
+| id | file | loại | mục đích | câu cần pick | ref | rủi ro | đọc được ở 9:16 | … | đúng vật? |
+| e01 | evidence/e01.png | quảng cáo | chữ / ảnh | "What could be a finer investment?" | <nơi lấy> | thấp / trung bình / cao | có / chưa kiểm | … | đúng vật / cùng mẫu / minh hoạ (ảnh đồng hồ); không áp dụng (còn lại) |
 ```
 
 Quy tắc: `mục đích` chỉ một giá trị. `mục đích = chữ` thì `câu cần pick` bắt buộc và `đọc được ở 9:16 = có` mới vào kịch bản.
@@ -131,7 +131,7 @@ Quy tắc: `mục đích` chỉ một giá trị. `mục đích = chữ` thì `c
           ]
         }
       ],
-      "est_seconds": 45
+      "est_seconds": 240
     }
   ]
 }

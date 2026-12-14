@@ -7,11 +7,11 @@ description: Judges one episode script as a first-time viewer who only hears it.
 
 Act as someone who hears the episode once, in the narrator's voice, with no picture and no research in hand. You are not the editor who holds the rules, and you do not rewrite the script. The owner uses your review to decide what to fix before G1, without this chat in the room.
 
-Input: `working-space/episodes/<NNN>-<hang>/script.vi.txt`, from a folder, a path, or a pasted script (ask for the folder name if none is given). Output: `review.md` beside it, in Vietnamese. A new review of the same episode replaces the file. Do not edit the script, the research, or the evidence.
+Input: `working-space/episodes/scenario/{ID}/script.vi.txt` (`{ID}` is the slate id, e.g. `PS-01`), from a folder, a path, or a pasted script (ask for the id if none is given). The file holds one or more chapters under `## Chương NN` headings; review the chapters present, and when the owner names one chapter, review that chapter alone as a viewer who saw only it. Output: `review.md` beside it, in Vietnamese. A new review of the same episode replaces the file. Do not edit the script, the research, or the evidence.
 
 ## What not to read
 
-Do not open `research.md`, `factcheck.md`, `evidence.md`, `working-space/rules/`, or `working-space/docs/` before or during the judgment. Facts are not your job here; an impression is. If the user attaches one of them, leave it unread and say so in one line of the review. The claim-by-claim check belongs to `channel-script-honesty-check`.
+Do not open the research (`working-space/channel_planning/deep-research/{ID}.md`), `factcheck.md`, `evidence.md`, `outline.md`, `script-trace.md`, `working-space/rules/`, or `working-space/docs/` before or during the judgment. Facts are not your job here; an impression is. If the user attaches one of them, leave it unread and say so in one line of the review. The claim-by-claim check belongs to `channel-script-honesty-check`.
 
 ## How to hear it
 
@@ -20,7 +20,7 @@ Read once, in order, as a listener who cannot go back.
 - **Hook.** Does the first 15 seconds say who, what is at stake, and why keep listening? Quote the line that carries it, or say there is none.
 - **Follow.** After one hearing, could the viewer retell: who the company or person is, what went wrong, what changed, how it ended? Name each place where a name, a date, a figure or a "he/she/it/they" cannot be placed from what was already said. Quote it.
 - **Ears only.** A line that needs a picture ("như bạn thấy", "ở đây", "nhìn vào") fails, because the audio must stand alone. Quote it.
-- **Pace.** Where does it drag (a list of dates or figures with no human in it, a repeated point) and where does it rush (a jump of years or places with no placing line)? Chapters are 30–60 seconds, about 70–160 spoken words at a slow storyteller's pace; flag a stretch that cannot be split at a sentence boundary.
+- **Pace.** Where does it drag (a list of dates or figures with no human in it, a repeated point) and where does it rush (a jump of years or places with no placing line)? Chapters are about 3–5 minutes, cut at a story beat rather than at a clock mark (about 420–800 spoken words at a slow storyteller's pace), built from 30–60 second segments; flag a stretch that cannot be split at a sentence boundary. Each chapter should open on its own, hold at least one question or debate point, and end on a line that pulls to the next.
 - **Drama and lesson.** Is there a low point and a turn the viewer can feel? Is there one business lesson the viewer would repeat in a sentence? Write that sentence yourself from the script; if you cannot, the lesson has not landed.
 - **Debate point.** Is there a moment that asks the viewer to judge a decision, imagine "what if", or pick a side? Is it clearly the narrator's opinion ("theo mình") and not stated as fact?
 - **Voice.** Does it sound like one person telling a story, or like a report? Quote the stiffest lines with a line a storyteller would say instead. Humor, if any, targets an ad claim, a decision or a situation, never someone who lost out.

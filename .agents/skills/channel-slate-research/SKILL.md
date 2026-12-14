@@ -9,6 +9,14 @@ The slate row is the assignment. A document opened on this run is the evidence. 
 
 The owner uses the file to decide whether the episode can be scripted. A later script may use only claims that appear in it, so each claim carries a label from the channel rules, a source opened during this run, and a short quotation from that source. Where two numbers disagree, report the disagreement after checking they count the same thing. A sales total and a capital injection, or a dollar figure and a franc figure, can both stand.
 
+## What the script will need
+
+The file decides whether the story can be told, but a viewer also has to understand it. Beyond the claims the slate row names, cover these, each as a claim with a source opened this run, or as an entry under "Việc chưa mở":
+- **Why it happened.** The cause of the crisis, rise or decision at the centre of the story, in one or two claims. A story that says what went wrong without why leaves the script with a hole the narrator cannot fill from sources.
+- **The people and the stakes.** Who acted, in what role, and what was at risk in a figure a listener can feel (jobs, money, share).
+- **Every figure the prose uses has a claim id.** A number that appears only in a paragraph cannot be traced by the script or the honesty check; give it a row in the claims table.
+- **A dispute is opened with a third document** before it is labelled `tranh cãi` (the rule below already asks this when two numbers disagree), and the outcome of that attempt is written next to it.
+
 ## The slate
 
 The default slate is `working-space/channel_planning/phrase_01_planning.md`. When the user names another planning file, use that file. An id that is not a row there ends the run: name the id and the file you searched, and write nothing.

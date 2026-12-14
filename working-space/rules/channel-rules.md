@@ -1,6 +1,6 @@
 # Rule của kênh: câu chuyện kinh doanh đồng hồ, dựng từ bằng chứng thật
 
-> **Phiên bản:** 1.0.0 (2026-12-14)
+> **Phiên bản:** 1.2.0 (2026-12-14)
 > **Dành cho:** chủ kênh và mọi agent (Claude hoặc model khác) làm bất kỳ bước nào của dây chuyền.
 > **Vai trò:** đây là luật *làm thế nào*. Định nghĩa *làm gì, file nào, cổng nào* nằm ở [channel-spec.md](../docs/channel-spec.md). Hai file đi cùng nhau; mâu thuẫn thì sửa cả hai, không để lệch.
 > **Nguồn gốc:** tổng hợp từ [brainstorm ngách đồng hồ](../../_bmad-output/brainstorm-dong-ho-niche/ideas.md), [brainstorm video từ bằng chứng](../../_bmad-output/brainstorm-video-tu-bang-chung/brainstorm-video-tu-bang-chung.md) và [pipeline-spec.md](../docs/pipeline-spec.md). Mỗi rule ghi `(nguồn: …)` để truy ngược.
@@ -41,7 +41,7 @@ Mức độ: **PHẢI** / **KHÔNG ĐƯỢC** là cứng, vi phạm thì chươn
 
 - Nguồn không chắc nhưng gây bàn tán (phỏng vấn người trong cuộc, diễn đàn người chơi): được dùng, phải gắn `chưa kiểm chứng`.
 - **Claim có lợi cho hãng** (từ trang hãng) **PHẢI** có ≥ 1 nguồn độc lập, hoặc gắn `theo hãng`. Lý do: trang hãng là nội dung tự quảng bá, hay lược bỏ khủng hoảng và tranh chấp. Với sự kiện tranh chấp, hồ sơ toà thường chắc hơn; người làm research phải biết điều này khi xếp ưu tiên.
-- **Khi nguồn mâu thuẫn: kể thẳng mâu thuẫn cho khán giả.** (nguồn: quyết định chủ kênh)
+- **Khi nguồn mâu thuẫn: kể thẳng mâu thuẫn cho khán giả** sau khi đã tìm nguồn thứ hai để kiểm (R12.8). (nguồn: quyết định chủ kênh)
 - Mỗi claim có URL (hoặc tên sách + trang) và trích dẫn gốc. Mỗi câu kịch bản truy được về một `claim id`.
 
 ## R4. Evidence: thu, lọc, gắn nhãn
@@ -56,7 +56,7 @@ Evidence là ảnh chụp tư liệu thật (tài liệu, quảng cáo, ảnh đ
 4. Chữ đọc được trên laptop chưa chắc đọc được trên điện thoại. Evidence `dùng làm chữ` **PHẢI** được kiểm ở kích thước điện thoại 9:16, và zoom đúng câu cần pick.
 5. Không chỉnh sửa nội dung ảnh (không xoá, thêm, sửa chữ). Lớp ảnh là sự thật.
 
-## R5. Điểm tranh luận (mỗi tập ít nhất một)
+## R5. Điểm tranh luận (mỗi chương ít nhất một, mỗi tập có một điểm chính)
 
 Năm loại, theo thứ tự ưu tiên của chủ kênh:
 
@@ -69,6 +69,8 @@ Năm loại, theo thứ tự ưu tiên của chủ kênh:
 | 2 | Chỗ trống tư liệu ("điều chưa ai kiểm chứng được") | sự kiện | Bonus (hiếm) |
 
 Loại 3–5 là ý kiến nên không vi phạm R2, miễn là nói rõ "theo mình". Loại 1–2 chỉ dùng khi có thật.
+
+**Mật độ (R12):** mỗi chương có ít nhất một câu hỏi hoặc điểm tranh luận, gắn với quyết định hoặc sự kiện **có thật trong chính chương đó**. Không ép câu hỏi vào chương không có quyết định nào để đánh giá (R2.4). Khi gộp thành tập, chọn một điểm tranh luận chính làm sợi dây xuyên qua các chương.
 
 ## R6. Ngôn ngữ trình bày (ba lớp, hai kênh)
 
@@ -135,11 +137,11 @@ Loại 3–5 là ý kiến nên không vi phạm R2, miễn là nói rõ "theo m
 ## R10. Hình và kỹ thuật
 
 1. Một style duy nhất cho cả kênh (sổ tay điều tra, R6). Lemo-opuscar chỉ là **công cụ render, âm thanh, ghép**; style `one-line` gốc không đặt được ảnh thật rồi vẽ đè, nên trang dựng là **trang tự viết** (xem spec).
-2. Dọc 9:16, 1080×1920, h264 + aac, −14 LUFS, true peak ≤ −1 dB. Độ dài chương 30–60 giây.
+2. Dọc 9:16, 1080×1920, h264 + aac, −14 LUFS, true peak ≤ −1 dB. Độ dài **chương khoảng 3–5 phút** (đăng TikTok): là mức tham chiếu, không phải ngưỡng cắt (R12). Trong chương, dựng và sửa theo **đoạn 30–60 giây** (đơn vị render, không phải đơn vị đăng). Khi gộp chương thành video YouTube thì **giữ nguyên layout dọc 9:16**, không đổi tỉ lệ.
 3. Font viết tay phải hiển thị đủ dấu tiếng Việt (demo: Patrick Hand, OFL).
 4. Render xác định (không `Math.random()` không seed). `build.sh` chạy lại được bằng một lệnh.
 5. `CREDITS` liệt kê font, giọng, nhạc, dữ liệu bên thứ ba kèm giấy phép.
-6. Đồng hồ chỉ xuất hiện dưới dạng **ảnh thật** làm evidence. Hướng vẽ đồng hồ (`watch-kit`) **đã dừng** (xem spec mục 9).
+6. Đồng hồ chỉ xuất hiện dưới dạng **ảnh thật** làm evidence (xem R12.7 về việc bổ sung ảnh đồng hồ lúc viết kịch bản). Hướng vẽ đồng hồ (`watch-kit`) **đã dừng** (xem spec mục 9).
 7. Khung bản đồ: kênh hiện không cần bản đồ. Nếu sau này có bản đồ chứa Việt Nam hoặc Biển Đông, áp dụng nguyên mục 7 của [pipeline-spec.md](../docs/pipeline-spec.md) (Hoàng Sa, Trường Sa; không dùng §13 của lemo).
 
 ## R11. Cách agent làm việc
@@ -151,6 +153,52 @@ Loại 3–5 là ý kiến nên không vi phạm R2, miễn là nói rõ "theo m
 5. Khi thấy rule này mâu thuẫn với thực tế hoặc với brainstorm mới: **dừng, hỏi chủ kênh**, không tự diễn giải. Khi chủ kênh quyết, cập nhật rule và ghi vào phần Nhật ký thay đổi bên dưới.
 6. Không biết thì nói không biết. Không đoán số, ngày, tên.
 
+## R12. Kịch bản
+
+Kênh kể chuyện, không đọc báo cáo. Kịch bản chính xác nhưng khô là kịch bản chưa xong.
+
+**Ưu tiên: TikTok.** TikTok là nguồn kéo khán giả chính, nên **chương là sản phẩm chính**. Kịch bản viết, duyệt và dựng từng chương một.
+
+**Đơn vị.**
+- *Chương* = một video TikTok, khoảng 3–5 phút (tham chiếu ~420–800 chữ đọc chậm kiểu người kể chuyện). **Độ dài do câu chuyện quyết, không cắt cho đủ 5 phút.** Chương ngắn hơn hay dài hơn một chút đều được nếu nó trọn một nhịp truyện.
+- *Đoạn* = 30–60 giây, đơn vị dựng và sửa trong chương.
+- *Tập* = các chương của một câu chuyện `PS-xx` gộp lại (YouTube, vẫn 9:16). **Không quy định số chương hay tổng độ dài.** Làm từng chương; khi nội dung cần truyền đạt đã hết thì gộp thành tập.
+
+**Chia chương theo câu chuyện.** Ranh giới chương đặt ở chỗ **một nhịp truyện khép lại và một câu hỏi mới mở ra**, không ở mốc thời gian. Mỗi chương phải trả lời được ba câu trước khi viết: (1) chương này kể điều gì mà một video đứng riêng cũng trọn? (2) khán giả tò mò điều gì khi mở đầu, và đoạn nào trả lời? (3) cuối chương, câu hỏi nào còn treo khiến người ta muốn xem chương sau? Không trả lời được thì gộp chương hoặc chia lại. Cấm chia ở giữa một khủng hoảng hay một cú ngoặt mà chương đầu không có lời giải nào.
+
+**1. Các nhịp truyện (hồ sơ vụ án).** Gợi ý để kiểm kịch bản đã đủ chưa, không phải khuôn bắt buộc hay số chương cố định. Mỗi chương gánh một hoặc vài nhịp:
+
+| Nhịp | Việc | Lưu ý |
+|---|---|---|
+| Hook | Một tình huống hoặc mâu thuẫn, không giới thiệu | ≤15 giây đầu mỗi chương; phải đúng sự thật, không giật tít |
+| Cái đang bị đe doạ | Một con số cho thấy quy mô, kèm một con người | Không kể lịch sử dài |
+| Đáy | Khủng hoảng | Không đùa người chịu thiệt (R7) |
+| Cú ngoặt | Một quyết định hoặc một người | Chỗ cảm xúc đổi chiều |
+| Cái giá | Điều bị cắt bỏ, ai chịu thiệt | Tránh thần tượng hoá |
+| Kết cục + tranh luận chính | "Đúng hay sai?" theo mình | Mở câu hỏi, không áp đáp án |
+| Bài học | Một câu người xem nhắc lại được | Kết đắng cũng được (R6) |
+
+**2. Bố cục chương.** Mỗi chương tự đứng được như một video TikTok: (a) mở bằng câu hỏi hoặc tình huống gây tò mò, không bằng "ở chương trước"; (b) một nhịp chính, trọn vẹn; (c) ít nhất một câu hỏi hoặc điểm tranh luận (R5); (d) kết bằng một câu treo sang chương sau. Người xem từ TikTok có thể chỉ xem đúng chương này, nên vẫn phải hiểu: nhắc lại vai trò người, hãng, vật trong lần xuất hiện đầu mỗi chương.
+
+**3. Viết để nghe.** Câu ngắn, mỗi câu một ý, xưng "mình" – "bạn". Cấm giọng báo cáo ("cụ thể là", "đáng chú ý", "có thể thấy rằng"). Cấm đoạn liệt kê năm tháng liền nhau: mỗi mốc phải kèm một việc cụ thể.
+
+**4. Tên và số.** Mỗi câu chỉ một tên riêng hoặc một con số mới. Mỗi đoạn 30–60 giây tối đa 3 con số mới. Số làm tròn và so sánh ("gần một nửa", "chỉ còn 1 phần 500"); số chính xác nằm trên hình và phụ đề. Người lạ vào truyện kèm vai trò ngay lần đầu ("Hayek, nhà tư vấn ngân hàng thuê").
+
+**5. Nguồn thành một phần câu chuyện.** Nhãn R3 phải nói tự nhiên, không như chú thích: "Hãng kể là…, nhưng tài liệu độc lập ghi…", "Chỗ này mình chưa kiểm chứng được, nên cứ coi là tin đồn." Mâu thuẫn nguồn là một nhịp truyện, không phải ghi chú cuối bài.
+
+**6. Ý kiến và hài.** Mọi ý kiến có "theo mình" (R2, R5). Hài theo R7.
+
+**7. Gắn sự kiện với đồng hồ.** Mục tiêu: mỗi chương nối sự kiện với ít nhất một ảnh đồng hồ thật, vì chỉ ảnh tài liệu thì khô.
+- Ở bước lập kế hoạch và viết kịch bản (bước 5), biên tập **ĐƯỢC** tìm thêm ảnh đồng hồ (mẫu liên quan tới sự kiện) và lưu vào `evidence/`. Mỗi tấm thêm vào phải được ghi vào `evidence.md` với đủ nhãn, `ref`, mức rủi ro như R4 và R9.
+- Thêm cột **đúng vật?** với ba giá trị: `đúng vật` (chính chiếc đồng hồ trong sự kiện), `cùng mẫu` (cùng mẫu hoặc đời, khác chiếc), `minh hoạ` (chỉ gợi hình). Lời kể và nhãn trên hình **PHẢI** nói rõ khi là `cùng mẫu` hoặc `minh hoạ` ("đây là một chiếc cùng mẫu, không phải chiếc trong vụ này"). **KHÔNG ĐƯỢC** để người xem tưởng ảnh minh hoạ là vật thật của sự kiện (R2).
+- Ảnh đồng hồ không tạo claim. Mọi điều nói về nó (năm, số lượng, giá, tính năng) vẫn truy về `claim id` trong `research.md`.
+- Ưu tiên nguồn rủi ro thấp (Wikimedia Commons, Creative Commons, bảo tàng), rồi ảnh báo chí. Ảnh quảng cáo hay ảnh chính thức của hãng là rủi ro cao (R9.2).
+- Ảnh thêm ở bước kịch bản đi qua kiểm evidence như ảnh thu lúc research, trước G1.
+
+**8. Nguồn lệch thì phải kiểm lại trước khi viết.** Claim nào chương sắp dùng mà mang nhãn `tranh cãi` hoặc `chưa kiểm chứng`, hoặc hai nguồn nói khác nhau về cùng một điều: biên tập **PHẢI** đi tìm và mở nguồn độc lập thứ hai (hồ sơ nhà nước, toà án, bài nghiên cứu, báo đương thời) để xác minh **trước khi** viết câu đó. Kiểm xong thì ghi kết quả vào research (xem skill `channel-script-planning`, Bước 2). Chỉ khi đã thử thật mà không mở được hoặc không có nguồn thứ hai mới được kể là "còn lệch", và phải nói rõ với khán giả (R3). Không được chọn một phía cho câu chuyện gọn hơn.
+
+**9. Cổng.** Kịch bản qua `channel-script-viewer-review` và `channel-script-honesty-check` trước G1 (R11).
+
 ---
 
 ## Nhật ký thay đổi
@@ -158,3 +206,5 @@ Loại 3–5 là ý kiến nên không vi phạm R2, miễn là nói rõ "theo m
 | Ngày | Thay đổi |
 |---|---|
 | 2026-12-14 | v1.0.0: tổng hợp lần đầu từ hai brainstorm và pipeline-spec 0.1.0 |
+| 2026-12-14 | v1.2.0: R12.8 mới: nguồn lệch / `tranh cãi` / `chưa kiểm chứng` mà chương sắp dùng thì phải mở nguồn thứ hai kiểm lại trước khi viết (ghi vào bản research). R12.8 cũ thành R12.9 |
+| 2026-12-14 | v1.1.0: thêm R12 (kịch bản). Sửa R10.2: chương 3–5 phút (TikTok), đoạn dựng 30–60 giây, YouTube ghép chương giữ 9:16. R5: mỗi chương có câu hỏi/điểm tranh luận. Cho phép bổ sung ảnh đồng hồ ở bước kịch bản (R12.7). Chương là sản phẩm chính (TikTok), chia theo nhịp truyện, không cắt theo giờ; tập không quy định độ dài hay số chương |

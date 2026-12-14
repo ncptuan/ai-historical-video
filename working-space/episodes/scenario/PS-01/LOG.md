@@ -1,0 +1,7 @@
+# PS-01 — LOG (kịch bản)
+
+| Ngày | Bước | Agent | Token | Số vòng sửa | Ghi chú |
+|---|---|---|---|---|---|
+| 2026-12-14 | 5 — kế hoạch chương (`channel-script-planning`, Bước 1 (khi đó còn tên `channel-script-write`)) | Claude (Sonnet 5.5) | chưa đo | 0 | Ghi `outline.md`, chưa viết lời. Không có `factcheck.md`. Chờ chủ kênh duyệt |
+| 2026-12-14 | 5 — Bước 2 (kiểm nguồn, bổ sung c35–c40), Bước 3 (thêm e43, e44), Bước 4–5: chương 01 | Claude (Sonnet 5.5) | chưa đo | 0 | `script.vi.txt` chương 01 (~730 chữ). Chưa qua viewer-review và honesty-check. Chờ chủ kênh duyệt |
+| 2026-12-14 | Đổi tên skill `channel-script-write` → `channel-script-planning`; bỏ phần viết chương khỏi skill (sẽ là skill riêng). Chương 01 đã viết trước khi tách vẫn giữ trong `script.vi.txt` | Claude (Sonnet 5.5) | chưa đo | 0 | |

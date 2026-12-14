@@ -39,7 +39,7 @@ New rows take the next free id. Each image is one row with one purpose.
 
 ## Does the episode use all of it?
 
-If the owner asks, answer from R6: the folder is a pool, not a sequence. A chapter runs 30–60 seconds, each big idea gets one pick, and only the picture being picked is sharp while the rest of the table stays dim. Which pictures a script uses is chosen per script and per feeling (sparse at the start, dense in the crisis, tidy at recovery).
+If the owner asks, answer from R6: the folder is a pool, not a sequence. A chapter runs 3–5 minutes (built from 30–60 second segments), each big idea gets one pick, and only the picture being picked is sharp while the rest of the table stays dim. Which pictures a script uses is chosen per script and per feeling (sparse at the start, dense in the crisis, tidy at recovery).
 
 ## Before you finish
 
