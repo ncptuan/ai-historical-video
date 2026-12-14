@@ -50,7 +50,7 @@ Tai nhận 100% nội dung; mắt nhận ý chính và liên kết bằng chứn
 | 3 | Thu evidence | `research.md` | `evidence/` + `evidence.md` | | Mỗi tấm có nhãn ảnh/chữ, `ref`, mức rủi ro, câu cần pick (R4, R9) | _chưa có_ |
 | 4 | Fact-check độc lập | `research.md` (không đọc script) | `factcheck.md` | | Mỗi claim: giữ / sửa / bỏ, có lý do | _chưa có_ (`channel-slate-review` kiểm research, chưa phải fact-check độc lập) |
 | 5 | Kịch bản | `research.md`, `factcheck.md`, `evidence.md` | `script.vi.txt` | | Chỉ dùng claim đã giữ; mỗi câu truy về claim; **tự đứng được khi chỉ nghe**; có điểm tranh luận; có bài học | _chưa có_ |
-| 6 | Duyệt người xem | `script.vi.txt` | `review.md` | | Danh sách chỗ chán/khó hiểu và đã sửa | _chưa có_ |
+| 6 | Duyệt người xem | `script.vi.txt` | `review.md` | | Danh sách chỗ chán/khó hiểu và đã sửa | `channel-script-viewer-review` (ghi `review.md`, đọc không kèm research) · `channel-script-honesty-check` (đối chiếu từng câu với claim, ghi `script-check.md`) · `channel-script-apply-review` (áp sửa vào `script.vi.txt`) |
 | **G1** | **Chốt** | `research.md`, `evidence.md`, `script.vi.txt` | dấu duyệt trong `LOG.md` | **Bắt buộc** | Chủ kênh ghi "duyệt" | _thủ công_ |
 | 7 | Dịch phụ đề | `script.vi.txt` | `script.en.txt` | | Một câu Việt ↔ đúng một câu Anh | _chưa có_ |
 | 8 | Chia chương + kế hoạch nét | script, `evidence.md` | `chapters.json` | | Chương 30–60 s, cắt ở ranh giới câu; mỗi câu có `marks` (mục 6) | _chưa có_ |

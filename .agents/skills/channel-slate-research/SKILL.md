@@ -5,13 +5,15 @@ description: Researches one slate story into a cited file. Use when the user sen
 
 # Slate story research
 
-The slate row is the assignment. A document opened on this run is the evidence. The outcome is `working-space/channel_planning/deep-research/{ID}.md`, `{ID}` being the code the user sent, plus the matching slate row: Link points at that file, and Status moves to the slate's đang-research value only while the row is still at the not-started value. Leave a Status that has already moved on, and fill an empty Link. Rewinding Status would hide a script that already exists.
+The slate row is the assignment. A document opened on this run is the evidence. The outcome is `working-space/channel_planning/deep-research/{ID}.md`, `{ID}` being the code the user sent. When that file is written, the matching slate row's Link points at it. Fill an empty Link. Leave a Link that already points somewhere else.
 
 The owner uses the file to decide whether the episode can be scripted. A later script may use only claims that appear in it, so each claim carries a label from the channel rules, a source opened during this run, and a short quotation from that source. Where two numbers disagree, report the disagreement after checking they count the same thing. A sales total and a capital injection, or a dollar figure and a franc figure, can both stand.
 
 ## The slate
 
 The default slate is `working-space/channel_planning/phrase_01_planning.md`. When the user names another planning file, use that file. An id that is not a row there ends the run: name the id and the file you searched, and write nothing.
+
+When the row is found, and before opening sources, set Status to `🔎 đang research` only while it is still `⬜ chưa làm`. Leave a Status that has already moved on. Rewinding Status would hide a script that already exists.
 
 Read `working-space/rules/channel-rules.md` and the research-file section of `working-space/docs/channel-spec.md` before writing. They own the labels, the source rank, and the sections the file must have. Write in the language of the slate.
 
