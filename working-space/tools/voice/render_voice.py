@@ -18,6 +18,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -42,12 +43,25 @@ def load_env(path: Path) -> None:
         os.environ.setdefault(key.strip(), value.strip().strip('"').strip("'"))
 
 
-def parse_paragraphs(text: str) -> list[str]:
+SPEAKER_RE = re.compile(r"^\s*Narrator\s*:\s*", re.IGNORECASE)
+TAG_RE = re.compile(r"\[[^\]\n]{1,40}\]\s*")
+
+
+def clean_line(line: str, keep_tags: bool) -> str:
+    """Drop the 'Narrator:' label; drop [serious]-style tags unless the model reads them (v3)."""
+    line = SPEAKER_RE.sub("", line)
+    if not keep_tags:
+        line = TAG_RE.sub("", line)
+    return line.strip()
+
+
+def parse_paragraphs(text: str, keep_tags: bool = False) -> list[str]:
     paras, buf = [], []
     for raw in text.splitlines():
         line = raw.strip()
         if line.startswith("#"):
             continue
+        line = clean_line(line, keep_tags)
         if line:
             buf.append(line)
         elif buf:
@@ -127,7 +141,7 @@ def main() -> None:
     if not voice_id or "PASTE_" in voice_id:
         raise SystemExit(f"Paste a real voice ID for '{args.voice}' in {args.voices}")
 
-    chunks = chunk(parse_paragraphs(args.script.read_text()))
+    chunks = chunk(parse_paragraphs(args.script.read_text(), keep_tags="v3" in args.model))
     out = args.out or (HERE / "out" / f"{args.script.stem}.mp3")
     part_dir = out.parent / f"{out.stem}-parts"
     part_dir.mkdir(parents=True, exist_ok=True)

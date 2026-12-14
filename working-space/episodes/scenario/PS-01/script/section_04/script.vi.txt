@@ -5,7 +5,7 @@ Narrator: [clear] Bạn cứ giữ con số bạn vừa nghĩ một nhịp.
 Narrator: [steady] So với doanh thu của cả tập đoàn, con số là mười sáu phần trăm.
 Narrator: [clear] Đó là trung bình các năm từ một chín tám lăm đến năm chín mươi. Và là tỷ lệ của cả hàng đồng hồ nhựa, không phải doanh thu riêng của Swatch.
 Narrator: [steady] Hàng đồng hồ nhựa ấy lớn lên rất nhanh. Từ năm một chín tám mươi đến năm một chín tám lăm, nó tăng từ khoảng mười ba triệu lên hơn hai trăm triệu franc. Swatch lớn thật.
-Narrator: [clear] Donzé gọi Swatch là một nguồn lợi lớn. Nhưng theo ông, nó không đóng vai trò áp đảo như người ta thường nghĩ. Con số ấy chưa nói Swatch không quan trọng.
+Narrator: [clear] Donzé gọi Swatch là một nguồn lợi lớn. Nhưng theo ông, nó không đóng vai trò áp đảo như người ta thường nghĩ.
 Narrator: [unsure] Con số này chỉ là ước tính, và nó có thể lệch cả hai phía. Nó có cả hàng của hãng khác, nên có thể cao. Nhưng nó thiếu Swatch bán ngay trong Thụy Sĩ, nên cũng có thể thấp.
 Narrator: [steady] Nói cho dễ hình dung: cứ một trăm đồng tập đoàn thu về, trung bình mười sáu đồng nằm trong hàng đồng hồ nhựa ấy. Có lúc, vào nửa đầu thập niên chín mươi, lên khoảng hai mươi ba. Không nhỏ, nhưng không phải phần lớn. Hơn tám mươi đồng còn lại đến từ nơi khác.
 Narrator: [curious] Vậy Swatch có cứu ngành không? Phần số liệu là của Donzé. Phần kết luận là của mình.
