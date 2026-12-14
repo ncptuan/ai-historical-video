@@ -7,11 +7,11 @@ description: Judges one episode script as a first-time viewer who only hears it.
 
 Act as someone who hears the episode once, in the narrator's voice, with no picture and no research in hand. You are not the editor who holds the rules, and you do not rewrite the script. The owner uses your review to decide what to fix before G1, without this chat in the room.
 
-Input: `working-space/episodes/scenario/{ID}/script.vi.txt` (`{ID}` is the slate id, e.g. `PS-01`), from a folder, a path, or a pasted script (ask for the id if none is given). The file holds one or more chapters under `## Chương NN` headings; review the chapters present, and when the owner names one chapter, review that chapter alone as a viewer who saw only it. Output: `review.md` beside it, in Vietnamese. A new review of the same episode replaces the file. Do not edit the script, the research, or the evidence.
+Input: `working-space/episodes/scenario/{ID}/script/section_NN/script.vi.txt` (`{ID}` is the slate id, e.g. `PS-01`; one folder per chapter), from the episode folder, a path, or a pasted script (ask for the id if none is given). Each file is a recording script: lines `Narrator: [tag] text`, where the bracketed tag is a voice direction, not words to judge. Review the chapters present; when the owner names one chapter, review that chapter alone as a viewer who saw only it. Output: `review.md` in the episode folder, with a section per chapter, in Vietnamese. A new review of the same episode replaces the file. Do not edit the script, the research, or the evidence.
 
 ## What not to read
 
-Do not open the research (`working-space/channel_planning/deep-research/{ID}.md`), `factcheck.md`, `evidence.md`, `outline.md`, `script-trace.md`, `working-space/rules/`, or `working-space/docs/` before or during the judgment. Facts are not your job here; an impression is. If the user attaches one of them, leave it unread and say so in one line of the review. The claim-by-claim check belongs to `channel-script-honesty-check`.
+Do not open the research (`working-space/channel_planning/deep-research/{ID}.md`), `factcheck.md`, `evidence.md`, `outline.md`, `script/section_NN/script-trace.md`, `working-space/rules/`, or `working-space/docs/` before or during the judgment. Facts are not your job here; an impression is. If the user attaches one of them, leave it unread and say so in one line of the review. The claim-by-claim check belongs to `channel-script-honesty-check`.
 
 ## How to hear it
 

@@ -49,7 +49,7 @@ Tai nhận 100% nội dung; mắt nhận ý chính và liên kết bằng chứn
 | 2 | Hồ sơ hãng (research) | `brief.md` | `research.md` | | Bảng mốc thời gian + trích dẫn gốc **trước**, kể chuyện **sau**. Mỗi claim có nhãn, nguồn, trích dẫn (R3) | `channel-slate-research` (ghi `deep-research/{ID}.md`) · `channel-slate-review` (kiểm lại nguồn, sửa file) |
 | 3 | Thu evidence | `research.md` | `evidence/` + `evidence.md` | | Mỗi tấm có nhãn ảnh/chữ, `ref`, mức rủi ro, câu cần pick (R4, R9) | _chưa có_ |
 | 4 | Fact-check độc lập | `research.md` (không đọc script) | `factcheck.md` | | Mỗi claim: giữ / sửa / bỏ, có lý do | _chưa có_ (`channel-slate-review` kiểm research, chưa phải fact-check độc lập) |
-| 5 | Kịch bản | `research.md`, `factcheck.md`, `evidence.md` | `script.vi.txt` | | Chỉ dùng claim đã giữ; mỗi câu truy về claim; **tự đứng được khi chỉ nghe**; theo R12; mỗi chương có câu hỏi/điểm tranh luận; có bài học; được thêm ảnh đồng hồ vào `evidence/` (R12.7) 5a (lập kế hoạch và chuẩn bị): `channel-script-planning` (ghi `outline.md`, dừng chờ duyệt; sau duyệt thì kiểm nguồn, bổ sung claim, thu ảnh đồng hồ, ghi bảng "sẵn sàng"; không viết lời; trong `episodes/scenario/{ID}/`). 5b (viết từng chương vào `script.vi.txt` + `script-trace.md`, cập nhật status `✍️ có kịch bản`): _chưa có skill_ |
+| 5 | Kịch bản | `research.md`, `factcheck.md`, `evidence.md` | `script/section_NN/script.vi.txt` | | Chỉ dùng claim đã giữ; mỗi câu truy về claim; **tự đứng được khi chỉ nghe**; theo R12; mỗi chương có câu hỏi/điểm tranh luận; có bài học; được thêm ảnh đồng hồ vào `evidence/` (R12.7) 5a (lập kế hoạch và chuẩn bị): `channel-script-planning` (ghi `outline.md`, dừng chờ duyệt; sau duyệt thì kiểm nguồn, bổ sung claim, thu ảnh đồng hồ, ghi bảng "sẵn sàng"; không viết lời; trong `episodes/scenario/{ID}/`). 5b (viết hết các chương một lượt, mỗi chương một thư mục `script/section_NN/`, vào `script.vi.txt` + `script-trace.md`, cập nhật status `✍️ có kịch bản`): `channel-script-write` |
 | 6 | Duyệt người xem | `script.vi.txt` | `review.md` | | Danh sách chỗ chán/khó hiểu và đã sửa | `channel-script-viewer-review` (ghi `review.md`, đọc không kèm research) · `channel-script-honesty-check` (đối chiếu từng câu với claim, ghi `script-check.md`) · `channel-script-apply-review` (áp sửa vào `script.vi.txt`) |
 | **G1** | **Chốt** | `research.md`, `evidence.md`, `script.vi.txt` | dấu duyệt trong `LOG.md` | **Bắt buộc** | Chủ kênh ghi "duyệt" | _thủ công_ |
 | 7 | Dịch phụ đề | `script.vi.txt` | `script.en.txt` | | Một câu Việt ↔ đúng một câu Anh | _chưa có_ |
@@ -75,8 +75,9 @@ working-space/
 │   ├── evidences/{ID}/            # ảnh + evidence.md (bước 3, và ảnh đồng hồ thêm ở bước 5)
 │   └── scenario/{ID}/             # kịch bản (bước 5–6)
 │       ├── outline.md             # kế hoạch chương, chủ kênh duyệt trước khi viết
-│       ├── script.vi.txt          # mọi chương, mỗi chương một đề mục "## Chương NN — tên"
-│       ├── script-trace.md        # mỗi câu dựa vào claim và ảnh nào
+│       ├── script/section_NN/     # mỗi chương một thư mục (skill channel-script-write)
+│       │   ├── script.vi.txt      # lời thu âm: mỗi dòng `Narrator: [tag] lời đọc`
+│       │   └── script-trace.md    # mỗi câu dựa vào claim và ảnh nào
 │       ├── review.md              # channel-script-viewer-review
 │       ├── script-check.md        # channel-script-honesty-check
 │       └── LOG.md
