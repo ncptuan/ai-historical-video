@@ -1,0 +1,84 @@
+---
+topic: Dựng video đồng hồ từ ảnh bằng chứng (tô đỏ, phụ đề, nguồn) thay cho hoạt hình
+goal: Video trung thực, trực quan, bớt rườm rà; dựng bằng lemo-opuscar từ evidence
+mode: partner
+created: 2026-12-14T13:10
+status: complete
+---
+
+- (direction by user) Thay vì vẽ hoạt hình: lúc thu evidence viết kịch bản thì chụp ảnh tư liệu liên quan, rồi dựng thành video từ đó
+- (direction by user) Dùng lemo-opuscar để biên tập evidence: tô đỏ phần đang nói, thêm phụ đề, edit cho hay, ghi nguồn ngay trong video để tránh vi phạm bản quyền
+- (direction by user) Kỳ vọng: trung thực, trực quan, không cần hoạt hình rườm rà
+- (question by coach) Ghi nguồn có đủ để được dùng ảnh? (bản quyền/fair use)
+- (question by coach) lemo-opuscar có nhận ảnh chụp + tô đỏ/zoom không?
+- (question by coach) Video toàn ảnh tư liệu có giữ chân bằng hoạt hình ở 9:16 <60s không?
+- (decision by user) Làm trong chat, chế độ Creative Partner
+- (decision by user) Chọn bộ do coach chọn: Assumption Reversal, Constraint Mapping, Devil's Advocate Courtroom, Crank the Dial to 11
+- (technique) started Assumption Reversal
+- (idea by coach) Lật giả định 4: ảnh bằng chứng là nhân vật chính, giọng đọc chỉ 'chỉ tay' vào chỗ cần xem (như lật hồ sơ vụ án)
+- (idea by user) Video dạng màn hình máy tính: con trỏ chuột di chuyển trên tài liệu tham chiếu, tô đậm điểm quan trọng người nói đang nói
+- (idea by user) Tương tác click chuột để đi từ tài liệu này sang tài liệu/thông tin kế tiếp; tổ chức như con trỏ đang click qua từng tài liệu
+- (idea by coach) Màn hình máy tính làm đạo cụ kể chuyện: mỗi hãng một folder hồ sơ, tab trình duyệt cho các nguồn mâu thuẫn (Hãng nói/Toà xác nhận), gõ câu hỏi vào ô search làm hook mở đầu
+- (idea by user) Phương án 2 (tham chiếu style opuscar One-line Drawing): bằng chứng đặt lên 'mặt bàn', rồi hiệu ứng nét vẽ một nét (one-line) khoanh/ghi chú lên bằng chứng
+- (question by coach) Style one-line trong opuscar có nhận ảnh nền thật + vẽ nét đè lên không? (cần kiểm tra lemo-opuscar)
+- (idea by user) Tài liệu tự highlight và phóng to đúng câu đang được nói (đồng bộ với giọng đọc)
+- (idea by user) Ảnh thật đồng hồ rơi lên mặt bàn giấy trắng; mọi bằng chứng/thông tin/ảnh đều là ảnh chụp đặt trên mặt phẳng giấy
+- (idea by user) Đường vẽ one-line là lớp trình bày: nối, khoanh, dẫn dắt giữa các bằng chứng
+- (idea by coach) Mặt giấy là canvas liên tục: bằng chứng rơi xuống, nét one-line nối dần thành bản đồ câu chuyện; máy quay trôi trên mặt giấy theo lời kể; cuối tập zoom out thấy toàn cảnh 'bảng điều tra'
+- (idea by coach) Hai lớp tách bạch: lớp ảnh chụp = sự thật (không chỉnh), lớp nét vẽ = diễn giải của kênh (khớp quy tắc tách sự kiện/ý kiến)
+- (insight by user) Nguyên tắc: nét vẽ chỉ 'pick' đúng phần kịch bản đang nói ra khỏi bằng chứng, KHÔNG viết lại toàn bộ nội dung bằng nét vẽ
+- (insight by user) Mục đích nét one-line: người xem vừa nghe vừa nhìn đúng chỗ, hiểu nội dung rõ hơn
+- (idea by coach) Quy tắc 'một lời, một nét': mỗi ý lớn trong lời kể ứng với đúng một nét pick (khoanh/gạch/nối), nét xuất hiện trước hoặc cùng lúc với từ khoá, không bao giờ trễ
+- (decision by user) Hai kênh độc lập: lời kể phải truyền đạt đủ 100% nội dung (nghe là nắm trọn); phần nhìn chỉ pick ý chính + liên kết bằng chứng, là bổ trợ, không cố theo kịp từng chữ
+- (decision by user) Mục tiêu cảm nhận khán giả: 'kênh làm tốt quá' — nói đủ thông tin, hình dẫn mắt gọn gàng tới điều quan trọng
+- (idea by coach) Hệ quả: kịch bản phải tự đứng được khi chỉ nghe (không viết 'như bạn thấy ở đây'); nghe-không-nhìn và nhìn-không-nghe đều chấp nhận được, kết hợp thì tốt nhất
+- (idea by coach) Phụ đề là cầu nối cho người tắt tiếng, hình là cầu nối cho người nghe lơ đãng
+- (technique) Assumption Reversal xong (~12 ý); chuyển sang Constraint Mapping
+- (insight by user) Ràng buộc duy nhất user lo: bản quyền; thấy nhiều kênh YouTube/TikTok trích nội dung công khai của hãng vẫn ổn, thậm chí không ghi nguồn; kênh mình sẽ ghi nguồn dưới mỗi ảnh
+- (insight by user) User cho rằng opuscar làm được vì one-line có trong thư viện giới thiệu (chưa kiểm chứng)
+- (insight by coach) Kiểm mã lemo-opuscar: style one-line = MỘT nét mực liền, 'everything is a line', không fill, không background art, không cut (chuyển cảnh bằng morph); demo chỉ chứng minh nét tự vẽ, KHÔNG chứng minh đặt ảnh thật rồi vẽ đè
+- (insight by coach) DIRECTOR.md cho phép ảnh/logo user đưa vào nếu user có quyền dùng; không có quyền thì phải vẽ stand-in. Ảnh thật trên giấy là thiết kế lai (giấy + lớp ảnh + lớp nét) nằm ngoài 'bản chất' style one-line, cần tự dựng hoặc làm style riêng
+- (insight by coach) Cần thử nghiệm nhỏ (1 tài liệu + 1 ảnh đồng hồ + vài nét pick) để biết lemo dựng được không
+- (question by coach) Bản quyền: 'kênh khác vẫn ổn' là rủi ro bị gỡ/claim chứ không phải bằng chứng hợp pháp; nên phân loại nguồn theo mức rủi ro (CC/public domain, tài liệu toà, ảnh báo chí, ảnh hãng)?
+- (decision by user) Bản quyền: cứ làm và ghi reference đầy đủ; có vấn đề thì gỡ video hoặc deal với bên cung cấp; ưu tiên nguồn rủi ro thấp và trung bình, ít dùng nhóm cao
+- (decision by user) Tin là trong thư viện opuscar nhiều template sẽ có 1 cái phù hợp
+- (insight by coach) Style archive-lighttable gần khớp nhất: vật thể thật (thư, điện tín, báo cắt, ảnh) nằm trên bàn, 'một dòng, một cách đọc, một nguồn mỗi màn hình', có marks 2D (vòng, gạch chân, leader) phủ lên ảnh, loupe zoom vào chữ; yêu cầu scan public-domain/licensed, đúng với phân tầng rủi ro
+- (insight by coach) Ứng viên phụ: halftone-dossier (hồ sơ vụ án, đọc từng exhibit, con dấu) và vintage-collage (cắt dán ảnh/tem trên bàn giấy)
+- (insight by coach) Việc kiểm: archive-lighttable cho nền 'bàn sáng' xanh lạnh, không phải giấy trắng + nét one-line; so sánh với tầm nhìn giấy trắng của user
+- (decision by user) Không khí: ấm và thủ công như sổ tay, giấy trắng + nét mực (không phải bàn sáng lạnh archive-lighttable)
+- (idea by coach) Hướng dựng: style riêng trên nền lemo mượn giấy+nét mực của one-line (hoặc vintage-collage cho ảnh trên giấy), thêm lớp ảnh chụp; marks nét mực khoanh/gạch/nối; có thể mượn cơ chế marks bám ảnh + loupe zoom của archive-lighttable
+- (idea by coach) Cảm giác 'sổ tay điều tra': ảnh dán/kẹp lên trang giấy, nét mực khoanh, ghi chú viết tay ngắn bên lề (nhãn nguồn viết tay dưới ảnh = vừa trung thực vừa đúng chất sổ tay)
+- (idea by coach) Nhãn nguồn viết tay dưới mỗi ảnh như chú thích trong sổ, đồng nhất thẩm mỹ với phụ đề viết tay
+- (technique) Constraint Mapping xong; sang Devil's Advocate Courtroom
+- (insight by user) Bào chữa: tài liệu nào đọc được mới đưa lên làm evidence; chữ mờ/khó đọc đã bị loại ngay từ giai đoạn thu evidence & viết kịch bản, nên không có cảnh 'mảng chữ không đọc nổi'
+- (insight by user) Mỗi tấm evidence phục vụ MỘT mục đích mỗi lúc: nếu tập trung vào ảnh (vd đồng hồ) thì chữ mờ không quan trọng; nếu trích nội dung chữ thì chữ phải rõ, nếu mờ thì loại
+- (insight by user) Ví dụ evidence: quảng cáo Patek Philippe 1949 (ảnh đồng hồ vuông + chữ 'Your great-grandson may wear this watch')
+- (idea by coach) Gắn nhãn mỗi evidence lúc thu thập: 'dùng làm ảnh' hoặc 'dùng làm chữ' (+ câu cần pick); chỉ evidence có nhãn rõ mới vào kịch bản
+- (idea by coach) Quảng cáo Patek 1949 cho thấy evidence tự có sẵn câu chốt dễ pick ('What could be a finer investment?') — kể bằng chính lời hãng tự quảng bá, gắn nhãn 'theo hãng'
+- (question by coach) Chữ đọc được trên laptop chưa chắc đọc được trên điện thoại 9:16: cần zoom đúng câu (ý user trước) + kiểm tra độ rõ ở kích thước điện thoại; và nguồn quảng cáo 1949 là public domain hay không (chưa kiểm chứng)
+- (insight by user) Bào chữa 2: cảm xúc đến từ giọng đọc + ý kiến/phân tích cá nhân của kênh (đã có nhãn ý kiến trong spec), không chỉ đọc lại bài báo cũ; có thể pha trò đùa vui
+- (idea by coach) Tách 3 lớp: Hình = sự thật (ảnh), Nét mực = dẫn mắt, Giọng = cảm xúc + ý kiến + hài; phần ý kiến/đùa không cần bằng chứng nhưng phải nói rõ 'theo mình'
+- (idea by coach) Hài như lớp bình luận bên lề sổ tay: nét mực vẽ nhanh một chi tiết (khoanh tròn câu quảng cáo sến, gạch 'finer investment' kèm câu đùa) — hài đến từ tương phản giữa lời hãng và thực tế
+- (idea by coach) Rủi ro: đùa trên sự kiện thật về người thật/tai nạn kinh doanh có thể phản cảm; chỉ đùa vào lời quảng cáo, quyết định, tình huống, không đùa vào nạn nhân
+- (decision by user) Phán quyết: hết lấn cấn về hướng ảnh thật + nét mực + giọng kể
+- (technique) Devil's Advocate Courtroom xong; started Crank the Dial to 11
+- (idea by user) Đồng ý nét mực biểu cảm (run/đậm khi khủng hoảng, mượt khi đứng dậy)
+- (idea by user) Doanh nghiệp có quá nhiều bằng chứng bất lợi: bằng chứng rơi tứ tung xuống mặt bàn, rồi zoom out để thể hiện độ lớn của vấn đề
+- (idea by user) Zoom in/out làm điểm nhấn: zoom in vào chi tiết một bằng chứng; zoom out để thấy quy mô mọi thứ, thấy hãng đã nỗ lực thế nào
+- (idea by coach) Nét mực biểu cảm cảm xúc câu chuyện (run/đậm/mượt) thay vì nhân vật
+- (idea by coach) Zoom out làm 'cú chốt' mỗi tập: mặt bàn đầy bằng chứng nối bằng nét mực thành một bản đồ; zoom in/out có nghĩa: in = chi tiết/sự thật, out = quy mô/hệ quả
+- (idea by coach) Mật độ bàn là thước đo: bàn trống lúc hãng khởi đầu, đầy dần theo thời gian, chồng chất lúc khủng hoảng, gọn lại lúc hồi sinh
+- (idea by coach) Hạn chế số bằng chứng: rơi tứ tung chỉ dùng cho cảnh quy mô, các tấm 'chìm' phải mờ/không đọc, chỉ tấm đang pick mới sắc nét (khớp luật 'chỉ dùng evidence đọc được')
+- (idea by user) Vật trên bàn: đồng hồ bị tháo rời, bản vẽ rách hoặc đóng bụi, tờ séc (đồng ý các vật coach gợi ý)
+- (insight by user) Không phải hãng nào cũng hồi sinh: (a) chạm khủng hoảng rồi tắt hẳn; (b) bị mua lại rồi hồi sinh; (c) bị mua lại, hồi sinh về thương hiệu nhưng sản phẩm không còn chất lượng như xưa
+- (idea by coach) Cái kết khác nhau = hình ảnh mặt bàn cuối khác nhau: (a) bàn dọn sạch/trống, chỉ còn một vật; (b) bàn gọn lại, tờ séc/hợp đồng mua lại nằm giữa; (c) bàn gọn, sáng nhưng đồng hồ mới đặt cạnh đồng hồ cũ để người xem tự so
+- (idea by coach) Chuẩn bị mô-típ kết: không ép mọi tập thành bài học động lực; kết bi/đắng cũng là bài học kinh doanh và càng đáng tin
+- (idea by coach) Series có thể gắn nhãn cái kết (Tắt hẳn / Được cứu / Được cứu nhưng khác xưa) để người xem tò mò đoán số phận
+- (direction by user) Không quy định trước khuôn kết cục/hình ảnh cuối; kết cục do câu chuyện thật của từng hãng quyết định, hình ảnh tuỳ sáng tạo lúc dựng; mục tiêu trước hết là truyền đạt câu chuyện
+- (insight by coach) Ghi nhận: các mô-típ bàn (đầy/trống, vật cuối) là hộp công cụ gợi ý, không phải khuôn bắt buộc; nhãn kết cục cho series hạ xuống thành ý tuỳ chọn
+- (idea by user) Âm thanh bàn: tiếng giấy rơi xuống bàn, tiếng bút quẹt khi khoanh
+- (idea by coach) Âm thanh là 'nhịp' cho mắt: tiếng giấy rơi = bằng chứng mới xuất hiện, tiếng bút = ý chính được pick; người nghe lơ đãng vẫn biết 'đây là điểm quan trọng'
+- (idea by coach) Âm lượng/độ nặng của tiếng giấy theo quy mô: một tờ nhẹ, cả chồng rơi ầm lúc khủng hoảng; tiếng tích tắc đồng hồ rất nhỏ làm nền, chỉ nổi lên ở khoảnh khắc then chốt
+- (idea by coach) Tiếng sfx phải nhỏ, không át giọng đọc (kênh tai cần đủ 100% nội dung)
+- (decision by user) Chốt phiên; yêu cầu coach dựng 1 video demo 20-30s
+- (insight) TỔNG HỢP: (1) Thay hoạt hình bằng 'sổ tay điều tra': ảnh chụp bằng chứng đặt trên giấy trắng ấm, nét mực one-line pick đúng ý đang nói, ghi nguồn viết tay dưới ảnh. (2) Ba lớp: Hình=sự thật, Nét mực=dẫn mắt, Giọng=cảm xúc+ý kiến+hài (tách rõ 'theo mình'). (3) Hai kênh độc lập: tai nhận đủ 100% nội dung, mắt chỉ nhận ý chính + liên kết bằng chứng; SFX giấy rơi/bút quẹt làm nhịp, nhỏ hơn giọng. (4) Zoom in=chi tiết/sự thật, zoom out=quy mô; mật độ bàn đo cảm xúc; nét mực biểu cảm; kết cục và hình ảnh cuối tuỳ từng câu chuyện, không khuôn. (5) Lọc evidence từ lúc thu: chỉ evidence đọc được, gắn nhãn 'dùng làm ảnh'/'dùng làm chữ'. (6) Bản quyền: ghi nguồn đầy đủ, ưu tiên nguồn rủi ro thấp/trung bình, xử lý sau nếu có claim. (7) Kỹ thuật: lemo one-line chỉ là nét tự vẽ, không có ảnh nền; cần style lai (giấy+ảnh+nét) tự dựng hoặc mượn vintage-collage/archive-lighttable; cần thử nghiệm nhỏ. (8) Mở: nguồn quảng cáo Patek 1949 có public domain không; độ rõ chữ trên 9:16; quy tắc hài không đùa nạn nhân; cập nhật pipeline-spec (bỏ khâu hoạt hình/watch-kit).
