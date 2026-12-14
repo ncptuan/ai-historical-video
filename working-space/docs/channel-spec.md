@@ -1,0 +1,218 @@
+# Spec: kênh câu chuyện kinh doanh đồng hồ (xương sống dự án)
+
+> **Phiên bản:** 1.0.0 (2026-12-14)
+> **Dành cho:** chủ kênh và mọi agent làm việc trong repo.
+> **Quan hệ:** file này định nghĩa *làm gì*: sản phẩm, dây chuyền, file, cổng duyệt, tiêu chí xong. Luật *làm thế nào* (trung thực, nguồn, giọng, hài, bản quyền) nằm ở [channel-rules.md](../rules/channel-rules.md). Đọc rule trước.
+> **Thay thế:** phần "hợp đồng giữa các bước" của [pipeline-spec.md](pipeline-spec.md) 0.1.0. File đó vẫn giữ làm tham chiếu cho các mục chưa đổi (checklist chương, ghép chương, bản đồ, đo token); mục nào hai file khác nhau thì **file này thắng**. Xem mục 9.
+
+---
+
+## 1. Sản phẩm
+
+| Mục | Giá trị |
+|---|---|
+| Kênh | Kể câu chuyện kinh doanh của các hãng đồng hồ. Chỉ đồng hồ, chưa đa ngành |
+| Series đầu | "Lịch sử hình thành thương hiệu": drama, suýt phá sản, đứng dậy, bài học kinh doanh |
+| Mục tiêu giai đoạn đầu | Nội dung hay, video đẹp, lượt xem. **Chưa** affiliate, chưa gợi ý mua |
+| Công thức mỗi tập | Động lực (cảm xúc) + một bài học kinh doanh dễ nhớ + ít nhất một điểm tranh luận (rule R5) |
+| Hình thức | Ảnh bằng chứng thật đặt trên giấy sổ tay, nét mực pick ý, giọng kể. Không hoạt hình |
+| Giọng đọc | Tiếng Việt, ElevenLabs, một giọng cố định (chưa chọn) |
+| Phụ đề | Tiếng Anh, viết tay trên dải giấy dán, kèm `.srt` |
+| Định dạng | 9:16, 1080×1920, 30 fps, −14 LUFS. Bản 16:9: chưa quyết |
+| Đơn vị dựng | **Chương** 30–60 giây. Một tập = nhiều chương ghép lại |
+| Công cụ dựng | lemo-opuscar (ghim commit `439b98a`) làm render, âm thanh, ghép. Trang dựng tự viết |
+
+## 2. Ba lớp hình, hai kênh tiếp nhận
+
+| Lớp | Vai trò | Nguồn từ |
+|---|---|---|
+| Ảnh chụp | Sự thật, không chỉnh sửa | Evidence (mục 5) |
+| Nét mực | Đen = sự kiện, đỏ = ý kiến; chỉ khoanh/gạch/nối | `marks` trong kế hoạch dựng chương |
+| Giọng kể | Cảm xúc, ý kiến, hài | Kịch bản |
+
+Tai nhận 100% nội dung; mắt nhận ý chính và liên kết bằng chứng. Chi tiết: rule R6.
+
+## 3. Vai trò
+
+| Vai | Làm gì | Ai |
+|---|---|---|
+| Người duyệt | Chốt G1, xem G2, quyết các mục mở | Chủ kênh |
+| Biên tập | Research, thu evidence, kịch bản, dịch phụ đề | Claude (mặc định) |
+| Người dựng | Viết cấu hình và trang dựng chương, render | Chưa chốt (Claude hoặc model khác) |
+| Người review | Kiểm chương theo checklist mục 7 | Claude (khác với người dựng chương đó) |
+
+## 4. Dây chuyền
+
+| # | Bước | Đầu vào | Đầu ra | Cổng | Xong khi |
+|---|---|---|---|---|---|
+| 1 | Ý tưởng | dòng trong `planning.md` | `brief.md` | | Hãng, thời kỳ, góc kể, "vực sâu" và "cú lật kèo", điểm tranh luận dự kiến |
+| 2 | Hồ sơ hãng (research) | `brief.md` | `research.md` | | Bảng mốc thời gian + trích dẫn gốc **trước**, kể chuyện **sau**. Mỗi claim có nhãn, nguồn, trích dẫn (R3) |
+| 3 | Thu evidence | `research.md` | `evidence/` + `evidence.md` | | Mỗi tấm có nhãn ảnh/chữ, `ref`, mức rủi ro, câu cần pick (R4, R9) |
+| 4 | Fact-check độc lập | `research.md` (không đọc script) | `factcheck.md` | | Mỗi claim: giữ / sửa / bỏ, có lý do |
+| 5 | Kịch bản | `research.md`, `factcheck.md`, `evidence.md` | `script.vi.txt` | | Chỉ dùng claim đã giữ; mỗi câu truy về claim; **tự đứng được khi chỉ nghe**; có điểm tranh luận; có bài học |
+| 6 | Duyệt người xem | `script.vi.txt` | `review.md` | | Danh sách chỗ chán/khó hiểu và đã sửa |
+| **G1** | **Chốt** | `research.md`, `evidence.md`, `script.vi.txt` | dấu duyệt trong `LOG.md` | **Bắt buộc** | Chủ kênh ghi "duyệt" |
+| 7 | Dịch phụ đề | `script.vi.txt` | `script.en.txt` | | Một câu Việt ↔ đúng một câu Anh |
+| 8 | Chia chương + kế hoạch nét | script, `evidence.md` | `chapters.json` | | Chương 30–60 s, cắt ở ranh giới câu; mỗi câu có `marks` (mục 6) |
+| 9 | Giọng đọc | `script.vi.txt`, `chapters.json` | `voice/*` | | Thu cả tập một lần, cắt theo chương; nghe lại từng chương |
+| 10 | Dựng chương | chương, voice, evidence, rule | `chapters/NN/` + `chuong_NN.mp4` | | Qua checklist mục 7 |
+| **G2** | **Xem chương** | `chuong_NN.mp4` | dấu duyệt trong `LOG.md` | **Bắt buộc** | Chủ kênh xem |
+| 11 | Ghép tập | các `chuong_NN.mp4` | `final/tap.mp4`, `final/tap.en.srt` | | Nối mượt (pipeline-spec 6.3) |
+| 12 | Đăng | `final/` | `publish/*` | | Mô tả, thumbnail, tiêu đề |
+
+Điểm khác với pipeline-spec 0.1.0: **thêm bước 3 (thu evidence)**, bỏ khâu hoạt hình, bước chia chương gắn thêm `marks`.
+
+## 5. Cấu trúc thư mục
+
+```text
+working-space/
+├── docs/                 # spec (file này), kiến trúc, pipeline-spec (tham chiếu)
+├── rules/                # channel-rules.md; có thể tách thêm khi cần
+├── planning.md           # bảng kế hoạch tập (chưa tạo)
+├── episodes/<NNN>-<hang>/
+│   ├── brief.md
+│   ├── research.md
+│   ├── evidence.md       # bảng evidence (định dạng bên dưới)
+│   ├── evidence/         # ảnh gốc, đặt tên theo id: e01.png, e02.jpg …
+│   ├── factcheck.md
+│   ├── script.vi.txt
+│   ├── script.en.txt
+│   ├── review.md
+│   ├── chapters.json
+│   ├── voice/
+│   ├── chapters/NN/      # trang dựng, mix.py, build.sh, out/
+│   ├── final/
+│   ├── publish/
+│   └── LOG.md
+├── films/                # demo; demo-so-tay-bang-chung là tham chiếu hình, hoang-sa-demo là cũ
+└── watch-kit/            # DỪNG (mục 9)
+```
+
+## 6. Định dạng file
+
+**`research.md`**: mỗi claim một dòng.
+
+```
+| id | claim | nhãn | nguồn | trích dẫn gốc |
+| c01 | ... | chắc chắn / theo hãng / tranh cãi / truyền thuyết / chưa kiểm chứng | URL hoặc sách+trang | "..." |
+```
+
+Kèm một bảng **mốc thời gian** ở đầu file, và danh sách **điểm tranh luận** (loại 1–5, R5).
+
+**`evidence.md`**: mỗi tấm một dòng.
+
+```
+| id | file | loại | mục đích | câu cần pick | ref | rủi ro | đọc được ở 9:16 |
+| e01 | evidence/e01.png | quảng cáo | chữ / ảnh | "What could be a finer investment?" | <nơi lấy> | thấp / trung bình / cao | có / chưa kiểm |
+```
+
+Quy tắc: `mục đích` chỉ một giá trị. `mục đích = chữ` thì `câu cần pick` bắt buộc và `đọc được ở 9:16 = có` mới vào kịch bản.
+
+**`chapters.json`**
+
+```json
+{
+  "episode": "001-ten-hang",
+  "lang_voice": "vi",
+  "lang_subtitle": "en",
+  "chapters": [
+    {
+      "id": "01",
+      "title": "...",
+      "lines": [
+        {
+          "id": "01-1",
+          "vi": "câu tiếng Việt",
+          "en": "English line",
+          "claims": ["c01"],
+          "kind": "fact",
+          "marks": [
+            { "evidence": "e01", "type": "circle", "target": "1949", "ink": "black", "at": "keyword" }
+          ]
+        }
+      ],
+      "est_seconds": 45
+    }
+  ]
+}
+```
+
+- `kind`: `fact` hoặc `opinion`. `opinion` thì mọi `marks` dùng `ink: red`, và lời đọc có "theo mình".
+- `marks.type`: `circle` / `underline` / `link` (nối hai bằng chứng). `at: "keyword"`: nét xuất hiện trước hoặc cùng từ khoá (R6, một lời một nét).
+- `marks` có thể rỗng cho câu chuyển ý.
+
+`voice/dur.json`: thời lượng từng câu (giây), dạng `{ "01-1": 4.786 }`.
+
+## 7. Chương: tiêu chí và checklist review
+
+Giữ thông số kỹ thuật và ghép chương của [pipeline-spec 6.1, 6.3](pipeline-spec.md), thêm/đổi các mục dưới đây. Người review điền *đạt / không đạt / ghi chú*.
+
+**Trung thực**
+- [ ] Mỗi câu truy được về claim trong `research.md`; không claim ngoài file.
+- [ ] Câu `opinion` có nói "theo mình" và dùng nét đỏ; câu `fact` không dùng nét đỏ.
+- [ ] Claim `theo hãng`, `chưa kiểm chứng`, `tranh cãi`, `truyền thuyết` đều được nói rõ trong lời.
+- [ ] Không có chi tiết cảm tính không nguồn; cảnh tái hiện có nhãn "minh hoạ giả định".
+
+**Evidence**
+- [ ] Mỗi ảnh có `ref` viết tay dưới ảnh; không có nguồn "chưa xác định".
+- [ ] Ảnh không bị chỉnh sửa nội dung.
+- [ ] Evidence `chữ`: đọc được ở kích thước điện thoại; câu pick đã zoom đủ lớn.
+- [ ] Tấm chìm (nền) mờ; chỉ tấm đang pick sắc nét.
+
+**Nét mực và đồng bộ**
+- [ ] Mỗi ý lớn một nét; nét không bao giờ trễ so với từ khoá.
+- [ ] Nét chỉ nhặt ý, không chép cả câu.
+- [ ] Zoom in vào chi tiết, zoom out ở cảnh quy mô.
+
+**Nghe-không-nhìn**
+- [ ] Nghe riêng phần tiếng: nắm đủ nội dung, không câu nào phụ thuộc vào hình.
+- [ ] Xem riêng phần hình tắt tiếng (có phụ đề): hiểu được ý chính.
+
+**Âm thanh**
+- [ ] SFX giấy/bút nhỏ hơn giọng; −14 LUFS; true peak ≤ −1 dB.
+
+**Hài** (nếu có)
+- [ ] Chỉ đùa vào lời quảng cáo, quyết định, tình huống; không đùa người chịu thiệt.
+
+Các mục còn lại (1080×1920, 30 fps, khung đen, phụ đề không che vùng UI, `build.sh` chạy lại được, `CREDITS`, `TREATMENT.md`) giữ nguyên như pipeline-spec 6.1–6.2.
+
+## 8. Đo token
+
+Giữ nguyên [pipeline-spec mục 8](pipeline-spec.md): mỗi bước ghi `LOG.md`, sau 3 chương tính trung bình, chủ kênh đặt ngân sách sau khi có số.
+
+## 9. Thay đổi so với tài liệu cũ (đọc khi thấy mâu thuẫn)
+
+| Tài liệu cũ nói | Hiện hành |
+|---|---|
+| Kênh kể lịch sử Việt Nam (demo Hoàng Sa) | Kênh kể kinh doanh đồng hồ. Hoàng Sa chỉ còn là demo kỹ thuật, **không đăng** |
+| Hoạt hình 2D vẽ bằng code; style `stick-explainer` | Ảnh bằng chứng + nét mực + giọng kể. Không hoạt hình |
+| `watch-kit` vẽ đồng hồ (Daytona, Submariner) | **Dừng.** Đồng hồ là ảnh thật làm evidence. Giữ thư mục làm tham chiếu, không phát triển thêm |
+| Nhãn claim: chắc chắn / tranh cãi / truyền thuyết | Thêm: theo hãng, chưa kiểm chứng, ý kiến |
+| Pipeline không có bước thu evidence | Thêm bước 3 |
+| Không quy định điểm tranh luận | Mỗi tập ≥ 1, ưu tiên loại 3–5 |
+| "Không vẽ khuôn mặt nhân vật thật; dùng người que" | Ảnh người thật được dùng làm evidence (theo mức rủi ro R9); vẫn không vẽ khuôn mặt giả |
+| Demo 24 fps | Chuẩn là 30 fps. Demo chưa theo |
+| Giọng đọc demo: macOS `say` | Chỉ để thử. Bản đăng dùng ElevenLabs |
+
+Quy tắc chung: tài liệu brainstorm mới nhất thắng pipeline-spec; file này và rule thắng cả hai.
+
+## 10. Việc còn mở (theo thứ tự nên làm)
+
+| # | Việc | Ai quyết |
+|---|---|---|
+| 1 | Chọn hãng và tập đầu tiên | Chủ kênh |
+| 2 | Kiểm bản quyền các ảnh định dùng (Patek 1949 và ảnh khác) | Chủ kênh, Claude hỗ trợ tra |
+| 3 | Kiểm độ rõ chữ evidence ở 9:16 với ảnh thật độ phân giải đủ | Thử ở tập đầu |
+| 4 | Tách trang dựng demo thành **bộ khung đọc `chapters.json`** (ảnh, nét, lời → video). Bản đầu có thể là một file cấu hình | Người dựng |
+| 5 | Chọn giọng ElevenLabs; viết lại script thu giọng cho một người kể | Chủ kênh |
+| 6 | Chạy trọn một tập thật để thử các mô-típ chưa thử: mật độ bàn, nét mực biểu cảm, zoom out cuối tập | Cả hai |
+| 7 | Viết quy tắc hài chi tiết; chính sách tên riêng | Sau tập đầu |
+| 8 | Skill biên tập: `research → evidence → factcheck → script → review` | Sau tập đầu |
+| 9 | Người dựng: Claude hay model khác (bake-off) | Chủ kênh |
+| 10 | Kiểm tra giọng Việt thay `asr_check.py`; bản 16:9; ngân sách token | Sau khi đo |
+
+## 11. Nhật ký thay đổi
+
+| Ngày | Thay đổi |
+|---|---|
+| 2026-12-14 | v1.0.0: tổng hợp từ hai brainstorm và pipeline-spec 0.1.0 |
