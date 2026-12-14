@@ -1,0 +1,14 @@
+[
+  {"query": "review PS-01", "should_trigger": true},
+  {"query": "review và sửa research của PS-03 giúp mình", "should_trigger": true},
+  {"query": "kiểm lại research này working-space/channel_planning/deep-research/PS-02.md", "should_trigger": true},
+  {"query": "PS-06 đã có file research rồi, bạn research lại độc lập rồi đối chiếu với file đó nhé", "should_trigger": true},
+  {"query": "deep-research/PS-10.md có đáng tin không? kiểm nguồn rồi sửa luôn", "should_trigger": true},
+  {"query": "Trước khi viết script mình muốn PS-04 được review kỹ, sửa file research nếu sai", "should_trigger": true},
+  {"query": "research PS-05", "should_trigger": false},
+  {"query": "làm research cho id PS-07", "should_trigger": false},
+  {"query": "xếp hạng các story trong research folder thành bảng planning", "should_trigger": false},
+  {"query": "review diff của PR này", "should_trigger": false},
+  {"query": "viết script tập 1 từ file PS-01.md", "should_trigger": false},
+  {"query": "sửa lỗi chính tả trong channel-spec.md", "should_trigger": false}
+]

@@ -43,22 +43,22 @@ Tai nhận 100% nội dung; mắt nhận ý chính và liên kết bằng chứn
 
 ## 4. Dây chuyền
 
-| # | Bước | Đầu vào | Đầu ra | Cổng | Xong khi |
-|---|---|---|---|---|---|
-| 1 | Ý tưởng | dòng trong `planning.md` | `brief.md` | | Hãng, thời kỳ, góc kể, "vực sâu" và "cú lật kèo", điểm tranh luận dự kiến |
-| 2 | Hồ sơ hãng (research) | `brief.md` | `research.md` | | Bảng mốc thời gian + trích dẫn gốc **trước**, kể chuyện **sau**. Mỗi claim có nhãn, nguồn, trích dẫn (R3) |
-| 3 | Thu evidence | `research.md` | `evidence/` + `evidence.md` | | Mỗi tấm có nhãn ảnh/chữ, `ref`, mức rủi ro, câu cần pick (R4, R9) |
-| 4 | Fact-check độc lập | `research.md` (không đọc script) | `factcheck.md` | | Mỗi claim: giữ / sửa / bỏ, có lý do |
-| 5 | Kịch bản | `research.md`, `factcheck.md`, `evidence.md` | `script.vi.txt` | | Chỉ dùng claim đã giữ; mỗi câu truy về claim; **tự đứng được khi chỉ nghe**; có điểm tranh luận; có bài học |
-| 6 | Duyệt người xem | `script.vi.txt` | `review.md` | | Danh sách chỗ chán/khó hiểu và đã sửa |
-| **G1** | **Chốt** | `research.md`, `evidence.md`, `script.vi.txt` | dấu duyệt trong `LOG.md` | **Bắt buộc** | Chủ kênh ghi "duyệt" |
-| 7 | Dịch phụ đề | `script.vi.txt` | `script.en.txt` | | Một câu Việt ↔ đúng một câu Anh |
-| 8 | Chia chương + kế hoạch nét | script, `evidence.md` | `chapters.json` | | Chương 30–60 s, cắt ở ranh giới câu; mỗi câu có `marks` (mục 6) |
-| 9 | Giọng đọc | `script.vi.txt`, `chapters.json` | `voice/*` | | Thu cả tập một lần, cắt theo chương; nghe lại từng chương |
-| 10 | Dựng chương | chương, voice, evidence, rule | `chapters/NN/` + `chuong_NN.mp4` | | Qua checklist mục 7 |
-| **G2** | **Xem chương** | `chuong_NN.mp4` | dấu duyệt trong `LOG.md` | **Bắt buộc** | Chủ kênh xem |
-| 11 | Ghép tập | các `chuong_NN.mp4` | `final/tap.mp4`, `final/tap.en.srt` | | Nối mượt (pipeline-spec 6.3) |
-| 12 | Đăng | `final/` | `publish/*` | | Mô tả, thumbnail, tiêu đề |
+| # | Bước | Đầu vào | Đầu ra | Cổng | Xong khi | Skill |
+|---|---|---|---|---|---|---|
+| 1 | Ý tưởng | dòng trong `planning.md` | `brief.md` | | Hãng, thời kỳ, góc kể, "vực sâu" và "cú lật kèo", điểm tranh luận dự kiến | `research-to-planning` (chọn và xếp hạng dòng `PS-xx` vào `planning.md`; `brief.md` chưa có skill) |
+| 2 | Hồ sơ hãng (research) | `brief.md` | `research.md` | | Bảng mốc thời gian + trích dẫn gốc **trước**, kể chuyện **sau**. Mỗi claim có nhãn, nguồn, trích dẫn (R3) | `channel-slate-research` (ghi `deep-research/{ID}.md`) · `channel-slate-review` (kiểm lại nguồn, sửa file) |
+| 3 | Thu evidence | `research.md` | `evidence/` + `evidence.md` | | Mỗi tấm có nhãn ảnh/chữ, `ref`, mức rủi ro, câu cần pick (R4, R9) | _chưa có_ |
+| 4 | Fact-check độc lập | `research.md` (không đọc script) | `factcheck.md` | | Mỗi claim: giữ / sửa / bỏ, có lý do | _chưa có_ (`channel-slate-review` kiểm research, chưa phải fact-check độc lập) |
+| 5 | Kịch bản | `research.md`, `factcheck.md`, `evidence.md` | `script.vi.txt` | | Chỉ dùng claim đã giữ; mỗi câu truy về claim; **tự đứng được khi chỉ nghe**; có điểm tranh luận; có bài học | _chưa có_ |
+| 6 | Duyệt người xem | `script.vi.txt` | `review.md` | | Danh sách chỗ chán/khó hiểu và đã sửa | _chưa có_ |
+| **G1** | **Chốt** | `research.md`, `evidence.md`, `script.vi.txt` | dấu duyệt trong `LOG.md` | **Bắt buộc** | Chủ kênh ghi "duyệt" | _thủ công_ |
+| 7 | Dịch phụ đề | `script.vi.txt` | `script.en.txt` | | Một câu Việt ↔ đúng một câu Anh | _chưa có_ |
+| 8 | Chia chương + kế hoạch nét | script, `evidence.md` | `chapters.json` | | Chương 30–60 s, cắt ở ranh giới câu; mỗi câu có `marks` (mục 6) | _chưa có_ |
+| 9 | Giọng đọc | `script.vi.txt`, `chapters.json` | `voice/*` | | Thu cả tập một lần, cắt theo chương; nghe lại từng chương | _chưa có_ |
+| 10 | Dựng chương | chương, voice, evidence, rule | `chapters/NN/` + `chuong_NN.mp4` | | Qua checklist mục 7 | _chưa có_ |
+| **G2** | **Xem chương** | `chuong_NN.mp4` | dấu duyệt trong `LOG.md` | **Bắt buộc** | Chủ kênh xem | _thủ công_ |
+| 11 | Ghép tập | các `chuong_NN.mp4` | `final/tap.mp4`, `final/tap.en.srt` | | Nối mượt (pipeline-spec 6.3) | _chưa có_ |
+| 12 | Đăng | `final/` | `publish/*` | | Mô tả, thumbnail, tiêu đề | _chưa có_ |
 
 Điểm khác với pipeline-spec 0.1.0: **thêm bước 3 (thu evidence)**, bỏ khâu hoạt hình, bước chia chương gắn thêm `marks`.
 
