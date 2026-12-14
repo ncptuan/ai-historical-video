@@ -19,7 +19,7 @@
 
 | ID | # | Điểm | Câu chuyện | Thời kỳ | Cú ngoặt / bài học | Điểm tranh luận | Nguồn | Status | Link |
 |---|---|---|---|---|---|---|---|---|---|
-| PS-01 | 1 | 19 | **Swatch / Hayek & vụ cứu SSIH–ASUAG** (gộp Omega, Longines, ngân hàng) | 1977–1985 | Ngân hàng thuê một nhà tư vấn cứu cả ngành; bài học: cắt bỏ, tập trung, bán thứ rẻ để nuôi thứ đắt | "Huyền thoại Swatch" có thật cứu ngành không? Năm Hayek làm CEO (1983/85/86) và tổng tiền bơm (>900tr vs >550tr CHF) mâu thuẫn | Mạnh: thông điệp Hội đồng Liên bang 1983 + Donzé | ⬜ chưa làm | |
+| PS-01 | 1 | 19 | **Swatch / Hayek & vụ cứu SSIH–ASUAG** (gộp Omega, Longines, ngân hàng) | 1977–1986 | Ngân hàng thuê một nhà tư vấn cứu cả ngành; bài học: cắt bỏ, tập trung, bán thứ rẻ để nuôi thứ đắt | "Huyền thoại Swatch" có thật cứu ngành không? Năm Hayek nhận ghế điều hành: đã đối chiếu, 1986 (1985 là năm mua đa số; chỉ timeline hãng ghi CEO 1985; không nguồn nào ghi 1983) và tổng tiền bơm (>900tr vs >550tr CHF) mâu thuẫn | Mạnh: thông điệp Hội đồng Liên bang 1983 + Donzé | 🔎 đang research | [PS-01.md](deep-research/PS-01.md) |
 | PS-02 | 2 | 18 | **A. Lange & Söhne tái sinh** | 1945–1994 | Bị quốc hữu hoá, 1990 "không có đồng hồ, nhân viên, nhà xưởng, máy móc"; bài học: tên tuổi + nhà đầu tư | Câu chuyện gia đình vs việc VDO nắm đa số | Mạnh: phỏng vấn Blümlein 1999 + Lange | ⬜ chưa làm | |
 | PS-03 | 3 | 18 | **Zenith & Charles Vermot giấu dụng cụ El Primero** | 1971–1986 | Bị lệnh vứt, một người giấu trên gác; bài học: giữ năng lực cốt lõi | Quyết định của Zenith Radio (chọn quartz) đúng hay sai? Hợp đồng Rolex ~7tr CHF (1 nguồn) | Khá: Hodinkee + phỏng vấn RTS | ⬜ chưa làm | |
 | PS-04 | 4 | 17 | **Blancpain: Biver từ chối quartz** | 1983–1992 | Mua cái tên ngủ yên, làm đồng hồ cơ phức tạp, bán cho Hayek; bài học: đi ngược số đông | Giá mua 18.000 vs 22.000 CHF; "ngủ yên từ 1961" mới 1 nguồn | Trung bình: Donzé + Hodinkee | ⬜ chưa làm | |
@@ -56,4 +56,4 @@
 Heuer/TAG, Panerai sau hải quân, Audemars Piguet Royal Oak, Richard Mille, Bulova Accutron, thương hiệu Nga sau 1991, Tudor, Citizen, Vacheron Constantin, Jaeger-LeCoultre.
 
 ## Ghi chú kiểm chứng (2026-12-14)
-Đã thử kiểm lại bằng Haiku: chỉ xác nhận được dòng Breitling 1979 ("came up for sale", không nói phá sản). Hodinkee chặn fetch; PDF Federal Council và Fifth Circuit là bản scan nên chưa đọc được. Các con số tương ứng vẫn giữ trạng thái chưa tự kiểm lại.
+Đã thử kiểm lại bằng Haiku: chỉ xác nhận được dòng Breitling 1979 ("came up for sale", không nói phá sản). Hodinkee chặn fetch; PDF Federal Council (BBl 1983) có text layer và đã đọc lại ngày 2026-12-14 cho PS-01: các số 156,5 / 22,5 / 90% / 0,2% khớp. PDF Fifth Circuit là bản scan nên chưa đọc được. Các con số tương ứng vẫn giữ trạng thái chưa tự kiểm lại.
