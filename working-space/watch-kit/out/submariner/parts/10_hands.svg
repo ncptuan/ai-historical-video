@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500"><defs>
+<linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f8f9"/><stop offset=".35" stop-color="#b4babf"/><stop offset=".55" stop-color="#eceef0"/><stop offset="1" stop-color="#868c92"/></linearGradient>
+<linearGradient id="steelh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8d9298"/><stop offset=".3" stop-color="#eef0f1"/><stop offset=".6" stop-color="#b9bec3"/><stop offset="1" stop-color="#7d838a"/></linearGradient>
+<linearGradient id="brushed" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c3c8cc"/><stop offset=".5" stop-color="#e2e5e7"/><stop offset="1" stop-color="#b3b9be"/></linearGradient>
+<radialGradient id="dialg" cx=".4" cy=".35" r=".9"><stop offset="0" stop-color="#1e2024"/><stop offset="1" stop-color="#08090b"/></radialGradient>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-opacity=".35"/></filter>
+</defs><polygon points="472.35,753.38 481.74,771.04 507.04,763.24 681.93,670.26 708.20,639.30 667.85,643.77 492.96,736.76" fill="url(#steel)" stroke="#3f4448" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="506.01,740.01 511.65,750.60 669.38,666.74 687.38,650.37 663.74,656.14" fill="#f1ecd6" stroke="#f1ecd6" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="516.14,772.29 526.46,757.54 458.49,706.28 392.36,659.98 375.52,662.84 378.60,679.64 444.72,725.94" fill="url(#steel)" stroke="#3f4448" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="427.03" cy="698.91" r="30" fill="url(#steel)" stroke="#3f4448" stroke-width="3"/>
+<circle cx="427.03" cy="698.91" r="23" fill="#f1ecd6"/>
+<line x1="427.03" y1="698.91" x2="408.19" y2="685.71" stroke="#8d9298" stroke-width="5"/>
+<line x1="427.03" y1="698.91" x2="447.88" y2="689.19" stroke="#8d9298" stroke-width="5"/>
+<line x1="427.03" y1="698.91" x2="425.03" y2="721.82" stroke="#8d9298" stroke-width="5"/>
+<line x1="497.91" y1="690.04" x2="508.23" y2="985.66" stroke="#d9dcdf" stroke-width="5"/>
+<circle cx="506.22" cy="928.05" r="12" fill="#f1ecd6" stroke="#d9dcdf" stroke-width="4"/>
+<circle cx="498.46" cy="706.03" r="9" fill="#d9dcdf"/>
+<circle cx="500" cy="750" r="16" fill="url(#steel)" stroke="#3f4448" stroke-width="3"/>
+<circle cx="500" cy="750" r="6" fill="#111214"/></svg>

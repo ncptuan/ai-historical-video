@@ -1,0 +1,21 @@
+{
+  "name": "submariner-like (no brand marks)",
+  "bg": "#efe9dd",
+  "case_r": 350,
+  "dial_r": 262,
+  "bezel_type": "dive",
+  "bezel_ceramic": "#0f1c3a",
+  "bezel_ink": "#f3f4f6",
+  "dial_hi": "#1e2024",
+  "dial_lo": "#08090b",
+  "ink": "#ecedef",
+  "bracelet_w": 270,
+  "pushers": false,
+  "date": true,
+  "indices_type": "dive",
+  "hands_type": "mercedes",
+  "subs": [],
+  "sub_r": 86,
+  "tachy_numerals": [],
+  "hands_pose": {"hour": 305, "minute": 62, "chrono": 178}
+}

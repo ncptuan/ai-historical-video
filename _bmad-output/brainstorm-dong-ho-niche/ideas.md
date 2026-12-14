@@ -1,0 +1,100 @@
+---
+topic: Chọn ngách nội dung đồng hồ cho kênh video (lịch sử hãng / lịch sử dòng / da & chất liệu)
+goal: Tối đa lượt xem và doanh thu affiliate
+mode: partner
+created: 2026-12-14T07:19
+status: complete
+---
+
+- (direction by user) Chuyển từ lịch sử đại chúng sang ngách đồng hồ; 3 nhóm: lịch sử hãng, lịch sử dòng, da/chất liệu
+- (direction by user) Lo ngại: lịch sử đại chúng cạnh tranh nhiều; đồng hồ ít người xem hơn
+- (direction by user) Mục tiêu: lượt xem + affiliate; output đặt ngoài working-space (_bmad-output)
+- (decision by user) Stance: Creative Partner; batch: Job to Be Done, Cross-Pollination, Kill the Crown Jewel, Crank the Dial to 11
+- (technique) started Job to Be Done
+- (idea by user) Job: biết mua cái nào không bị hớ
+- (idea by user) Job: biết rõ hãng nào ở phân khúc nào
+- (idea by coach) Lịch sử hãng kể như bản đồ phân khúc: vì sao Seiko/Citizen/Omega/Rolex nằm đúng tầng giá hiện tại (câu chuyện = lý do giá)
+- (idea by coach) Mỗi video kết bằng 'nên mua mẫu nào ở mức giá nào' + link affiliate
+- (direction by user) Giai đoạn đầu KHÔNG chèn gợi ý mua/affiliate cuối video; giá trị kênh = kiến thức + lịch sử đồng hồ
+- (direction by user) Ưu tiên: nội dung thật hay, hoạt hình thật đẹp, đồng hồ minh hoạ giống thực, đẹp, dễ nhìn
+- (insight by user) Chỉ hàng giả mới thật sự 'hớ'; hàng thật đa số đúng giá trị; tiếc nuối đến từ việc mua đồng hồ không đúng kỳ vọng
+- (idea by coach) Video về 'kỳ vọng vs thực tế' của một mẫu đồng hồ (vì sao nhiều người thất vọng dù hàng thật), kể bằng lịch sử thiết kế
+- (idea by user) Khoảng cách kỳ vọng: mua diver nhưng đeo đi làm thay vì hoạt động ngoài trời → không hợp
+- (idea by user) Mua đồng hồ quá đắt để đeo hằng ngày → sợ hao mòn/va chạm → đổi sang 1 chiếc tầm vừa + 1 casual
+- (idea by user) Mua đồng hồ start-up Trung Quốc chất lượng tốt nhưng thương hiệu mới → không giữ giá
+- (direction by user) Nhắc lại: giai đoạn đầu chỉ tập trung kịch bản + video đẹp để kéo lượt xem; KHÔNG mua-bán/affiliate
+- (idea by coach) Series 'Đồng hồ sinh ra để làm gì?': mỗi dòng (diver, pilot, field, dress, chronograph) kể bằng nhu cầu gốc, người xem tự thấy mình hợp loại nào
+- (idea by coach) Cái bẫy 'đồng hồ quá đắt để đeo': lịch sử vì sao giới giàu có luôn có 'đồng hồ đi ngày thường'
+- (decision by user) Series mở đầu: 'Lịch sử hình thành thương hiệu' — drama, suýt phá sản, cơ hội đứng dậy, phân tích câu chuyện kinh doanh; truyền đạt ý tưởng + tư duy kinh doanh, không chỉ thông tin đồng hồ
+- (decision by user) Series 'Đồng hồ sinh ra để làm gì?' và 'đồng hồ đi ngày thường' hay nhưng chưa phải nơi bắt đầu (để dành)
+- (technique) started Cross-Pollination
+- (idea by coach) Mượn khung kể của phim tài liệu kinh doanh/thể thao: mỗi hãng = 1 hành trình anh hùng có 'vực sâu' (khủng hoảng) và 'cú lật kèo'
+- (question by user) Có nên đổi sang hướng 'Câu chuyện kinh doanh' đa ngành như kênh Bò và Gấu (chuyển affiliate dễ hơn)?
+- (insight by coach) Kinh doanh đa ngành lặp lại đúng nỗi lo ban đầu (đông kênh, đối thủ lớn); đồng hồ + lăng kính kinh doanh là chỗ khác biệt
+- (insight by coach) Phương án lai: mở bằng thương hiệu đồng hồ, mở rộng dần sang xa xỉ/da/bút/xe cổ cùng tệp người xem
+- (decision by user) Trước mắt chỉ tập trung đồng hồ, không đa ngành
+- (insight by user) Người xem bị cuốn vì drama kinh doanh: suýt sụp đổ → gầy dựng → đứng lên; vừa truyền động lực vừa là bài học kinh doanh
+- (idea by coach) Công thức mỗi tập: Động lực (cảm xúc) + Bài học kinh doanh rút ra; tập nào cũng chốt bằng 1 'bài học' dễ nhớ
+- (idea by coach) Ứng viên 'vực sâu' ngành đồng hồ: khủng hoảng quartz (Thụy Sỹ), Rolex thời Wilsdorf, Omega/Swatch cứu ngành, Patek suýt phá sản/mua lại, Seiko tung Astron
+- (technique) started Kill the Crown Jewel
+- (idea by user) Series thương hiệu nhỏ/ít người biết từ Thụy Sĩ, Đức, Nga… (user tin mỗi hãng đều có câu chuyện riêng; chưa nghiên cứu kỹ)
+- (idea by user) Series dự phòng khi hết hãng để kể: dòng đồng hồ đặc trưng
+- (idea by user) Series: các hãng dự Basel (triển lãm đồng hồ) để cạnh tranh nhau — user thấy khai thác được nhiều
+- (idea by user) Series phụ: da thuộc, dây đeo đồng hồ
+- (idea by coach) Glashütte (Đông Đức): quốc hữu hoá thời GDR rồi hồi sinh sau 1990 (Lange, Nomos…) — vực sâu + đứng lên
+- (idea by coach) Đồng hồ Nga/Liên Xô (Raketa, Poljot, Vostok): làm cho nhà nước, quân đội, vũ trụ rồi vỡ trận thị trường
+- (idea by coach) Series 'Basel': mỗi tập một năm hội chợ, các hãng ra mắt đòn bẩy gì để đánh nhau (lưu ý Baselworld đã ngừng, nay là Watches & Wonders — cần kiểm chứng)
+- (technique) started Crank the Dial to 11
+- (direction by user) Cảnh 'điên rồ' (tháo cơ cấu, zoom bánh răng) chỉ làm nếu khả thi
+- (direction by user) Yêu cầu tối thiểu: hoạt hình minh hoạ câu chuyện; đồng hồ vẽ phải khớp ảnh thật (logo, nút chronograph, niềng bezel, các chi tiết đặc trưng, vd Rolex Daytona)
+- (idea by coach) Thư viện 'đồng hồ chuẩn' tái sử dụng: mỗi mẫu vẽ 1 lần (mặt, bezel, nút, kim, dây) thành layer, dùng lại qua nhiều video
+- (idea by coach) Checklist 'đặc trưng nhận diện' mỗi mẫu (logo, bezel, nút, kim, cửa sổ ngày) đối chiếu ảnh thật trước khi duyệt
+- (idea by coach) Bắt đầu bằng 1 góc nhìn cố định (chính diện mặt số) để dễ đúng và đẹp, khoá 3D/tháo cơ cấu cho sau
+- (decision by user) Quy trình hình: tải ảnh thật từng mẫu đồng hồ làm tham chiếu, vẽ lại theo nét vẽ của kênh (tránh vi phạm bản quyền, giữ nét đặc trưng)
+- (decision by user) Nhân vật/đối tượng chung chung: vẽ 1 bộ common dùng lại cho mọi video
+- (question by coach) Cần kiểm tra pháp lý: vẽ lại từ ảnh có còn là tác phẩm phái sinh không; logo là nhãn hiệu
+- (direction by user) Phần hoạt hình dùng thư viện lemo-opuscar cho đồng nhất
+- (insight by coach) lemo-opuscar không có template riêng cho đồng hồ; có 101 style. Gần nhất: engraving (khắc đồng), blueprint, instruction-manual, precise-mechanism (cơ cấu 3D thật, có bánh răng/bộ thoát), gilded-illumination, stick-explainer
+- (insight by coach) Rào cản: glass-product & precise-mechanism & DIRECTOR.md cấm/né vật thể thương hiệu thật; logo/ảnh chỉ dùng khi có quyền, không thì vẽ 'stand-in' hư cấu — xung đột với yêu cầu đồng hồ phải giống thật
+- (insight by coach) Pipeline hiện chốt dọc 9:16 30–60s theo chương; style demo là stick-explainer (docs CC BY-NC nhưng phim làm ra thuộc về user)
+- (decision by user) Một style duy nhất cho cả kênh
+- (decision by user) Vẽ đồng hồ bình thường nhưng KHÔNG vẽ logo hãng (tránh vi phạm)
+- (decision by user) Nhờ coach tìm thư viện/tài nguyên online hỗ trợ vẽ các nét liên quan đồng hồ
+- (insight by coach) Tìm web: không có thư viện chuyên 'vẽ đồng hồ'. Có: Horologist, TickTock JS (animate kim/mặt số), svg.js (MIT, vẽ SVG), gears-d3-js (MIT, bánh răng SVG), freesvg.org (SVG CC0 đồng hồ, chưa kiểm giấy phép từng file)
+- (insight by coach) Kết luận: tự dựng bộ 'linh kiện đồng hồ' tham số hoá (mặt số, vạch giờ, bezel, núm, kim, subdial, dây, bánh răng) bằng code trong style của kênh, không có thư viện sẵn
+- (decision by user) Mẫu thử đầu tiên cho bộ linh kiện: Rolex Daytona (3 subdial + bezel); coach làm bản thử ngay
+- (idea by coach) Đã dựng prototype Daytona-like: prototype/watch_gen.py (SVG tham số, stdlib) → daytona_like.svg/png; không logo/chữ hãng. Yếu: lug, chiều dài kim, tỉ lệ dây, chưa có Oyster bracelet/mặt số panda đúng chuẩn
+- (insight by user) Bản 1 sai: càng quá nhỏ, bezel quá to, núm chronograph không giống; muốn từng chi tiết là file riêng để review/sửa
+- (idea by coach) Bản 2: tải 4 ảnh tham chiếu Wikimedia (prototype/reference, có SOURCES.md); tách thành 10 file linh kiện out/parts/NN_*.svg + models/daytona.json; còn lệch: càng, ngày/số subdial, chữ trên mặt
+- (insight by user) Bản 2 lỗi: càng quá bầu, bezel thiếu thông tin, cọc số bầu thay vì nhọn, kim dạng baton
+- (idea by coach) Bản 3: càng góc cạnh, bezel đủ thang 400→60 + UNITS PER HOUR, cọc số nhọn, kim dạng kiếm thon
+- (insight by user) Bản 2 lỗi: càng quá bầu, bezel thiếu thông tin, cọc số bầu thay vì nhọn, kim dạng baton
+- (idea by coach) Bản 3: càng góc cạnh, bezel đủ thang 400→60 + UNITS PER HOUR, cọc số nhọn, kim dạng kiếm thon
+- (direction by user) Cọc số: phần nhọn ngắn (~20% chiều dài), bo mềm; Kim: dạng baton thật (vuông vức từ đầu đến cuối, không nhọn)
+- (decision by user) Chốt Daytona prototype ở mức tốt; document bộ khung để dùng cho các mẫu sau
+- (note) Bộ khung đã chuyển vào working-space/watch-kit (README.md, watch_gen.py, models/, reference/, out/); không còn prototype trong _bmad-output
+- (decision by user) Thử mẫu thứ hai: Submariner trên bộ khung watch-kit
+- (idea by coach) Submariner-like dựng xong (bezel lặn 60 phút, cọc dot/triangle, kim Mercedes, ô ngày); bộ khung chạy được cho cả 2 mẫu nhờ thêm tham số kiểu; chờ user duyệt
+- (decision by user) Duyệt Submariner-like; bộ khung watch-kit dùng được cho 2 mẫu; yêu cầu document đủ
+- (technique) started Crank the Dial to 11 (lượt 2, trục: drama kể chuyện)
+- (direction by user) Mô-típ hút khán giả: hãng suýt biến mất, cú cược liều, đối thủ phản bội, một người chống cả ngành
+- (direction by user) Sẽ xây workflow lấy thông tin chi tiết cho từng câu chuyện
+- (decision by user) QUY TẮC CỨNG: không bịa chuyện. Được đưa nhận định/đánh giá cá nhân của kênh nhưng phải tách rõ khỏi sự kiện
+- (insight by coach) pipeline-spec.md đã có bước research/factcheck với nhãn chắc chắn/tranh cãi/truyền thuyết; cần mở rộng cho đồng hồ: nguồn ưu tiên (báo cáo công ty, tài liệu tòa án, sách/bài phỏng vấn gốc), nhãn thêm 'nhận định của kênh', cấm chi tiết cảm tính không nguồn (lời thoại, cảm xúc nhân vật)
+- (idea by coach) Workflow 'hồ sơ hãng': bảng mốc thời gian + trích dẫn gốc trước, kể chuyện sau
+- (idea by coach) Nhãn thứ tư: [Ý KIẾN] — nhận định của kênh, đọc lên phải nói rõ 'theo mình'
+- (idea by coach) Chuyển cảnh tái hiện (hội thoại, cảm xúc) chỉ khi có nguồn hoặc gắn nhãn 'minh hoạ giả định'
+- (decision by user) Xếp hạng nguồn (giảm dần độ tin cậy): 1) trang lịch sử chính thức của hãng; 2) sách lịch sử đồng hồ; 3) hồ sơ toà án
+- (decision by user) Nguồn không chắc chắn nhưng gây tò mò/thảo luận: bài phỏng vấn người trong cuộc, diễn đàn người chơi — phải nói rõ 'chưa kiểm chứng' trước khi dẫn
+- (insight by coach) Lo ngại: trang lịch sử hãng là nội dung tự quảng bá, dễ lược bỏ khủng hoảng/tranh chấp; hồ sơ toà án thường chắc nhất cho sự kiện tranh chấp. Đề xuất: giữ thứ hạng của user nhưng claim có lợi cho hãng cần ≥1 nguồn độc lập, nhãn 'theo hãng'
+- (question by coach) Khi trang hãng mâu thuẫn với sách hoặc hồ sơ toà án thì ưu tiên nguồn nào, và có kể sự mâu thuẫn đó không?
+- (decision by user) Khi nguồn mâu thuẫn: kể thẳng sự mâu thuẫn cho khán giả (thể hiện trung thực + làm chủ đề bàn tán); đồng ý claim có lợi cho hãng cần nguồn độc lập hoặc nhãn 'theo hãng'
+- (idea by coach) Khung 'Hãng nói / Sách ghi / Toà xác nhận': mỗi tập có 1 khoảnh khắc đặt 3 phiên bản cạnh nhau trên màn hình
+- (idea by coach) Cuối mỗi tập ghi 'Điều chưa ai kiểm chứng được' để mời bình luận
+- (idea by coach) Thẻ nguồn trên hình (huy hiệu: Hãng / Sách / Toà / Chưa kiểm chứng) để người xem thấy độ chắc của từng câu
+- (decision by user) Mỗi video cần ít nhất 1 nội dung gây tranh cãi/bàn tán
+- (question by user) Lo ngại: khó tìm đủ nội dung gây tranh cãi cho mỗi video
+- (insight by coach) Mâu thuẫn nguồn hiếm, nên mở rộng 'điểm tranh luận' thành 5 loại: nguồn mâu thuẫn; chỗ trống tư liệu; câu hỏi đánh giá quyết định (đúng/sai?); giả định 'nếu thì' gắn nhãn; lựa chọn của người xem (hãng nào/hướng nào). Chỉ loại 1 và 2 là sự kiện; 3-5 là ý kiến nên không vi phạm quy tắc không bịa; không được dựng tranh cãi giả
+- (decision by user) Điểm tranh luận ưu tiên loại 3 (đánh giá quyết định), 4 (nếu thì), 5 (lựa chọn người xem) vì dễ có và gây bình luận; loại 1-2 (nguồn mâu thuẫn, chỗ trống) hiếm nên là bonus
+- (technique) batch 1 done (Job to Be Done, Cross-Pollination, Kill the Crown Jewel, Crank the Dial to 11)
+- (insight) TỔNG HỢP: (1) Định vị: kênh kể 'câu chuyện kinh doanh' trong ngách đồng hồ, series mở đầu 'Lịch sử hình thành thương hiệu', động lực + bài học kinh doanh; (2) Nguyên tắc nội dung: không bịa, tách sự kiện/ý kiến, nguồn xếp hạng, kể thẳng mâu thuẫn nguồn, mỗi tập có điểm tranh luận loại 3-5; (3) Hình ảnh: một style, đồng hồ vẽ giống thật không logo, bộ khung watch-kit (Daytona, Submariner đã duyệt); (4) Chưa làm affiliate ở giai đoạn đầu; (5) Mở: chọn style lemo, pháp lý logo/ảnh, hãng nào và tập đầu tiên, workflow hồ sơ hãng chi tiết

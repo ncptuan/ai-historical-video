@@ -1,0 +1,17 @@
+{
+  "name": "daytona-like (no brand marks)",
+  "bg": "#efe9dd",
+  "case_r": 350,
+  "dial_r": 290,
+  "bezel_ceramic": "#16171a",
+  "bezel_ink": "#eceef0",
+  "dial_hi": "#ffffff",
+  "dial_lo": "#e4e4df",
+  "ink": "#1b1b1b",
+  "bracelet_w": 270,
+  "sub_r": 86,
+  "sub_style": "ring",
+  "subs": [[-132, 0, "sec"], [120, 0, "min"], [0, 145, "hr"]],
+  "tachy_numerals": [400, 300, 240, 200, 180, 160, 150, 140, 130, 120, 110, 100],
+  "hands_pose": {"hour": 305, "minute": 62, "chrono": 178}
+}
