@@ -1,0 +1,59 @@
+# Phase 01 – Planning: Lịch sử hình thành thương hiệu đồng hồ
+
+> Nguồn: [research](../../_bmad-output/research-watch-brand-origin-business-stories/research-watch-brand-origin-business-stories.md) · claims: [claims.md](../../_bmad-output/research-watch-brand-origin-business-stories/claims.md) · luật kênh: [channel-rules.md](../rules/channel-rules.md)
+> Tạo: 2026-12-14. Đây là **slate để chọn**, chưa phải tập nào. Chủ kênh chọn tập 1.
+
+**Status:** `⬜ chưa làm` → `🔎 đang research` → `✍️ có kịch bản` → `🎬 đang dựng` → `✅ xong`
+**Link:** điền đường dẫn nội bộ khi có (research.md, script, video…). Để trống = chưa có.
+
+## Tiêu chí xếp hạng
+Điểm 1–5 mỗi tiêu chí, tổng tối đa 20:
+- **Drama**: khủng hoảng/cú cược/phản bội rõ ràng, có cú ngoặt.
+- **Bài học**: một bài học kinh doanh dễ nhớ.
+- **Tranh luận**: có điểm bàn cãi thật (R5), không tạo giả.
+- **Nguồn**: độ chắc của bằng chứng (ưu tiên tài liệu không phải trang hãng: tài liệu chính phủ, toà án, phỏng vấn người trong cuộc).
+
+## Bảng theo dõi
+
+**ID** (PS-NN) là mã cố định của mỗi câu chuyện: dùng để gọi tên và tham chiếu. Thứ hạng (#) có thể đổi giữa các phiên bản, ID thì không bao giờ đổi hay tái sử dụng.
+
+| ID | # | Điểm | Câu chuyện | Thời kỳ | Cú ngoặt / bài học | Điểm tranh luận | Nguồn | Status | Link |
+|---|---|---|---|---|---|---|---|---|---|
+| PS-01 | 1 | 19 | **Swatch / Hayek & vụ cứu SSIH–ASUAG** (gộp Omega, Longines, ngân hàng) | 1977–1985 | Ngân hàng thuê một nhà tư vấn cứu cả ngành; bài học: cắt bỏ, tập trung, bán thứ rẻ để nuôi thứ đắt | "Huyền thoại Swatch" có thật cứu ngành không? Năm Hayek làm CEO (1983/85/86) và tổng tiền bơm (>900tr vs >550tr CHF) mâu thuẫn | Mạnh: thông điệp Hội đồng Liên bang 1983 + Donzé | ⬜ chưa làm | |
+| PS-02 | 2 | 18 | **A. Lange & Söhne tái sinh** | 1945–1994 | Bị quốc hữu hoá, 1990 "không có đồng hồ, nhân viên, nhà xưởng, máy móc"; bài học: tên tuổi + nhà đầu tư | Câu chuyện gia đình vs việc VDO nắm đa số | Mạnh: phỏng vấn Blümlein 1999 + Lange | ⬜ chưa làm | |
+| PS-03 | 3 | 18 | **Zenith & Charles Vermot giấu dụng cụ El Primero** | 1971–1986 | Bị lệnh vứt, một người giấu trên gác; bài học: giữ năng lực cốt lõi | Quyết định của Zenith Radio (chọn quartz) đúng hay sai? Hợp đồng Rolex ~7tr CHF (1 nguồn) | Khá: Hodinkee + phỏng vấn RTS | ⬜ chưa làm | |
+| PS-04 | 4 | 17 | **Blancpain: Biver từ chối quartz** | 1983–1992 | Mua cái tên ngủ yên, làm đồng hồ cơ phức tạp, bán cho Hayek; bài học: đi ngược số đông | Giá mua 18.000 vs 22.000 CHF; "ngủ yên từ 1961" mới 1 nguồn | Trung bình: Donzé + Hodinkee | ⬜ chưa làm | |
+| PS-05 | 5 | 17 | **NASA chọn Speedmaster: sự thật vs huyền thoại** | 1964–1965 | Hãng nào rớt? Có đủ 11 bài test? Bài học: câu chuyện marketing vs hồ sơ | Omega không nêu tên hãng rớt; Fratello nêu Rolex 6238, Longines 235T; memo NASA chưa mở | Trung bình, **thiếu tài liệu NASA** | ⬜ chưa làm | |
+| PS-06 | 6 | 17 | **ETA vs COMCO: ai được mua bộ máy** | 2013–2020 | Swatch muốn ngừng bán bộ máy cho đối thủ, cơ quan cạnh tranh chặn; bài học: kiểm soát nguồn cung | Swatch có quyền ngừng bán không? | Mạnh: swissinfo 2013/2016/2020 (cần mở lệnh COMCO) | ⬜ chưa làm | |
+| PS-07 | 7 | 16 | **Seiko & trận động đất 1923** | 1923–1924 | Mất nhà máy, thay miễn phí ~1.500 đồng hồ sửa; bài học: giữ uy tín khi khủng hoảng | Số mẫu thử còn lại (1 hay 2) lệch giữa trang Seiko | Yếu: chỉ trang Seiko | ⬜ chưa làm | |
+| PS-08 | 8 | 16 | **G-Shock: 200 mẫu rơi từ tầng 3** | 1981–1983 | Kỹ sư Ibe sắp xin nghỉ; ra mắt lạnh ở Nhật, nóng ở Mỹ; bài học: kiên trì với sản phẩm "vô lý" | Đội 3 hay 8 người | Trung bình: Casio + Nippon.com | ⬜ chưa làm | |
+| PS-09 | 9 | 16 | **Hublot Big Bang của Biver** | 2004–2008 | Hãng ngách, Biver ra Big Bang, LVMH mua; bài học: đảo ngược định vị | Ngành Thuỵ Sĩ từng nghĩ nó sẽ chết sau vài năm | Yếu: chỉ Revolution | ⬜ chưa làm | |
+| PS-10 | 10 | 15 | **Rolex v. BeckerTime** | 2024 | Bán đồng hồ "độ" ghi "Genuine Rolex"; toà xác nhận vi phạm nhưng không thu lợi nhuận; bài học: bảo vệ thương hiệu | Nên bảo vệ thương hiệu tới đâu? | Mạnh: phán quyết Fifth Circuit (chưa đọc lại được text) | ⬜ chưa làm | |
+| PS-11 | 11 | 15 | **IWC dưới VDO & Blümlein** | 1978–1985 | Hãng "đau yếu", sửa kiểu "bare bones", quay lại cơ khí; bài học: tập đoàn kiên nhẫn | Năm Blümlein được bổ nhiệm (1980/81) | Mạnh: phỏng vấn 1997 | ⬜ chưa làm | |
+| PS-12 | 12 | 15 | **Paul Newman Daytona** | 1960s–2017 | Bán $17,75tr, kỷ lục; bài học: giá trị do câu chuyện tạo ra | Nguồn gốc biệt danh bị gọi là "không có cơ sở" | Mạnh phần giá (Phillips) | ⬜ chưa làm | |
+| PS-13 | 13 | 15 | **Rolex: ngoại lệ của khủng hoảng quartz** | 1970–1985 | Đi giữa hai bờ: thử quartz nhưng giữ cơ khí | Ref. 5100 dùng Beta 21 hay máy tự làm | Yếu: Commoncog, Watchfinder | ⬜ chưa làm | |
+| PS-14 | 14 | 14 | **F.P. Journe bán trước 20 tourbillon** | 1991–1999 | Không vốn, bạn đề xuất bán trước 27.500 CHF/chiếc; bài học: khách hàng là nhà đầu tư | Chưa rõ chi tiết cộng sự | Yếu: 1 bài đấu giá | ⬜ chưa làm | |
+| PS-15 | 15 | 14 | **H. Moser & phô mai Vacherin** | 2012–2017 | Bỏ nhãn Swiss Made để phản đối quy định 60%; bài học: marketing bằng phản kháng | Luật Swiss Made có hợp lý không? Chưa mở văn bản luật | Trung bình | ⬜ chưa làm | |
+| PS-16 | 16 | 14 | **Breguet và chiếc đồng hồ đeo tay "đầu tiên"** | 1810 | Đơn đặt của Caroline Murat; chiếc đồng hồ đã thất lạc | Danh hiệu "đầu tiên" bị Smithsonian phản bác | Trung bình | ⬜ chưa làm | |
+| PS-17 | 17 | 13 | **Universal Genève sụp đổ** | 1978–1983 | Bulova bán, ngừng sản xuất máy, bán máy móc; bài học mặt trái của quartz | Tên có hồi sinh không? (chưa kiểm) | Yếu: 1 trang | ⬜ chưa làm | |
+| PS-18 | 18 | 13 | **Hamilton rời Lancaster** | 1969–1974 | Từ nhà máy 750 người ở Mỹ sang Thuỵ Sĩ, bán cho SSIH | Báo địa phương | Yếu | ⬜ chưa làm | |
+| PS-19 | 19 | 13 | **Ulysse Nardin của Schnyder** | 1983 | Mua một "cái vỏ rỗng" giữa khủng hoảng | Chỉ lời hãng | Yếu: chỉ nguồn hãng | ⬜ chưa làm | |
+| PS-20 | 20 | 12 | **Timex "takes a licking"** | 1950s–1977 | Quảng cáo tra tấn đồng hồ trên TV | Số liệu doanh số từ sách do Timex xuất bản | Yếu | ⬜ chưa làm | |
+| PS-21 | 21 | 12 | **Fifty Fathoms vs Submariner** | 1953–1954 | Ai là đồng hồ lặn hiện đại đầu tiên? | "Đầu tiên" chỉ dựa 1 bài 2013 | Yếu | ⬜ chưa làm | |
+| PS-22 | 22 | 11 | **Breitling bị rao bán 1979** | 1979–1994 | Schneider mua, thêm quartz giá rẻ | Không có chữ phá sản; đã xác nhận lại: bài Revolution chỉ nói "came up for sale" | Yếu, 1 nguồn | ⬜ chưa làm | |
+| PS-23 | 23 | 11 | **Cartier: các anh em và vụ bán Paris** | 1893–1964 | Chia 3 thành phố, bán sau 1964 | **Cần kiểm lại**: chi tiết "Danziger" chưa được xác nhận độc lập, mình nghi ngờ | Yếu | ⬜ chưa làm | |
+| PS-24 | 24 | 11 | **Longines Ultra-Quartz** | 1969–1988 | Đi đầu quartz rồi mất nhà máy | Năm chưa kiểm (cùng 1 tác giả) | Trung bình | ⬜ chưa làm | |
+| PS-25 | 25 | 10 | **Hans Wilsdorf & Quỹ Rolex** | 1903–1945 | Quỹ giữ Rolex độc lập | 1 bài | Yếu | ⬜ chưa làm | |
+| PS-26 | 26 | 10 | **Patek Philippe & nhà Stern** | 1932 | Mua Patek | Chỉ 1 câu | Rất yếu | ⬜ chưa làm | |
+| PS-27 | 27 | 10 | **Richemont của Rupert** | 1988– | Gom Lange, IWC, JLC | Chỉ timeline hãng | Yếu | ⬜ chưa làm | |
+
+## Nhóm ưu tiên đề xuất cho tập đầu (chủ kênh quyết định)
+- **Nhóm A, kể ngay được vì có tài liệu mạnh:** PS-01, PS-02, PS-06, PS-10.
+- **Nhóm B, hấp dẫn nhưng cần mở thêm 1 nguồn độc lập:** PS-03, PS-04, PS-05, PS-08.
+- **Nhóm C, giữ lại, chưa làm** (nguồn đơn): PS-19 đến PS-27.
+
+## Câu chuyện còn thiếu (chưa nghiên cứu)
+Heuer/TAG, Panerai sau hải quân, Audemars Piguet Royal Oak, Richard Mille, Bulova Accutron, thương hiệu Nga sau 1991, Tudor, Citizen, Vacheron Constantin, Jaeger-LeCoultre.
+
+## Ghi chú kiểm chứng (2026-12-14)
+Đã thử kiểm lại bằng Haiku: chỉ xác nhận được dòng Breitling 1979 ("came up for sale", không nói phá sản). Hodinkee chặn fetch; PDF Federal Council và Fifth Circuit là bản scan nên chưa đọc được. Các con số tương ứng vẫn giữ trạng thái chưa tự kiểm lại.
