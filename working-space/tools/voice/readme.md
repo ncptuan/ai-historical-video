@@ -27,7 +27,7 @@ python3 working-space/tools/voice/render_voice.py \
   working-space/episodes/scenario/PS-01/script/section_01/script.vi.txt \
   --engine edge \
   --out working-space/episodes/scenario/PS-01/script/section_01/voice.mp3 \
-  --pause 0.2
+  --pause 0.5
 ```
 
 Tùy chọn:
