@@ -16,15 +16,15 @@
         },
         {
           "from": "01-10",
-          "to": "01-20",
+          "to": "01-21",
           "start": 37.23,
-          "dur": 42.22
+          "dur": 46.33
         },
         {
-          "from": "01-21",
+          "from": "01-22",
           "to": "01-29",
-          "start": 79.98,
-          "dur": 34.58
+          "start": 84.08,
+          "dur": 30.47
         },
         {
           "from": "01-30",
@@ -49,16 +49,54 @@
             "start": 0,
             "dur": 6.19
           },
-          "evidence": [],
+          "evidence": [
+            "e47"
+          ],
           "label": null,
-          "refs": {},
-          "marks": [],
+          "refs": {
+            "e47": "ref: Donzé, Neuchâtel 2011 (PDF tiếng Pháp)"
+          },
+          "marks": [
+            {
+              "evidence": "e47",
+              "type": "circle",
+              "target": "\"12.4 millions\"",
+              "ink": "black",
+              "keyword": "mười hai triệu",
+              "at": "keyword",
+              "keyword_est": 4.32,
+              "start": 3.82,
+              "timing": "estimated",
+              "gloss": "12,4 triệu"
+            }
+          ],
           "density": "thưa",
-          "camera": "out",
-          "sfx": [],
+          "camera": "in",
+          "sfx": [
+            {
+              "sound": "paper",
+              "at": 0
+            },
+            {
+              "sound": "pen",
+              "at": 3.82
+            }
+          ],
           "flags": [
-            "thiếu ảnh: số 12,4 triệu → 1,9 triệu (c06) chưa có ảnh nguồn (Donzé/Fallet không có trong evidence). Đóng: thu thêm trang Donzé 2017"
-          ]
+            "ước lượng thời điểm",
+            "ghi chú: e47 là trang Donzé 2011 bản Pháp (số của SSIH, trích Fallet 2003); bản Anh trong research chưa mở được, số khớp"
+          ],
+          "lands": [
+            {
+              "evidence": "e47",
+              "at": 0
+            }
+          ],
+          "clear": [],
+          "desk": [
+            "e47"
+          ],
+          "focus": "e47"
         },
         {
           "id": "01-2",
@@ -75,25 +113,56 @@
             "start": 6.71,
             "dur": 2.7
           },
-          "evidence": [],
+          "evidence": [
+            "e47"
+          ],
           "label": null,
-          "refs": {},
-          "marks": [],
+          "refs": {
+            "e47": "ref: Donzé, Neuchâtel 2011 (PDF tiếng Pháp)"
+          },
+          "marks": [
+            {
+              "evidence": "e47",
+              "type": "circle",
+              "target": "\"1.9 million de pièces\"",
+              "ink": "black",
+              "keyword": "hai triệu",
+              "at": "keyword",
+              "keyword_est": 8.81,
+              "start": 8.31,
+              "timing": "estimated",
+              "gloss": "1,9 triệu chiếc"
+            }
+          ],
           "density": "thưa",
-          "camera": "out",
-          "sfx": [],
+          "camera": "hold",
+          "sfx": [
+            {
+              "sound": "pen",
+              "at": 8.31
+            }
+          ],
           "flags": [
-            "thiếu ảnh: như 01-1"
-          ]
+            "ước lượng thời điểm"
+          ],
+          "lands": [],
+          "clear": [],
+          "desk": [
+            "e47"
+          ],
+          "focus": "e47"
         },
         {
           "id": "01-3",
           "vi": "Cả ngành đồng hồ Thụy Sĩ suýt biến mất.",
           "en": "",
           "tag": "serious",
-          "claims": [],
+          "claims": [
+            "c03",
+            "c05"
+          ],
           "kind": "fact",
-          "trace_row": null,
+          "trace_row": "2.1",
           "audio": {
             "file": "voice-parts/s_003.mp3",
             "start": 9.93,
@@ -107,58 +176,118 @@
           "camera": "out",
           "sfx": [],
           "flags": [
-            "lệch số câu: câu không có dòng trace tương ứng; claim bỏ trống, kind suy ra từ lời"
-          ]
+            "thiếu ảnh: câu dữ kiện, trace không có ảnh",
+            "kiểm nguồn: \"suýt biến mất\" mạnh hơn nguồn (c03 mất hơn nửa việc làm; c05 hai nhóm dùng khoảng một nửa lao động). Đóng: chạy channel-script-honesty-check, chủ kênh quyết chữ"
+          ],
+          "lands": [],
+          "clear": [],
+          "desk": [
+            "e47"
+          ],
+          "focus": null
         },
         {
           "id": "01-4",
           "vi": "Câu chuyện người ta hay kể là một chiếc đồng hồ nhựa tên Swatch đã cứu cả ngành.",
           "en": "",
           "tag": "serious",
-          "claims": [],
+          "claims": [
+            "c23"
+          ],
           "kind": "fact",
-          "trace_row": null,
+          "trace_row": "2.2",
           "audio": {
             "file": "voice-parts/s_004.mp3",
             "start": 12.46,
             "dur": 3.86
           },
-          "evidence": [],
+          "evidence": [
+            "e35"
+          ],
           "label": null,
-          "refs": {},
-          "marks": [],
+          "refs": {
+            "e35": "ref: Donzé, Neuchâtel 2011 (PDF tiếng Pháp)"
+          },
+          "marks": [
+            {
+              "evidence": "e35",
+              "type": "circle",
+              "target": "\"légende de la Swatch\"",
+              "ink": "black",
+              "keyword": "Swatch",
+              "at": "keyword",
+              "keyword_est": 15.21,
+              "start": 14.71,
+              "timing": "estimated",
+              "gloss": "\"huyền thoại Swatch\""
+            }
+          ],
           "density": "thưa",
-          "camera": "hold",
-          "sfx": [],
+          "camera": "in",
+          "sfx": [
+            {
+              "sound": "paper",
+              "at": 12.46
+            },
+            {
+              "sound": "pen",
+              "at": 14.71
+            }
+          ],
           "flags": [
-            "lệch số câu: câu không có dòng trace tương ứng; claim bỏ trống, kind suy ra từ lời",
-            "thiếu ảnh: e35 (\"légende de la Swatch\") có thể khớp nhưng trace không có dòng; chưa dùng"
-          ]
+            "ước lượng thời điểm",
+            "ghi chú: e35 là trang Donzé tiếng Pháp; lời kể \"chiếc đồng hồ nhựa… cứu cả ngành\" khớp câu \"légende de la Swatch\" trên ảnh"
+          ],
+          "lands": [
+            {
+              "evidence": "e35",
+              "at": 12.46
+            }
+          ],
+          "clear": [],
+          "desk": [
+            "e47",
+            "e35"
+          ],
+          "focus": "e35"
         },
         {
           "id": "01-5",
           "vi": "Theo một sử gia, phần lớn chuyện đó là sai.",
           "en": "",
           "tag": "serious",
-          "claims": [],
+          "claims": [
+            "c23",
+            "c24"
+          ],
           "kind": "fact",
-          "trace_row": null,
+          "trace_row": "2.3",
           "audio": {
             "file": "voice-parts/s_005.mp3",
             "start": 16.84,
             "dur": 2.67
           },
-          "evidence": [],
+          "evidence": [
+            "e35"
+          ],
           "label": null,
-          "refs": {},
+          "refs": {
+            "e35": "ref: Donzé, Neuchâtel 2011 (PDF tiếng Pháp)"
+          },
           "marks": [],
           "density": "thưa",
           "camera": "hold",
           "sfx": [],
           "flags": [
-            "lệch số câu: câu không có dòng trace tương ứng; claim bỏ trống, kind suy ra từ lời",
-            "thiếu ảnh: như 01-4"
-          ]
+            "ghi chú: \"phần lớn là sai\" dựa trên c24 (Swatch không giữ vai trò áp đảo; số 16% ở e37, chưa dùng); e35 chỉ mô tả huyền thoại, không tự nó nói huyền thoại sai. Ảnh e35 còn trên bàn"
+          ],
+          "lands": [],
+          "clear": [],
+          "desk": [
+            "e47",
+            "e35"
+          ],
+          "focus": null
         },
         {
           "id": "01-6",
@@ -169,7 +298,7 @@
             "c01"
           ],
           "kind": "fact",
-          "trace_row": "2.2 (khớp theo claim, chưa chắc)",
+          "trace_row": "3.1",
           "audio": {
             "file": "voice-parts/s_006.mp3",
             "start": 20.03,
@@ -190,21 +319,46 @@
               "ink": "black",
               "keyword": "Omega chỉ",
               "at": "keyword",
-              "start": 21.75,
-              "timing": "estimated"
+              "keyword_est": 21.91,
+              "start": 21.41,
+              "timing": "estimated",
+              "gloss": null
             }
           ],
-          "density": "vừa",
+          "density": "thưa",
           "camera": "in",
           "sfx": [
-            "paper",
-            "pen"
+            {
+              "sound": "paper",
+              "at": 20.03
+            },
+            {
+              "sound": "pen",
+              "at": 21.41
+            }
           ],
           "flags": [
-            "lệch số câu: gán dòng 2.2 theo claim c01, cần người viết trace xác nhận",
             "ghi chú: e10 (TISSOT) không đặt vì câu không nói Tissot; Tissot nằm ở câu 01-1",
             "ước lượng thời điểm"
-          ]
+          ],
+          "lands": [
+            {
+              "evidence": "e09",
+              "at": 20.03
+            }
+          ],
+          "clear": [
+            {
+              "evidence": "e35",
+              "at": 20.03,
+              "how": "fade"
+            }
+          ],
+          "desk": [
+            "e47",
+            "e09"
+          ],
+          "focus": "e09"
         },
         {
           "id": "01-7",
@@ -215,22 +369,33 @@
             "c06"
           ],
           "kind": "fact",
-          "trace_row": "2.1",
+          "trace_row": "3.2",
           "audio": {
             "file": "voice-parts/s_007.mp3",
             "start": 24.48,
             "dur": 2.81
           },
-          "evidence": [],
+          "evidence": [
+            "e47"
+          ],
           "label": null,
-          "refs": {},
+          "refs": {
+            "e47": "ref: Donzé, Neuchâtel 2011 (PDF tiếng Pháp)"
+          },
           "marks": [],
-          "density": "vừa",
+          "density": "thưa",
           "camera": "hold",
           "sfx": [],
           "flags": [
-            "thiếu ảnh: trang Donzé có thể là e34/e35 nhưng trace không gán; chưa dùng"
-          ]
+            "ghi chú: e47 còn trên bàn làm ảnh nguồn của \"số liệu là của Donzé\"; không có nét mực (tên tác giả không nằm trong crop, nằm ở dòng ref)"
+          ],
+          "lands": [],
+          "clear": [],
+          "desk": [
+            "e47",
+            "e09"
+          ],
+          "focus": null
         },
         {
           "id": "01-8",
@@ -241,22 +406,62 @@
             "c04"
           ],
           "kind": "fact",
-          "trace_row": "3.3",
+          "trace_row": "4.1",
           "audio": {
             "file": "voice-parts/s_008.mp3",
             "start": 27.82,
             "dur": 3.59
           },
-          "evidence": [],
+          "evidence": [
+            "e48"
+          ],
           "label": null,
-          "refs": {},
-          "marks": [],
+          "refs": {
+            "e48": "ref: Donzé, Revista de Historia Industrial 66, 2017"
+          },
+          "marks": [
+            {
+              "evidence": "e48",
+              "type": "circle",
+              "target": "\"some 90,000 workers that year\"",
+              "ink": "black",
+              "keyword": "chín mươi nghìn",
+              "at": "keyword",
+              "keyword_est": 29.78,
+              "start": 29.28,
+              "timing": "estimated",
+              "gloss": "khoảng 90.000 người làm việc năm đó"
+            }
+          ],
           "density": "vừa",
-          "camera": "hold",
-          "sfx": [],
+          "camera": "in",
+          "sfx": [
+            {
+              "sound": "paper",
+              "at": 27.82
+            },
+            {
+              "sound": "pen",
+              "at": 29.28
+            }
+          ],
           "flags": [
-            "thiếu ảnh: mốc 90.000 (c04) không có trên ảnh nào (e32b không có hàng 1970). Đóng: thêm tư liệu hoặc để bàn trống"
-          ]
+            "ghi chú: e48 là Donzé 2017 (tiếng Anh), đỉnh 1970 của cả ngành; e32b (76 388 → 38 151) không dùng vì không có hàng 1970",
+            "ước lượng thời điểm"
+          ],
+          "lands": [
+            {
+              "evidence": "e48",
+              "at": 27.82
+            }
+          ],
+          "clear": [],
+          "desk": [
+            "e47",
+            "e09",
+            "e48"
+          ],
+          "focus": "e48"
         },
         {
           "id": "01-9",
@@ -267,7 +472,7 @@
             "c03"
           ],
           "kind": "fact",
-          "trace_row": "4.1+4.2",
+          "trace_row": "4.2",
           "audio": {
             "file": "voice-parts/s_009.mp3",
             "start": 31.94,
@@ -290,20 +495,51 @@
               "ink": "black",
               "keyword": "hơn một nửa",
               "at": "keyword",
-              "start": 34.97,
-              "timing": "estimated"
+              "keyword_est": 35.12,
+              "start": 34.62,
+              "timing": "estimated",
+              "gloss": "số việc làm đã giảm hơn một nửa"
             }
           ],
-          "density": "vừa",
+          "density": "đầy",
           "camera": "in",
           "sfx": [
-            "paper",
-            "paper",
-            "pen"
+            {
+              "sound": "paper",
+              "at": 31.94
+            },
+            {
+              "sound": "paper",
+              "at": 32.64
+            },
+            {
+              "sound": "pen",
+              "at": 34.62
+            }
           ],
           "flags": [
+            "ảnh chưa kiểm 9:16: e20 (bìa) chưa kiểm cỡ đọc; e20 không khoanh chữ nên rủi ro thấp. Thứ tự rơi: e20 trước, e24 sau",
             "ước lượng thời điểm"
-          ]
+          ],
+          "lands": [
+            {
+              "evidence": "e20",
+              "at": 31.94
+            },
+            {
+              "evidence": "e24",
+              "at": 32.64
+            }
+          ],
+          "clear": [],
+          "desk": [
+            "e47",
+            "e09",
+            "e48",
+            "e20",
+            "e24"
+          ],
+          "focus": "e24"
         },
         {
           "id": "01-10",
@@ -330,9 +566,18 @@
           "camera": "out",
           "sfx": [],
           "flags": [
-            "thiếu ảnh: câu dữ kiện, trace không có ảnh",
-            "bàn quá thưa / quá dày kéo dài: câu 01-10 đến 01-13 mật độ \"đầy\" mà không có ảnh mới; xem Phủ ảnh"
-          ]
+            "thiếu ảnh: câu dữ kiện, trace không có ảnh"
+          ],
+          "lands": [],
+          "clear": [],
+          "desk": [
+            "e47",
+            "e09",
+            "e48",
+            "e20",
+            "e24"
+          ],
+          "focus": null
         },
         {
           "id": "01-11",
@@ -356,7 +601,17 @@
           "density": "đầy",
           "camera": "out",
           "sfx": [],
-          "flags": []
+          "flags": [],
+          "lands": [],
+          "clear": [],
+          "desk": [
+            "e47",
+            "e09",
+            "e48",
+            "e20",
+            "e24"
+          ],
+          "focus": null
         },
         {
           "id": "01-12",
@@ -384,11 +639,30 @@
           "density": "đầy",
           "camera": "hold",
           "sfx": [
-            "paper"
+            {
+              "sound": "paper",
+              "at": 41.86
+            }
           ],
           "flags": [
-            "ghi chú: ảnh e18 chụp 1925; lời không nói năm. Đóng: viết \"ảnh 1925\" trên nhãn ref (đã ghi trong plan)"
-          ]
+            "ghi chú: ảnh e18 chụp 1925; lời không nói năm. Nhãn ref ghi \"1925\""
+          ],
+          "lands": [
+            {
+              "evidence": "e18",
+              "at": 41.86
+            }
+          ],
+          "clear": [],
+          "desk": [
+            "e47",
+            "e09",
+            "e48",
+            "e20",
+            "e24",
+            "e18"
+          ],
+          "focus": "e18"
         },
         {
           "id": "01-13",
@@ -397,7 +671,7 @@
           "tag": "clear",
           "claims": [],
           "kind": "transition",
-          "trace_row": null,
+          "trace_row": "5.4",
           "audio": {
             "file": "voice-parts/s_013.mp3",
             "start": 45.66,
@@ -410,9 +684,18 @@
           "density": "đầy",
           "camera": "hold",
           "sfx": [],
-          "flags": [
-            "lệch số câu: câu không có dòng trace tương ứng; claim bỏ trống, kind suy ra từ lời"
-          ]
+          "flags": [],
+          "lands": [],
+          "clear": [],
+          "desk": [
+            "e47",
+            "e09",
+            "e48",
+            "e20",
+            "e24",
+            "e18"
+          ],
+          "focus": null
         },
         {
           "id": "01-14",
@@ -444,20 +727,45 @@
               "ink": "black",
               "keyword": "vốn của chủ",
               "at": "keyword",
-              "start": 52.46,
-              "timing": "estimated"
+              "keyword_est": 52.6,
+              "start": 52.1,
+              "timing": "estimated",
+              "gloss": "khoản lỗ lớn hơn vốn chủ (134 triệu)"
             }
           ],
-          "density": "đầy",
+          "density": "chồng",
           "camera": "in",
           "sfx": [
-            "paper",
-            "pen"
+            {
+              "sound": "paper",
+              "at": 48.0
+            },
+            {
+              "sound": "pen",
+              "at": 52.1
+            }
           ],
           "flags": [
-            "ước lượng thời điểm",
-            "ghi chú: e26 trong khung còn hiện câu \"endettement de 22,5 millions\" (c27 tranh cãi, lời không đọc). Ảnh không được cắt (R4.5)"
-          ]
+            "ghi chú: e26 trong khung còn hiện câu \"endettement de 22,5 millions\" (c27 tranh cãi, lời không đọc). Ảnh không được cắt (R4.5)",
+            "ước lượng thời điểm"
+          ],
+          "lands": [
+            {
+              "evidence": "e26",
+              "at": 48.0
+            }
+          ],
+          "clear": [],
+          "desk": [
+            "e47",
+            "e09",
+            "e48",
+            "e20",
+            "e24",
+            "e18",
+            "e26"
+          ],
+          "focus": "e26"
         },
         {
           "id": "01-15",
@@ -476,14 +784,47 @@
           "label": null,
           "refs": {},
           "marks": [],
-          "density": "vừa",
+          "density": "thưa",
           "camera": "hold",
           "sfx": [],
-          "flags": []
+          "flags": [],
+          "lands": [],
+          "clear": [
+            {
+              "evidence": "e47",
+              "at": 54.77,
+              "how": "fade"
+            },
+            {
+              "evidence": "e09",
+              "at": 54.77,
+              "how": "fade"
+            },
+            {
+              "evidence": "e20",
+              "at": 54.77,
+              "how": "fade"
+            },
+            {
+              "evidence": "e18",
+              "at": 54.77,
+              "how": "fade"
+            },
+            {
+              "evidence": "e48",
+              "at": 54.77,
+              "how": "fade"
+            }
+          ],
+          "desk": [
+            "e24",
+            "e26"
+          ],
+          "focus": null
         },
         {
           "id": "01-16",
-          "vi": "Câu trả lời quen thuộc là đồng hồ quartz, loại chạy bằng pin, của Nhật.",
+          "vi": "Câu trả lời quen thuộc là đồng hồ quartz, loại chạy bằng pin, của Nhật; hai chiếc Omega trên bàn, một quartz một cơ, chỉ để minh hoạ.",
           "en": "",
           "tag": "curious",
           "claims": [
@@ -494,18 +835,54 @@
           "audio": {
             "file": "voice-parts/s_016.mp3",
             "start": 57.26,
-            "dur": 3.7
+            "dur": 3.7,
+            "stale": true
           },
-          "evidence": [],
-          "label": null,
-          "refs": {},
+          "evidence": [
+            "e43",
+            "e44"
+          ],
+          "label": "minh hoạ",
+          "refs": {
+            "e43": "ref: EMore98, 2024, CC BY-SA 4.0",
+            "e44": "ref: Fourdee, 2007, public domain"
+          },
           "marks": [],
           "density": "vừa",
           "camera": "hold",
-          "sfx": [],
+          "sfx": [
+            {
+              "sound": "paper",
+              "at": 57.26
+            },
+            {
+              "sound": "paper",
+              "at": 57.96
+            }
+          ],
           "flags": [
-            "thiếu ảnh: câu dữ kiện, trace không có ảnh"
-          ]
+            "nhãn minh hoạ đã nằm trong lời (thêm 2026-12-15): \"hai chiếc Omega trên bàn, một quartz một cơ, chỉ để minh hoạ\". Phải render lại s_016",
+            "ghi chú: e43 (quartz, ảnh 2024) và e44 (cơ, ảnh 2007, 800×889: không zoom sát) là Omega, không phải Seiko; nhãn tay \"minh hoạ\"",
+            "audio cũ: thời điểm câu này và mọi câu sau chưa đúng cho tới khi render lại"
+          ],
+          "lands": [
+            {
+              "evidence": "e43",
+              "at": 57.26
+            },
+            {
+              "evidence": "e44",
+              "at": 57.96
+            }
+          ],
+          "clear": [],
+          "desk": [
+            "e24",
+            "e26",
+            "e43",
+            "e44"
+          ],
+          "focus": "e44"
         },
         {
           "id": "01-17",
@@ -531,7 +908,16 @@
           "sfx": [],
           "flags": [
             "thiếu ảnh: câu dữ kiện, trace không có ảnh"
-          ]
+          ],
+          "lands": [],
+          "clear": [],
+          "desk": [
+            "e24",
+            "e26",
+            "e43",
+            "e44"
+          ],
+          "focus": null
         },
         {
           "id": "01-18",
@@ -540,7 +926,7 @@
           "tag": "steady",
           "claims": [],
           "kind": "transition",
-          "trace_row": null,
+          "trace_row": "8.1",
           "audio": {
             "file": "voice-parts/s_018.mp3",
             "start": 64.54,
@@ -553,9 +939,16 @@
           "density": "vừa",
           "camera": "hold",
           "sfx": [],
-          "flags": [
-            "lệch số câu: câu không có dòng trace tương ứng; claim bỏ trống, kind suy ra từ lời"
-          ]
+          "flags": [],
+          "lands": [],
+          "clear": [],
+          "desk": [
+            "e24",
+            "e26",
+            "e43",
+            "e44"
+          ],
+          "focus": null
         },
         {
           "id": "01-19",
@@ -566,7 +959,7 @@
             "c35"
           ],
           "kind": "fact",
-          "trace_row": "8.1",
+          "trace_row": "8.2",
           "audio": {
             "file": "voice-parts/s_019.mp3",
             "start": 68.93,
@@ -581,7 +974,16 @@
           "sfx": [],
           "flags": [
             "thiếu ảnh: câu dữ kiện, trace không có ảnh"
-          ]
+          ],
+          "lands": [],
+          "clear": [],
+          "desk": [
+            "e24",
+            "e26",
+            "e43",
+            "e44"
+          ],
+          "focus": null
         },
         {
           "id": "01-20",
@@ -592,7 +994,7 @@
             "c35"
           ],
           "kind": "fact",
-          "trace_row": "8.2",
+          "trace_row": "8.3",
           "audio": {
             "file": "voice-parts/s_020.mp3",
             "start": 72.89,
@@ -607,7 +1009,16 @@
           "sfx": [],
           "flags": [
             "thiếu ảnh: câu dữ kiện, trace không có ảnh"
-          ]
+          ],
+          "lands": [],
+          "clear": [],
+          "desk": [
+            "e24",
+            "e26",
+            "e43",
+            "e44"
+          ],
+          "focus": null
         },
         {
           "id": "01-21",
@@ -633,7 +1044,16 @@
           "sfx": [],
           "flags": [
             "thiếu ảnh: câu dữ kiện, trace không có ảnh"
-          ]
+          ],
+          "lands": [],
+          "clear": [],
+          "desk": [
+            "e24",
+            "e26",
+            "e43",
+            "e44"
+          ],
+          "focus": null
         },
         {
           "id": "01-22",
@@ -659,7 +1079,16 @@
           "sfx": [],
           "flags": [
             "thiếu ảnh: câu dữ kiện, trace không có ảnh"
-          ]
+          ],
+          "lands": [],
+          "clear": [],
+          "desk": [
+            "e24",
+            "e26",
+            "e43",
+            "e44"
+          ],
+          "focus": null
         },
         {
           "id": "01-23",
@@ -680,12 +1109,30 @@
           "label": null,
           "refs": {},
           "marks": [],
-          "density": "vừa",
+          "density": "thưa",
           "camera": "hold",
           "sfx": [],
           "flags": [
             "thiếu ảnh: câu dữ kiện, trace không có ảnh"
-          ]
+          ],
+          "lands": [],
+          "clear": [
+            {
+              "evidence": "e43",
+              "at": 88.98,
+              "how": "fade"
+            },
+            {
+              "evidence": "e44",
+              "at": 88.98,
+              "how": "fade"
+            }
+          ],
+          "desk": [
+            "e24",
+            "e26"
+          ],
+          "focus": null
         },
         {
           "id": "01-24",
@@ -702,26 +1149,27 @@
             "start": 91.77,
             "dur": 4.02
           },
-          "evidence": [
-            "e42"
-          ],
-          "label": "minh hoạ",
-          "refs": {
-            "e42": "ref: Lindemann97, 2020, CC BY-SA 4.0"
-          },
+          "evidence": [],
+          "label": null,
+          "refs": {},
           "marks": [],
-          "density": "vừa",
+          "density": "thưa",
           "camera": "hold",
-          "sfx": [
-            "paper"
-          ],
+          "sfx": [],
           "flags": [
-            "nhãn minh hoạ chưa có trong lời: e42 là ảnh minh hoạ (Omega Seamaster Quartz, ảnh 2020); lời không nói đây không phải chiếc nào trong chuyện. Đóng: thêm một nửa câu vào script hoặc bỏ e42"
-          ]
+            "thiếu ảnh: câu dữ kiện; e42 đã bỏ (quyết định 2026-12-15) vì ảnh quartz lệch ý câu"
+          ],
+          "lands": [],
+          "clear": [],
+          "desk": [
+            "e24",
+            "e26"
+          ],
+          "focus": null
         },
         {
           "id": "01-25",
-          "vi": "Đầu thập niên tám mươi, riêng đồng hồ Omega có hơn một nghìn sáu trăm mẫu khác nhau.",
+          "vi": "Đầu thập niên tám mươi, riêng đồng hồ Omega có khoảng một nghìn sáu trăm mẫu khác nhau.",
           "en": "",
           "tag": "steady",
           "claims": [
@@ -733,14 +1181,15 @@
           "audio": {
             "file": "voice-parts/s_025.mp3",
             "start": 96.31,
-            "dur": 4.51
+            "dur": 4.51,
+            "stale": true
           },
           "evidence": [
             "e38"
           ],
           "label": null,
           "refs": {
-            "e38": "ref: Donzé, Neuchâtel 2011"
+            "e38": "ref: Donzé, Neuchâtel 2011 (PDF tiếng Pháp)"
           },
           "marks": [
             {
@@ -750,21 +1199,41 @@
               "ink": "black",
               "keyword": "một nghìn sáu trăm",
               "at": "keyword",
-              "start": 98.9,
-              "timing": "estimated"
+              "keyword_est": 99.11,
+              "start": 98.61,
+              "timing": "estimated",
+              "gloss": "gần 1.600 [mẫu] đầu những năm 1980"
             }
           ],
           "density": "vừa",
           "camera": "in",
           "sfx": [
-            "paper",
-            "pen"
+            {
+              "sound": "paper",
+              "at": 96.31
+            },
+            {
+              "sound": "pen",
+              "at": 98.61
+            }
           ],
           "flags": [
-            "chữ không tìm thấy trên ảnh: lời nói \"hơn một nghìn sáu trăm\" nhưng chữ trên e38 là \"près de 1'600\" (gần 1.600): lệch nghĩa. Đóng: sửa lời thành \"gần\" hoặc kiểm lại bản c36",
-            "ước lượng thời điểm",
-            "thiếu ảnh: e43/e44 (minh hoạ) có trong trace nhưng không dùng, chỉ dùng e42"
-          ]
+            "lời đổi \"hơn\" → \"khoảng\" (2026-12-15) cho khớp chữ \"près de 1'600\" trên e38. Phải render lại s_025",
+            "ước lượng thời điểm"
+          ],
+          "lands": [
+            {
+              "evidence": "e38",
+              "at": 96.31
+            }
+          ],
+          "clear": [],
+          "desk": [
+            "e24",
+            "e26",
+            "e38"
+          ],
+          "focus": "e38"
         },
         {
           "id": "01-26",
@@ -775,7 +1244,7 @@
             "c36"
           ],
           "kind": "transition",
-          "trace_row": "12.1",
+          "trace_row": "11.1",
           "audio": {
             "file": "voice-parts/s_026.mp3",
             "start": 101.34,
@@ -788,11 +1257,22 @@
           "density": "vừa",
           "camera": "hold",
           "sfx": [
-            "tick"
+            {
+              "sound": "tick",
+              "at": 101.34
+            }
           ],
           "flags": [
             "ghi chú: đây là khoảnh khắc then chốt: tick; e38 vẫn nằm trên bàn"
-          ]
+          ],
+          "lands": [],
+          "clear": [],
+          "desk": [
+            "e24",
+            "e26",
+            "e38"
+          ],
+          "focus": null
         },
         {
           "id": "01-27",
@@ -803,7 +1283,7 @@
             "c36"
           ],
           "kind": "fact",
-          "trace_row": "12.2",
+          "trace_row": "11.2",
           "audio": {
             "file": "voice-parts/s_027.mp3",
             "start": 104.0,
@@ -816,7 +1296,15 @@
           "density": "vừa",
           "camera": "hold",
           "sfx": [],
-          "flags": []
+          "flags": [],
+          "lands": [],
+          "clear": [],
+          "desk": [
+            "e24",
+            "e26",
+            "e38"
+          ],
+          "focus": null
         },
         {
           "id": "01-28",
@@ -825,7 +1313,7 @@
           "tag": "clear",
           "claims": [],
           "kind": "transition",
-          "trace_row": "12.3",
+          "trace_row": "11.3",
           "audio": {
             "file": "voice-parts/s_028.mp3",
             "start": 108.17,
@@ -838,7 +1326,15 @@
           "density": "vừa",
           "camera": "hold",
           "sfx": [],
-          "flags": []
+          "flags": [],
+          "lands": [],
+          "clear": [],
+          "desk": [
+            "e24",
+            "e26",
+            "e38"
+          ],
+          "focus": null
         },
         {
           "id": "01-29",
@@ -849,7 +1345,7 @@
             "c07"
           ],
           "kind": "fact",
-          "trace_row": "13.1",
+          "trace_row": "12.1",
           "audio": {
             "file": "voice-parts/s_029.mp3",
             "start": 110.22,
@@ -864,7 +1360,15 @@
           "sfx": [],
           "flags": [
             "thiếu ảnh: câu dữ kiện, trace không có ảnh"
-          ]
+          ],
+          "lands": [],
+          "clear": [],
+          "desk": [
+            "e24",
+            "e26",
+            "e38"
+          ],
+          "focus": null
         },
         {
           "id": "01-30",
@@ -875,7 +1379,7 @@
             "c07"
           ],
           "kind": "fact",
-          "trace_row": "13.2",
+          "trace_row": "12.2",
           "audio": {
             "file": "voice-parts/s_030.mp3",
             "start": 115.08,
@@ -896,19 +1400,46 @@
               "ink": "black",
               "keyword": "hoãn nợ",
               "at": "keyword",
-              "start": 117.5,
-              "timing": "estimated"
+              "keyword_est": 117.65,
+              "start": 117.15,
+              "timing": "estimated",
+              "gloss": "đến 30.6.1983"
             }
           ],
           "density": "vừa",
           "camera": "in",
           "sfx": [
-            "paper",
-            "pen"
+            {
+              "sound": "paper",
+              "at": 115.08
+            },
+            {
+              "sound": "pen",
+              "at": 117.15
+            }
           ],
           "flags": [
             "ước lượng thời điểm"
-          ]
+          ],
+          "lands": [
+            {
+              "evidence": "e25",
+              "at": 115.08
+            }
+          ],
+          "clear": [
+            {
+              "evidence": "e38",
+              "at": 115.08,
+              "how": "fade"
+            }
+          ],
+          "desk": [
+            "e24",
+            "e26",
+            "e25"
+          ],
+          "focus": "e25"
         },
         {
           "id": "01-31",
@@ -920,20 +1451,63 @@
             "c32"
           ],
           "kind": "fact",
-          "trace_row": "14.1",
+          "trace_row": "13.1",
           "audio": {
             "file": "voice-parts/s_031.mp3",
             "start": 120.2,
             "dur": 6.01
           },
-          "evidence": [],
+          "evidence": [
+            "e46"
+          ],
           "label": null,
-          "refs": {},
-          "marks": [],
+          "refs": {
+            "e46": "ref: Hansjürg Zumstein, SRF DOK, 7.3.2019"
+          },
+          "marks": [
+            {
+              "evidence": "e46",
+              "type": "underline",
+              "target": "\"Anfänglich war er nur als Berater für die Banken tätig\"",
+              "ink": "black",
+              "keyword": "nhà tư vấn",
+              "at": "keyword",
+              "keyword_est": 124.98,
+              "start": 124.48,
+              "timing": "estimated",
+              "gloss": "lúc đầu ông chỉ là cố vấn cho các ngân hàng"
+            }
+          ],
           "density": "vừa",
-          "camera": "hold",
-          "sfx": [],
-          "flags": []
+          "camera": "in",
+          "sfx": [
+            {
+              "sound": "paper",
+              "at": 120.2
+            },
+            {
+              "sound": "pen",
+              "at": 124.48
+            }
+          ],
+          "flags": [
+            "ghi chú: e46 chỉ chứng minh SRF ghi Hayek là cố vấn cho ngân hàng (\"Berater für die Banken\"); \"giao việc\" là c07 theo SRF, nên mark chỉ vào chữ \"nhà tư vấn\"",
+            "ước lượng thời điểm"
+          ],
+          "lands": [
+            {
+              "evidence": "e46",
+              "at": 120.2
+            }
+          ],
+          "clear": [],
+          "desk": [
+            "e24",
+            "e26",
+            "e25",
+            "e46"
+          ],
+          "focus": "e46"
         },
         {
           "id": "01-32",
@@ -944,15 +1518,19 @@
             "c07"
           ],
           "kind": "fact",
-          "trace_row": "14.2",
+          "trace_row": "13.2",
           "audio": {
             "file": "voice-parts/s_032.mp3",
             "start": 126.73,
             "dur": 4.42
           },
-          "evidence": [],
+          "evidence": [
+            "e25"
+          ],
           "label": null,
-          "refs": {},
+          "refs": {
+            "e25": "ref: Feuille fédérale 14.9.1983"
+          },
           "marks": [
             {
               "evidence": "e25",
@@ -961,18 +1539,33 @@
               "ink": "black",
               "keyword": "Hayek Engineering",
               "at": "keyword",
-              "start": 128.61,
-              "timing": "estimated"
+              "keyword_est": 128.76,
+              "start": 128.26,
+              "timing": "estimated",
+              "gloss": "Hayek Engineering ở Zurich được giao phân tích ASUAG"
             }
           ],
           "density": "vừa",
           "camera": "in",
           "sfx": [
-            "pen"
+            {
+              "sound": "pen",
+              "at": 128.26
+            }
           ],
           "flags": [
+            "ghi chú: e25 đã rơi ở 01-30, vẫn trên bàn",
             "ước lượng thời điểm"
-          ]
+          ],
+          "lands": [],
+          "clear": [],
+          "desk": [
+            "e24",
+            "e26",
+            "e25",
+            "e46"
+          ],
+          "focus": "e25"
         },
         {
           "id": "01-33",
@@ -981,7 +1574,7 @@
           "tag": "steady",
           "claims": [],
           "kind": "fact",
-          "trace_row": "14.3",
+          "trace_row": "13.3",
           "audio": {
             "file": "voice-parts/s_033.mp3",
             "start": 131.67,
@@ -994,7 +1587,16 @@
           "density": "vừa",
           "camera": "hold",
           "sfx": [],
-          "flags": []
+          "flags": [],
+          "lands": [],
+          "clear": [],
+          "desk": [
+            "e24",
+            "e26",
+            "e25",
+            "e46"
+          ],
+          "focus": null
         },
         {
           "id": "01-34",
@@ -1003,7 +1605,7 @@
           "tag": "steady",
           "claims": [],
           "kind": "transition",
-          "trace_row": null,
+          "trace_row": "13.4",
           "audio": {
             "file": "voice-parts/s_034.mp3",
             "start": 134.33,
@@ -1016,9 +1618,16 @@
           "density": "vừa",
           "camera": "hold",
           "sfx": [],
-          "flags": [
-            "lệch số câu: câu không có dòng trace tương ứng; claim bỏ trống, kind suy ra từ lời"
-          ]
+          "flags": [],
+          "lands": [],
+          "clear": [],
+          "desk": [
+            "e24",
+            "e26",
+            "e25",
+            "e46"
+          ],
+          "focus": null
         },
         {
           "id": "01-35",
@@ -1029,7 +1638,7 @@
             "c07"
           ],
           "kind": "opinion",
-          "trace_row": "15.1",
+          "trace_row": "14.1",
           "audio": {
             "file": "voice-parts/s_035.mp3",
             "start": 136.29,
@@ -1043,8 +1652,33 @@
           "camera": "hold",
           "sfx": [],
           "flags": [
-            "ý kiến thiếu \"theo mình\": câu hỏi gửi người xem (loại 5), không có đáp án; chủ kênh quyết có cần thêm \"theo mình\" không"
-          ]
+            "ý kiến thiếu \"theo mình\": câu hỏi gửi người xem (loại 5), không có đáp án; chủ kênh quyết có thêm \"theo mình\" hay xác nhận ngoại lệ"
+          ],
+          "lands": [],
+          "clear": [
+            {
+              "evidence": "e24",
+              "at": 136.29,
+              "how": "fade"
+            },
+            {
+              "evidence": "e26",
+              "at": 136.29,
+              "how": "fade"
+            },
+            {
+              "evidence": "e25",
+              "at": 136.29,
+              "how": "fade"
+            },
+            {
+              "evidence": "e46",
+              "at": 136.29,
+              "how": "fade"
+            }
+          ],
+          "desk": [],
+          "focus": null
         },
         {
           "id": "01-36",
@@ -1055,7 +1689,7 @@
             "c07"
           ],
           "kind": "fact",
-          "trace_row": "15.2",
+          "trace_row": "14.2",
           "audio": {
             "file": "voice-parts/s_036.mp3",
             "start": 138.91,
@@ -1070,7 +1704,11 @@
           "sfx": [],
           "flags": [
             "thiếu ảnh: bàn cố ý dọn trống cho câu hỏi người xem; chủ kênh duyệt"
-          ]
+          ],
+          "lands": [],
+          "clear": [],
+          "desk": [],
+          "focus": null
         },
         {
           "id": "01-37",
@@ -1081,7 +1719,7 @@
             "c07"
           ],
           "kind": "fact",
-          "trace_row": "15.3",
+          "trace_row": "14.3",
           "audio": {
             "file": "voice-parts/s_037.mp3",
             "start": 140.75,
@@ -1096,7 +1734,11 @@
           "sfx": [],
           "flags": [
             "thiếu ảnh: bàn cố ý dọn trống cho câu hỏi người xem; chủ kênh duyệt"
-          ]
+          ],
+          "lands": [],
+          "clear": [],
+          "desk": [],
+          "focus": null
         },
         {
           "id": "01-38",
@@ -1107,7 +1749,7 @@
             "c07"
           ],
           "kind": "opinion",
-          "trace_row": "15.4",
+          "trace_row": "14.4",
           "audio": {
             "file": "voice-parts/s_038.mp3",
             "start": 143.04,
@@ -1122,7 +1764,11 @@
           "sfx": [],
           "flags": [
             "ý kiến thiếu \"theo mình\": như 01-35"
-          ]
+          ],
+          "lands": [],
+          "clear": [],
+          "desk": [],
+          "focus": null
         },
         {
           "id": "01-39",
@@ -1133,20 +1779,34 @@
             "c31"
           ],
           "kind": "fact",
-          "trace_row": "16.1",
+          "trace_row": "15.1",
           "audio": {
             "file": "voice-parts/s_039.mp3",
             "start": 145.35,
             "dur": 5.8
           },
           "evidence": [
+            "e45",
             "e15"
           ],
-          "label": null,
+          "label": "ảnh 2011, không phải cuộc họp",
           "refs": {
+            "e45": "ref: Hansjürg Zumstein, SRF DOK, 7.3.2019",
             "e15": "ref: Claude Schild, 2011, CC BY-SA 3.0"
           },
           "marks": [
+            {
+              "evidence": "e45",
+              "type": "underline",
+              "target": "\"Eine Geheimsitzung im noblen Hotel Viktoria-Jungfrau\"",
+              "ink": "black",
+              "keyword": "họp kín",
+              "at": "keyword",
+              "keyword_est": 148.87,
+              "start": 148.37,
+              "timing": "estimated",
+              "gloss": "một cuộc họp kín ở khách sạn Viktoria-Jungfrau sang trọng"
+            },
             {
               "evidence": "e15",
               "type": "circle",
@@ -1154,20 +1814,52 @@
               "ink": "black",
               "keyword": "khách sạn",
               "at": "keyword",
-              "start": 149.53,
-              "timing": "estimated"
+              "keyword_est": 149.69,
+              "start": 149.19,
+              "timing": "estimated",
+              "gloss": null
             }
           ],
           "density": "thưa",
           "camera": "in",
           "sfx": [
-            "paper",
-            "pen"
+            {
+              "sound": "paper",
+              "at": 145.35
+            },
+            {
+              "sound": "paper",
+              "at": 146.55
+            },
+            {
+              "sound": "pen",
+              "at": 148.37
+            },
+            {
+              "sound": "pen",
+              "at": 149.19
+            }
           ],
           "flags": [
-            "ước lượng thời điểm",
-            "ghi chú: e15 là ảnh khách sạn năm 2011, không phải cuộc họp; lời không nêu tên khách sạn. Đóng: nhãn tay \"ảnh 2011, không phải cuộc họp\""
-          ]
+            "ghi chú: e15 là ảnh khách sạn 2011, không phải cuộc họp; nhãn tay \"ảnh 2011, không phải cuộc họp\". Tên VICTORIA trên ảnh lấy từ SRF (e45, c31), lời chỉ nói \"một khách sạn\"",
+            "ước lượng thời điểm"
+          ],
+          "lands": [
+            {
+              "evidence": "e45",
+              "at": 145.35
+            },
+            {
+              "evidence": "e15",
+              "at": 146.55
+            }
+          ],
+          "clear": [],
+          "desk": [
+            "e45",
+            "e15"
+          ],
+          "focus": "e45"
         },
         {
           "id": "01-40",
@@ -1178,7 +1870,7 @@
             "c31"
           ],
           "kind": "fact",
-          "trace_row": "16.2",
+          "trace_row": "15.2",
           "audio": {
             "file": "voice-parts/s_040.mp3",
             "start": 151.67,
@@ -1191,7 +1883,14 @@
           "density": "thưa",
           "camera": "hold",
           "sfx": [],
-          "flags": []
+          "flags": [],
+          "lands": [],
+          "clear": [],
+          "desk": [
+            "e45",
+            "e15"
+          ],
+          "focus": null
         },
         {
           "id": "01-41",
@@ -1200,7 +1899,7 @@
           "tag": "quiet",
           "claims": [],
           "kind": "transition",
-          "trace_row": "16.3",
+          "trace_row": "15.3",
           "audio": {
             "file": "voice-parts/s_041.mp3",
             "start": 155.21,
@@ -1213,11 +1912,22 @@
           "density": "thưa",
           "camera": "hold",
           "sfx": [
-            "tick"
+            {
+              "sound": "tick",
+              "at": 155.21
+            }
           ],
-          "flags": []
+          "flags": [],
+          "lands": [],
+          "clear": [],
+          "desk": [
+            "e45",
+            "e15"
+          ],
+          "focus": null
         }
-      ]
+      ],
+      "timing_note": "Thời điểm lấy từ audio cũ (156,32 s). s_016 và s_025 đã đổi lời (2026-12-15): sau khi render lại phải tính lại start/dur mọi câu từ 01-16, đoạn và thời điểm nét mực."
     }
   ]
 }
