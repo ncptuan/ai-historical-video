@@ -53,7 +53,7 @@ Tai nhận 100% nội dung; mắt nhận ý chính và liên kết bằng chứn
 | 6 | Duyệt người xem | `script.vi.txt` | `review.md` | | Danh sách chỗ chán/khó hiểu và đã sửa | `channel-script-viewer-review` (ghi `review.md`, đọc không kèm research) · `channel-script-honesty-check` (đối chiếu từng câu với claim, ghi `script-check.md`) · `channel-script-apply-review` (áp sửa vào `script.vi.txt`) |
 | **G1** | **Chốt** | `research.md`, `evidence.md`, `script.vi.txt` | dấu duyệt trong `LOG.md` | **Bắt buộc** | Chủ kênh ghi "duyệt" | _thủ công_ |
 | 7 | Dịch phụ đề | `script.vi.txt` | `script.en.txt` | | Một câu Việt ↔ đúng một câu Anh | _chưa có_ |
-| 8 | Chia chương + kế hoạch nét | script, `evidence.md` | `chapters.json` | | Chương khoảng 3–5 phút (theo nhịp truyện, không cắt cứng), chia đoạn 30–60 s, cắt ở ranh giới câu; mỗi câu có `marks` (mục 6) | `channel-video-plan` (ghi `episodes/scenario/{ID}/video/chapters.json` + `plan.md`; không render; chờ chủ kênh duyệt) |
+| 8 | Chia chương + kế hoạch nét | script, `evidence.md` | `chapters.json` | | Chương khoảng 3–5 phút (theo nhịp truyện, không cắt cứng), chia đoạn 30–60 s, cắt ở ranh giới câu; mỗi câu có `marks` (mục 6) | `channel-video-plan` (ghi `episodes/scenario/{ID}/script/section_NN/chapters.json` + `plan.md`, mỗi chương một cặp trong thư mục chương; không render; chờ chủ kênh duyệt) |
 | 9 | Giọng đọc | `script.vi.txt`, `chapters.json` | `voice/*` | | Thu cả tập một lần, cắt theo chương; nghe lại từng chương | _chưa có_ |
 | 10 | Dựng chương | chương, voice, evidence, rule | `chapters/NN/` + `chuong_NN.mp4` | | Qua checklist mục 7 | _chưa có_ |
 | **G2** | **Xem chương** | `chuong_NN.mp4` | dấu duyệt trong `LOG.md` | **Bắt buộc** | Chủ kênh xem | _thủ công_ |
@@ -77,11 +77,13 @@ working-space/
 │       ├── outline.md             # kế hoạch chương, chủ kênh duyệt trước khi viết
 │       ├── script/section_NN/     # mỗi chương một thư mục (skill channel-script-write)
 │       │   ├── script.vi.txt      # lời thu âm: mỗi dòng `Narrator: [tag] lời đọc`
-│       │   └── script-trace.md    # mỗi câu dựa vào claim và ảnh nào
+│       │   ├── script-trace.md    # mỗi câu dựa vào claim và ảnh nào
+│       │   ├── chapters.json      # kế hoạch dựng của chương này (bước 8, channel-video-plan)
+│       │   └── plan.md            # bảng kế hoạch để chủ kênh đọc (bước 8)
 │       ├── review.md              # channel-script-viewer-review
 │       ├── script-check.md        # channel-script-honesty-check
 │       └── LOG.md
-│   # các bước sau (chưa có, vị trí chưa chốt): script.en.txt, chapters.json,
+│   # các bước sau (chưa có, vị trí chưa chốt): script.en.txt,
 │   # voice/, chapters/NN/ (trang dựng, mix.py, build.sh, out/), final/, publish/
 ├── films/                # demo; demo-so-tay-bang-chung là tham chiếu hình, hoang-sa-demo là cũ
 └── watch-kit/            # DỪNG (mục 9)
@@ -141,6 +143,7 @@ Quy tắc: `mục đích` chỉ một giá trị. `mục đích = chữ` thì `c
 - `kind`: `fact` hoặc `opinion`. `opinion` thì mọi `marks` dùng `ink: red`, và lời đọc có "theo mình".
 - `marks.type`: `circle` / `underline` / `link` (nối hai bằng chứng). `at: "keyword"`: nét xuất hiện trước hoặc cùng từ khoá (R6, một lời một nét).
 - `marks` có thể rỗng cho câu chuyển ý.
+- Mỗi chương một file: `chapters.json` nằm trong `scenario/{ID}/script/section_NN/` và mảng `chapters` chỉ có một phần tử (`id` = `NN`). Không gộp nhiều chương vào một file.
 
 `voice/dur.json`: thời lượng từng câu (giây), dạng `{ "01-1": 4.786 }`.
 

@@ -57,9 +57,9 @@ Everything below follows the rules; where a rule and a taste clash, the rule win
 
 ## Files you write
 
-In `working-space/episodes/scenario/{ID}/video/`:
+Each chapter's two files go **inside that chapter's own folder**, `working-space/episodes/scenario/{ID}/script/section_NN/`, next to its `script.vi.txt`, so the plan is plainly that chapter's. Never a shared `video/` folder, never one file for several chapters. Planning several chapters = repeat per folder.
 
-1. `chapters.json`, as in `channel-spec.md` section 6, extended per line:
+1. `script/section_NN/chapters.json`, as in `channel-spec.md` section 6 but holding **one** chapter (`chapters` has a single element), extended per line:
 
 ```json
 {
@@ -80,14 +80,14 @@ In `working-space/episodes/scenario/{ID}/video/`:
 ```
    Chapter objects also carry `title`, `est_seconds` and `segments` (`[{ "from": "01-1", "to": "01-9", "start": 0, "dur": 41.3 }]`). The file must parse as JSON.
 
-2. `plan.md`, the table the owner reads, one section per chapter:
+2. `script/section_NN/plan.md`, the table the owner reads, for that one chapter:
    - A header with the chapter's beat and emotion curve in two lines.
    - A table: `câu | thời điểm | lời (rút gọn) | ảnh | nét mực (đen/đỏ, chỗ pick) | bàn / camera | cờ`.
    - **Phủ ảnh**: how many sentences have a picture, how many have none, the longest run without one.
    - **Cờ**: every flag, one line each.
    - **Cần người xem**: mismatches, missing ids, risky pictures, questions only the owner can answer.
 
-3. A line in `working-space/episodes/scenario/{ID}/LOG.md`: date, step (video plan), agent, tokens if known, chapters planned.
+3. A line in `working-space/episodes/scenario/{ID}/LOG.md`: date, step (video plan), agent, tokens if known, chapters planned (one line per run, name the `section_NN` folders written).
 
 Touch no script, trace, evidence or planning file.
 
@@ -97,6 +97,7 @@ Touch no script, trace, evidence or planning file.
 
 ## Checks you can run before you finish
 
+- Both files sit in the `section_NN` folder of the chapter they describe, and `chapters[0].id` equals `NN`.
 - `chapters.json` parses; every `evidence` and `marks.evidence` id exists in `evidence.md`; every `claims` id exists in the trace.
 - Every `opinion` mark is `red`, every `fact` mark is `black`; every `transition` has no marks.
 - Sentence count equals `s_*.mp3` count (or the mismatch is listed); start times are increasing; the total is within 0.3 s of `voice.mp3`.
