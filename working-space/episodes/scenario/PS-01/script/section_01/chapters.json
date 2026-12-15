@@ -892,7 +892,7 @@
     },
     {
      "id": "01-16",
-     "vi": "Câu trả lời quen thuộc là đồng hồ quartz, loại chạy bằng pin, của Nhật; hai chiếc Omega minh hoạ, một quartz một cơ, chỉ để làm hình.",
+     "vi": "Câu trả lời quen thuộc là đồng hồ quartz, loại chạy bằng pin, của Nhật.",
      "en": "",
      "tag": "curious",
      "claims": [
@@ -905,32 +905,18 @@
       "start": 58.07,
       "dur": 7.45
      },
-     "evidence": [
-      "e43",
-      "e44"
-     ],
-     "label": "minh hoạ",
-     "refs": {
-      "e43": "ref: EMore98, 2024, CC BY-SA 4.0",
-      "e44": "ref: Fourdee, 2007, public domain"
-     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
      "marks": [],
-     "density": "vừa",
+     "density": "thưa",
      "camera": "ink",
      "sfx": [
-      {
-       "sound": "paper",
-       "at": 58.07
-      },
       {
        "sound": "pen",
        "at": 58.27,
        "dur": 1.61,
        "ink": true
-      },
-      {
-       "sound": "paper",
-       "at": 58.77
       },
       {
        "sound": "pen",
@@ -943,52 +929,20 @@
        "at": 60.27,
        "dur": 1.33,
        "ink": true
-      },
-      {
-       "sound": "pen",
-       "at": 63.57,
-       "dur": 0.5,
-       "ink": true
-      },
-      {
-       "sound": "pen",
-       "at": 64.02,
-       "dur": 0.5,
-       "ink": true
       }
      ],
      "flags": [
-      "nhãn minh hoạ đã nằm trong lời (thêm 2026-12-15): \"hai chiếc Omega trên bàn, một quartz một cơ, chỉ để minh hoạ\". Đã render lại (2026-12-15)",
-      "ghi chú: e43 (quartz, ảnh 2024) và e44 (cơ, ảnh 2007, 800×889: không zoom sát) là Omega, không phải Seiko; nhãn tay \"minh hoạ\"",
+      "2026-12-15 chủ kênh: bỏ e43, e44 và cụm 'ảnh minh hoạ' khỏi đoạn quartz; bàn trống. Cần thu lại s_016",
       "nét vẽ: nhóm gQuartz (mực độc lập trên giấy)"
      ],
-     "lands": [
-      {
-       "evidence": "e43",
-       "at": 58.07,
-       "w": 288,
-       "dx": -250
-      },
-      {
-       "evidence": "e44",
-       "at": 58.77,
-       "w": 432,
-       "dx": 190,
-       "same_row": true
-      }
-     ],
+     "lands": [],
      "clear": [],
      "desk": [
       "e24",
-      "e26",
-      "e43",
-      "e44"
+      "e26"
      ],
-     "focus": "e44",
-     "label_for": [
-      "e43",
-      "e44"
-     ],
+     "focus": null,
+     "label_for": [],
      "ink": [
       {
        "id": "gQuartz",
@@ -1033,30 +987,6 @@
          "t1": 61.6
         },
         {
-         "k": "text",
-         "text": "quartz",
-         "x": -250,
-         "y": -190,
-         "s": 58,
-         "c": "black",
-         "a": "center",
-         "r": 0,
-         "t0": 63.57,
-         "t1": 64.07
-        },
-        {
-         "k": "text",
-         "text": "cơ",
-         "x": 190,
-         "y": -190,
-         "s": 58,
-         "c": "black",
-         "a": "center",
-         "r": 0,
-         "t0": 64.02,
-         "t1": 64.52
-        },
-        {
          "k": "wave",
          "c": "black",
          "from": [
@@ -1084,7 +1014,7 @@
         },
         {
          "k": "text",
-         "text": "“huyền thoại”",
+         "text": "“lầm tưởng”",
          "x": -140,
          "y": 235,
          "s": 70,
@@ -1092,20 +1022,18 @@
          "a": "left",
          "r": 0,
          "t0": 67.75,
-         "t1": 68.66
+         "t1": 68.52
         }
        ]
       }
      ],
      "frame": [
-      "e43",
-      "e44",
       "gQuartz"
      ]
     },
     {
      "id": "01-17",
-     "vi": "Nhưng theo Donzé, đó là một huyền thoại.",
+     "vi": "Nhưng theo Donzé, đó chỉ là một lầm tưởng phổ biến.",
      "en": "",
      "tag": "curious",
      "claims": [
@@ -1140,7 +1068,7 @@
       {
        "sound": "pen",
        "at": 67.75,
-       "dur": 0.91,
+       "dur": 0.77,
        "ink": true
       }
      ],
@@ -1151,14 +1079,10 @@
      "clear": [],
      "desk": [
       "e24",
-      "e26",
-      "e43",
-      "e44"
+      "e26"
      ],
      "focus": null,
      "frame": [
-      "e43",
-      "e44",
       "gQuartz"
      ]
     },
@@ -1220,18 +1144,6 @@
      "clear": [
       {
        "evidence": "gQuartz",
-       "at": 69.1,
-       "how": "fade",
-       "ink": true
-      },
-      {
-       "evidence": "e43",
-       "at": 69.1,
-       "how": "fade",
-       "ink": true
-      },
-      {
-       "evidence": "e44",
        "at": 69.1,
        "how": "fade",
        "ink": true
@@ -2604,7 +2516,7 @@
     },
     {
      "id": "01-28",
-     "vi": "Mình sẽ quay lại với nó.",
+     "vi": "Mấy chiếc trên bàn là vài mẫu Omega cùng thời, còn con số này mình sẽ quay lại.",
      "en": "",
      "tag": "clear",
      "claims": [],
@@ -2615,18 +2527,38 @@
       "start": 112.78,
       "dur": 1.53
      },
-     "evidence": [],
-     "label": null,
-     "refs": {},
+     "evidence": [
+      "e49",
+      "e50",
+      "e51",
+      "e52",
+      "e53"
+     ],
+     "label": "minh hoạ",
+     "refs": {
+      "e49": "ref: EMore98, CC BY-SA 4.0",
+      "e50": "ref: EMore98, CC BY-SA 4.0",
+      "e51": "ref: EMore98, CC BY-SA 4.0",
+      "e52": "ref: Mostra-store, CC BY-SA 4.0",
+      "e53": "ref: EMore98, CC BY-SA 4.0"
+     },
      "marks": [],
-     "density": "vừa",
+     "density": "đặc",
      "camera": "ink",
      "sfx": [
+      {
+       "sound": "paper",
+       "at": 112.78
+      },
       {
        "sound": "pen",
        "at": 112.78,
        "dur": 0.77,
        "ink": true
+      },
+      {
+       "sound": "paper",
+       "at": 113.08
       },
       {
        "sound": "pen",
@@ -2635,21 +2567,81 @@
        "ink": true
       },
       {
+       "sound": "paper",
+       "at": 113.38
+      },
+      {
+       "sound": "paper",
+       "at": 113.68
+      },
+      {
        "sound": "pen",
        "at": 113.93,
        "dur": 0.3,
        "ink": true
+      },
+      {
+       "sound": "paper",
+       "at": 113.98
       }
      ],
-     "flags": [],
-     "lands": [],
+     "flags": [
+      "2026-12-15 lời đổi: câu nay nói rõ năm chiếc là 'mẫu Omega cùng thời' (R12.7). Thời điểm lands là ước lượng theo audio cũ; chưa render, chưa kiểm bố cục với e38 và nét 1.600. Cần thu lại s_028"
+     ],
+     "lands": [
+      {
+       "evidence": "e49",
+       "at": 112.78,
+       "w": 190,
+       "dx": -330
+      },
+      {
+       "evidence": "e50",
+       "at": 113.08,
+       "w": 190,
+       "dx": 0,
+       "same_row": true
+      },
+      {
+       "evidence": "e51",
+       "at": 113.38,
+       "w": 190,
+       "dx": 330,
+       "same_row": true
+      },
+      {
+       "evidence": "e52",
+       "at": 113.68,
+       "w": 190,
+       "dx": -260
+      },
+      {
+       "evidence": "e53",
+       "at": 113.98,
+       "w": 150,
+       "dx": 260,
+       "same_row": true
+      }
+     ],
      "clear": [],
      "desk": [
       "e24",
       "e26",
-      "e38"
+      "e38",
+      "e49",
+      "e50",
+      "e51",
+      "e52",
+      "e53"
      ],
-     "focus": null
+     "focus": null,
+     "label_for": [
+      "e49",
+      "e50",
+      "e51",
+      "e52",
+      "e53"
+     ]
     },
     {
      "id": "01-29",
@@ -2764,6 +2756,31 @@
      ],
      "lands": [],
      "clear": [
+      {
+       "evidence": "e49",
+       "at": 114.83,
+       "how": "fade"
+      },
+      {
+       "evidence": "e50",
+       "at": 114.83,
+       "how": "fade"
+      },
+      {
+       "evidence": "e51",
+       "at": 114.83,
+       "how": "fade"
+      },
+      {
+       "evidence": "e52",
+       "at": 114.83,
+       "how": "fade"
+      },
+      {
+       "evidence": "e53",
+       "at": 114.83,
+       "how": "fade"
+      },
       {
        "evidence": "gSku",
        "at": 114.83,

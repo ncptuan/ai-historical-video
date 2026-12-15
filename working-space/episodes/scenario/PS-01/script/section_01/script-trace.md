@@ -2,7 +2,7 @@
 
 > Lời khai của người viết, không phải bằng chứng. kind: fact / opinion / transition.
 > Căn lại 2026-12-15 theo `script.vi.txt` hiện tại: 15 dòng, 41 câu (= 41 file `s_*.mp3`). Số `dòng.câu` đếm theo dòng của file kịch bản và vị trí câu trong dòng; câu `01-N` của plan.md là câu thứ N của cả chương. Không đổi chữ kịch bản trong lượt căn này.
-> Hai chỗ lời đổi cùng ngày theo quyết định chủ kênh: 10.3 ("hơn" → "khoảng") và 7.2 (thêm nhãn minh hoạ cho e43, e44). Audio `s_016` và `s_025` phải render lại.
+> Hai chỗ lời đổi cùng ngày theo quyết định chủ kênh: 10.3 ("hơn" → "khoảng") và 7.2 (thêm nhãn minh hoạ cho e43, e44; sau đó bỏ cả hai ảnh, xem 7.2 và 11.3). Audio `s_016` và `s_025` phải render lại.
 
 | dòng.câu | câu | claim | kind | evidence | ảnh đồng hồ (đúng vật?) | ghi chú |
 |---|---|---|---|---|---|---|
@@ -21,7 +21,7 @@
 | 5.4 | 01-13 |  | transition |  |  | đặt tên "nhóm Longines" |
 | 6.1 | 01-14 | c08 | fact | e26 |  | chỉ dẫn 'theo con số Hội đồng Liên bang công bố'; không đọc 22,5 (c27 tranh cãi, xem chương 2); 156,5 và 134 nằm trên hình |
 | 7.1 | 01-15 |  | transition |  |  |  |
-| 7.2 | 01-16 | c35 | fact |  | e43 (minh hoạ), e44 (minh hoạ) | 'câu trả lời quen thuộc': research ghi 'phần lớn lịch sử viết quartz là nguyên nhân' (Bổ sung 2026-12-14, mục Còn chưa đóng). Lời có nhãn "hai chiếc Omega trên bàn, một quartz một cơ, chỉ để minh hoạ" (R12.7); e43 quartz, e44 cơ; e44 nhỏ (800×889), không zoom sát |
+| 7.2 | 01-16 | c35 | fact |  |  | 'câu trả lời quen thuộc': research ghi 'phần lớn lịch sử viết quartz là nguyên nhân' (Bổ sung 2026-12-14, mục Còn chưa đóng). Lời KHÔNG còn nói ảnh là minh hoạ (chủ kênh bỏ 2026-12-15, lệch R12.7; chỉ còn nhãn tay); e43 quartz, e44 cơ; e44 nhỏ (800×889), không zoom sát |
 | 7.3 | 01-17 | c35 | fact |  |  | theo Donzé |
 | 8.1 | 01-18 |  | transition |  |  | dẫn vào mốc 1969 |
 | 8.2 | 01-19 | c35 | fact |  |  | Giáng sinh 1969 |
@@ -33,7 +33,7 @@
 | 10.3 | 01-25 | c36, c25 | fact | e38 |  | "khoảng" 1.600 (e38 ghi "près de 1'600"; c36 ghi "plus de 1600" từ một bài khác của Donzé: hai chữ lệch, chọn từ trung tính). Số 1.600 là số mẫu của riêng Omega; không ảnh đồng hồ nào chứng minh số mẫu |
 | 11.1 | 01-26 | c36 | transition |  |  | gieo số 1.600, đã chốt |
 | 11.2 | 01-27 | c36 | fact |  |  | nói rõ: số mẫu, không phải số chiếc |
-| 11.3 | 01-28 |  | transition |  |  | hứa quay lại; trả ở chương 5 |
+| 11.3 | 01-28 |  | transition |  | e49, e50, e51, e52, e53 (minh hoạ) | hứa quay lại; trả ở chương 5. Lời đổi 2026-12-15: "vài mẫu Omega cùng thời" (R12.7); năm chiếc là Omega đời 1970–đầu 1980, không chứng minh chúng nằm trong 1.600 mẫu, nên lời chỉ nói "cùng thời" |
 | 12.1 | 01-29 | c07 | fact |  |  | 'nợ nằm trong cả hai nhóm' lấy từ c07 và c14 (không đọc số tiền; c14, c15 tranh cãi nên bỏ) |
 | 12.2 | 01-30 | c07 | fact | e25 |  | hoãn nợ tới 30.6.1983, nói 'giữa năm' |
 | 13.1 | 01-31 | c07, c32 | fact |  |  | 'ngân hàng giao việc' chỉ có ở SRF; lời dẫn 'theo đài SRF'; không nói 'lập kế hoạch phá sản' (c40 chưa kiểm chứng). Chưa có ảnh trang SRF trong evidence |

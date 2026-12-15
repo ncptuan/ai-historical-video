@@ -42,7 +42,7 @@ Không còn lỗi nặng (trái nguồn, bịa, sai nhãn `tranh cãi`). Còn 10
 - **Nhãn R3:** `theo hãng` (c21) nói trước khi dẫn ở C3 1.1 và C4 2.1. `tranh cãi` được kể thành mâu thuẫn: Swatch 1982/1983 (C3 4.1), năm Hayek (C3 6.2), ai làm Swatch (C3 8). Quartz là lập luận của Donzé và giới nghiên cứu còn cãi (C1 9.2). Không có câu nào dùng c14, c15, c17b (tổng tiền 900/550 triệu, giá mua 51%). Không có câu nào dùng c28, c40 (`chưa kiểm chứng`).
 - **Mua hàng / affiliate (R1.4):** không có.
 - **Hài (R7):** không thấy.
-- **Chỉ nghe (R6):** không có "như hình", "nhìn vào". "Nhóm ở đây là công ty mẹ" (C1 3.1) dùng "ở đây" theo nghĩa "trong tập này", không chỉ hình, nên không tính lỗi. "Hai chiếc Omega minh hoạ… chỉ để làm hình" (C1 7.2) đúng R12.7.
+- **Chỉ nghe (R6):** không có "như hình", "nhìn vào". "Nhóm ở đây là công ty mẹ" (C1 3.1) dùng "ở đây" theo nghĩa "trong tập này", không chỉ hình, nên không tính lỗi. Câu 7.2 (C1) không còn ảnh đồng hồ (bỏ e43/e44 ngày 2026-12-15). Câu 11.3 (C1, 01-28) nói "vài mẫu Omega cùng thời" cho e49–e53 (R12.7).
 - **Evidence `dùng làm chữ` đọc được ở điện thoại (R4.4): CHƯA ĐẠT.** `evidence.md` ghi `có` cho e05, e07, e09, e10, e15, e21–e32b, e33b, e34–e40, e45–e48, nhưng cuối file ghi: "Chưa chiếu lên điện thoại 9:16." Kịch bản dựa vào các tấm này (e47, e48 ở C1 1 và 4; e45, e46, e15 ở C1 13 và 15, C2 1; e22–e31 ở C2; e34, e35 ở C3; e36, e37 ở C4; e38 ở C5). Cần kiểm trên màn 9:16.
 - **Rủi ro bản quyền cao (R9):** không có tấm nào xếp `cao`. Xếp `trung bình` (ảnh trang báo, bài nghiên cứu, ảnh chụp web): e34–e40, e45–e48. Để chủ kênh biết, mình không phán xét. e45, e46 ghi "trang không nêu giấy phép".
 - **Evidence chưa có cho câu kịch bản dựa vào:** không còn. C1 1.1–1.2 có e47, C1 4.1 có e48.

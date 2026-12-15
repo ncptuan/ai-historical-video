@@ -9,22 +9,16 @@ from ink import Ink
 ink = Ink(HERE); L = ink.L
 G = ink.group; clear_pic = ink.clear_pic; cam = ink.cam
 
-# =============== 01-16/17: hai chiếc Omega (nhỏ lại, đứng cạnh nhau) + vì sao đây là "câu trả lời quen thuộc" ===============
-for ld in L['01-16']['lands']:
-    if ld['evidence'] == 'e43': ld.update(w=288, dx=-250)
-    if ld['evidence'] == 'e44': ld.update(w=432, dx=190, same_row=True)
+# =============== 01-16/17: "câu trả lời quen thuộc" (bàn trống, không ảnh đồng hồ; chủ kênh bỏ e43/e44 ngày 2026-12-15) ===============
 g = G('gQuartz', '01-16', h=500)
 g.text('01-16', 0.2, 'câu trả lời quen thuộc:', 0, -60, 44)
 g.text('01-16', 1.2, 'quartz', 0, 55, 100)
 g.text('01-16', 2.2, 'chạy pin · của Nhật', 0, 130, 50)
-g.text('01-16', 5.5, 'quartz', -250, -190, 58)
-g.text('01-16', 5.95, 'cơ', 190, -190, 58)
 g.shape('01-17', 0.5, 'wave', 0.6, 'black', **{'from': [-150, 20], 'to': [150, 12]})   # gạch ngang chữ quartz
 g.text('01-17', 0.35, 'Donzé:', -330, 235, 58, a='left')
-g.text('01-17', 1.7, '“huyền thoại”', -140, 235, 70, a='left')
+g.text('01-17', 1.7, '“lầm tưởng”', -140, 235, 70, a='left')
 g.clear_at('01-18')
-cam(['01-16', '01-17'], 'ink', ['e43', 'e44', 'gQuartz'])
-for ev in ('e43', 'e44'): clear_pic('01-18', ev)
+cam(['01-16', '01-17'], 'ink', ['gQuartz'])
 
 # =============== 01-18..20: thang thời gian 1960 → 1985, quartz đầu tiên 1969, 1979 quartz vượt cơ ===============
 X = lambda y: -440 + (y - 1960) * 35.2
@@ -70,7 +64,6 @@ g.text('01-23', 0.0, 'gốc', 235, -62, 46, a='left')
 g.text('01-23', 1.3, 'cách làm', 250, 85, 64)
 g.clear_at('01-24')
 cam(['01-21', '01-22', '01-23'])
-L['01-23']['clear'] = [c for c in L['01-23']['clear'] if c['evidence'] not in ('e43', 'e44')]
 
 # =============== 01-24: nhiều hãng độc lập, hãng nào cũng làm mọi phân khúc ===============
 g = G('gFirms', '01-24', h=540)

@@ -32,7 +32,7 @@
 | 11.3 | c22 | fact |  |  | DHS |
 | 11.4 | c22 | opinion |  |  | ý kiến, 'theo mình' |
 | 12.1 | c23 | fact | e35 |  |  |
-| 12.2 | c23 | fact | e35 |  | nêu theo Donzé; không nói chuyện đó sai, chỉ nói ông gọi là huyền thoại |
+| 12.2 | c23 | fact | e35 |  | nêu theo Donzé; không nói chuyện đó sai, chỉ nói ông gọi là huyền thoại (légende); lời đổi 2026-12-15 thành "lầm tưởng phổ biến" cho đồng nhất với chương 1, cần chủ kênh xác nhận nghĩa không mạnh hơn nguồn |
 | 13.1 | c21, c23 | opinion |  |  | câu hỏi chương (loại 1 và 3) |
 | 13.2 | c21, c23 | fact |  |  |  |
 | 14.1 | c23 | opinion |  |  | ý kiến, 'theo mình' |

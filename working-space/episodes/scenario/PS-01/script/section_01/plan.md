@@ -31,19 +31,19 @@ Cột "bàn": mật độ · số ảnh trên bàn (dọn những ảnh nào) / 
 | 01-13 | 46.5 | Mình gọi nó là nhóm Longines. | — | — | đầy · 6 / hold |  |
 | 01-14 | 48.8 | Theo con số chính phủ công bố, đến cuối… | e26 @48.82s | black: underline "Cette perte était supérieure à ses fonds propres qui atteignaient 134 millions" @53.2s | chồng · 7 / in | ghi chú; căn từ ASR |
 | 01-15 | 55.6 | Vậy cái gì đẩy ngành vào chỗ này? | — | — | thưa · 2 (dọn e47, e09, e20, e18, e48) / hold |  |
-| 01-16 | 58.1 | Câu trả lời quen thuộc là đồng hồ quart… | e43 @58.07s [nhãn: minh hoạ]; e44 @58.77s [nhãn: minh hoạ] | — | vừa · 4 / hold | nhãn minh hoạ đã nằm trong lời (thêm 2026-12-15); ghi chú |
-| 01-17 | 66.0 | Nhưng theo Donzé, đó là một huyền thoại. | — | — | vừa · 4 / hold | thiếu ảnh |
+| 01-16 | 58.1 | Câu trả lời quen thuộc là đồng hồ quart… | — | — | thưa · bàn trống / hold | chủ kênh bỏ e43, e44 và cụm "ảnh minh hoạ" khỏi đoạn quartz (2026-12-15) |
+| 01-17 | 66.0 | Nhưng theo Donzé, đó chỉ là một lầm tưởng phổ biến. | — | — | vừa · 4 / hold | thiếu ảnh |
 | 01-18 | 69.1 | Để xem quartz có phải thủ phạm không, m… | — | — | vừa · 4 / hold |  |
 | 01-19 | 73.5 | Seiko ra chiếc quartz đầu tiên vào dịp… | — | — | vừa · 4 / hold | thiếu ảnh |
 | 01-20 | 77.5 | Nhưng mãi đến năm một chín bảy chín, qu… | — | — | vừa · 4 / hold | thiếu ảnh |
 | 01-21 | 84.5 | Theo ông, quartz làm khủng hoảng nặng t… | — | — | vừa · 4 / hold | thiếu ảnh |
 | 01-22 | 88.6 | Giới nghiên cứu vẫn còn cãi chuyện này,… | — | — | vừa · 4 / hold | thiếu ảnh |
-| 01-23 | 93.5 | Gốc, theo ông, nằm ở cách làm. | — | — | thưa · 2 (dọn e43, e44) / hold | thiếu ảnh |
+| 01-23 | 93.5 | Gốc, theo ông, nằm ở cách làm. | — | — | thưa · 2 / hold | thiếu ảnh |
 | 01-24 | 96.3 | Ngành bị chia thành nhiều hãng độc lập,… | — | — | thưa · 2 / hold | thiếu ảnh |
 | 01-25 | 100.9 | Đầu thập niên tám mươi, riêng đồng hồ O… | e38 @100.87s | black: circle "près de 1'600 au début des années 1980" @103.59s | vừa · 3 / in | lời đổi "hơn" → "khoảng" (2026-12-15) cho khớp chữ "près de 1'600" trên e38. Đã render lại; căn từ ASR |
 | 01-26 | 105.9 | Nhớ giúp mình con số một nghìn sáu trăm. | — | — | vừa · 3 / hold | ghi chú |
 | 01-27 | 108.6 | Đó là số mẫu của riêng Omega, không phả… | — | — | vừa · 3 / hold |  |
-| 01-28 | 112.8 | Mình sẽ quay lại với nó. | — | — | vừa · 3 / hold |  |
+| 01-28 | 112.8 | Mấy chiếc trên bàn là vài mẫu Omega cùng thời, còn con số này mình sẽ quay lại. | e49, e50, e51, e52, e53 @112.78–113.98s (ước lượng) [nhãn: minh hoạ] | — | đặc · 5 ảnh / out ở 01-29 | lời đổi 2026-12-15; layout 3+2 đã xem still, cần xem lại sau khi thu âm |
 | 01-29 | 114.8 | Giữa lúc đó, các ngân hàng đã bơm tiền… | — | — | vừa · 3 / out | thiếu ảnh |
 | 01-30 | 119.1 | Đầu năm một chín tám hai, họ cho nhóm L… | e25 @119.14s | black: circle "jusqu'au 30 juin 1983" @121.38s | vừa · 3 (dọn e38) / in | căn từ ASR |
 | 01-31 | 124.3 | Theo SRF, đài truyền hình Thụy Sĩ, Nico… | e46 @124.26s | black: underline "Anfänglich war er nur als Berater für die Banken tätig" @127.96s | vừa · 4 / in | ghi chú; căn từ ASR |
@@ -62,18 +62,18 @@ Cột "bàn": mật độ · số ảnh trên bàn (dọn những ảnh nào) / 
 - Câu có ảnh mới rơi xuống: **12/41** (01-1, 01-4, 01-6, 01-8, 01-9, 01-12, 01-14, 01-16, 01-25, 01-30, 01-31, 01-39); 29 câu không ảnh mới (đứng trên ảnh còn trên bàn, trừ 01-35…01-38 bàn trống chủ ý).
 - Ảnh khác nhau dùng: 15 (e09, e15, e18, e20, e24, e25, e26, e35, e38, e43, e44, e45, e46, e47, e48). So với bản đầu thêm: e35, e43, e44, e45, e46, e47, e48; bỏ: e42.
 - Các chuỗi ≥ 4 câu không có ảnh mới (audio mới):
-  - 01-17 → 01-24 (8 câu, ~34 s; đầu chuỗi trên bàn: e24, e26, e43, e44)
+  - 01-17 → 01-24 (8 câu, ~34 s; đầu chuỗi trên bàn: e24, e26)
   - 01-26 → 01-29 (4 câu, ~13 s; đầu chuỗi trên bàn: e24, e26, e38)
   - 01-32 → 01-38 (7 câu, ~19 s; đầu chuỗi trên bàn: e24, e26, e25, e46)
-  Phần quartz → gốc khủng hoảng (01-17…01-24) là chỗ trống ảnh chữ dài nhất: không có trang nguồn nào cho các câu Donzé về quartz; e43/e44 chỉ minh hoạ. Đây là phát hiện cho chủ kênh, không vá bằng ảnh na ná (R2).
-- Nét mực: 13 (13 đen, 0 đỏ). Hai câu `opinion` (01-35, 01-38) không có ảnh nên không có nét đỏ. Ảnh đồng hồ: e43, e44 (minh hoạ, có nhãn trong lời).
+  Phần quartz → gốc khủng hoảng (01-17…01-24) là chỗ trống ảnh chữ dài nhất: không có trang nguồn nào cho các câu Donzé về quartz; bàn để trống chủ ý (2026-12-15). Đây là phát hiện cho chủ kênh, không vá bằng ảnh na ná (R2).
+- Nét mực: 13 (13 đen, 0 đỏ). Hai câu `opinion` (01-35, 01-38) không có ảnh nên không có nét đỏ. Ảnh đồng hồ: e49–e53 ở 01-28 (minh hoạ; lời nói "mẫu Omega cùng thời").
 
 ### Nét vẽ độc lập trên giấy (thêm 2026-12-15, theo `evaluation/video-review.md`)
 Trước đây mực chỉ khoanh/gạch **trên ảnh**; những câu không có ảnh thì giấy trắng. Giờ mỗi chỗ trống có một mảng giấy riêng (`ink` trong `chapters.json`) để vẽ lời dẫn (mực đen) và ý/nhắc của mình (mực đỏ). Seg_01 giữ nguyên như bản chủ kênh đã duyệt (không có nét mới). Sinh bằng `doodles.py` + `tools/render/ink.py` (chạy lại được; chạy **sau** retime/apply_alignment vì hai script đó không biết `ink`). Camera `ink` khung theo mảng này.
 
 | câu | nét vẽ | màu |
 |---|---|---|
-| 01-16…17 | nhãn "quartz" / "cơ" dưới hai ảnh Omega (thu nhỏ, đứng cạnh nhau); "câu trả lời quen thuộc: quartz, chạy pin · của Nhật"; gạch ngang "quartz"; "Donzé: “huyền thoại”" | đen |
+| 01-16…17 | nhãn "quartz" / "cơ" dưới hai ảnh Omega (thu nhỏ, đứng cạnh nhau); "câu trả lời quen thuộc: quartz, chạy pin · của Nhật"; gạch ngang "quartz"; "Donzé: “lầm tưởng”" | đen |
 | 01-18…20 | thang thời gian 1960 → mốc 1969 (hình đồng hồ phác "Seiko · quartz đầu tiên") → mốc 1979; hai đường quartz đi lên / cơ đi xuống cắt nhau ở 1979 (khoanh tròn, ghi "hình phác, không theo số liệu"); "Thụy Sĩ đã khủng hoảng sâu" | đen |
 | 01-21…23 | vòng "khủng hoảng"; mũi tên quartz → "nặng thêm"; "≠ gốc"; "gốc ← cách làm" | đen |
 | 01-22 | "còn tranh cãi · đây là lập luận của một sử gia" | đỏ (ý mình) |
@@ -108,7 +108,8 @@ Sửa ảnh: e43 (quartz, ảnh dọc) và e44 (cơ) trước chồng dọc, m�
 - **01-12**: ghi chú: ảnh e18 chụp 1925; lời không nói năm. Nhãn ref ghi "1925"
 - **01-14**: ghi chú: e26 trong khung còn hiện câu "endettement de 22,5 millions" (c27 tranh cãi, lời không đọc). Ảnh không được cắt (R4.5)
 - **01-14**: ước lượng thời điểm
-- **01-16**: nhãn minh hoạ đã nằm trong lời (thêm 2026-12-15): "hai chiếc Omega trên bàn, một quartz một cơ, chỉ để minh hoạ". Đã render lại s_016
+- **01-16**: chủ kênh (2026-12-15) bỏ e43, e44 và cụm "ảnh minh hoạ" khỏi lời; bàn trống ở đoạn quartz nên không còn lệch R12.7. Phải thu lại s_016 (lời ngắn hơn)
+- **01-28**: lời đổi 2026-12-15 để nói rõ năm ảnh e49–e53 là "mẫu Omega cùng thời" (R12.7). Phải thu lại s_028; `lands` đang ước lượng theo audio cũ
 - **01-16**: ghi chú: e43 (quartz, ảnh 2024) và e44 (cơ, ảnh 2007, 800×889: không zoom sát) là Omega, không phải Seiko; nhãn tay "minh hoạ"
 - **01-17**: thiếu ảnh: câu dữ kiện, trace không có ảnh
 - **01-19**: thiếu ảnh: câu dữ kiện, trace không có ảnh
