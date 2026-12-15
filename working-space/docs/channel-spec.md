@@ -53,7 +53,7 @@ Tai nhận 100% nội dung; mắt nhận ý chính và liên kết bằng chứn
 | 6 | Duyệt người xem | `script.vi.txt` | `review.md` | | Danh sách chỗ chán/khó hiểu và đã sửa | `channel-script-viewer-review` (ghi `review.md`, đọc không kèm research) · `channel-script-honesty-check` (đối chiếu từng câu với claim, ghi `script-check.md`) · `channel-script-apply-review` (áp sửa vào `script.vi.txt`) |
 | **G1** | **Chốt** | `research.md`, `evidence.md`, `script.vi.txt` | dấu duyệt trong `LOG.md` | **Bắt buộc** | Chủ kênh ghi "duyệt" | _thủ công_ |
 | 7 | Dịch phụ đề | `script.vi.txt` | `script.en.txt` | | Một câu Việt ↔ đúng một câu Anh | _chưa có_ |
-| 8 | Chia chương + kế hoạch nét | script, `evidence.md` | `chapters.json` | | Chương khoảng 3–5 phút (theo nhịp truyện, không cắt cứng), chia đoạn 30–60 s, cắt ở ranh giới câu; mỗi câu có `marks` (mục 6) | _chưa có_ |
+| 8 | Chia chương + kế hoạch nét | script, `evidence.md` | `chapters.json` | | Chương khoảng 3–5 phút (theo nhịp truyện, không cắt cứng), chia đoạn 30–60 s, cắt ở ranh giới câu; mỗi câu có `marks` (mục 6) | `channel-video-plan` (ghi `episodes/scenario/{ID}/video/chapters.json` + `plan.md`; không render; chờ chủ kênh duyệt) |
 | 9 | Giọng đọc | `script.vi.txt`, `chapters.json` | `voice/*` | | Thu cả tập một lần, cắt theo chương; nghe lại từng chương | _chưa có_ |
 | 10 | Dựng chương | chương, voice, evidence, rule | `chapters/NN/` + `chuong_NN.mp4` | | Qua checklist mục 7 | _chưa có_ |
 | **G2** | **Xem chương** | `chuong_NN.mp4` | dấu duyệt trong `LOG.md` | **Bắt buộc** | Chủ kênh xem | _thủ công_ |
