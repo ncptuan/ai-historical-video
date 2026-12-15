@@ -6,31 +6,31 @@
     {
       "id": "01",
       "title": "Một nửa ngành biến mất",
-      "est_seconds": 156.32,
+      "est_seconds": 159.39,
       "segments": [
         {
           "from": "01-1",
           "to": "01-9",
-          "start": 0,
-          "dur": 36.71
+          "start": 0.0,
+          "dur": 37.53
         },
         {
           "from": "01-10",
           "to": "01-21",
-          "start": 37.23,
-          "dur": 46.33
+          "start": 38.06,
+          "dur": 50.06
         },
         {
           "from": "01-22",
           "to": "01-29",
-          "start": 84.08,
-          "dur": 30.47
+          "start": 88.64,
+          "dur": 29.98
         },
         {
           "from": "01-30",
           "to": "01-41",
-          "start": 115.08,
-          "dur": 41.24
+          "start": 119.14,
+          "dur": 40.25
         }
       ],
       "lines": [
@@ -46,7 +46,7 @@
           "trace_row": "1.1",
           "audio": {
             "file": "voice-parts/s_001.mp3",
-            "start": 0,
+            "start": 0.0,
             "dur": 6.19
           },
           "evidence": [
@@ -64,10 +64,18 @@
               "ink": "black",
               "keyword": "mười hai triệu",
               "at": "keyword",
-              "keyword_est": 4.32,
-              "start": 3.82,
-              "timing": "estimated",
-              "gloss": "12,4 triệu"
+              "keyword_est": 4.86,
+              "start": 4.56,
+              "timing": "aligned-approx",
+              "gloss": "12,4 triệu",
+              "box": [
+                [
+                  0.835,
+                  0.37,
+                  0.97,
+                  0.55
+                ]
+              ]
             }
           ],
           "density": "thưa",
@@ -75,21 +83,21 @@
           "sfx": [
             {
               "sound": "paper",
-              "at": 0
+              "at": 0.0
             },
             {
               "sound": "pen",
-              "at": 3.82
+              "at": 4.56
             }
           ],
           "flags": [
-            "ước lượng thời điểm",
+            "căn từ ASR (mlx-whisper)",
             "ghi chú: e47 là trang Donzé 2011 bản Pháp (số của SSIH, trích Fallet 2003); bản Anh trong research chưa mở được, số khớp"
           ],
           "lands": [
             {
               "evidence": "e47",
-              "at": 0
+              "at": 0.0
             }
           ],
           "clear": [],
@@ -128,10 +136,18 @@
               "ink": "black",
               "keyword": "hai triệu",
               "at": "keyword",
-              "keyword_est": 8.81,
-              "start": 8.31,
-              "timing": "estimated",
-              "gloss": "1,9 triệu chiếc"
+              "keyword_est": 8.83,
+              "start": 8.53,
+              "timing": "aligned-approx",
+              "gloss": "1,9 triệu chiếc",
+              "box": [
+                [
+                  0.0,
+                  0.5,
+                  0.23,
+                  0.7
+                ]
+              ]
             }
           ],
           "density": "thưa",
@@ -139,11 +155,11 @@
           "sfx": [
             {
               "sound": "pen",
-              "at": 8.31
+              "at": 8.53
             }
           ],
           "flags": [
-            "ước lượng thời điểm"
+            "căn từ ASR (mlx-whisper)"
           ],
           "lands": [],
           "clear": [],
@@ -154,7 +170,7 @@
         },
         {
           "id": "01-3",
-          "vi": "Cả ngành đồng hồ Thụy Sĩ suýt biến mất.",
+          "vi": "Theo mình, cả ngành đồng hồ Thụy Sĩ suýt biến mất.",
           "en": "",
           "tag": "serious",
           "claims": [
@@ -166,7 +182,7 @@
           "audio": {
             "file": "voice-parts/s_003.mp3",
             "start": 9.93,
-            "dur": 2.0
+            "dur": 2.66
           },
           "evidence": [],
           "label": null,
@@ -198,7 +214,7 @@
           "trace_row": "2.2",
           "audio": {
             "file": "voice-parts/s_004.mp3",
-            "start": 12.46,
+            "start": 13.12,
             "dur": 3.86
           },
           "evidence": [
@@ -216,10 +232,18 @@
               "ink": "black",
               "keyword": "Swatch",
               "at": "keyword",
-              "keyword_est": 15.21,
-              "start": 14.71,
-              "timing": "estimated",
-              "gloss": "\"huyền thoại Swatch\""
+              "keyword_est": 15.78,
+              "start": 15.48,
+              "timing": "aligned-approx",
+              "gloss": "\"huyền thoại Swatch\"",
+              "box": [
+                [
+                  0.62,
+                  0.4,
+                  0.86,
+                  0.5
+                ]
+              ]
             }
           ],
           "density": "thưa",
@@ -227,21 +251,21 @@
           "sfx": [
             {
               "sound": "paper",
-              "at": 12.46
+              "at": 13.12
             },
             {
               "sound": "pen",
-              "at": 14.71
+              "at": 15.48
             }
           ],
           "flags": [
-            "ước lượng thời điểm",
+            "căn từ ASR (mlx-whisper)",
             "ghi chú: e35 là trang Donzé tiếng Pháp; lời kể \"chiếc đồng hồ nhựa… cứu cả ngành\" khớp câu \"légende de la Swatch\" trên ảnh"
           ],
           "lands": [
             {
               "evidence": "e35",
-              "at": 12.46
+              "at": 13.12
             }
           ],
           "clear": [],
@@ -253,7 +277,7 @@
         },
         {
           "id": "01-5",
-          "vi": "Theo một sử gia, phần lớn chuyện đó là sai.",
+          "vi": "Theo một sử gia, vai trò của nó bị thổi phồng.",
           "en": "",
           "tag": "serious",
           "claims": [
@@ -264,8 +288,8 @@
           "trace_row": "2.3",
           "audio": {
             "file": "voice-parts/s_005.mp3",
-            "start": 16.84,
-            "dur": 2.67
+            "start": 17.5,
+            "dur": 2.83
           },
           "evidence": [
             "e35"
@@ -301,7 +325,7 @@
           "trace_row": "3.1",
           "audio": {
             "file": "voice-parts/s_006.mp3",
-            "start": 20.03,
+            "start": 20.85,
             "dur": 3.94
           },
           "evidence": [
@@ -319,10 +343,18 @@
               "ink": "black",
               "keyword": "Omega chỉ",
               "at": "keyword",
-              "keyword_est": 21.91,
-              "start": 21.41,
-              "timing": "estimated",
-              "gloss": null
+              "keyword_est": 22.83,
+              "start": 22.53,
+              "timing": "aligned",
+              "gloss": null,
+              "box": [
+                [
+                  0.352,
+                  0.548,
+                  0.415,
+                  0.58
+                ]
+              ]
             }
           ],
           "density": "thưa",
@@ -330,27 +362,27 @@
           "sfx": [
             {
               "sound": "paper",
-              "at": 20.03
+              "at": 20.85
             },
             {
               "sound": "pen",
-              "at": 21.41
+              "at": 22.53
             }
           ],
           "flags": [
             "ghi chú: e10 (TISSOT) không đặt vì câu không nói Tissot; Tissot nằm ở câu 01-1",
-            "ước lượng thời điểm"
+            "căn từ ASR (mlx-whisper)"
           ],
           "lands": [
             {
               "evidence": "e09",
-              "at": 20.03
+              "at": 20.85
             }
           ],
           "clear": [
             {
               "evidence": "e35",
-              "at": 20.03,
+              "at": 20.85,
               "how": "fade"
             }
           ],
@@ -372,7 +404,7 @@
           "trace_row": "3.2",
           "audio": {
             "file": "voice-parts/s_007.mp3",
-            "start": 24.48,
+            "start": 25.31,
             "dur": 2.81
           },
           "evidence": [
@@ -409,7 +441,7 @@
           "trace_row": "4.1",
           "audio": {
             "file": "voice-parts/s_008.mp3",
-            "start": 27.82,
+            "start": 28.64,
             "dur": 3.59
           },
           "evidence": [
@@ -427,10 +459,18 @@
               "ink": "black",
               "keyword": "chín mươi nghìn",
               "at": "keyword",
-              "keyword_est": 29.78,
-              "start": 29.28,
-              "timing": "estimated",
-              "gloss": "khoảng 90.000 người làm việc năm đó"
+              "keyword_est": 30.72,
+              "start": 30.42,
+              "timing": "aligned-approx",
+              "gloss": "khoảng 90.000 người làm việc năm đó",
+              "box": [
+                [
+                  0.47,
+                  0.27,
+                  0.86,
+                  0.45
+                ]
+              ]
             }
           ],
           "density": "vừa",
@@ -438,21 +478,21 @@
           "sfx": [
             {
               "sound": "paper",
-              "at": 27.82
+              "at": 28.64
             },
             {
               "sound": "pen",
-              "at": 29.28
+              "at": 30.42
             }
           ],
           "flags": [
             "ghi chú: e48 là Donzé 2017 (tiếng Anh), đỉnh 1970 của cả ngành; e32b (76 388 → 38 151) không dùng vì không có hàng 1970",
-            "ước lượng thời điểm"
+            "căn từ ASR (mlx-whisper)"
           ],
           "lands": [
             {
               "evidence": "e48",
-              "at": 27.82
+              "at": 28.64
             }
           ],
           "clear": [],
@@ -475,7 +515,7 @@
           "trace_row": "4.2",
           "audio": {
             "file": "voice-parts/s_009.mp3",
-            "start": 31.94,
+            "start": 32.76,
             "dur": 4.77
           },
           "evidence": [
@@ -495,10 +535,24 @@
               "ink": "black",
               "keyword": "hơn một nửa",
               "at": "keyword",
-              "keyword_est": 35.12,
-              "start": 34.62,
-              "timing": "estimated",
-              "gloss": "số việc làm đã giảm hơn một nửa"
+              "keyword_est": 35.9,
+              "start": 35.6,
+              "timing": "aligned",
+              "gloss": "số việc làm đã giảm hơn một nửa",
+              "box": [
+                [
+                  0.565,
+                  0.26,
+                  0.92,
+                  0.47
+                ],
+                [
+                  0.04,
+                  0.5,
+                  0.3,
+                  0.69
+                ]
+              ]
             }
           ],
           "density": "đầy",
@@ -506,29 +560,29 @@
           "sfx": [
             {
               "sound": "paper",
-              "at": 31.94
+              "at": 32.76
             },
             {
               "sound": "paper",
-              "at": 32.64
+              "at": 33.46
             },
             {
               "sound": "pen",
-              "at": 34.62
+              "at": 35.6
             }
           ],
           "flags": [
             "ảnh chưa kiểm 9:16: e20 (bìa) chưa kiểm cỡ đọc; e20 không khoanh chữ nên rủi ro thấp. Thứ tự rơi: e20 trước, e24 sau",
-            "ước lượng thời điểm"
+            "căn từ ASR (mlx-whisper)"
           ],
           "lands": [
             {
               "evidence": "e20",
-              "at": 31.94
+              "at": 32.76
             },
             {
               "evidence": "e24",
-              "at": 32.64
+              "at": 33.46
             }
           ],
           "clear": [],
@@ -543,7 +597,7 @@
         },
         {
           "id": "01-10",
-          "vi": "Hai nhóm lớn nhất của ngành cùng lỗ nặng.",
+          "vi": "Hai nhóm lớn nhất của ngành cùng sụt nặng.",
           "en": "",
           "tag": "clear",
           "claims": [
@@ -555,8 +609,8 @@
           "trace_row": "5.1",
           "audio": {
             "file": "voice-parts/s_010.mp3",
-            "start": 37.23,
-            "dur": 2.13
+            "start": 38.06,
+            "dur": 2.12
           },
           "evidence": [],
           "label": null,
@@ -591,7 +645,7 @@
           "trace_row": "5.2",
           "audio": {
             "file": "voice-parts/s_011.mp3",
-            "start": 39.89,
+            "start": 40.7,
             "dur": 1.45
           },
           "evidence": [],
@@ -625,7 +679,7 @@
           "trace_row": "5.3",
           "audio": {
             "file": "voice-parts/s_012.mp3",
-            "start": 41.86,
+            "start": 42.67,
             "dur": 3.28
           },
           "evidence": [
@@ -641,7 +695,7 @@
           "sfx": [
             {
               "sound": "paper",
-              "at": 41.86
+              "at": 42.67
             }
           ],
           "flags": [
@@ -650,7 +704,7 @@
           "lands": [
             {
               "evidence": "e18",
-              "at": 41.86
+              "at": 42.67
             }
           ],
           "clear": [],
@@ -674,7 +728,7 @@
           "trace_row": "5.4",
           "audio": {
             "file": "voice-parts/s_013.mp3",
-            "start": 45.66,
+            "start": 46.48,
             "dur": 1.82
           },
           "evidence": [],
@@ -709,7 +763,7 @@
           "trace_row": "6.1",
           "audio": {
             "file": "voice-parts/s_014.mp3",
-            "start": 48.0,
+            "start": 48.82,
             "dur": 6.24
           },
           "evidence": [
@@ -727,10 +781,24 @@
               "ink": "black",
               "keyword": "vốn của chủ",
               "at": "keyword",
-              "keyword_est": 52.6,
-              "start": 52.1,
-              "timing": "estimated",
-              "gloss": "khoản lỗ lớn hơn vốn chủ (134 triệu)"
+              "keyword_est": 53.5,
+              "start": 53.2,
+              "timing": "aligned",
+              "gloss": "khoản lỗ lớn hơn vốn chủ (134 triệu)",
+              "box": [
+                [
+                  0.215,
+                  0.14,
+                  0.945,
+                  0.26
+                ],
+                [
+                  0.085,
+                  0.26,
+                  0.34,
+                  0.38
+                ]
+              ]
             }
           ],
           "density": "chồng",
@@ -738,21 +806,21 @@
           "sfx": [
             {
               "sound": "paper",
-              "at": 48.0
+              "at": 48.82
             },
             {
               "sound": "pen",
-              "at": 52.1
+              "at": 53.2
             }
           ],
           "flags": [
             "ghi chú: e26 trong khung còn hiện câu \"endettement de 22,5 millions\" (c27 tranh cãi, lời không đọc). Ảnh không được cắt (R4.5)",
-            "ước lượng thời điểm"
+            "căn từ ASR (mlx-whisper)"
           ],
           "lands": [
             {
               "evidence": "e26",
-              "at": 48.0
+              "at": 48.82
             }
           ],
           "clear": [],
@@ -777,7 +845,7 @@
           "trace_row": "7.1",
           "audio": {
             "file": "voice-parts/s_015.mp3",
-            "start": 54.77,
+            "start": 55.58,
             "dur": 1.97
           },
           "evidence": [],
@@ -792,27 +860,27 @@
           "clear": [
             {
               "evidence": "e47",
-              "at": 54.77,
+              "at": 55.58,
               "how": "fade"
             },
             {
               "evidence": "e09",
-              "at": 54.77,
+              "at": 55.58,
               "how": "fade"
             },
             {
               "evidence": "e20",
-              "at": 54.77,
+              "at": 55.58,
               "how": "fade"
             },
             {
               "evidence": "e18",
-              "at": 54.77,
+              "at": 55.58,
               "how": "fade"
             },
             {
               "evidence": "e48",
-              "at": 54.77,
+              "at": 55.58,
               "how": "fade"
             }
           ],
@@ -824,7 +892,7 @@
         },
         {
           "id": "01-16",
-          "vi": "Câu trả lời quen thuộc là đồng hồ quartz, loại chạy bằng pin, của Nhật; hai chiếc Omega trên bàn, một quartz một cơ, chỉ để minh hoạ.",
+          "vi": "Câu trả lời quen thuộc là đồng hồ quartz, loại chạy bằng pin, của Nhật; hai chiếc Omega minh hoạ, một quartz một cơ, chỉ để làm hình.",
           "en": "",
           "tag": "curious",
           "claims": [
@@ -834,9 +902,8 @@
           "trace_row": "7.2",
           "audio": {
             "file": "voice-parts/s_016.mp3",
-            "start": 57.26,
-            "dur": 3.7,
-            "stale": true
+            "start": 58.07,
+            "dur": 7.45
           },
           "evidence": [
             "e43",
@@ -853,26 +920,25 @@
           "sfx": [
             {
               "sound": "paper",
-              "at": 57.26
+              "at": 58.07
             },
             {
               "sound": "paper",
-              "at": 57.96
+              "at": 58.77
             }
           ],
           "flags": [
-            "nhãn minh hoạ đã nằm trong lời (thêm 2026-12-15): \"hai chiếc Omega trên bàn, một quartz một cơ, chỉ để minh hoạ\". Phải render lại s_016",
-            "ghi chú: e43 (quartz, ảnh 2024) và e44 (cơ, ảnh 2007, 800×889: không zoom sát) là Omega, không phải Seiko; nhãn tay \"minh hoạ\"",
-            "audio cũ: thời điểm câu này và mọi câu sau chưa đúng cho tới khi render lại"
+            "nhãn minh hoạ đã nằm trong lời (thêm 2026-12-15): \"hai chiếc Omega trên bàn, một quartz một cơ, chỉ để minh hoạ\". Đã render lại (2026-12-15)",
+            "ghi chú: e43 (quartz, ảnh 2024) và e44 (cơ, ảnh 2007, 800×889: không zoom sát) là Omega, không phải Seiko; nhãn tay \"minh hoạ\""
           ],
           "lands": [
             {
               "evidence": "e43",
-              "at": 57.26
+              "at": 58.07
             },
             {
               "evidence": "e44",
-              "at": 57.96
+              "at": 58.77
             }
           ],
           "clear": [],
@@ -882,7 +948,11 @@
             "e43",
             "e44"
           ],
-          "focus": "e44"
+          "focus": "e44",
+          "label_for": [
+            "e43",
+            "e44"
+          ]
         },
         {
           "id": "01-17",
@@ -896,7 +966,7 @@
           "trace_row": "7.3",
           "audio": {
             "file": "voice-parts/s_017.mp3",
-            "start": 61.48,
+            "start": 66.05,
             "dur": 2.53
           },
           "evidence": [],
@@ -929,7 +999,7 @@
           "trace_row": "8.1",
           "audio": {
             "file": "voice-parts/s_018.mp3",
-            "start": 64.54,
+            "start": 69.1,
             "dur": 3.87
           },
           "evidence": [],
@@ -962,7 +1032,7 @@
           "trace_row": "8.2",
           "audio": {
             "file": "voice-parts/s_019.mp3",
-            "start": 68.93,
+            "start": 73.49,
             "dur": 3.44
           },
           "evidence": [],
@@ -997,7 +1067,7 @@
           "trace_row": "8.3",
           "audio": {
             "file": "voice-parts/s_020.mp3",
-            "start": 72.89,
+            "start": 77.45,
             "dur": 6.56
           },
           "evidence": [],
@@ -1032,7 +1102,7 @@
           "trace_row": "9.1",
           "audio": {
             "file": "voice-parts/s_021.mp3",
-            "start": 79.98,
+            "start": 84.54,
             "dur": 3.58
           },
           "evidence": [],
@@ -1067,7 +1137,7 @@
           "trace_row": "9.2",
           "audio": {
             "file": "voice-parts/s_022.mp3",
-            "start": 84.08,
+            "start": 88.64,
             "dur": 4.38
           },
           "evidence": [],
@@ -1102,7 +1172,7 @@
           "trace_row": "10.1",
           "audio": {
             "file": "voice-parts/s_023.mp3",
-            "start": 88.98,
+            "start": 93.54,
             "dur": 2.26
           },
           "evidence": [],
@@ -1119,12 +1189,12 @@
           "clear": [
             {
               "evidence": "e43",
-              "at": 88.98,
+              "at": 93.54,
               "how": "fade"
             },
             {
               "evidence": "e44",
-              "at": 88.98,
+              "at": 93.54,
               "how": "fade"
             }
           ],
@@ -1146,7 +1216,7 @@
           "trace_row": "10.2",
           "audio": {
             "file": "voice-parts/s_024.mp3",
-            "start": 91.77,
+            "start": 96.33,
             "dur": 4.02
           },
           "evidence": [],
@@ -1180,9 +1250,8 @@
           "trace_row": "10.3",
           "audio": {
             "file": "voice-parts/s_025.mp3",
-            "start": 96.31,
-            "dur": 4.51,
-            "stale": true
+            "start": 100.87,
+            "dur": 4.55
           },
           "evidence": [
             "e38"
@@ -1199,10 +1268,18 @@
               "ink": "black",
               "keyword": "một nghìn sáu trăm",
               "at": "keyword",
-              "keyword_est": 99.11,
-              "start": 98.61,
-              "timing": "estimated",
-              "gloss": "gần 1.600 [mẫu] đầu những năm 1980"
+              "keyword_est": 103.89,
+              "start": 103.59,
+              "timing": "aligned-approx",
+              "gloss": "gần 1.600 [mẫu] đầu những năm 1980",
+              "box": [
+                [
+                  0.265,
+                  0.19,
+                  0.58,
+                  0.39
+                ]
+              ]
             }
           ],
           "density": "vừa",
@@ -1210,21 +1287,21 @@
           "sfx": [
             {
               "sound": "paper",
-              "at": 96.31
+              "at": 100.87
             },
             {
               "sound": "pen",
-              "at": 98.61
+              "at": 103.59
             }
           ],
           "flags": [
-            "lời đổi \"hơn\" → \"khoảng\" (2026-12-15) cho khớp chữ \"près de 1'600\" trên e38. Phải render lại s_025",
-            "ước lượng thời điểm"
+            "lời đổi \"hơn\" → \"khoảng\" (2026-12-15) cho khớp chữ \"près de 1'600\" trên e38. Đã render lại (2026-12-15)",
+            "căn từ ASR (mlx-whisper)"
           ],
           "lands": [
             {
               "evidence": "e38",
-              "at": 96.31
+              "at": 100.87
             }
           ],
           "clear": [],
@@ -1247,7 +1324,7 @@
           "trace_row": "11.1",
           "audio": {
             "file": "voice-parts/s_026.mp3",
-            "start": 101.34,
+            "start": 105.94,
             "dur": 2.14
           },
           "evidence": [],
@@ -1259,7 +1336,7 @@
           "sfx": [
             {
               "sound": "tick",
-              "at": 101.34
+              "at": 105.94
             }
           ],
           "flags": [
@@ -1286,7 +1363,7 @@
           "trace_row": "11.2",
           "audio": {
             "file": "voice-parts/s_027.mp3",
-            "start": 104.0,
+            "start": 108.61,
             "dur": 3.64
           },
           "evidence": [],
@@ -1316,7 +1393,7 @@
           "trace_row": "11.3",
           "audio": {
             "file": "voice-parts/s_028.mp3",
-            "start": 108.17,
+            "start": 112.78,
             "dur": 1.53
           },
           "evidence": [],
@@ -1338,7 +1415,7 @@
         },
         {
           "id": "01-29",
-          "vi": "Giữa lúc đó, các ngân hàng mắc kẹt, vì nợ của họ nằm trong cả hai nhóm.",
+          "vi": "Giữa lúc đó, các ngân hàng đã bơm tiền vào cả hai nhóm và muốn rút.",
           "en": "",
           "tag": "serious",
           "claims": [
@@ -1348,8 +1425,8 @@
           "trace_row": "12.1",
           "audio": {
             "file": "voice-parts/s_029.mp3",
-            "start": 110.22,
-            "dur": 4.33
+            "start": 114.83,
+            "dur": 3.79
           },
           "evidence": [],
           "label": null,
@@ -1382,7 +1459,7 @@
           "trace_row": "12.2",
           "audio": {
             "file": "voice-parts/s_030.mp3",
-            "start": 115.08,
+            "start": 119.14,
             "dur": 4.6
           },
           "evidence": [
@@ -1400,10 +1477,18 @@
               "ink": "black",
               "keyword": "hoãn nợ",
               "at": "keyword",
-              "keyword_est": 117.65,
-              "start": 117.15,
-              "timing": "estimated",
-              "gloss": "đến 30.6.1983"
+              "keyword_est": 121.68,
+              "start": 121.38,
+              "timing": "aligned",
+              "gloss": "đến 30.6.1983",
+              "box": [
+                [
+                  0.185,
+                  0.2,
+                  0.435,
+                  0.37
+                ]
+              ]
             }
           ],
           "density": "vừa",
@@ -1411,26 +1496,26 @@
           "sfx": [
             {
               "sound": "paper",
-              "at": 115.08
+              "at": 119.14
             },
             {
               "sound": "pen",
-              "at": 117.15
+              "at": 121.38
             }
           ],
           "flags": [
-            "ước lượng thời điểm"
+            "căn từ ASR (mlx-whisper)"
           ],
           "lands": [
             {
               "evidence": "e25",
-              "at": 115.08
+              "at": 119.14
             }
           ],
           "clear": [
             {
               "evidence": "e38",
-              "at": 115.08,
+              "at": 119.14,
               "how": "fade"
             }
           ],
@@ -1443,7 +1528,7 @@
         },
         {
           "id": "01-31",
-          "vi": "Theo SRF, đài truyền hình Thụy Sĩ, ngân hàng giao việc cho Nicolas Hayek, một nhà tư vấn ở Zurich.",
+          "vi": "Theo SRF, đài truyền hình Thụy Sĩ, Nicolas Hayek lúc đầu là cố vấn cho các ngân hàng.",
           "en": "",
           "tag": "steady",
           "claims": [
@@ -1454,8 +1539,8 @@
           "trace_row": "13.1",
           "audio": {
             "file": "voice-parts/s_031.mp3",
-            "start": 120.2,
-            "dur": 6.01
+            "start": 124.26,
+            "dur": 5.38
           },
           "evidence": [
             "e46"
@@ -1470,12 +1555,26 @@
               "type": "underline",
               "target": "\"Anfänglich war er nur als Berater für die Banken tätig\"",
               "ink": "black",
-              "keyword": "nhà tư vấn",
+              "keyword": "cố vấn",
               "at": "keyword",
-              "keyword_est": 124.98,
-              "start": 124.48,
-              "timing": "estimated",
-              "gloss": "lúc đầu ông chỉ là cố vấn cho các ngân hàng"
+              "keyword_est": 128.26,
+              "start": 127.96,
+              "timing": "aligned",
+              "gloss": "lúc đầu ông chỉ là cố vấn cho các ngân hàng",
+              "box": [
+                [
+                  0.51,
+                  0.14,
+                  0.94,
+                  0.38
+                ],
+                [
+                  0.035,
+                  0.42,
+                  0.55,
+                  0.68
+                ]
+              ]
             }
           ],
           "density": "vừa",
@@ -1483,21 +1582,21 @@
           "sfx": [
             {
               "sound": "paper",
-              "at": 120.2
+              "at": 124.26
             },
             {
               "sound": "pen",
-              "at": 124.48
+              "at": 127.96
             }
           ],
           "flags": [
             "ghi chú: e46 chỉ chứng minh SRF ghi Hayek là cố vấn cho ngân hàng (\"Berater für die Banken\"); \"giao việc\" là c07 theo SRF, nên mark chỉ vào chữ \"nhà tư vấn\"",
-            "ước lượng thời điểm"
+            "căn từ ASR (mlx-whisper)"
           ],
           "lands": [
             {
               "evidence": "e46",
-              "at": 120.2
+              "at": 124.26
             }
           ],
           "clear": [],
@@ -1511,7 +1610,7 @@
         },
         {
           "id": "01-32",
-          "vi": "Văn bản liên bang chỉ ghi rằng công ty Hayek Engineering được giao phân tích nhóm ấy.",
+          "vi": "Văn bản liên bang chỉ ghi rằng công ty Hayek Engineering, ở Zurich, được giao phân tích nhóm ấy.",
           "en": "",
           "tag": "steady",
           "claims": [
@@ -1521,8 +1620,8 @@
           "trace_row": "13.2",
           "audio": {
             "file": "voice-parts/s_032.mp3",
-            "start": 126.73,
-            "dur": 4.42
+            "start": 130.16,
+            "dur": 5.45
           },
           "evidence": [
             "e25"
@@ -1539,10 +1638,18 @@
               "ink": "black",
               "keyword": "Hayek Engineering",
               "at": "keyword",
-              "keyword_est": 128.76,
-              "start": 128.26,
-              "timing": "estimated",
-              "gloss": "Hayek Engineering ở Zurich được giao phân tích ASUAG"
+              "keyword_est": 131.98,
+              "start": 131.68,
+              "timing": "aligned-approx",
+              "gloss": "Hayek Engineering ở Zurich được giao phân tích ASUAG",
+              "box": [
+                [
+                  0.085,
+                  0.5,
+                  0.85,
+                  0.63
+                ]
+              ]
             }
           ],
           "density": "vừa",
@@ -1550,12 +1657,12 @@
           "sfx": [
             {
               "sound": "pen",
-              "at": 128.26
+              "at": 131.68
             }
           ],
           "flags": [
             "ghi chú: e25 đã rơi ở 01-30, vẫn trên bàn",
-            "ước lượng thời điểm"
+            "căn từ ASR (mlx-whisper)"
           ],
           "lands": [],
           "clear": [],
@@ -1577,7 +1684,7 @@
           "trace_row": "13.3",
           "audio": {
             "file": "voice-parts/s_033.mp3",
-            "start": 131.67,
+            "start": 136.14,
             "dur": 2.14
           },
           "evidence": [],
@@ -1608,7 +1715,7 @@
           "trace_row": "13.4",
           "audio": {
             "file": "voice-parts/s_034.mp3",
-            "start": 134.33,
+            "start": 138.8,
             "dur": 1.44
           },
           "evidence": [],
@@ -1641,7 +1748,7 @@
           "trace_row": "14.1",
           "audio": {
             "file": "voice-parts/s_035.mp3",
-            "start": 136.29,
+            "start": 140.76,
             "dur": 2.1
           },
           "evidence": [],
@@ -1658,22 +1765,22 @@
           "clear": [
             {
               "evidence": "e24",
-              "at": 136.29,
+              "at": 140.76,
               "how": "fade"
             },
             {
               "evidence": "e26",
-              "at": 136.29,
+              "at": 140.76,
               "how": "fade"
             },
             {
               "evidence": "e25",
-              "at": 136.29,
+              "at": 140.76,
               "how": "fade"
             },
             {
               "evidence": "e46",
-              "at": 136.29,
+              "at": 140.76,
               "how": "fade"
             }
           ],
@@ -1682,7 +1789,7 @@
         },
         {
           "id": "01-36",
-          "vi": "Hai tập đoàn đang lỗ.",
+          "vi": "Hai tập đoàn đang sụt nặng.",
           "en": "",
           "tag": "curious",
           "claims": [
@@ -1692,8 +1799,8 @@
           "trace_row": "14.2",
           "audio": {
             "file": "voice-parts/s_036.mp3",
-            "start": 138.91,
-            "dur": 1.32
+            "start": 143.37,
+            "dur": 1.46
           },
           "evidence": [],
           "label": null,
@@ -1722,7 +1829,7 @@
           "trace_row": "14.3",
           "audio": {
             "file": "voice-parts/s_037.mp3",
-            "start": 140.75,
+            "start": 145.35,
             "dur": 1.77
           },
           "evidence": [],
@@ -1752,7 +1859,7 @@
           "trace_row": "14.4",
           "audio": {
             "file": "voice-parts/s_038.mp3",
-            "start": 143.04,
+            "start": 147.65,
             "dur": 1.79
           },
           "evidence": [],
@@ -1782,7 +1889,7 @@
           "trace_row": "15.1",
           "audio": {
             "file": "voice-parts/s_039.mp3",
-            "start": 145.35,
+            "start": 149.96,
             "dur": 5.8
           },
           "evidence": [
@@ -1802,10 +1909,24 @@
               "ink": "black",
               "keyword": "họp kín",
               "at": "keyword",
-              "keyword_est": 148.87,
-              "start": 148.37,
-              "timing": "estimated",
-              "gloss": "một cuộc họp kín ở khách sạn Viktoria-Jungfrau sang trọng"
+              "keyword_est": 153.4,
+              "start": 153.1,
+              "timing": "aligned-approx",
+              "gloss": "một cuộc họp kín ở khách sạn Viktoria-Jungfrau sang trọng",
+              "box": [
+                [
+                  0.365,
+                  0.54,
+                  0.9,
+                  0.73
+                ],
+                [
+                  0.035,
+                  0.73,
+                  0.27,
+                  0.91
+                ]
+              ]
             },
             {
               "evidence": "e15",
@@ -1814,10 +1935,18 @@
               "ink": "black",
               "keyword": "khách sạn",
               "at": "keyword",
-              "keyword_est": 149.69,
-              "start": 149.19,
-              "timing": "estimated",
-              "gloss": null
+              "keyword_est": 154.22,
+              "start": 153.92,
+              "timing": "aligned",
+              "gloss": null,
+              "box": [
+                [
+                  0.14,
+                  0.15,
+                  0.37,
+                  0.28
+                ]
+              ]
             }
           ],
           "density": "thưa",
@@ -1825,33 +1954,33 @@
           "sfx": [
             {
               "sound": "paper",
-              "at": 145.35
+              "at": 149.96
             },
             {
               "sound": "paper",
-              "at": 146.55
+              "at": 151.16
             },
             {
               "sound": "pen",
-              "at": 148.37
+              "at": 153.1
             },
             {
               "sound": "pen",
-              "at": 149.19
+              "at": 153.92
             }
           ],
           "flags": [
             "ghi chú: e15 là ảnh khách sạn 2011, không phải cuộc họp; nhãn tay \"ảnh 2011, không phải cuộc họp\". Tên VICTORIA trên ảnh lấy từ SRF (e45, c31), lời chỉ nói \"một khách sạn\"",
-            "ước lượng thời điểm"
+            "căn từ ASR (mlx-whisper)"
           ],
           "lands": [
             {
               "evidence": "e45",
-              "at": 145.35
+              "at": 149.96
             },
             {
               "evidence": "e15",
-              "at": 146.55
+              "at": 151.16
             }
           ],
           "clear": [],
@@ -1859,11 +1988,14 @@
             "e45",
             "e15"
           ],
-          "focus": "e45"
+          "focus": "e45",
+          "label_for": [
+            "e15"
+          ]
         },
         {
           "id": "01-40",
-          "vi": "Trên bàn có ba phương án, đặt tên theo ba ngọn núi.",
+          "vi": "Trên bàn có ba phương án.",
           "en": "",
           "tag": "quiet",
           "claims": [
@@ -1873,8 +2005,8 @@
           "trace_row": "15.2",
           "audio": {
             "file": "voice-parts/s_040.mp3",
-            "start": 151.67,
-            "dur": 3.02
+            "start": 156.28,
+            "dur": 1.48
           },
           "evidence": [],
           "label": null,
@@ -1902,7 +2034,7 @@
           "trace_row": "15.3",
           "audio": {
             "file": "voice-parts/s_041.mp3",
-            "start": 155.21,
+            "start": 158.28,
             "dur": 1.11
           },
           "evidence": [],
@@ -1914,7 +2046,7 @@
           "sfx": [
             {
               "sound": "tick",
-              "at": 155.21
+              "at": 158.28
             }
           ],
           "flags": [],
@@ -1927,7 +2059,7 @@
           "focus": null
         }
       ],
-      "timing_note": "Thời điểm lấy từ audio cũ (156,32 s). s_016 và s_025 đã đổi lời (2026-12-15): sau khi render lại phải tính lại start/dur mọi câu từ 01-16, đoạn và thời điểm nét mực."
+      "timing_note": "Thời điểm câu tính từ độ dài thật của voice-parts (ffprobe) + gap 0,522 s. Thời điểm nét mực căn bằng mlx-whisper (word timestamps, từng câu), nét bắt đầu 0.3 s trước từ khoá; 'aligned-approx' = whisper nghe từ khoá khác chữ (số, tên riêng) nên lấy theo từ whisper ở cùng vị trí."
     }
   ]
 }

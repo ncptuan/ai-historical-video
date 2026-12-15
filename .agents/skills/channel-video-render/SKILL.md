@@ -1,0 +1,37 @@
+---
+name: channel-video-render
+description: Renders an episode chapter into video parts and one final video from its plan and recorded voice. Use when the user sends a slate id such as 'PS-01' or a section folder and says 'render video', 'dựng video', 'dựng chương', 'render đoạn', 'ghép video', 'căn từ nét mực'. Not for planning shots (use channel-video-plan) and not for reviewing the plan (use channel-video-plan-review).
+---
+
+# Video render
+
+Step 10 of the pipeline (`working-space/docs/channel-spec.md`). Input: a slate id (`PS-01`) or one chapter folder (`working-space/episodes/scenario/{ID}/script/section_NN/`). Default: every chapter with a `voice.mp3` and a `chapters.json`. Answer the owner in Vietnamese.
+
+The outcome is `video-parts/seg_01…N.mp4` (one per segment of `chapters.json`, each with sound, for review and for fixing one segment alone) and `video.mp4` (all segments joined, 9:16, 1080×1920, 30 fps, −14 LUFS, as long as `voice.mp3`). The owner opens these without this conversation, so the closing report says what is still estimated, what is hard to read and what is missing (see Report).
+
+Stop and name the file when `voice.mp3`, `voice-parts/`, `chapters.json`, `script.vi.txt` or the folder `working-space/episodes/evidences/{ID}/` is missing.
+
+## Tools
+
+`working-space/tools/align/` (word timing with mlx-whisper) and `working-space/tools/render/` (page, builder, mixer) do the work; this skill drives them. They need `~/.venvs/align` (`python3 -m venv ~/.venvs/align && ~/.venvs/align/bin/pip install mlx-whisper`), `~/lemo-opuscar` at the commit pinned in the spec (node, `.venv`, `mux.sh`) and ffmpeg 7+. When one is missing, say which and how to install it; the first mlx-whisper run downloads the model, so tell the owner.
+
+## Order of work
+
+1. **Bring the plan in line with the audio.** The script and the voice change after the plan is written, so the plan's text and times are suspect until checked.
+   - Run `uv run {skill-root}/scripts/retime.py {section}`: it takes every sentence's time from the real length of `voice-parts/s_*.mp3`, moves ink, sound and desk events with it, and resets ink times to estimates. A gap of more than 0.1 s between the sum and `voice.mp3` means `voice.mp3` was not built from the current parts: stop and tell the owner.
+   - Run `~/.venvs/align/bin/python working-space/tools/align/transcribe_words.py {section}` then `python3 working-space/tools/align/apply_alignment.py {section}`. The second copies every sentence's `vi` from `script.vi.txt`, because the audio was made from it, and sets each ink mark to its keyword's time (0.3 s ahead). Read its report: a keyword it cannot find in the sentence means the script changed that sentence; pick a new keyword from the new wording and say so. Marks the transcript heard differently (numbers, names) are `aligned-approx`.
+   - Mirror the changed times and text into `plan.md` (time column, sentence text, ink times, flags) so the table the owner reads matches the JSON. List the sentences whose wording changed.
+2. **Give every mark a place on its picture.** Each `marks[]` entry needs `box` (list of `[x0,y0,x1,y1]` fractions of the image; two boxes when the target runs over two lines). Marks without one are not drawn. Open the images and follow `references/boxes.md`. Only pictures already in `evidences/{ID}` and `chapters.json` are used; a picture the owner asks for that is not there is an evidence task (rules R2, R4: a source and a licence first), so report it instead of fetching one.
+3. **Try one segment before all.** `python3 working-space/tools/render/build_part.py {section} {k} --stills t1,t2,…` writes still frames (times are seconds from the segment start) to `video-parts/seg_NN/stills/`. Put six to eight in one contact sheet and look at them: ink on the right words, the picture the sentence names on the desk, readable text.
+4. **Render.** `build_part.py {section} {k}` for one segment, or `--all` for every segment then the join. A fix to one segment re-renders only that segment, then `--concat`.
+5. **Check the joined video** before reporting: its length equals `voice.mp3` within 0.05 s; loudness reads −14 LUFS; frames sampled across the whole chapter, the end included, show pictures where the plan has them. An empty desk where the plan puts pictures is a defect to find and fix, not to report.
+
+## What the page does, and what it does not
+
+The page draws the desk, ink, camera, hand-written source lines (`refs`) and labels (`label`, only on the pictures in `label_for`; without it, all pictures of that sentence). English subtitles are drawn from each sentence's `en` and skipped when it is empty. They need `script.en.txt` (step 7), so say that subtitles are missing instead of rendering without a word about it. `gloss` (Vietnamese meaning of the circled foreign text) is not drawn: whether to show it is the owner's decision.
+
+Every sentence's camera comes from the plan (`in`, `hold`, `out`); the page also moves when a mark or a new picture would fall outside the frame. A plan that needs different framing is changed in `chapters.json` and re-rendered, not patched in the page.
+
+## Report
+
+End with a short message in Vietnamese: where `video.mp4` and the parts are, its length, then four lists. Ink still estimated by eye (`box`), pictures whose text is small on a phone, what is missing (subtitles, `gloss`, pictures the plan flagged as absent), and the sentences whose wording changed since the plan. Leave git alone unless asked; `video-parts/` and `video.mp4` are large, so ask before committing them.
