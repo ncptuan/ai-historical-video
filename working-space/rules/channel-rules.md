@@ -93,6 +93,15 @@ Loại 3–5 là ý kiến nên không vi phạm R2, miễn là nói rõ "theo m
 - Nét chỉ **nhặt** phần đang nói ra khỏi bằng chứng. **KHÔNG ĐƯỢC** viết lại cả nội dung bằng nét vẽ.
 - Nét có thể biểu cảm: run và đậm lúc khủng hoảng, mượt lúc đứng dậy.
 
+**Nét vẽ trên giấy (R6.1, thêm 2026-12-15 theo chủ kênh):** nét trên ảnh (ở trên) chỉ khoanh/gạch/nối. Ngoài ra, chỗ nào không có ảnh để pick thì lời kể được **vẽ thẳng lên giấy** bằng mực: chữ viết tay ngắn, mũi tên, khung, thang thời gian, sơ đồ đơn giản.
+1. **Phủ nét:** câu nào đang đọc mà màn hình không có nét nào chạy theo thì phải có nét vẽ trên giấy; không để giấy trắng quá khoảng 5 giây khi lời đang kể. Câu chuyển ý ngắn thì được bỏ.
+2. **Màu:** đen = lời dẫn, sự kiện; đỏ = ý của mình, câu hỏi gửi người xem, lời nhắc ("nhớ con số này", "sẽ quay lại"), lời rào đón ("đây là lập luận của một sử gia").
+3. **Chỉ nhặt ý, không chép lại lời:** chữ trên giấy là từ khoá và quan hệ (A → B, A ≠ B, mốc năm), không viết lại cả câu.
+4. **Không bịa số:** sơ đồ không dựa trên số liệu có nguồn (đường cong, mũi tên giảm) phải ghi tay "hình phác" hoặc "không theo số liệu". Số và năm vẽ lên giấy phải có trong claim của câu đó.
+5. **Hình phác không thay ảnh thật:** vẽ đồng hồ/vật bằng mực chỉ là chỗ giữ; có ảnh thật đủ nguồn và giấy phép thì thả ảnh thay vào.
+6. **Ảnh minh hoạ không che nhau:** ảnh dọc/ảnh đồng hồ minh hoạ thu nhỏ (cao tối đa khoảng 480 px trên bàn), đứng cạnh nhau, ảnh này không được che ảnh kia.
+7. **Bàn:** nhóm nét vẽ đặt dưới mọi thứ đang nằm trên bàn; dọn ảnh cũ trước khi vẽ sơ đồ cần chỗ rộng.
+
 **Camera và bàn:**
 - Zoom in = chi tiết, sự thật. Zoom out = quy mô, hệ quả.
 - Mật độ bằng chứng trên bàn đo cảm xúc: thưa lúc khởi đầu, đầy dần, chồng chất lúc khủng hoảng, gọn lại lúc hồi sinh. Cảnh "rơi tứ tung" dùng cho quy mô; các tấm chìm phải mờ, **chỉ tấm đang pick mới sắc nét**.
@@ -205,6 +214,7 @@ Kênh kể chuyện, không đọc báo cáo. Kịch bản chính xác nhưng kh
 
 | Ngày | Thay đổi |
 |---|---|
+| 2026-12-15 | v1.3.0: R6.1 mới: nét vẽ độc lập trên giấy (phủ nét, màu, không bịa số, hình phác, ảnh minh hoạ không che nhau). Nới câu "chỉ khoanh, gạch, nối" cho nét trên ảnh |
 | 2026-12-14 | v1.0.0: tổng hợp lần đầu từ hai brainstorm và pipeline-spec 0.1.0 |
 | 2026-12-14 | v1.2.0: R12.8 mới: nguồn lệch / `tranh cãi` / `chưa kiểm chứng` mà chương sắp dùng thì phải mở nguồn thứ hai kiểm lại trước khi viết (ghi vào bản research). R12.8 cũ thành R12.9 |
 | 2026-12-14 | v1.1.0: thêm R12 (kịch bản). Sửa R10.2: chương 3–5 phút (TikTok), đoạn dựng 30–60 giây, YouTube ghép chương giữ 9:16. R5: mỗi chương có câu hỏi/điểm tranh luận. Cho phép bổ sung ảnh đồng hồ ở bước kịch bản (R12.7). Chương là sản phẩm chính (TikTok), chia theo nhịp truyện, không cắt theo giờ; tập không quy định độ dài hay số chương |

@@ -59,25 +59,81 @@ function line(a, b, amp = 3, seed = 1, n = 50) {
   return pts;
 }
 
+// hình vẽ tay độc lập (toạ độ cục bộ của nhóm, gốc ở tâm nhóm): trả về các nét (mỗi nét một mảng điểm)
+function inkParts(it) {
+  const sd = (it.x0 || 0) * 0.013 + (it.y0 || 0) * 0.007 + 1;
+  switch (it.k) {
+    case 'line': return [line(it.from, it.to, it.amp == null ? 2.5 : it.amp, sd)];
+    case 'arrow': {
+      const [a, b] = [it.from, it.to], ang = Math.atan2(b[1] - a[1], b[0] - a[0]), L = it.head || 34;
+      const l = [b[0] - L * Math.cos(ang - 0.5), b[1] - L * Math.sin(ang - 0.5)], r = [b[0] - L * Math.cos(ang + 0.5), b[1] - L * Math.sin(ang + 0.5)];
+      return [line(a, b, it.amp == null ? 3 : it.amp, sd), [l, b, r]];
+    }
+    case 'circle': return [ellipse(it.ctr[0], it.ctr[1], it.rx, it.ry || it.rx, 1.12, -1.9, sd)];
+    case 'rect': { const [x0, y0, x1, y1] = it.r, P = [[x0, y0], [x1, y0], [x1, y1], [x0, y1], [x0 - 3, y0 + 2]]; let o = []; for (let i = 0; i < 4; i++) o = o.concat(line(P[i], P[i + 1], 2, sd + i, 16)); return [o]; }
+    case 'cross': { const [x0, y0, x1, y1] = it.r; return [line([x0, y0], [x1, y1], 3, sd, 24), line([x1, y0], [x0, y1], 3, sd + 2, 24)]; }
+    case 'wave': { const [a, b] = [it.from, it.to], n = 60, o = []; for (let i = 0; i <= n; i++) { const u = i / n; o.push([lerp(a[0], b[0], u), lerp(a[1], b[1], u) + 7 * Math.sin(u * Math.hypot(b[0] - a[0], b[1] - a[1]) / 14)]); } return [o]; }
+    case 'path': return [it.pts];
+    case 'curve': { const [a, c, b] = it.pts, n = 40, o = []; for (let i = 0; i <= n; i++) { const u = i / n, v = 1 - u; o.push([v * v * a[0] + 2 * u * v * c[0] + u * u * b[0], v * v * a[1] + 2 * u * v * c[1] + u * u * b[1]]); } return [o]; }
+    case 'watch': {   // đồng hồ đeo tay phác: vỏ, bốn vạch, hai kim, núm
+      const [cx, cy] = it.ctr, r = it.r, o = [ellipse(cx, cy, r, r, 1.05, -1.9, sd)];
+      for (let i = 0; i < 4; i++) { const a = i * Math.PI / 2; o.push([[cx + Math.cos(a) * r * 0.78, cy + Math.sin(a) * r * 0.78], [cx + Math.cos(a) * r * 0.92, cy + Math.sin(a) * r * 0.92]]); }
+      o.push([[cx, cy], [cx + r * 0.05, cy - r * 0.55]], [[cx, cy], [cx + r * 0.42, cy + r * 0.12]]);
+      o.push([[cx + r * 1.0, cy - r * 0.12], [cx + r * 1.24, cy - r * 0.12], [cx + r * 1.24, cy + r * 0.12], [cx + r * 1.0, cy + r * 0.12]]);
+      o.push([[cx - r * 0.5, cy - r * 1.0], [cx - r * 0.4, cy - r * 1.45], [cx + r * 0.4, cy - r * 1.45], [cx + r * 0.5, cy - r * 1.0]], [[cx - r * 0.5, cy + r * 1.0], [cx - r * 0.4, cy + r * 1.45], [cx + r * 0.4, cy + r * 1.45], [cx + r * 0.5, cy + r * 1.0]]);
+      return o;
+    }
+    case 'bank': {   // toà nhà ngân hàng: mái, trụ, nền
+      const [cx, cy] = it.ctr, s = it.sc || 1;
+      return [[[cx - 120 * s, cy - 40 * s], [cx, cy - 120 * s], [cx + 120 * s, cy - 40 * s], [cx - 120 * s, cy - 40 * s]],
+        [[cx - 110 * s, cy - 20 * s], [cx + 110 * s, cy - 20 * s]],
+        ...[-80, -27, 27, 80].map(x => [[cx + x * s, cy - 10 * s], [cx + x * s, cy + 70 * s]]),
+        [[cx - 120 * s, cy + 82 * s], [cx + 120 * s, cy + 82 * s]]];
+    }
+  }
+  return [];
+}
+
 // ---------- bàn: vị trí từng ảnh (tất định theo thứ tự rơi) ----------
 const placed = {};   // id -> {cx, cy, w, h, rot, tin, tout, ref, label}
 const strokes = [];  // {item, pts, t0, t1, color, w}
+const texts = [];    // chữ viết tay trên giấy: {item, text, x, y, s, c, a, t0, t1, r}
 let LINES = [];
 function layout() {
-  let lastLanded = null, n = 0;
+  let lastLanded = null, n = 0, lastPlaced = null;
   LINES.forEach(l => {
     for (const c of l.clear || []) if (placed[c.evidence]) placed[c.evidence].tout = c.at;
     for (const ld of [...l.lands].sort((a, b) => a.at - b.at)) {
       const im = D.items[ld.evidence], asp = im.w / im.h;
       let w, h;
-      if (asp >= 2.2) { w = 860; h = w / asp; } else if (asp >= 1.1) { w = 780; h = w / asp; } else { h = 1000; w = h * asp; }
+      if (ld.w) { w = ld.w; h = w / asp; }   // ảnh minh hoạ: cỡ do kế hoạch chọn (không để ảnh dọc to che ảnh khác)
+      else if (asp >= 2.2) { w = 860; h = w / asp; } else if (asp >= 1.1) { w = 780; h = w / asp; } else { h = 1000; w = h * asp; }
       const here = Object.values(placed).filter(p => p.tin <= ld.at && p.tout > ld.at);
       let cy;
-      if (here.length) cy = Math.max(...here.map(p => p.cy + p.h / 2)) + 78 + h / 2;
-      else cy = lastLanded ? lastLanded.cy : 0;
-      const cx = [0, 46, -46, 28, -28][n % 5] , rot = (hash(n * 3.3) - 0.5) * 0.04;
+      if (ld.same_row && lastLanded) cy = lastLanded.cy - lastLanded.h / 2 + h / 2;   // đặt cạnh ảnh vừa rơi, cùng mép trên
+      else if (here.length) cy = Math.max(...here.map(p => p.cy + p.h / 2)) + 78 + h / 2;
+      else cy = lastPlaced ? lastPlaced.cy : 0;
+      const cx = ld.dx != null ? ld.dx : [0, 46, -46, 28, -28][n % 5], rot = (hash(n * 3.3) - 0.5) * 0.04;
       placed[ld.evidence] = { id: ld.evidence, cx, cy, w, h, rot, tin: ld.at, tout: 1e9, ref: (l.refs || {})[ld.evidence] || '', label: (l.label && (!l.label_for || l.label_for.includes(ld.evidence))) ? l.label : null };
-      lastLanded = placed[ld.evidence]; n++;
+      lastLanded = lastPlaced = placed[ld.evidence]; n++;
+    }
+    // nét vẽ độc lập trên giấy: mỗi nhóm là một mảng bàn trống (w×h) để viết/vẽ lên, đặt dưới mọi thứ đang nằm trên bàn
+    for (const g of l.ink || []) {
+      const here = Object.values(placed).filter(p => p.tin <= g.start && p.tout > g.start);
+      const w = g.w || 960, h = g.h;
+      const cy = here.length ? Math.max(...here.map(p => p.cy + p.h / 2)) + 70 + h / 2 : (lastPlaced ? lastPlaced.cy : 0);
+      placed[g.id] = { id: g.id, kind: 'ink', cx: 0, cy, w, h, rot: 0, tin: g.start, tout: 1e9 };
+      lastPlaced = placed[g.id];
+      let k = 0;
+      for (const it of g.items) {
+        const dur = it.t1 - it.t0, parts = inkParts(it);
+        if (it.k === 'text') texts.push({ item: g.id, ...it });
+        else {
+          const lens = parts.map(pp => pp.reduce((s, q, i) => i ? s + Math.hypot(q[0] - pp[i - 1][0], q[1] - pp[i - 1][1]) : 0, 0) + 30), tot = lens.reduce((a, b) => a + b, 0);
+          let c = it.t0;
+          parts.forEach((pts, i) => { const d = dur * lens[i] / tot; strokes.push({ item: g.id, pts, t0: c, t1: c + d, color: inkOf(it.c), w: it.w || 6.5, seed: (k++) * 5.31 + g.start }); c += d; });
+        }
+      }
     }
   });
 }
@@ -112,7 +168,11 @@ function buildCamera() {
     const live = Object.values(placed).filter(p => p.tin <= t1 && p.tout > t0);
     const lineMarks = (l.marks || []).filter(m => placed[m.evidence] && m.box);
     let st = null;
-    if (l.camera === 'out') {
+    const inkG = (l.ink || []).map(g => placed[g.id]).filter(Boolean);
+    if (l.camera === 'ink') {   // khung theo mảng nét vẽ của câu (hoặc nhóm nét vẽ đang nằm trên bàn)
+      const g = l.frame ? l.frame.map(i => placed[i]).filter(Boolean) : inkG.length ? inkG : live.filter(p => p.kind === 'ink').slice(-1);
+      if (g.length) { const r = union(g.map(itemRect)); st = { cx: (r[0] + r[2]) / 2, cy: (r[1] + r[3]) / 2, z: clamp(Math.min(1000 / (r[2] - r[0]), 1500 / (r[3] - r[1])), 0.6, 1.25) }; }
+    } else if (l.camera === 'out') {
       if (live.length) { const r = union(live.map(itemRect)); st = { cx: (r[0] + r[2]) / 2, cy: (r[1] + r[3]) / 2, z: clamp(Math.min(980 / (r[2] - r[0]), 1500 / (r[3] - r[1])), 0.3, 1.15) }; }
     } else if (l.camera === 'in') {
       if (lineMarks.length) {
@@ -130,7 +190,7 @@ function buildCamera() {
         if (r[0] < st.cx - hw || r[2] > st.cx + hw || r[1] < st.cy - hh || r[3] > st.cy + hh)
           st = { cx: (r[0] + r[2]) / 2, cy: (r[1] + r[3]) / 2, z: clamp(900 / Math.max(r[2] - r[0], 1), 1.25, 2.3) };
       }
-      for (const ld of l.lands) {
+      for (const ld of [...l.lands, ...(l.ink || []).map(g => ({ evidence: g.id }))]) {
         const p = placed[ld.evidence], hw = 520 / st.z, hh = 880 / st.z;
         if (p.cx - p.w / 2 < st.cx - hw || p.cx + p.w / 2 > st.cx + hw || p.cy - p.h / 2 < st.cy - hh * 0.9 || p.cy + p.h / 2 > st.cy + hh * 0.9) {
           st = { cx: p.cx, cy: p.cy, z: clamp(Math.min(st.z, 940 / p.w, 1480 / p.h), 0.8, 1.8) };
@@ -181,6 +241,17 @@ function dimAmount(p, t) {
   return lerp(prev, cur, ss(seg(t, LINES[k].start - 0.2, LINES[k].start + 0.3)));
 }
 
+function drawInk(p, t, z, a) {
+  ctx.save(); ctx.translate(p.cx, p.cy); ctx.globalAlpha = a;
+  for (const s of strokes) if (s.item === p.id) drawStroke(s, t, z);
+  for (const x of texts) {
+    if (x.item !== p.id || t < x.t0) continue;
+    ctx.save(); ctx.translate(x.x, x.y); ctx.rotate(x.r || 0);
+    writeOn(x.text, 0, 0, clamp((t - x.t0) / Math.max(0.2, x.t1 - x.t0)), (x.s || 56) + 'px Hand', `rgba(${inkOf(x.c)},0.93)`, x.a || 'left');
+    ctx.restore();
+  }
+  ctx.restore();
+}
 window.render = function (tl) {
   const t = T0 + tl, c = cam(t);
   ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = '#F4EFE4'; ctx.fillRect(0, 0, W, H);
@@ -199,6 +270,7 @@ window.render = function (tl) {
     const spr = since > 0 ? 0.012 * Math.exp(-since * 12) * Math.cos(since * 40) : 0;
     const alpha = ss(seg(t, p.tin, p.tin + 0.15)) * (1 - ss(seg(t, p.tout, p.tout + 0.5)));
     if (alpha <= 0) continue;
+    if (p.kind === 'ink') { drawInk(p, t, c.z, 1 - ss(seg(t, p.tout, p.tout + 0.5))); continue; }
     const dim = dimAmount(p, t), out = ss(seg(t, p.tout, p.tout + 0.5));
     ctx.save();
     ctx.translate(p.cx, p.cy - 70 * k - 36 * out); ctx.rotate(p.rot + 0.05 * k);

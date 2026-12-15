@@ -46,9 +46,11 @@ Everything below follows the rules; where a rule and a taste clash, the rule win
 - `keyword`: the spoken word the mark belongs to. The mark starts at `keyword_time − 0.15 s` or earlier, never later (R6). Without word timing, use the sentence start plus a proportional estimate and set `timing: "estimated"`; word timing needs a later step (ASR or TTS alignment) and the plan says so.
 - `transition` sentences carry no mark.
 
+**Ink on paper (R6.1)**: a sentence that is being told but has no picture to pick, and no mark, gets hand-drawn ink on the empty paper (`ink` group in `chapters.json`), unless it is a short `transition`. Keep to R6.1: no stretch of ~5 s of telling over blank paper; black for narration, red for the narrator's opinion, a viewer question or a reminder; keywords and relations only (A → B, A ≠ B, a year on a timeline), never the whole sentence; a diagram with no sourced numbers is labelled `hình phác`; a drawn watch or object is only a placeholder for a real picture, so list it as `thiếu ảnh` too. Plan the groups in `plan.md` (table: sentence, what is drawn, colour). Authoring is done by the render step with `doodles.py` (see `channel-video-render`); the plan only decides *what* is drawn. Small illustration pictures (watches) get `w` ≤ ~440 and sit side by side (`lands[].w/dx/same_row`) so one never hides the other.
+
 **Desk and camera (R6)**
 - `density` per sentence: `thưa`, `vừa`, `đầy`, `chồng`, `gọn`. Follow the story's emotion from `outline.md` and the tag (calm opening → sparse; crisis → piled up; recovery → tidy). Pictures that sink behind are blurred; only the picked one is sharp.
-- `camera`: `in` (detail, fact), `out` (scale, consequence), `hold`. A zoom serves what is being said.
+- `camera`: `in` (detail, fact), `out` (scale, consequence), `hold`, `ink` (frame the hand-drawn group). A zoom serves what is being said.
 - Segments of 30–60 s are the render unit (R10.2): cut at a sentence boundary and fill `segments`.
 
 **Sound (R6)**: `sfx` per event: `paper` when a picture lands, `pen` for each mark, `tick` only at the key moment. SFX stay under the voice. Name them; do not mix anything.

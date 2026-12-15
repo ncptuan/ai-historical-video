@@ -68,6 +68,26 @@ Cột "bàn": mật độ · số ảnh trên bàn (dọn những ảnh nào) / 
   Phần quartz → gốc khủng hoảng (01-17…01-24) là chỗ trống ảnh chữ dài nhất: không có trang nguồn nào cho các câu Donzé về quartz; e43/e44 chỉ minh hoạ. Đây là phát hiện cho chủ kênh, không vá bằng ảnh na ná (R2).
 - Nét mực: 13 (13 đen, 0 đỏ). Hai câu `opinion` (01-35, 01-38) không có ảnh nên không có nét đỏ. Ảnh đồng hồ: e43, e44 (minh hoạ, có nhãn trong lời).
 
+### Nét vẽ độc lập trên giấy (thêm 2026-12-15, theo `evaluation/video-review.md`)
+Trước đây mực chỉ khoanh/gạch **trên ảnh**; những câu không có ảnh thì giấy trắng. Giờ mỗi chỗ trống có một mảng giấy riêng (`ink` trong `chapters.json`) để vẽ lời dẫn (mực đen) và ý/nhắc của mình (mực đỏ). Seg_01 giữ nguyên như bản chủ kênh đã duyệt (không có nét mới). Sinh bằng `doodles.py` + `tools/render/ink.py` (chạy lại được; chạy **sau** retime/apply_alignment vì hai script đó không biết `ink`). Camera `ink` khung theo mảng này.
+
+| câu | nét vẽ | màu |
+|---|---|---|
+| 01-16…17 | nhãn "quartz" / "cơ" dưới hai ảnh Omega (thu nhỏ, đứng cạnh nhau); "câu trả lời quen thuộc: quartz, chạy pin · của Nhật"; gạch ngang "quartz"; "Donzé: “huyền thoại”" | đen |
+| 01-18…20 | thang thời gian 1960 → mốc 1969 (hình đồng hồ phác "Seiko · quartz đầu tiên") → mốc 1979; hai đường quartz đi lên / cơ đi xuống cắt nhau ở 1979 (khoanh tròn, ghi "hình phác, không theo số liệu"); "Thụy Sĩ đã khủng hoảng sâu" | đen |
+| 01-21…23 | vòng "khủng hoảng"; mũi tên quartz → "nặng thêm"; "≠ gốc"; "gốc ← cách làm" | đen |
+| 01-22 | "còn tranh cãi · đây là lập luận của một sử gia" | đỏ (ý mình) |
+| 01-24 | bốn hãng A–D, mỗi hãng một mũi tên phủ cả "rẻ · vừa · sang" = "mọi phân khúc" | đen |
+| 01-26…28 | **1.600** (gạch sóng) ; "= số mẫu của riêng Omega" ; "≠ số chiếc bán ra" ; "sẽ quay lại" kèm mũi tên cong về 1.600 | đỏ + đen |
+| 01-29 | ngân hàng → "bơm tiền" → nhóm Omega, nhóm Longines; "muốn rút" (mũi tên cong quay về) | đen |
+| 01-33…34 | khung "Hayek Engineering", "bản phân tích = ?"; "nhớ cái tên này" (gạch đỏ) | đen + đỏ |
+| 01-35…38 | "bạn → ngân hàng"; hai nhóm sụt; nợ chảy vào cả hai; **cứu / hay / chìm** | đỏ + đen |
+| 01-40…41 | ba vòng 1·2·3 "ba phương án"; "chọn cái nào?" | đen + đỏ |
+
+Sửa ảnh: e43 (quartz, ảnh dọc) và e44 (cơ) trước chồng dọc, mỗi ảnh cao ~1000 px nên e43 che e44. Nay `lands` có `w`, `dx`, `same_row`: e43 rộng 288, e44 rộng 432, đứng **cạnh nhau**, cùng mép trên. Hai ảnh rời bàn ở 01-18 (trước ở 01-23) để nhường chỗ thang thời gian.
+
+**Chưa có:** ảnh thật chiếc Seiko quartz đầu tiên (1969) và ảnh sử gia Donzé — không có trong `evidences/PS-01` (e42 đã bỏ). Tạm thay bằng hình đồng hồ phác bằng mực, ghi "(hình phác)". Cần một lượt evidence (nguồn + giấy phép) rồi thả ảnh xuống đúng mốc 1969 (01-19, thêm `lands` + `ink` bớt).
+
 ### Cờ
 - **01-1**: ước lượng thời điểm
 - **01-1**: ghi chú: e47 là trang Donzé 2011 bản Pháp (số của SSIH, trích Fallet 2003); bản Anh trong research chưa mở được, số khớp

@@ -1,2065 +1,4275 @@
 {
-  "episode": "PS-01",
-  "lang_voice": "vi",
-  "lang_subtitle": "en",
-  "chapters": [
+ "episode": "PS-01",
+ "lang_voice": "vi",
+ "lang_subtitle": "en",
+ "chapters": [
+  {
+   "id": "01",
+   "title": "Một nửa ngành biến mất",
+   "est_seconds": 159.39,
+   "segments": [
     {
-      "id": "01",
-      "title": "Một nửa ngành biến mất",
-      "est_seconds": 159.39,
-      "segments": [
-        {
-          "from": "01-1",
-          "to": "01-9",
-          "start": 0.0,
-          "dur": 37.53
-        },
-        {
-          "from": "01-10",
-          "to": "01-21",
-          "start": 38.06,
-          "dur": 50.06
-        },
-        {
-          "from": "01-22",
-          "to": "01-29",
-          "start": 88.64,
-          "dur": 29.98
-        },
-        {
-          "from": "01-30",
-          "to": "01-41",
-          "start": 119.14,
-          "dur": 40.25
-        }
-      ],
-      "lines": [
-        {
-          "id": "01-1",
-          "vi": "Năm một chín bảy bốn, nhóm Omega, chủ của Omega và Tissot, bán hơn mười hai triệu chiếc đồng hồ.",
-          "en": "",
-          "tag": "serious",
-          "claims": [
-            "c06"
-          ],
-          "kind": "fact",
-          "trace_row": "1.1",
-          "audio": {
-            "file": "voice-parts/s_001.mp3",
-            "start": 0.0,
-            "dur": 6.19
-          },
-          "evidence": [
-            "e47"
-          ],
-          "label": null,
-          "refs": {
-            "e47": "ref: Donzé, Neuchâtel 2011 (PDF tiếng Pháp)"
-          },
-          "marks": [
-            {
-              "evidence": "e47",
-              "type": "circle",
-              "target": "\"12.4 millions\"",
-              "ink": "black",
-              "keyword": "mười hai triệu",
-              "at": "keyword",
-              "keyword_est": 4.86,
-              "start": 4.56,
-              "timing": "aligned-approx",
-              "gloss": "12,4 triệu",
-              "box": [
-                [
-                  0.835,
-                  0.37,
-                  0.97,
-                  0.55
-                ]
-              ]
-            }
-          ],
-          "density": "thưa",
-          "camera": "in",
-          "sfx": [
-            {
-              "sound": "paper",
-              "at": 0.0
-            },
-            {
-              "sound": "pen",
-              "at": 4.56
-            }
-          ],
-          "flags": [
-            "căn từ ASR (mlx-whisper)",
-            "ghi chú: e47 là trang Donzé 2011 bản Pháp (số của SSIH, trích Fallet 2003); bản Anh trong research chưa mở được, số khớp"
-          ],
-          "lands": [
-            {
-              "evidence": "e47",
-              "at": 0.0
-            }
-          ],
-          "clear": [],
-          "desk": [
-            "e47"
-          ],
-          "focus": "e47"
-        },
-        {
-          "id": "01-2",
-          "vi": "Tám năm sau, họ chỉ còn bán khoảng hai triệu.",
-          "en": "",
-          "tag": "serious",
-          "claims": [
-            "c06"
-          ],
-          "kind": "fact",
-          "trace_row": "1.2",
-          "audio": {
-            "file": "voice-parts/s_002.mp3",
-            "start": 6.71,
-            "dur": 2.7
-          },
-          "evidence": [
-            "e47"
-          ],
-          "label": null,
-          "refs": {
-            "e47": "ref: Donzé, Neuchâtel 2011 (PDF tiếng Pháp)"
-          },
-          "marks": [
-            {
-              "evidence": "e47",
-              "type": "circle",
-              "target": "\"1.9 million de pièces\"",
-              "ink": "black",
-              "keyword": "hai triệu",
-              "at": "keyword",
-              "keyword_est": 8.83,
-              "start": 8.53,
-              "timing": "aligned-approx",
-              "gloss": "1,9 triệu chiếc",
-              "box": [
-                [
-                  0.0,
-                  0.5,
-                  0.23,
-                  0.7
-                ]
-              ]
-            }
-          ],
-          "density": "thưa",
-          "camera": "hold",
-          "sfx": [
-            {
-              "sound": "pen",
-              "at": 8.53
-            }
-          ],
-          "flags": [
-            "căn từ ASR (mlx-whisper)"
-          ],
-          "lands": [],
-          "clear": [],
-          "desk": [
-            "e47"
-          ],
-          "focus": "e47"
-        },
-        {
-          "id": "01-3",
-          "vi": "Theo mình, cả ngành đồng hồ Thụy Sĩ suýt biến mất.",
-          "en": "",
-          "tag": "serious",
-          "claims": [
-            "c03",
-            "c05"
-          ],
-          "kind": "fact",
-          "trace_row": "2.1",
-          "audio": {
-            "file": "voice-parts/s_003.mp3",
-            "start": 9.93,
-            "dur": 2.66
-          },
-          "evidence": [],
-          "label": null,
-          "refs": {},
-          "marks": [],
-          "density": "thưa",
-          "camera": "out",
-          "sfx": [],
-          "flags": [
-            "thiếu ảnh: câu dữ kiện, trace không có ảnh",
-            "kiểm nguồn: \"suýt biến mất\" mạnh hơn nguồn (c03 mất hơn nửa việc làm; c05 hai nhóm dùng khoảng một nửa lao động). Đóng: chạy channel-script-honesty-check, chủ kênh quyết chữ"
-          ],
-          "lands": [],
-          "clear": [],
-          "desk": [
-            "e47"
-          ],
-          "focus": null
-        },
-        {
-          "id": "01-4",
-          "vi": "Câu chuyện người ta hay kể là một chiếc đồng hồ nhựa tên Swatch đã cứu cả ngành.",
-          "en": "",
-          "tag": "serious",
-          "claims": [
-            "c23"
-          ],
-          "kind": "fact",
-          "trace_row": "2.2",
-          "audio": {
-            "file": "voice-parts/s_004.mp3",
-            "start": 13.12,
-            "dur": 3.86
-          },
-          "evidence": [
-            "e35"
-          ],
-          "label": null,
-          "refs": {
-            "e35": "ref: Donzé, Neuchâtel 2011 (PDF tiếng Pháp)"
-          },
-          "marks": [
-            {
-              "evidence": "e35",
-              "type": "circle",
-              "target": "\"légende de la Swatch\"",
-              "ink": "black",
-              "keyword": "Swatch",
-              "at": "keyword",
-              "keyword_est": 15.78,
-              "start": 15.48,
-              "timing": "aligned-approx",
-              "gloss": "\"huyền thoại Swatch\"",
-              "box": [
-                [
-                  0.62,
-                  0.4,
-                  0.86,
-                  0.5
-                ]
-              ]
-            }
-          ],
-          "density": "thưa",
-          "camera": "in",
-          "sfx": [
-            {
-              "sound": "paper",
-              "at": 13.12
-            },
-            {
-              "sound": "pen",
-              "at": 15.48
-            }
-          ],
-          "flags": [
-            "căn từ ASR (mlx-whisper)",
-            "ghi chú: e35 là trang Donzé tiếng Pháp; lời kể \"chiếc đồng hồ nhựa… cứu cả ngành\" khớp câu \"légende de la Swatch\" trên ảnh"
-          ],
-          "lands": [
-            {
-              "evidence": "e35",
-              "at": 13.12
-            }
-          ],
-          "clear": [],
-          "desk": [
-            "e47",
-            "e35"
-          ],
-          "focus": "e35"
-        },
-        {
-          "id": "01-5",
-          "vi": "Theo một sử gia, vai trò của nó bị thổi phồng.",
-          "en": "",
-          "tag": "serious",
-          "claims": [
-            "c23",
-            "c24"
-          ],
-          "kind": "fact",
-          "trace_row": "2.3",
-          "audio": {
-            "file": "voice-parts/s_005.mp3",
-            "start": 17.5,
-            "dur": 2.83
-          },
-          "evidence": [
-            "e35"
-          ],
-          "label": null,
-          "refs": {
-            "e35": "ref: Donzé, Neuchâtel 2011 (PDF tiếng Pháp)"
-          },
-          "marks": [],
-          "density": "thưa",
-          "camera": "hold",
-          "sfx": [],
-          "flags": [
-            "ghi chú: \"phần lớn là sai\" dựa trên c24 (Swatch không giữ vai trò áp đảo; số 16% ở e37, chưa dùng); e35 chỉ mô tả huyền thoại, không tự nó nói huyền thoại sai. Ảnh e35 còn trên bàn"
-          ],
-          "lands": [],
-          "clear": [],
-          "desk": [
-            "e47",
-            "e35"
-          ],
-          "focus": null
-        },
-        {
-          "id": "01-6",
-          "vi": "Nhóm ở đây là công ty mẹ, còn Omega chỉ là một hãng trong nhóm.",
-          "en": "",
-          "tag": "steady",
-          "claims": [
-            "c01"
-          ],
-          "kind": "fact",
-          "trace_row": "3.1",
-          "audio": {
-            "file": "voice-parts/s_006.mp3",
-            "start": 20.85,
-            "dur": 3.94
-          },
-          "evidence": [
-            "e09"
-          ],
-          "label": null,
-          "refs": {
-            "e09": "ref: Wikimedia Commons, 2022, CC BY-SA 4.0"
-          },
-          "marks": [
-            {
-              "evidence": "e09",
-              "type": "circle",
-              "target": "chữ OMEGA đỏ trên cửa vào (dưới tầng ba có \"…NTRES OMEGA\", cột đèn che chữ A)",
-              "ink": "black",
-              "keyword": "Omega chỉ",
-              "at": "keyword",
-              "keyword_est": 22.83,
-              "start": 22.53,
-              "timing": "aligned",
-              "gloss": null,
-              "box": [
-                [
-                  0.352,
-                  0.548,
-                  0.415,
-                  0.58
-                ]
-              ]
-            }
-          ],
-          "density": "thưa",
-          "camera": "in",
-          "sfx": [
-            {
-              "sound": "paper",
-              "at": 20.85
-            },
-            {
-              "sound": "pen",
-              "at": 22.53
-            }
-          ],
-          "flags": [
-            "ghi chú: e10 (TISSOT) không đặt vì câu không nói Tissot; Tissot nằm ở câu 01-1",
-            "căn từ ASR (mlx-whisper)"
-          ],
-          "lands": [
-            {
-              "evidence": "e09",
-              "at": 20.85
-            }
-          ],
-          "clear": [
-            {
-              "evidence": "e35",
-              "at": 20.85,
-              "how": "fade"
-            }
-          ],
-          "desk": [
-            "e47",
-            "e09"
-          ],
-          "focus": "e09"
-        },
-        {
-          "id": "01-7",
-          "vi": "Số liệu là của sử gia Pierre-Yves Donzé.",
-          "en": "",
-          "tag": "steady",
-          "claims": [
-            "c06"
-          ],
-          "kind": "fact",
-          "trace_row": "3.2",
-          "audio": {
-            "file": "voice-parts/s_007.mp3",
-            "start": 25.31,
-            "dur": 2.81
-          },
-          "evidence": [
-            "e47"
-          ],
-          "label": null,
-          "refs": {
-            "e47": "ref: Donzé, Neuchâtel 2011 (PDF tiếng Pháp)"
-          },
-          "marks": [],
-          "density": "thưa",
-          "camera": "hold",
-          "sfx": [],
-          "flags": [
-            "ghi chú: e47 còn trên bàn làm ảnh nguồn của \"số liệu là của Donzé\"; không có nét mực (tên tác giả không nằm trong crop, nằm ở dòng ref)"
-          ],
-          "lands": [],
-          "clear": [],
-          "desk": [
-            "e47",
-            "e09"
-          ],
-          "focus": null
-        },
-        {
-          "id": "01-8",
-          "vi": "Năm một chín bảy mươi, cả ngành có chừng chín mươi nghìn người làm đồng hồ.",
-          "en": "",
-          "tag": "steady",
-          "claims": [
-            "c04"
-          ],
-          "kind": "fact",
-          "trace_row": "4.1",
-          "audio": {
-            "file": "voice-parts/s_008.mp3",
-            "start": 28.64,
-            "dur": 3.59
-          },
-          "evidence": [
-            "e48"
-          ],
-          "label": null,
-          "refs": {
-            "e48": "ref: Donzé, Revista de Historia Industrial 66, 2017"
-          },
-          "marks": [
-            {
-              "evidence": "e48",
-              "type": "circle",
-              "target": "\"some 90,000 workers that year\"",
-              "ink": "black",
-              "keyword": "chín mươi nghìn",
-              "at": "keyword",
-              "keyword_est": 30.72,
-              "start": 30.42,
-              "timing": "aligned-approx",
-              "gloss": "khoảng 90.000 người làm việc năm đó",
-              "box": [
-                [
-                  0.47,
-                  0.27,
-                  0.86,
-                  0.45
-                ]
-              ]
-            }
-          ],
-          "density": "vừa",
-          "camera": "in",
-          "sfx": [
-            {
-              "sound": "paper",
-              "at": 28.64
-            },
-            {
-              "sound": "pen",
-              "at": 30.42
-            }
-          ],
-          "flags": [
-            "ghi chú: e48 là Donzé 2017 (tiếng Anh), đỉnh 1970 của cả ngành; e32b (76 388 → 38 151) không dùng vì không có hàng 1970",
-            "căn từ ASR (mlx-whisper)"
-          ],
-          "lands": [
-            {
-              "evidence": "e48",
-              "at": 28.64
-            }
-          ],
-          "clear": [],
-          "desk": [
-            "e47",
-            "e09",
-            "e48"
-          ],
-          "focus": "e48"
-        },
-        {
-          "id": "01-9",
-          "vi": "Chính phủ Thụy Sĩ lúc đó cũng thừa nhận: trong một thập niên, hơn một nửa việc làm ấy đã mất.",
-          "en": "",
-          "tag": "steady",
-          "claims": [
-            "c03"
-          ],
-          "kind": "fact",
-          "trace_row": "4.2",
-          "audio": {
-            "file": "voice-parts/s_009.mp3",
-            "start": 32.76,
-            "dur": 4.77
-          },
-          "evidence": [
-            "e20",
-            "e24"
-          ],
-          "label": null,
-          "refs": {
-            "e20": "ref: Feuille fédérale 14.9.1983, trang bìa",
-            "e24": "ref: Feuille fédérale 14.9.1983"
-          },
-          "marks": [
-            {
-              "evidence": "e24",
-              "type": "circle",
-              "target": "\"le nombre des emplois a diminué de plus de moitié\"",
-              "ink": "black",
-              "keyword": "hơn một nửa",
-              "at": "keyword",
-              "keyword_est": 35.9,
-              "start": 35.6,
-              "timing": "aligned",
-              "gloss": "số việc làm đã giảm hơn một nửa",
-              "box": [
-                [
-                  0.565,
-                  0.26,
-                  0.92,
-                  0.47
-                ],
-                [
-                  0.04,
-                  0.5,
-                  0.3,
-                  0.69
-                ]
-              ]
-            }
-          ],
-          "density": "đầy",
-          "camera": "in",
-          "sfx": [
-            {
-              "sound": "paper",
-              "at": 32.76
-            },
-            {
-              "sound": "paper",
-              "at": 33.46
-            },
-            {
-              "sound": "pen",
-              "at": 35.6
-            }
-          ],
-          "flags": [
-            "ảnh chưa kiểm 9:16: e20 (bìa) chưa kiểm cỡ đọc; e20 không khoanh chữ nên rủi ro thấp. Thứ tự rơi: e20 trước, e24 sau",
-            "căn từ ASR (mlx-whisper)"
-          ],
-          "lands": [
-            {
-              "evidence": "e20",
-              "at": 32.76
-            },
-            {
-              "evidence": "e24",
-              "at": 33.46
-            }
-          ],
-          "clear": [],
-          "desk": [
-            "e47",
-            "e09",
-            "e48",
-            "e20",
-            "e24"
-          ],
-          "focus": "e24"
-        },
-        {
-          "id": "01-10",
-          "vi": "Hai nhóm lớn nhất của ngành cùng sụt nặng.",
-          "en": "",
-          "tag": "clear",
-          "claims": [
-            "c05",
-            "c06",
-            "c08"
-          ],
-          "kind": "fact",
-          "trace_row": "5.1",
-          "audio": {
-            "file": "voice-parts/s_010.mp3",
-            "start": 38.06,
-            "dur": 2.12
-          },
-          "evidence": [],
-          "label": null,
-          "refs": {},
-          "marks": [],
-          "density": "đầy",
-          "camera": "out",
-          "sfx": [],
-          "flags": [
-            "thiếu ảnh: câu dữ kiện, trace không có ảnh"
-          ],
-          "lands": [],
-          "clear": [],
-          "desk": [
-            "e47",
-            "e09",
-            "e48",
-            "e20",
-            "e24"
-          ],
-          "focus": null
-        },
-        {
-          "id": "01-11",
-          "vi": "Nhóm Omega là một.",
-          "en": "",
-          "tag": "clear",
-          "claims": [
-            "c01"
-          ],
-          "kind": "fact",
-          "trace_row": "5.2",
-          "audio": {
-            "file": "voice-parts/s_011.mp3",
-            "start": 40.7,
-            "dur": 1.45
-          },
-          "evidence": [],
-          "label": null,
-          "refs": {},
-          "marks": [],
-          "density": "đầy",
-          "camera": "out",
-          "sfx": [],
-          "flags": [],
-          "lands": [],
-          "clear": [],
-          "desk": [
-            "e47",
-            "e09",
-            "e48",
-            "e20",
-            "e24"
-          ],
-          "focus": null
-        },
-        {
-          "id": "01-12",
-          "vi": "Nhóm kia làm máy và linh kiện, trong đó có hãng Longines.",
-          "en": "",
-          "tag": "clear",
-          "claims": [
-            "c02"
-          ],
-          "kind": "fact",
-          "trace_row": "5.3",
-          "audio": {
-            "file": "voice-parts/s_012.mp3",
-            "start": 42.67,
-            "dur": 3.28
-          },
-          "evidence": [
-            "e18"
-          ],
-          "label": null,
-          "refs": {
-            "e18": "ref: Walter Mittelholzer, 1925, public domain, ETH-BIB"
-          },
-          "marks": [],
-          "density": "đầy",
-          "camera": "hold",
-          "sfx": [
-            {
-              "sound": "paper",
-              "at": 42.67
-            }
-          ],
-          "flags": [
-            "ghi chú: ảnh e18 chụp 1925; lời không nói năm. Nhãn ref ghi \"1925\""
-          ],
-          "lands": [
-            {
-              "evidence": "e18",
-              "at": 42.67
-            }
-          ],
-          "clear": [],
-          "desk": [
-            "e47",
-            "e09",
-            "e48",
-            "e20",
-            "e24",
-            "e18"
-          ],
-          "focus": "e18"
-        },
-        {
-          "id": "01-13",
-          "vi": "Mình gọi nó là nhóm Longines.",
-          "en": "",
-          "tag": "clear",
-          "claims": [],
-          "kind": "transition",
-          "trace_row": "5.4",
-          "audio": {
-            "file": "voice-parts/s_013.mp3",
-            "start": 46.48,
-            "dur": 1.82
-          },
-          "evidence": [],
-          "label": null,
-          "refs": {},
-          "marks": [],
-          "density": "đầy",
-          "camera": "hold",
-          "sfx": [],
-          "flags": [],
-          "lands": [],
-          "clear": [],
-          "desk": [
-            "e47",
-            "e09",
-            "e48",
-            "e20",
-            "e24",
-            "e18"
-          ],
-          "focus": null
-        },
-        {
-          "id": "01-14",
-          "vi": "Theo con số chính phủ công bố, đến cuối năm một chín tám hai, nhóm Longines lỗ đến mức vốn của chủ không còn đồng nào.",
-          "en": "",
-          "tag": "serious",
-          "claims": [
-            "c08"
-          ],
-          "kind": "fact",
-          "trace_row": "6.1",
-          "audio": {
-            "file": "voice-parts/s_014.mp3",
-            "start": 48.82,
-            "dur": 6.24
-          },
-          "evidence": [
-            "e26"
-          ],
-          "label": null,
-          "refs": {
-            "e26": "ref: Feuille fédérale 14.9.1983"
-          },
-          "marks": [
-            {
-              "evidence": "e26",
-              "type": "underline",
-              "target": "\"Cette perte était supérieure à ses fonds propres qui atteignaient 134 millions\"",
-              "ink": "black",
-              "keyword": "vốn của chủ",
-              "at": "keyword",
-              "keyword_est": 53.5,
-              "start": 53.2,
-              "timing": "aligned",
-              "gloss": "khoản lỗ lớn hơn vốn chủ (134 triệu)",
-              "box": [
-                [
-                  0.215,
-                  0.14,
-                  0.945,
-                  0.26
-                ],
-                [
-                  0.085,
-                  0.26,
-                  0.34,
-                  0.38
-                ]
-              ]
-            }
-          ],
-          "density": "chồng",
-          "camera": "in",
-          "sfx": [
-            {
-              "sound": "paper",
-              "at": 48.82
-            },
-            {
-              "sound": "pen",
-              "at": 53.2
-            }
-          ],
-          "flags": [
-            "ghi chú: e26 trong khung còn hiện câu \"endettement de 22,5 millions\" (c27 tranh cãi, lời không đọc). Ảnh không được cắt (R4.5)",
-            "căn từ ASR (mlx-whisper)"
-          ],
-          "lands": [
-            {
-              "evidence": "e26",
-              "at": 48.82
-            }
-          ],
-          "clear": [],
-          "desk": [
-            "e47",
-            "e09",
-            "e48",
-            "e20",
-            "e24",
-            "e18",
-            "e26"
-          ],
-          "focus": "e26"
-        },
-        {
-          "id": "01-15",
-          "vi": "Vậy cái gì đẩy ngành vào chỗ này?",
-          "en": "",
-          "tag": "curious",
-          "claims": [],
-          "kind": "transition",
-          "trace_row": "7.1",
-          "audio": {
-            "file": "voice-parts/s_015.mp3",
-            "start": 55.58,
-            "dur": 1.97
-          },
-          "evidence": [],
-          "label": null,
-          "refs": {},
-          "marks": [],
-          "density": "thưa",
-          "camera": "hold",
-          "sfx": [],
-          "flags": [],
-          "lands": [],
-          "clear": [
-            {
-              "evidence": "e47",
-              "at": 55.58,
-              "how": "fade"
-            },
-            {
-              "evidence": "e09",
-              "at": 55.58,
-              "how": "fade"
-            },
-            {
-              "evidence": "e20",
-              "at": 55.58,
-              "how": "fade"
-            },
-            {
-              "evidence": "e18",
-              "at": 55.58,
-              "how": "fade"
-            },
-            {
-              "evidence": "e48",
-              "at": 55.58,
-              "how": "fade"
-            }
-          ],
-          "desk": [
-            "e24",
-            "e26"
-          ],
-          "focus": null
-        },
-        {
-          "id": "01-16",
-          "vi": "Câu trả lời quen thuộc là đồng hồ quartz, loại chạy bằng pin, của Nhật; hai chiếc Omega minh hoạ, một quartz một cơ, chỉ để làm hình.",
-          "en": "",
-          "tag": "curious",
-          "claims": [
-            "c35"
-          ],
-          "kind": "fact",
-          "trace_row": "7.2",
-          "audio": {
-            "file": "voice-parts/s_016.mp3",
-            "start": 58.07,
-            "dur": 7.45
-          },
-          "evidence": [
-            "e43",
-            "e44"
-          ],
-          "label": "minh hoạ",
-          "refs": {
-            "e43": "ref: EMore98, 2024, CC BY-SA 4.0",
-            "e44": "ref: Fourdee, 2007, public domain"
-          },
-          "marks": [],
-          "density": "vừa",
-          "camera": "hold",
-          "sfx": [
-            {
-              "sound": "paper",
-              "at": 58.07
-            },
-            {
-              "sound": "paper",
-              "at": 58.77
-            }
-          ],
-          "flags": [
-            "nhãn minh hoạ đã nằm trong lời (thêm 2026-12-15): \"hai chiếc Omega trên bàn, một quartz một cơ, chỉ để minh hoạ\". Đã render lại (2026-12-15)",
-            "ghi chú: e43 (quartz, ảnh 2024) và e44 (cơ, ảnh 2007, 800×889: không zoom sát) là Omega, không phải Seiko; nhãn tay \"minh hoạ\""
-          ],
-          "lands": [
-            {
-              "evidence": "e43",
-              "at": 58.07
-            },
-            {
-              "evidence": "e44",
-              "at": 58.77
-            }
-          ],
-          "clear": [],
-          "desk": [
-            "e24",
-            "e26",
-            "e43",
-            "e44"
-          ],
-          "focus": "e44",
-          "label_for": [
-            "e43",
-            "e44"
-          ]
-        },
-        {
-          "id": "01-17",
-          "vi": "Nhưng theo Donzé, đó là một huyền thoại.",
-          "en": "",
-          "tag": "curious",
-          "claims": [
-            "c35"
-          ],
-          "kind": "fact",
-          "trace_row": "7.3",
-          "audio": {
-            "file": "voice-parts/s_017.mp3",
-            "start": 66.05,
-            "dur": 2.53
-          },
-          "evidence": [],
-          "label": null,
-          "refs": {},
-          "marks": [],
-          "density": "vừa",
-          "camera": "hold",
-          "sfx": [],
-          "flags": [
-            "thiếu ảnh: câu dữ kiện, trace không có ảnh"
-          ],
-          "lands": [],
-          "clear": [],
-          "desk": [
-            "e24",
-            "e26",
-            "e43",
-            "e44"
-          ],
-          "focus": null
-        },
-        {
-          "id": "01-18",
-          "vi": "Để xem quartz có phải thủ phạm không, mình lùi về cuối thập niên sáu mươi.",
-          "en": "",
-          "tag": "steady",
-          "claims": [],
-          "kind": "transition",
-          "trace_row": "8.1",
-          "audio": {
-            "file": "voice-parts/s_018.mp3",
-            "start": 69.1,
-            "dur": 3.87
-          },
-          "evidence": [],
-          "label": null,
-          "refs": {},
-          "marks": [],
-          "density": "vừa",
-          "camera": "hold",
-          "sfx": [],
-          "flags": [],
-          "lands": [],
-          "clear": [],
-          "desk": [
-            "e24",
-            "e26",
-            "e43",
-            "e44"
-          ],
-          "focus": null
-        },
-        {
-          "id": "01-19",
-          "vi": "Seiko ra chiếc quartz đầu tiên vào dịp Giáng sinh năm một chín sáu chín.",
-          "en": "",
-          "tag": "steady",
-          "claims": [
-            "c35"
-          ],
-          "kind": "fact",
-          "trace_row": "8.2",
-          "audio": {
-            "file": "voice-parts/s_019.mp3",
-            "start": 73.49,
-            "dur": 3.44
-          },
-          "evidence": [],
-          "label": null,
-          "refs": {},
-          "marks": [],
-          "density": "vừa",
-          "camera": "hold",
-          "sfx": [],
-          "flags": [
-            "thiếu ảnh: câu dữ kiện, trace không có ảnh"
-          ],
-          "lands": [],
-          "clear": [],
-          "desk": [
-            "e24",
-            "e26",
-            "e43",
-            "e44"
-          ],
-          "focus": null
-        },
-        {
-          "id": "01-20",
-          "vi": "Nhưng mãi đến năm một chín bảy chín, quartz mới vượt đồng hồ cơ trong sản lượng của chính Seiko, lúc khủng hoảng ở Thụy Sĩ đã sâu.",
-          "en": "",
-          "tag": "steady",
-          "claims": [
-            "c35"
-          ],
-          "kind": "fact",
-          "trace_row": "8.3",
-          "audio": {
-            "file": "voice-parts/s_020.mp3",
-            "start": 77.45,
-            "dur": 6.56
-          },
-          "evidence": [],
-          "label": null,
-          "refs": {},
-          "marks": [],
-          "density": "vừa",
-          "camera": "hold",
-          "sfx": [],
-          "flags": [
-            "thiếu ảnh: câu dữ kiện, trace không có ảnh"
-          ],
-          "lands": [],
-          "clear": [],
-          "desk": [
-            "e24",
-            "e26",
-            "e43",
-            "e44"
-          ],
-          "focus": null
-        },
-        {
-          "id": "01-21",
-          "vi": "Theo ông, quartz làm khủng hoảng nặng thêm, chứ không phải gốc của nó.",
-          "en": "",
-          "tag": "clear",
-          "claims": [
-            "c35"
-          ],
-          "kind": "fact",
-          "trace_row": "9.1",
-          "audio": {
-            "file": "voice-parts/s_021.mp3",
-            "start": 84.54,
-            "dur": 3.58
-          },
-          "evidence": [],
-          "label": null,
-          "refs": {},
-          "marks": [],
-          "density": "vừa",
-          "camera": "hold",
-          "sfx": [],
-          "flags": [
-            "thiếu ảnh: câu dữ kiện, trace không có ảnh"
-          ],
-          "lands": [],
-          "clear": [],
-          "desk": [
-            "e24",
-            "e26",
-            "e43",
-            "e44"
-          ],
-          "focus": null
-        },
-        {
-          "id": "01-22",
-          "vi": "Giới nghiên cứu vẫn còn cãi chuyện này, nên mình kể đây là lập luận của một sử gia.",
-          "en": "",
-          "tag": "clear",
-          "claims": [
-            "c35"
-          ],
-          "kind": "fact",
-          "trace_row": "9.2",
-          "audio": {
-            "file": "voice-parts/s_022.mp3",
-            "start": 88.64,
-            "dur": 4.38
-          },
-          "evidence": [],
-          "label": null,
-          "refs": {},
-          "marks": [],
-          "density": "vừa",
-          "camera": "hold",
-          "sfx": [],
-          "flags": [
-            "thiếu ảnh: câu dữ kiện, trace không có ảnh"
-          ],
-          "lands": [],
-          "clear": [],
-          "desk": [
-            "e24",
-            "e26",
-            "e43",
-            "e44"
-          ],
-          "focus": null
-        },
-        {
-          "id": "01-23",
-          "vi": "Gốc, theo ông, nằm ở cách làm.",
-          "en": "",
-          "tag": "steady",
-          "claims": [
-            "c36"
-          ],
-          "kind": "fact",
-          "trace_row": "10.1",
-          "audio": {
-            "file": "voice-parts/s_023.mp3",
-            "start": 93.54,
-            "dur": 2.26
-          },
-          "evidence": [],
-          "label": null,
-          "refs": {},
-          "marks": [],
-          "density": "thưa",
-          "camera": "hold",
-          "sfx": [],
-          "flags": [
-            "thiếu ảnh: câu dữ kiện, trace không có ảnh"
-          ],
-          "lands": [],
-          "clear": [
-            {
-              "evidence": "e43",
-              "at": 93.54,
-              "how": "fade"
-            },
-            {
-              "evidence": "e44",
-              "at": 93.54,
-              "how": "fade"
-            }
-          ],
-          "desk": [
-            "e24",
-            "e26"
-          ],
-          "focus": null
-        },
-        {
-          "id": "01-24",
-          "vi": "Ngành bị chia thành nhiều hãng độc lập, hãng nào cũng muốn có mặt ở mọi phân khúc.",
-          "en": "",
-          "tag": "steady",
-          "claims": [
-            "c36"
-          ],
-          "kind": "fact",
-          "trace_row": "10.2",
-          "audio": {
-            "file": "voice-parts/s_024.mp3",
-            "start": 96.33,
-            "dur": 4.02
-          },
-          "evidence": [],
-          "label": null,
-          "refs": {},
-          "marks": [],
-          "density": "thưa",
-          "camera": "hold",
-          "sfx": [],
-          "flags": [
-            "thiếu ảnh: câu dữ kiện; e42 đã bỏ (quyết định 2026-12-15) vì ảnh quartz lệch ý câu"
-          ],
-          "lands": [],
-          "clear": [],
-          "desk": [
-            "e24",
-            "e26"
-          ],
-          "focus": null
-        },
-        {
-          "id": "01-25",
-          "vi": "Đầu thập niên tám mươi, riêng đồng hồ Omega có khoảng một nghìn sáu trăm mẫu khác nhau.",
-          "en": "",
-          "tag": "steady",
-          "claims": [
-            "c36",
-            "c25"
-          ],
-          "kind": "fact",
-          "trace_row": "10.3",
-          "audio": {
-            "file": "voice-parts/s_025.mp3",
-            "start": 100.87,
-            "dur": 4.55
-          },
-          "evidence": [
-            "e38"
-          ],
-          "label": null,
-          "refs": {
-            "e38": "ref: Donzé, Neuchâtel 2011 (PDF tiếng Pháp)"
-          },
-          "marks": [
-            {
-              "evidence": "e38",
-              "type": "circle",
-              "target": "\"près de 1'600 au début des années 1980\"",
-              "ink": "black",
-              "keyword": "một nghìn sáu trăm",
-              "at": "keyword",
-              "keyword_est": 103.89,
-              "start": 103.59,
-              "timing": "aligned-approx",
-              "gloss": "gần 1.600 [mẫu] đầu những năm 1980",
-              "box": [
-                [
-                  0.265,
-                  0.19,
-                  0.58,
-                  0.39
-                ]
-              ]
-            }
-          ],
-          "density": "vừa",
-          "camera": "in",
-          "sfx": [
-            {
-              "sound": "paper",
-              "at": 100.87
-            },
-            {
-              "sound": "pen",
-              "at": 103.59
-            }
-          ],
-          "flags": [
-            "lời đổi \"hơn\" → \"khoảng\" (2026-12-15) cho khớp chữ \"près de 1'600\" trên e38. Đã render lại (2026-12-15)",
-            "căn từ ASR (mlx-whisper)"
-          ],
-          "lands": [
-            {
-              "evidence": "e38",
-              "at": 100.87
-            }
-          ],
-          "clear": [],
-          "desk": [
-            "e24",
-            "e26",
-            "e38"
-          ],
-          "focus": "e38"
-        },
-        {
-          "id": "01-26",
-          "vi": "Nhớ giúp mình con số một nghìn sáu trăm.",
-          "en": "",
-          "tag": "clear",
-          "claims": [
-            "c36"
-          ],
-          "kind": "transition",
-          "trace_row": "11.1",
-          "audio": {
-            "file": "voice-parts/s_026.mp3",
-            "start": 105.94,
-            "dur": 2.14
-          },
-          "evidence": [],
-          "label": null,
-          "refs": {},
-          "marks": [],
-          "density": "vừa",
-          "camera": "hold",
-          "sfx": [
-            {
-              "sound": "tick",
-              "at": 105.94
-            }
-          ],
-          "flags": [
-            "ghi chú: đây là khoảnh khắc then chốt: tick; e38 vẫn nằm trên bàn"
-          ],
-          "lands": [],
-          "clear": [],
-          "desk": [
-            "e24",
-            "e26",
-            "e38"
-          ],
-          "focus": null
-        },
-        {
-          "id": "01-27",
-          "vi": "Đó là số mẫu của riêng Omega, không phải số chiếc bán ra.",
-          "en": "",
-          "tag": "clear",
-          "claims": [
-            "c36"
-          ],
-          "kind": "fact",
-          "trace_row": "11.2",
-          "audio": {
-            "file": "voice-parts/s_027.mp3",
-            "start": 108.61,
-            "dur": 3.64
-          },
-          "evidence": [],
-          "label": null,
-          "refs": {},
-          "marks": [],
-          "density": "vừa",
-          "camera": "hold",
-          "sfx": [],
-          "flags": [],
-          "lands": [],
-          "clear": [],
-          "desk": [
-            "e24",
-            "e26",
-            "e38"
-          ],
-          "focus": null
-        },
-        {
-          "id": "01-28",
-          "vi": "Mình sẽ quay lại với nó.",
-          "en": "",
-          "tag": "clear",
-          "claims": [],
-          "kind": "transition",
-          "trace_row": "11.3",
-          "audio": {
-            "file": "voice-parts/s_028.mp3",
-            "start": 112.78,
-            "dur": 1.53
-          },
-          "evidence": [],
-          "label": null,
-          "refs": {},
-          "marks": [],
-          "density": "vừa",
-          "camera": "hold",
-          "sfx": [],
-          "flags": [],
-          "lands": [],
-          "clear": [],
-          "desk": [
-            "e24",
-            "e26",
-            "e38"
-          ],
-          "focus": null
-        },
-        {
-          "id": "01-29",
-          "vi": "Giữa lúc đó, các ngân hàng đã bơm tiền vào cả hai nhóm và muốn rút.",
-          "en": "",
-          "tag": "serious",
-          "claims": [
-            "c07"
-          ],
-          "kind": "fact",
-          "trace_row": "12.1",
-          "audio": {
-            "file": "voice-parts/s_029.mp3",
-            "start": 114.83,
-            "dur": 3.79
-          },
-          "evidence": [],
-          "label": null,
-          "refs": {},
-          "marks": [],
-          "density": "vừa",
-          "camera": "out",
-          "sfx": [],
-          "flags": [
-            "thiếu ảnh: câu dữ kiện, trace không có ảnh"
-          ],
-          "lands": [],
-          "clear": [],
-          "desk": [
-            "e24",
-            "e26",
-            "e38"
-          ],
-          "focus": null
-        },
-        {
-          "id": "01-30",
-          "vi": "Đầu năm một chín tám hai, họ cho nhóm Longines hoãn nợ tới giữa năm một chín tám ba.",
-          "en": "",
-          "tag": "serious",
-          "claims": [
-            "c07"
-          ],
-          "kind": "fact",
-          "trace_row": "12.2",
-          "audio": {
-            "file": "voice-parts/s_030.mp3",
-            "start": 119.14,
-            "dur": 4.6
-          },
-          "evidence": [
-            "e25"
-          ],
-          "label": null,
-          "refs": {
-            "e25": "ref: Feuille fédérale 14.9.1983"
-          },
-          "marks": [
-            {
-              "evidence": "e25",
-              "type": "circle",
-              "target": "\"jusqu'au 30 juin 1983\"",
-              "ink": "black",
-              "keyword": "hoãn nợ",
-              "at": "keyword",
-              "keyword_est": 121.68,
-              "start": 121.38,
-              "timing": "aligned",
-              "gloss": "đến 30.6.1983",
-              "box": [
-                [
-                  0.185,
-                  0.2,
-                  0.435,
-                  0.37
-                ]
-              ]
-            }
-          ],
-          "density": "vừa",
-          "camera": "in",
-          "sfx": [
-            {
-              "sound": "paper",
-              "at": 119.14
-            },
-            {
-              "sound": "pen",
-              "at": 121.38
-            }
-          ],
-          "flags": [
-            "căn từ ASR (mlx-whisper)"
-          ],
-          "lands": [
-            {
-              "evidence": "e25",
-              "at": 119.14
-            }
-          ],
-          "clear": [
-            {
-              "evidence": "e38",
-              "at": 119.14,
-              "how": "fade"
-            }
-          ],
-          "desk": [
-            "e24",
-            "e26",
-            "e25"
-          ],
-          "focus": "e25"
-        },
-        {
-          "id": "01-31",
-          "vi": "Theo SRF, đài truyền hình Thụy Sĩ, Nicolas Hayek lúc đầu là cố vấn cho các ngân hàng.",
-          "en": "",
-          "tag": "steady",
-          "claims": [
-            "c07",
-            "c32"
-          ],
-          "kind": "fact",
-          "trace_row": "13.1",
-          "audio": {
-            "file": "voice-parts/s_031.mp3",
-            "start": 124.26,
-            "dur": 5.38
-          },
-          "evidence": [
-            "e46"
-          ],
-          "label": null,
-          "refs": {
-            "e46": "ref: Hansjürg Zumstein, SRF DOK, 7.3.2019"
-          },
-          "marks": [
-            {
-              "evidence": "e46",
-              "type": "underline",
-              "target": "\"Anfänglich war er nur als Berater für die Banken tätig\"",
-              "ink": "black",
-              "keyword": "cố vấn",
-              "at": "keyword",
-              "keyword_est": 128.26,
-              "start": 127.96,
-              "timing": "aligned",
-              "gloss": "lúc đầu ông chỉ là cố vấn cho các ngân hàng",
-              "box": [
-                [
-                  0.51,
-                  0.14,
-                  0.94,
-                  0.38
-                ],
-                [
-                  0.035,
-                  0.42,
-                  0.55,
-                  0.68
-                ]
-              ]
-            }
-          ],
-          "density": "vừa",
-          "camera": "in",
-          "sfx": [
-            {
-              "sound": "paper",
-              "at": 124.26
-            },
-            {
-              "sound": "pen",
-              "at": 127.96
-            }
-          ],
-          "flags": [
-            "ghi chú: e46 chỉ chứng minh SRF ghi Hayek là cố vấn cho ngân hàng (\"Berater für die Banken\"); \"giao việc\" là c07 theo SRF, nên mark chỉ vào chữ \"nhà tư vấn\"",
-            "căn từ ASR (mlx-whisper)"
-          ],
-          "lands": [
-            {
-              "evidence": "e46",
-              "at": 124.26
-            }
-          ],
-          "clear": [],
-          "desk": [
-            "e24",
-            "e26",
-            "e25",
-            "e46"
-          ],
-          "focus": "e46"
-        },
-        {
-          "id": "01-32",
-          "vi": "Văn bản liên bang chỉ ghi rằng công ty Hayek Engineering, ở Zurich, được giao phân tích nhóm ấy.",
-          "en": "",
-          "tag": "steady",
-          "claims": [
-            "c07"
-          ],
-          "kind": "fact",
-          "trace_row": "13.2",
-          "audio": {
-            "file": "voice-parts/s_032.mp3",
-            "start": 130.16,
-            "dur": 5.45
-          },
-          "evidence": [
-            "e25"
-          ],
-          "label": null,
-          "refs": {
-            "e25": "ref: Feuille fédérale 14.9.1983"
-          },
-          "marks": [
-            {
-              "evidence": "e25",
-              "type": "underline",
-              "target": "\"Hayek Engineering SA à Zurich fut chargée d'analyser l'ASUAG\"",
-              "ink": "black",
-              "keyword": "Hayek Engineering",
-              "at": "keyword",
-              "keyword_est": 131.98,
-              "start": 131.68,
-              "timing": "aligned-approx",
-              "gloss": "Hayek Engineering ở Zurich được giao phân tích ASUAG",
-              "box": [
-                [
-                  0.085,
-                  0.5,
-                  0.85,
-                  0.63
-                ]
-              ]
-            }
-          ],
-          "density": "vừa",
-          "camera": "in",
-          "sfx": [
-            {
-              "sound": "pen",
-              "at": 131.68
-            }
-          ],
-          "flags": [
-            "ghi chú: e25 đã rơi ở 01-30, vẫn trên bàn",
-            "căn từ ASR (mlx-whisper)"
-          ],
-          "lands": [],
-          "clear": [],
-          "desk": [
-            "e24",
-            "e26",
-            "e25",
-            "e46"
-          ],
-          "focus": "e25"
-        },
-        {
-          "id": "01-33",
-          "vi": "Bản phân tích ấy viết gì thì chưa rõ.",
-          "en": "",
-          "tag": "steady",
-          "claims": [],
-          "kind": "fact",
-          "trace_row": "13.3",
-          "audio": {
-            "file": "voice-parts/s_033.mp3",
-            "start": 136.14,
-            "dur": 2.14
-          },
-          "evidence": [],
-          "label": null,
-          "refs": {},
-          "marks": [],
-          "density": "vừa",
-          "camera": "hold",
-          "sfx": [],
-          "flags": [],
-          "lands": [],
-          "clear": [],
-          "desk": [
-            "e24",
-            "e26",
-            "e25",
-            "e46"
-          ],
-          "focus": null
-        },
-        {
-          "id": "01-34",
-          "vi": "Chỉ cần nhớ cái tên này.",
-          "en": "",
-          "tag": "steady",
-          "claims": [],
-          "kind": "transition",
-          "trace_row": "13.4",
-          "audio": {
-            "file": "voice-parts/s_034.mp3",
-            "start": 138.8,
-            "dur": 1.44
-          },
-          "evidence": [],
-          "label": null,
-          "refs": {},
-          "marks": [],
-          "density": "vừa",
-          "camera": "hold",
-          "sfx": [],
-          "flags": [],
-          "lands": [],
-          "clear": [],
-          "desk": [
-            "e24",
-            "e26",
-            "e25",
-            "e46"
-          ],
-          "focus": null
-        },
-        {
-          "id": "01-35",
-          "vi": "Bây giờ bạn đặt mình vào chỗ ngân hàng.",
-          "en": "",
-          "tag": "curious",
-          "claims": [
-            "c07"
-          ],
-          "kind": "opinion",
-          "trace_row": "14.1",
-          "audio": {
-            "file": "voice-parts/s_035.mp3",
-            "start": 140.76,
-            "dur": 2.1
-          },
-          "evidence": [],
-          "label": null,
-          "refs": {},
-          "marks": [],
-          "density": "thưa",
-          "camera": "hold",
-          "sfx": [],
-          "flags": [
-            "ý kiến thiếu \"theo mình\": câu hỏi gửi người xem (loại 5), không có đáp án; chủ kênh quyết có thêm \"theo mình\" hay xác nhận ngoại lệ"
-          ],
-          "lands": [],
-          "clear": [
-            {
-              "evidence": "e24",
-              "at": 140.76,
-              "how": "fade"
-            },
-            {
-              "evidence": "e26",
-              "at": 140.76,
-              "how": "fade"
-            },
-            {
-              "evidence": "e25",
-              "at": 140.76,
-              "how": "fade"
-            },
-            {
-              "evidence": "e46",
-              "at": 140.76,
-              "how": "fade"
-            }
-          ],
-          "desk": [],
-          "focus": null
-        },
-        {
-          "id": "01-36",
-          "vi": "Hai tập đoàn đang sụt nặng.",
-          "en": "",
-          "tag": "curious",
-          "claims": [
-            "c07"
-          ],
-          "kind": "fact",
-          "trace_row": "14.2",
-          "audio": {
-            "file": "voice-parts/s_036.mp3",
-            "start": 143.37,
-            "dur": 1.46
-          },
-          "evidence": [],
-          "label": null,
-          "refs": {},
-          "marks": [],
-          "density": "thưa",
-          "camera": "hold",
-          "sfx": [],
-          "flags": [
-            "thiếu ảnh: bàn cố ý dọn trống cho câu hỏi người xem; chủ kênh duyệt"
-          ],
-          "lands": [],
-          "clear": [],
-          "desk": [],
-          "focus": null
-        },
-        {
-          "id": "01-37",
-          "vi": "Nợ của bạn nằm trong cả hai.",
-          "en": "",
-          "tag": "curious",
-          "claims": [
-            "c07"
-          ],
-          "kind": "fact",
-          "trace_row": "14.3",
-          "audio": {
-            "file": "voice-parts/s_037.mp3",
-            "start": 145.35,
-            "dur": 1.77
-          },
-          "evidence": [],
-          "label": null,
-          "refs": {},
-          "marks": [],
-          "density": "thưa",
-          "camera": "hold",
-          "sfx": [],
-          "flags": [
-            "thiếu ảnh: bàn cố ý dọn trống cho câu hỏi người xem; chủ kênh duyệt"
-          ],
-          "lands": [],
-          "clear": [],
-          "desk": [],
-          "focus": null
-        },
-        {
-          "id": "01-38",
-          "vi": "Bạn sẽ cứu, hay để chìm?",
-          "en": "",
-          "tag": "curious",
-          "claims": [
-            "c07"
-          ],
-          "kind": "opinion",
-          "trace_row": "14.4",
-          "audio": {
-            "file": "voice-parts/s_038.mp3",
-            "start": 147.65,
-            "dur": 1.79
-          },
-          "evidence": [],
-          "label": null,
-          "refs": {},
-          "marks": [],
-          "density": "thưa",
-          "camera": "hold",
-          "sfx": [],
-          "flags": [
-            "ý kiến thiếu \"theo mình\": như 01-35"
-          ],
-          "lands": [],
-          "clear": [],
-          "desk": [],
-          "focus": null
-        },
-        {
-          "id": "01-39",
-          "vi": "Tháng Một năm một chín tám ba, theo SRF, vài người thân tín họp kín ở một khách sạn tại Interlaken.",
-          "en": "",
-          "tag": "quiet",
-          "claims": [
-            "c31"
-          ],
-          "kind": "fact",
-          "trace_row": "15.1",
-          "audio": {
-            "file": "voice-parts/s_039.mp3",
-            "start": 149.96,
-            "dur": 5.8
-          },
-          "evidence": [
-            "e45",
-            "e15"
-          ],
-          "label": "ảnh 2011, không phải cuộc họp",
-          "refs": {
-            "e45": "ref: Hansjürg Zumstein, SRF DOK, 7.3.2019",
-            "e15": "ref: Claude Schild, 2011, CC BY-SA 3.0"
-          },
-          "marks": [
-            {
-              "evidence": "e45",
-              "type": "underline",
-              "target": "\"Eine Geheimsitzung im noblen Hotel Viktoria-Jungfrau\"",
-              "ink": "black",
-              "keyword": "họp kín",
-              "at": "keyword",
-              "keyword_est": 153.4,
-              "start": 153.1,
-              "timing": "aligned-approx",
-              "gloss": "một cuộc họp kín ở khách sạn Viktoria-Jungfrau sang trọng",
-              "box": [
-                [
-                  0.365,
-                  0.54,
-                  0.9,
-                  0.73
-                ],
-                [
-                  0.035,
-                  0.73,
-                  0.27,
-                  0.91
-                ]
-              ]
-            },
-            {
-              "evidence": "e15",
-              "type": "circle",
-              "target": "chữ VICTORIA trên mái toà nhà",
-              "ink": "black",
-              "keyword": "khách sạn",
-              "at": "keyword",
-              "keyword_est": 154.22,
-              "start": 153.92,
-              "timing": "aligned",
-              "gloss": null,
-              "box": [
-                [
-                  0.14,
-                  0.15,
-                  0.37,
-                  0.28
-                ]
-              ]
-            }
-          ],
-          "density": "thưa",
-          "camera": "in",
-          "sfx": [
-            {
-              "sound": "paper",
-              "at": 149.96
-            },
-            {
-              "sound": "paper",
-              "at": 151.16
-            },
-            {
-              "sound": "pen",
-              "at": 153.1
-            },
-            {
-              "sound": "pen",
-              "at": 153.92
-            }
-          ],
-          "flags": [
-            "ghi chú: e15 là ảnh khách sạn 2011, không phải cuộc họp; nhãn tay \"ảnh 2011, không phải cuộc họp\". Tên VICTORIA trên ảnh lấy từ SRF (e45, c31), lời chỉ nói \"một khách sạn\"",
-            "căn từ ASR (mlx-whisper)"
-          ],
-          "lands": [
-            {
-              "evidence": "e45",
-              "at": 149.96
-            },
-            {
-              "evidence": "e15",
-              "at": 151.16
-            }
-          ],
-          "clear": [],
-          "desk": [
-            "e45",
-            "e15"
-          ],
-          "focus": "e45",
-          "label_for": [
-            "e15"
-          ]
-        },
-        {
-          "id": "01-40",
-          "vi": "Trên bàn có ba phương án.",
-          "en": "",
-          "tag": "quiet",
-          "claims": [
-            "c31"
-          ],
-          "kind": "fact",
-          "trace_row": "15.2",
-          "audio": {
-            "file": "voice-parts/s_040.mp3",
-            "start": 156.28,
-            "dur": 1.48
-          },
-          "evidence": [],
-          "label": null,
-          "refs": {},
-          "marks": [],
-          "density": "thưa",
-          "camera": "hold",
-          "sfx": [],
-          "flags": [],
-          "lands": [],
-          "clear": [],
-          "desk": [
-            "e45",
-            "e15"
-          ],
-          "focus": null
-        },
-        {
-          "id": "01-41",
-          "vi": "Họ chọn cái nào?",
-          "en": "",
-          "tag": "quiet",
-          "claims": [],
-          "kind": "transition",
-          "trace_row": "15.3",
-          "audio": {
-            "file": "voice-parts/s_041.mp3",
-            "start": 158.28,
-            "dur": 1.11
-          },
-          "evidence": [],
-          "label": null,
-          "refs": {},
-          "marks": [],
-          "density": "thưa",
-          "camera": "hold",
-          "sfx": [
-            {
-              "sound": "tick",
-              "at": 158.28
-            }
-          ],
-          "flags": [],
-          "lands": [],
-          "clear": [],
-          "desk": [
-            "e45",
-            "e15"
-          ],
-          "focus": null
-        }
-      ],
-      "timing_note": "Thời điểm câu tính từ độ dài thật của voice-parts (ffprobe) + gap 0,522 s. Thời điểm nét mực căn bằng mlx-whisper (word timestamps, từng câu), nét bắt đầu 0.3 s trước từ khoá; 'aligned-approx' = whisper nghe từ khoá khác chữ (số, tên riêng) nên lấy theo từ whisper ở cùng vị trí."
+     "from": "01-1",
+     "to": "01-9",
+     "start": 0.0,
+     "dur": 37.53
+    },
+    {
+     "from": "01-10",
+     "to": "01-21",
+     "start": 38.06,
+     "dur": 50.06
+    },
+    {
+     "from": "01-22",
+     "to": "01-29",
+     "start": 88.64,
+     "dur": 29.98
+    },
+    {
+     "from": "01-30",
+     "to": "01-41",
+     "start": 119.14,
+     "dur": 40.25
     }
-  ]
+   ],
+   "lines": [
+    {
+     "id": "01-1",
+     "vi": "Năm một chín bảy bốn, nhóm Omega, chủ của Omega và Tissot, bán hơn mười hai triệu chiếc đồng hồ.",
+     "en": "",
+     "tag": "serious",
+     "claims": [
+      "c06"
+     ],
+     "kind": "fact",
+     "trace_row": "1.1",
+     "audio": {
+      "file": "voice-parts/s_001.mp3",
+      "start": 0.0,
+      "dur": 6.19
+     },
+     "evidence": [
+      "e47"
+     ],
+     "label": null,
+     "refs": {
+      "e47": "ref: Donzé, Neuchâtel 2011 (PDF tiếng Pháp)"
+     },
+     "marks": [
+      {
+       "evidence": "e47",
+       "type": "circle",
+       "target": "\"12.4 millions\"",
+       "ink": "black",
+       "keyword": "mười hai triệu",
+       "at": "keyword",
+       "keyword_est": 4.86,
+       "start": 4.56,
+       "timing": "aligned-approx",
+       "gloss": "12,4 triệu",
+       "box": [
+        [
+         0.835,
+         0.37,
+         0.97,
+         0.55
+        ]
+       ]
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 0.0
+      },
+      {
+       "sound": "pen",
+       "at": 4.56
+      }
+     ],
+     "flags": [
+      "căn từ ASR (mlx-whisper)",
+      "ghi chú: e47 là trang Donzé 2011 bản Pháp (số của SSIH, trích Fallet 2003); bản Anh trong research chưa mở được, số khớp"
+     ],
+     "lands": [
+      {
+       "evidence": "e47",
+       "at": 0.0
+      }
+     ],
+     "clear": [],
+     "desk": [
+      "e47"
+     ],
+     "focus": "e47"
+    },
+    {
+     "id": "01-2",
+     "vi": "Tám năm sau, họ chỉ còn bán khoảng hai triệu.",
+     "en": "",
+     "tag": "serious",
+     "claims": [
+      "c06"
+     ],
+     "kind": "fact",
+     "trace_row": "1.2",
+     "audio": {
+      "file": "voice-parts/s_002.mp3",
+      "start": 6.71,
+      "dur": 2.7
+     },
+     "evidence": [
+      "e47"
+     ],
+     "label": null,
+     "refs": {
+      "e47": "ref: Donzé, Neuchâtel 2011 (PDF tiếng Pháp)"
+     },
+     "marks": [
+      {
+       "evidence": "e47",
+       "type": "circle",
+       "target": "\"1.9 million de pièces\"",
+       "ink": "black",
+       "keyword": "hai triệu",
+       "at": "keyword",
+       "keyword_est": 8.83,
+       "start": 8.53,
+       "timing": "aligned-approx",
+       "gloss": "1,9 triệu chiếc",
+       "box": [
+        [
+         0.0,
+         0.5,
+         0.23,
+         0.7
+        ]
+       ]
+      }
+     ],
+     "density": "thưa",
+     "camera": "hold",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 8.53
+      }
+     ],
+     "flags": [
+      "căn từ ASR (mlx-whisper)"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e47"
+     ],
+     "focus": "e47"
+    },
+    {
+     "id": "01-3",
+     "vi": "Theo mình, cả ngành đồng hồ Thụy Sĩ suýt biến mất.",
+     "en": "",
+     "tag": "serious",
+     "claims": [
+      "c03",
+      "c05"
+     ],
+     "kind": "fact",
+     "trace_row": "2.1",
+     "audio": {
+      "file": "voice-parts/s_003.mp3",
+      "start": 9.93,
+      "dur": 2.66
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "out",
+     "sfx": [],
+     "flags": [
+      "thiếu ảnh: câu dữ kiện, trace không có ảnh",
+      "kiểm nguồn: \"suýt biến mất\" mạnh hơn nguồn (c03 mất hơn nửa việc làm; c05 hai nhóm dùng khoảng một nửa lao động). Đóng: chạy channel-script-honesty-check, chủ kênh quyết chữ"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e47"
+     ],
+     "focus": null
+    },
+    {
+     "id": "01-4",
+     "vi": "Câu chuyện người ta hay kể là một chiếc đồng hồ nhựa tên Swatch đã cứu cả ngành.",
+     "en": "",
+     "tag": "serious",
+     "claims": [
+      "c23"
+     ],
+     "kind": "fact",
+     "trace_row": "2.2",
+     "audio": {
+      "file": "voice-parts/s_004.mp3",
+      "start": 13.12,
+      "dur": 3.86
+     },
+     "evidence": [
+      "e35"
+     ],
+     "label": null,
+     "refs": {
+      "e35": "ref: Donzé, Neuchâtel 2011 (PDF tiếng Pháp)"
+     },
+     "marks": [
+      {
+       "evidence": "e35",
+       "type": "circle",
+       "target": "\"légende de la Swatch\"",
+       "ink": "black",
+       "keyword": "Swatch",
+       "at": "keyword",
+       "keyword_est": 15.78,
+       "start": 15.48,
+       "timing": "aligned-approx",
+       "gloss": "\"huyền thoại Swatch\"",
+       "box": [
+        [
+         0.62,
+         0.4,
+         0.86,
+         0.5
+        ]
+       ]
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 13.12
+      },
+      {
+       "sound": "pen",
+       "at": 15.48
+      }
+     ],
+     "flags": [
+      "căn từ ASR (mlx-whisper)",
+      "ghi chú: e35 là trang Donzé tiếng Pháp; lời kể \"chiếc đồng hồ nhựa… cứu cả ngành\" khớp câu \"légende de la Swatch\" trên ảnh"
+     ],
+     "lands": [
+      {
+       "evidence": "e35",
+       "at": 13.12
+      }
+     ],
+     "clear": [],
+     "desk": [
+      "e47",
+      "e35"
+     ],
+     "focus": "e35"
+    },
+    {
+     "id": "01-5",
+     "vi": "Theo một sử gia, vai trò của nó bị thổi phồng.",
+     "en": "",
+     "tag": "serious",
+     "claims": [
+      "c23",
+      "c24"
+     ],
+     "kind": "fact",
+     "trace_row": "2.3",
+     "audio": {
+      "file": "voice-parts/s_005.mp3",
+      "start": 17.5,
+      "dur": 2.83
+     },
+     "evidence": [
+      "e35"
+     ],
+     "label": null,
+     "refs": {
+      "e35": "ref: Donzé, Neuchâtel 2011 (PDF tiếng Pháp)"
+     },
+     "marks": [],
+     "density": "thưa",
+     "camera": "hold",
+     "sfx": [],
+     "flags": [
+      "ghi chú: \"phần lớn là sai\" dựa trên c24 (Swatch không giữ vai trò áp đảo; số 16% ở e37, chưa dùng); e35 chỉ mô tả huyền thoại, không tự nó nói huyền thoại sai. Ảnh e35 còn trên bàn"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e47",
+      "e35"
+     ],
+     "focus": null
+    },
+    {
+     "id": "01-6",
+     "vi": "Nhóm ở đây là công ty mẹ, còn Omega chỉ là một hãng trong nhóm.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c01"
+     ],
+     "kind": "fact",
+     "trace_row": "3.1",
+     "audio": {
+      "file": "voice-parts/s_006.mp3",
+      "start": 20.85,
+      "dur": 3.94
+     },
+     "evidence": [
+      "e09"
+     ],
+     "label": null,
+     "refs": {
+      "e09": "ref: Wikimedia Commons, 2022, CC BY-SA 4.0"
+     },
+     "marks": [
+      {
+       "evidence": "e09",
+       "type": "circle",
+       "target": "chữ OMEGA đỏ trên cửa vào (dưới tầng ba có \"…NTRES OMEGA\", cột đèn che chữ A)",
+       "ink": "black",
+       "keyword": "Omega chỉ",
+       "at": "keyword",
+       "keyword_est": 22.83,
+       "start": 22.53,
+       "timing": "aligned",
+       "gloss": null,
+       "box": [
+        [
+         0.352,
+         0.548,
+         0.415,
+         0.58
+        ]
+       ]
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 20.85
+      },
+      {
+       "sound": "pen",
+       "at": 22.53
+      }
+     ],
+     "flags": [
+      "ghi chú: e10 (TISSOT) không đặt vì câu không nói Tissot; Tissot nằm ở câu 01-1",
+      "căn từ ASR (mlx-whisper)"
+     ],
+     "lands": [
+      {
+       "evidence": "e09",
+       "at": 20.85
+      }
+     ],
+     "clear": [
+      {
+       "evidence": "e35",
+       "at": 20.85,
+       "how": "fade"
+      }
+     ],
+     "desk": [
+      "e47",
+      "e09"
+     ],
+     "focus": "e09"
+    },
+    {
+     "id": "01-7",
+     "vi": "Số liệu là của sử gia Pierre-Yves Donzé.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c06"
+     ],
+     "kind": "fact",
+     "trace_row": "3.2",
+     "audio": {
+      "file": "voice-parts/s_007.mp3",
+      "start": 25.31,
+      "dur": 2.81
+     },
+     "evidence": [
+      "e47"
+     ],
+     "label": null,
+     "refs": {
+      "e47": "ref: Donzé, Neuchâtel 2011 (PDF tiếng Pháp)"
+     },
+     "marks": [],
+     "density": "thưa",
+     "camera": "hold",
+     "sfx": [],
+     "flags": [
+      "ghi chú: e47 còn trên bàn làm ảnh nguồn của \"số liệu là của Donzé\"; không có nét mực (tên tác giả không nằm trong crop, nằm ở dòng ref)"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e47",
+      "e09"
+     ],
+     "focus": null
+    },
+    {
+     "id": "01-8",
+     "vi": "Năm một chín bảy mươi, cả ngành có chừng chín mươi nghìn người làm đồng hồ.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c04"
+     ],
+     "kind": "fact",
+     "trace_row": "4.1",
+     "audio": {
+      "file": "voice-parts/s_008.mp3",
+      "start": 28.64,
+      "dur": 3.59
+     },
+     "evidence": [
+      "e48"
+     ],
+     "label": null,
+     "refs": {
+      "e48": "ref: Donzé, Revista de Historia Industrial 66, 2017"
+     },
+     "marks": [
+      {
+       "evidence": "e48",
+       "type": "circle",
+       "target": "\"some 90,000 workers that year\"",
+       "ink": "black",
+       "keyword": "chín mươi nghìn",
+       "at": "keyword",
+       "keyword_est": 30.72,
+       "start": 30.42,
+       "timing": "aligned-approx",
+       "gloss": "khoảng 90.000 người làm việc năm đó",
+       "box": [
+        [
+         0.47,
+         0.27,
+         0.86,
+         0.45
+        ]
+       ]
+      }
+     ],
+     "density": "vừa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 28.64
+      },
+      {
+       "sound": "pen",
+       "at": 30.42
+      }
+     ],
+     "flags": [
+      "ghi chú: e48 là Donzé 2017 (tiếng Anh), đỉnh 1970 của cả ngành; e32b (76 388 → 38 151) không dùng vì không có hàng 1970",
+      "căn từ ASR (mlx-whisper)"
+     ],
+     "lands": [
+      {
+       "evidence": "e48",
+       "at": 28.64
+      }
+     ],
+     "clear": [],
+     "desk": [
+      "e47",
+      "e09",
+      "e48"
+     ],
+     "focus": "e48"
+    },
+    {
+     "id": "01-9",
+     "vi": "Chính phủ Thụy Sĩ lúc đó cũng thừa nhận: trong một thập niên, hơn một nửa việc làm ấy đã mất.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c03"
+     ],
+     "kind": "fact",
+     "trace_row": "4.2",
+     "audio": {
+      "file": "voice-parts/s_009.mp3",
+      "start": 32.76,
+      "dur": 4.77
+     },
+     "evidence": [
+      "e20",
+      "e24"
+     ],
+     "label": null,
+     "refs": {
+      "e20": "ref: Feuille fédérale 14.9.1983, trang bìa",
+      "e24": "ref: Feuille fédérale 14.9.1983"
+     },
+     "marks": [
+      {
+       "evidence": "e24",
+       "type": "circle",
+       "target": "\"le nombre des emplois a diminué de plus de moitié\"",
+       "ink": "black",
+       "keyword": "hơn một nửa",
+       "at": "keyword",
+       "keyword_est": 35.9,
+       "start": 35.6,
+       "timing": "aligned",
+       "gloss": "số việc làm đã giảm hơn một nửa",
+       "box": [
+        [
+         0.565,
+         0.26,
+         0.92,
+         0.47
+        ],
+        [
+         0.04,
+         0.5,
+         0.3,
+         0.69
+        ]
+       ]
+      }
+     ],
+     "density": "đầy",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 32.76
+      },
+      {
+       "sound": "paper",
+       "at": 33.46
+      },
+      {
+       "sound": "pen",
+       "at": 35.6
+      }
+     ],
+     "flags": [
+      "ảnh chưa kiểm 9:16: e20 (bìa) chưa kiểm cỡ đọc; e20 không khoanh chữ nên rủi ro thấp. Thứ tự rơi: e20 trước, e24 sau",
+      "căn từ ASR (mlx-whisper)"
+     ],
+     "lands": [
+      {
+       "evidence": "e20",
+       "at": 32.76
+      },
+      {
+       "evidence": "e24",
+       "at": 33.46
+      }
+     ],
+     "clear": [],
+     "desk": [
+      "e47",
+      "e09",
+      "e48",
+      "e20",
+      "e24"
+     ],
+     "focus": "e24"
+    },
+    {
+     "id": "01-10",
+     "vi": "Hai nhóm lớn nhất của ngành cùng sụt nặng.",
+     "en": "",
+     "tag": "clear",
+     "claims": [
+      "c05",
+      "c06",
+      "c08"
+     ],
+     "kind": "fact",
+     "trace_row": "5.1",
+     "audio": {
+      "file": "voice-parts/s_010.mp3",
+      "start": 38.06,
+      "dur": 2.12
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "đầy",
+     "camera": "out",
+     "sfx": [],
+     "flags": [
+      "thiếu ảnh: câu dữ kiện, trace không có ảnh"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e47",
+      "e09",
+      "e48",
+      "e20",
+      "e24"
+     ],
+     "focus": null
+    },
+    {
+     "id": "01-11",
+     "vi": "Nhóm Omega là một.",
+     "en": "",
+     "tag": "clear",
+     "claims": [
+      "c01"
+     ],
+     "kind": "fact",
+     "trace_row": "5.2",
+     "audio": {
+      "file": "voice-parts/s_011.mp3",
+      "start": 40.7,
+      "dur": 1.45
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "đầy",
+     "camera": "out",
+     "sfx": [],
+     "flags": [],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e47",
+      "e09",
+      "e48",
+      "e20",
+      "e24"
+     ],
+     "focus": null
+    },
+    {
+     "id": "01-12",
+     "vi": "Nhóm kia làm máy và linh kiện, trong đó có hãng Longines.",
+     "en": "",
+     "tag": "clear",
+     "claims": [
+      "c02"
+     ],
+     "kind": "fact",
+     "trace_row": "5.3",
+     "audio": {
+      "file": "voice-parts/s_012.mp3",
+      "start": 42.67,
+      "dur": 3.28
+     },
+     "evidence": [
+      "e18"
+     ],
+     "label": null,
+     "refs": {
+      "e18": "ref: Walter Mittelholzer, 1925, public domain, ETH-BIB"
+     },
+     "marks": [],
+     "density": "đầy",
+     "camera": "hold",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 42.67
+      }
+     ],
+     "flags": [
+      "ghi chú: ảnh e18 chụp 1925; lời không nói năm. Nhãn ref ghi \"1925\""
+     ],
+     "lands": [
+      {
+       "evidence": "e18",
+       "at": 42.67
+      }
+     ],
+     "clear": [],
+     "desk": [
+      "e47",
+      "e09",
+      "e48",
+      "e20",
+      "e24",
+      "e18"
+     ],
+     "focus": "e18"
+    },
+    {
+     "id": "01-13",
+     "vi": "Mình gọi nó là nhóm Longines.",
+     "en": "",
+     "tag": "clear",
+     "claims": [],
+     "kind": "transition",
+     "trace_row": "5.4",
+     "audio": {
+      "file": "voice-parts/s_013.mp3",
+      "start": 46.48,
+      "dur": 1.82
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "đầy",
+     "camera": "hold",
+     "sfx": [],
+     "flags": [],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e47",
+      "e09",
+      "e48",
+      "e20",
+      "e24",
+      "e18"
+     ],
+     "focus": null
+    },
+    {
+     "id": "01-14",
+     "vi": "Theo con số chính phủ công bố, đến cuối năm một chín tám hai, nhóm Longines lỗ đến mức vốn của chủ không còn đồng nào.",
+     "en": "",
+     "tag": "serious",
+     "claims": [
+      "c08"
+     ],
+     "kind": "fact",
+     "trace_row": "6.1",
+     "audio": {
+      "file": "voice-parts/s_014.mp3",
+      "start": 48.82,
+      "dur": 6.24
+     },
+     "evidence": [
+      "e26"
+     ],
+     "label": null,
+     "refs": {
+      "e26": "ref: Feuille fédérale 14.9.1983"
+     },
+     "marks": [
+      {
+       "evidence": "e26",
+       "type": "underline",
+       "target": "\"Cette perte était supérieure à ses fonds propres qui atteignaient 134 millions\"",
+       "ink": "black",
+       "keyword": "vốn của chủ",
+       "at": "keyword",
+       "keyword_est": 53.5,
+       "start": 53.2,
+       "timing": "aligned",
+       "gloss": "khoản lỗ lớn hơn vốn chủ (134 triệu)",
+       "box": [
+        [
+         0.215,
+         0.14,
+         0.945,
+         0.26
+        ],
+        [
+         0.085,
+         0.26,
+         0.34,
+         0.38
+        ]
+       ]
+      }
+     ],
+     "density": "chồng",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 48.82
+      },
+      {
+       "sound": "pen",
+       "at": 53.2
+      }
+     ],
+     "flags": [
+      "ghi chú: e26 trong khung còn hiện câu \"endettement de 22,5 millions\" (c27 tranh cãi, lời không đọc). Ảnh không được cắt (R4.5)",
+      "căn từ ASR (mlx-whisper)"
+     ],
+     "lands": [
+      {
+       "evidence": "e26",
+       "at": 48.82
+      }
+     ],
+     "clear": [],
+     "desk": [
+      "e47",
+      "e09",
+      "e48",
+      "e20",
+      "e24",
+      "e18",
+      "e26"
+     ],
+     "focus": "e26"
+    },
+    {
+     "id": "01-15",
+     "vi": "Vậy cái gì đẩy ngành vào chỗ này?",
+     "en": "",
+     "tag": "curious",
+     "claims": [],
+     "kind": "transition",
+     "trace_row": "7.1",
+     "audio": {
+      "file": "voice-parts/s_015.mp3",
+      "start": 55.58,
+      "dur": 1.97
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "hold",
+     "sfx": [],
+     "flags": [],
+     "lands": [],
+     "clear": [
+      {
+       "evidence": "e47",
+       "at": 55.58,
+       "how": "fade"
+      },
+      {
+       "evidence": "e09",
+       "at": 55.58,
+       "how": "fade"
+      },
+      {
+       "evidence": "e20",
+       "at": 55.58,
+       "how": "fade"
+      },
+      {
+       "evidence": "e18",
+       "at": 55.58,
+       "how": "fade"
+      },
+      {
+       "evidence": "e48",
+       "at": 55.58,
+       "how": "fade"
+      }
+     ],
+     "desk": [
+      "e24",
+      "e26"
+     ],
+     "focus": null
+    },
+    {
+     "id": "01-16",
+     "vi": "Câu trả lời quen thuộc là đồng hồ quartz, loại chạy bằng pin, của Nhật; hai chiếc Omega minh hoạ, một quartz một cơ, chỉ để làm hình.",
+     "en": "",
+     "tag": "curious",
+     "claims": [
+      "c35"
+     ],
+     "kind": "fact",
+     "trace_row": "7.2",
+     "audio": {
+      "file": "voice-parts/s_016.mp3",
+      "start": 58.07,
+      "dur": 7.45
+     },
+     "evidence": [
+      "e43",
+      "e44"
+     ],
+     "label": "minh hoạ",
+     "refs": {
+      "e43": "ref: EMore98, 2024, CC BY-SA 4.0",
+      "e44": "ref: Fourdee, 2007, public domain"
+     },
+     "marks": [],
+     "density": "vừa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 58.07
+      },
+      {
+       "sound": "pen",
+       "at": 58.27,
+       "dur": 1.61,
+       "ink": true
+      },
+      {
+       "sound": "paper",
+       "at": 58.77
+      },
+      {
+       "sound": "pen",
+       "at": 59.27,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 60.27,
+       "dur": 1.33,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 63.57,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 64.02,
+       "dur": 0.5,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "nhãn minh hoạ đã nằm trong lời (thêm 2026-12-15): \"hai chiếc Omega trên bàn, một quartz một cơ, chỉ để minh hoạ\". Đã render lại (2026-12-15)",
+      "ghi chú: e43 (quartz, ảnh 2024) và e44 (cơ, ảnh 2007, 800×889: không zoom sát) là Omega, không phải Seiko; nhãn tay \"minh hoạ\"",
+      "nét vẽ: nhóm gQuartz (mực độc lập trên giấy)"
+     ],
+     "lands": [
+      {
+       "evidence": "e43",
+       "at": 58.07,
+       "w": 288,
+       "dx": -250
+      },
+      {
+       "evidence": "e44",
+       "at": 58.77,
+       "w": 432,
+       "dx": 190,
+       "same_row": true
+      }
+     ],
+     "clear": [],
+     "desk": [
+      "e24",
+      "e26",
+      "e43",
+      "e44"
+     ],
+     "focus": "e44",
+     "label_for": [
+      "e43",
+      "e44"
+     ],
+     "ink": [
+      {
+       "id": "gQuartz",
+       "start": 58.07,
+       "w": 960,
+       "h": 500,
+       "items": [
+        {
+         "k": "text",
+         "text": "câu trả lời quen thuộc:",
+         "x": 0,
+         "y": -60,
+         "s": 44,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 58.27,
+         "t1": 59.88
+        },
+        {
+         "k": "text",
+         "text": "quartz",
+         "x": 0,
+         "y": 55,
+         "s": 100,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 59.27,
+         "t1": 59.77
+        },
+        {
+         "k": "text",
+         "text": "chạy pin · của Nhật",
+         "x": 0,
+         "y": 130,
+         "s": 50,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 60.27,
+         "t1": 61.6
+        },
+        {
+         "k": "text",
+         "text": "quartz",
+         "x": -250,
+         "y": -190,
+         "s": 58,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 63.57,
+         "t1": 64.07
+        },
+        {
+         "k": "text",
+         "text": "cơ",
+         "x": 190,
+         "y": -190,
+         "s": 58,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 64.02,
+         "t1": 64.52
+        },
+        {
+         "k": "wave",
+         "c": "black",
+         "from": [
+          -150,
+          20
+         ],
+         "to": [
+          150,
+          12
+         ],
+         "t0": 66.55,
+         "t1": 67.15
+        },
+        {
+         "k": "text",
+         "text": "Donzé:",
+         "x": -330,
+         "y": 235,
+         "s": 58,
+         "c": "black",
+         "a": "left",
+         "r": 0,
+         "t0": 66.4,
+         "t1": 66.9
+        },
+        {
+         "k": "text",
+         "text": "“huyền thoại”",
+         "x": -140,
+         "y": 235,
+         "s": 70,
+         "c": "black",
+         "a": "left",
+         "r": 0,
+         "t0": 67.75,
+         "t1": 68.66
+        }
+       ]
+      }
+     ],
+     "frame": [
+      "e43",
+      "e44",
+      "gQuartz"
+     ]
+    },
+    {
+     "id": "01-17",
+     "vi": "Nhưng theo Donzé, đó là một huyền thoại.",
+     "en": "",
+     "tag": "curious",
+     "claims": [
+      "c35"
+     ],
+     "kind": "fact",
+     "trace_row": "7.3",
+     "audio": {
+      "file": "voice-parts/s_017.mp3",
+      "start": 66.05,
+      "dur": 2.53
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "vừa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 66.4,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 66.55,
+       "dur": 0.6,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 67.75,
+       "dur": 0.91,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "thiếu ảnh: câu dữ kiện, trace không có ảnh"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e24",
+      "e26",
+      "e43",
+      "e44"
+     ],
+     "focus": null,
+     "frame": [
+      "e43",
+      "e44",
+      "gQuartz"
+     ]
+    },
+    {
+     "id": "01-18",
+     "vi": "Để xem quartz có phải thủ phạm không, mình lùi về cuối thập niên sáu mươi.",
+     "en": "",
+     "tag": "steady",
+     "claims": [],
+     "kind": "transition",
+     "trace_row": "8.1",
+     "audio": {
+      "file": "voice-parts/s_018.mp3",
+      "start": 69.1,
+      "dur": 3.87
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "vừa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 69.7,
+       "dur": 1.68,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 71.0,
+       "dur": 0.9,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 71.5,
+       "dur": 1.0,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 72.1,
+       "dur": 0.2,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 72.3,
+       "dur": 0.5,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "nét vẽ: nhóm gTime (mực độc lập trên giấy)"
+     ],
+     "lands": [],
+     "clear": [
+      {
+       "evidence": "gQuartz",
+       "at": 69.1,
+       "how": "fade",
+       "ink": true
+      },
+      {
+       "evidence": "e43",
+       "at": 69.1,
+       "how": "fade",
+       "ink": true
+      },
+      {
+       "evidence": "e44",
+       "at": 69.1,
+       "how": "fade",
+       "ink": true
+      }
+     ],
+     "desk": [
+      "e24",
+      "e26"
+     ],
+     "focus": null,
+     "ink": [
+      {
+       "id": "gTime",
+       "start": 69.1,
+       "w": 960,
+       "h": 780,
+       "items": [
+        {
+         "k": "text",
+         "text": "lùi về cuối những năm 60",
+         "x": 0,
+         "y": -340,
+         "s": 46,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 69.7,
+         "t1": 71.38
+        },
+        {
+         "k": "arrow",
+         "c": "black",
+         "from": [
+          400,
+          -300
+         ],
+         "to": [
+          -120,
+          -300
+         ],
+         "t0": 71.0,
+         "t1": 71.9
+        },
+        {
+         "k": "line",
+         "c": "black",
+         "from": [
+          -455,
+          40
+         ],
+         "to": [
+          455,
+          40
+         ],
+         "t0": 71.5,
+         "t1": 72.5
+        },
+        {
+         "k": "line",
+         "c": "black",
+         "from": [
+          -440.0,
+          22
+         ],
+         "to": [
+          -440.0,
+          58
+         ],
+         "t0": 72.1,
+         "t1": 72.3
+        },
+        {
+         "k": "text",
+         "text": "1960",
+         "x": -420.0,
+         "y": 108,
+         "s": 46,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 72.3,
+         "t1": 72.8
+        },
+        {
+         "k": "line",
+         "c": "black",
+         "from": [
+          -123.19999999999999,
+          22
+         ],
+         "to": [
+          -123.19999999999999,
+          58
+         ],
+         "t0": 73.59,
+         "t1": 73.79
+        },
+        {
+         "k": "text",
+         "text": "1969",
+         "x": -123.19999999999999,
+         "y": 108,
+         "s": 46,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 73.69,
+         "t1": 74.19
+        },
+        {
+         "k": "watch",
+         "c": "black",
+         "ctr": [
+          -123.19999999999999,
+          215
+         ],
+         "r": 50,
+         "t0": 74.19,
+         "t1": 75.39
+        },
+        {
+         "k": "circle",
+         "c": "black",
+         "ctr": [
+          -123.19999999999999,
+          40
+         ],
+         "rx": 26,
+         "ry": 26,
+         "t0": 75.39,
+         "t1": 75.99
+        },
+        {
+         "k": "text",
+         "text": "Seiko · quartz đầu tiên",
+         "x": -103.19999999999999,
+         "y": 345,
+         "s": 44,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 75.29,
+         "t1": 76.9
+        },
+        {
+         "k": "text",
+         "text": "(hình phác)",
+         "x": -123.19999999999999,
+         "y": 380,
+         "s": 30,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 76.39,
+         "t1": 77.16
+        },
+        {
+         "k": "line",
+         "c": "black",
+         "from": [
+          228.80000000000007,
+          22
+         ],
+         "to": [
+          228.80000000000007,
+          58
+         ],
+         "t0": 77.85,
+         "t1": 78.05
+        },
+        {
+         "k": "text",
+         "text": "1979",
+         "x": 228.80000000000007,
+         "y": 108,
+         "s": 46,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 77.95,
+         "t1": 78.45
+        },
+        {
+         "k": "curve",
+         "c": "black",
+         "pts": [
+          [
+           -123.19999999999999,
+           -30
+          ],
+          [
+           309,
+           -30
+          ],
+          [
+           420,
+           -230
+          ]
+         ],
+         "t0": 79.25,
+         "t1": 80.55
+        },
+        {
+         "k": "curve",
+         "c": "black",
+         "pts": [
+          [
+           -123.19999999999999,
+           -230
+          ],
+          [
+           309,
+           -230
+          ],
+          [
+           420,
+           -40
+          ]
+         ],
+         "t0": 79.45,
+         "t1": 80.75
+        },
+        {
+         "k": "text",
+         "text": "quartz",
+         "x": 345,
+         "y": -250,
+         "s": 46,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 79.55,
+         "t1": 80.05
+        },
+        {
+         "k": "text",
+         "text": "cơ",
+         "x": 380,
+         "y": -2,
+         "s": 46,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 80.05,
+         "t1": 80.55
+        },
+        {
+         "k": "circle",
+         "c": "black",
+         "ctr": [
+          229,
+          -135
+         ],
+         "rx": 34,
+         "ry": 34,
+         "t0": 80.45,
+         "t1": 81.15
+        },
+        {
+         "k": "text",
+         "text": "quartz vượt cơ",
+         "x": 229,
+         "y": 165,
+         "s": 46,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 80.75,
+         "t1": 81.73
+        },
+        {
+         "k": "text",
+         "text": "Thụy Sĩ đã khủng hoảng sâu",
+         "x": 229,
+         "y": 235,
+         "s": 40,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 82.15,
+         "t1": 83.97
+        },
+        {
+         "k": "text",
+         "text": "(hình phác, không theo số liệu)",
+         "x": -470,
+         "y": -258,
+         "s": 28,
+         "c": "black",
+         "a": "left",
+         "r": 0,
+         "t0": 77.75,
+         "t1": 79.92
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "01-19",
+     "vi": "Seiko ra chiếc quartz đầu tiên vào dịp Giáng sinh năm một chín sáu chín.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c35"
+     ],
+     "kind": "fact",
+     "trace_row": "8.2",
+     "audio": {
+      "file": "voice-parts/s_019.mp3",
+      "start": 73.49,
+      "dur": 3.44
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "vừa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 73.59,
+       "dur": 0.2,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 73.69,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 74.19,
+       "dur": 1.2,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 75.29,
+       "dur": 1.61,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 75.39,
+       "dur": 0.6,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 76.39,
+       "dur": 0.77,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "thiếu ảnh: câu dữ kiện, trace không có ảnh"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e24",
+      "e26"
+     ],
+     "focus": null
+    },
+    {
+     "id": "01-20",
+     "vi": "Nhưng mãi đến năm một chín bảy chín, quartz mới vượt đồng hồ cơ trong sản lượng của chính Seiko, lúc khủng hoảng ở Thụy Sĩ đã sâu.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c35"
+     ],
+     "kind": "fact",
+     "trace_row": "8.3",
+     "audio": {
+      "file": "voice-parts/s_020.mp3",
+      "start": 77.45,
+      "dur": 6.56
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "vừa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 77.75,
+       "dur": 2.17,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 77.85,
+       "dur": 0.2,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 77.95,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 79.25,
+       "dur": 1.3,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 79.45,
+       "dur": 1.3,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 79.55,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 80.05,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 80.45,
+       "dur": 0.7,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 80.75,
+       "dur": 0.98,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 82.15,
+       "dur": 1.82,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "thiếu ảnh: câu dữ kiện, trace không có ảnh"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e24",
+      "e26"
+     ],
+     "focus": null
+    },
+    {
+     "id": "01-21",
+     "vi": "Theo ông, quartz làm khủng hoảng nặng thêm, chứ không phải gốc của nó.",
+     "en": "",
+     "tag": "clear",
+     "claims": [
+      "c35"
+     ],
+     "kind": "fact",
+     "trace_row": "9.1",
+     "audio": {
+      "file": "voice-parts/s_021.mp3",
+      "start": 84.54,
+      "dur": 3.58
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "vừa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 84.69,
+       "dur": 0.77,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 85.04,
+       "dur": 0.8,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 85.14,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 85.54,
+       "dur": 0.7,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 86.04,
+       "dur": 0.63,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 86.94,
+       "dur": 0.5,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "thiếu ảnh: câu dữ kiện, trace không có ảnh",
+      "nét vẽ: nhóm gRoot (mực độc lập trên giấy)"
+     ],
+     "lands": [],
+     "clear": [
+      {
+       "evidence": "gTime",
+       "at": 84.54,
+       "how": "fade",
+       "ink": true
+      }
+     ],
+     "desk": [
+      "e24",
+      "e26"
+     ],
+     "focus": null,
+     "ink": [
+      {
+       "id": "gRoot",
+       "start": 84.54,
+       "w": 960,
+       "h": 680,
+       "items": [
+        {
+         "k": "text",
+         "text": "khủng hoảng",
+         "x": 0,
+         "y": -200,
+         "s": 78,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 84.69,
+         "t1": 85.46
+        },
+        {
+         "k": "circle",
+         "c": "black",
+         "ctr": [
+          0,
+          -215
+         ],
+         "rx": 235,
+         "ry": 62,
+         "t0": 85.04,
+         "t1": 85.84
+        },
+        {
+         "k": "text",
+         "text": "quartz",
+         "x": -300,
+         "y": 40,
+         "s": 64,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 85.14,
+         "t1": 85.64
+        },
+        {
+         "k": "arrow",
+         "c": "black",
+         "from": [
+          -300,
+          -10
+         ],
+         "to": [
+          -175,
+          -148
+         ],
+         "t0": 85.54,
+         "t1": 86.24
+        },
+        {
+         "k": "text",
+         "text": "nặng thêm",
+         "x": -125,
+         "y": -30,
+         "s": 40,
+         "c": "black",
+         "a": "left",
+         "r": 0,
+         "t0": 86.04,
+         "t1": 86.67
+        },
+        {
+         "k": "text",
+         "text": "≠ gốc",
+         "x": -300,
+         "y": 112,
+         "s": 54,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 86.94,
+         "t1": 87.44
+        },
+        {
+         "k": "text",
+         "text": "còn tranh cãi",
+         "x": 0,
+         "y": 255,
+         "s": 50,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 89.54,
+         "t1": 90.45
+        },
+        {
+         "k": "text",
+         "text": "đây là lập luận của một sử gia",
+         "x": 0,
+         "y": 168,
+         "s": 54,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 90.94,
+         "t1": 93.04
+        },
+        {
+         "k": "wave",
+         "c": "red",
+         "from": [
+          -345,
+          188
+         ],
+         "to": [
+          345,
+          188
+         ],
+         "t0": 92.54,
+         "t1": 93.04
+        },
+        {
+         "k": "arrow",
+         "c": "black",
+         "from": [
+          250,
+          20
+         ],
+         "to": [
+          140,
+          -148
+         ],
+         "t0": 93.64,
+         "t1": 94.44
+        },
+        {
+         "k": "text",
+         "text": "gốc",
+         "x": 235,
+         "y": -62,
+         "s": 46,
+         "c": "black",
+         "a": "left",
+         "r": 0,
+         "t0": 93.54,
+         "t1": 94.04
+        },
+        {
+         "k": "text",
+         "text": "cách làm",
+         "x": 250,
+         "y": 85,
+         "s": 64,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 94.84,
+         "t1": 95.4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "01-22",
+     "vi": "Giới nghiên cứu vẫn còn cãi chuyện này, nên mình kể đây là lập luận của một sử gia.",
+     "en": "",
+     "tag": "clear",
+     "claims": [
+      "c35"
+     ],
+     "kind": "fact",
+     "trace_row": "9.2",
+     "audio": {
+      "file": "voice-parts/s_022.mp3",
+      "start": 88.64,
+      "dur": 4.38
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "vừa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 89.54,
+       "dur": 0.91,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 90.94,
+       "dur": 2.1,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 92.54,
+       "dur": 0.5,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "thiếu ảnh: câu dữ kiện, trace không có ảnh"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e24",
+      "e26"
+     ],
+     "focus": null
+    },
+    {
+     "id": "01-23",
+     "vi": "Gốc, theo ông, nằm ở cách làm.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c36"
+     ],
+     "kind": "fact",
+     "trace_row": "10.1",
+     "audio": {
+      "file": "voice-parts/s_023.mp3",
+      "start": 93.54,
+      "dur": 2.26
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 93.54,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 93.64,
+       "dur": 0.8,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 94.84,
+       "dur": 0.56,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "thiếu ảnh: câu dữ kiện, trace không có ảnh"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e24",
+      "e26"
+     ],
+     "focus": null
+    },
+    {
+     "id": "01-24",
+     "vi": "Ngành bị chia thành nhiều hãng độc lập, hãng nào cũng muốn có mặt ở mọi phân khúc.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c36"
+     ],
+     "kind": "fact",
+     "trace_row": "10.2",
+     "audio": {
+      "file": "voice-parts/s_024.mp3",
+      "start": 96.33,
+      "dur": 4.02
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 96.63,
+       "dur": 0.4,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 96.91,
+       "dur": 0.4,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 97.19,
+       "dur": 0.4,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 97.47,
+       "dur": 0.4,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 98.13,
+       "dur": 0.45,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 98.43,
+       "dur": 0.45,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 98.73,
+       "dur": 0.45,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 99.03,
+       "dur": 0.45,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 99.43,
+       "dur": 0.35,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 99.73,
+       "dur": 0.35,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 99.93,
+       "dur": 0.91,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 100.03,
+       "dur": 0.35,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "thiếu ảnh: câu dữ kiện; e42 đã bỏ (quyết định 2026-12-15) vì ảnh quartz lệch ý câu",
+      "nét vẽ: nhóm gFirms (mực độc lập trên giấy)"
+     ],
+     "lands": [],
+     "clear": [
+      {
+       "evidence": "gRoot",
+       "at": 96.33,
+       "how": "fade",
+       "ink": true
+      }
+     ],
+     "desk": [
+      "e24",
+      "e26"
+     ],
+     "focus": null,
+     "ink": [
+      {
+       "id": "gFirms",
+       "start": 96.33,
+       "w": 960,
+       "h": 540,
+       "items": [
+        {
+         "k": "text",
+         "text": "hãng A",
+         "x": -450,
+         "y": -120,
+         "s": 46,
+         "c": "black",
+         "a": "left",
+         "r": 0,
+         "t0": 96.63,
+         "t1": 97.03
+        },
+        {
+         "k": "text",
+         "text": "hãng B",
+         "x": -450,
+         "y": -35,
+         "s": 46,
+         "c": "black",
+         "a": "left",
+         "r": 0,
+         "t0": 96.91,
+         "t1": 97.31
+        },
+        {
+         "k": "text",
+         "text": "hãng C",
+         "x": -450,
+         "y": 50,
+         "s": 46,
+         "c": "black",
+         "a": "left",
+         "r": 0,
+         "t0": 97.19,
+         "t1": 97.59
+        },
+        {
+         "k": "text",
+         "text": "hãng D",
+         "x": -450,
+         "y": 135,
+         "s": 46,
+         "c": "black",
+         "a": "left",
+         "r": 0,
+         "t0": 97.47,
+         "t1": 97.87
+        },
+        {
+         "k": "arrow",
+         "c": "black",
+         "from": [
+          -220,
+          -135
+         ],
+         "to": [
+          440,
+          -135
+         ],
+         "amp": 2,
+         "t0": 98.13,
+         "t1": 98.58
+        },
+        {
+         "k": "arrow",
+         "c": "black",
+         "from": [
+          -220,
+          -50
+         ],
+         "to": [
+          440,
+          -50
+         ],
+         "amp": 2,
+         "t0": 98.43,
+         "t1": 98.88
+        },
+        {
+         "k": "arrow",
+         "c": "black",
+         "from": [
+          -220,
+          35
+         ],
+         "to": [
+          440,
+          35
+         ],
+         "amp": 2,
+         "t0": 98.73,
+         "t1": 99.18
+        },
+        {
+         "k": "arrow",
+         "c": "black",
+         "from": [
+          -220,
+          120
+         ],
+         "to": [
+          440,
+          120
+         ],
+         "amp": 2,
+         "t0": 99.03,
+         "t1": 99.48
+        },
+        {
+         "k": "text",
+         "text": "rẻ",
+         "x": -110,
+         "y": -205,
+         "s": 46,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 99.43,
+         "t1": 99.78
+        },
+        {
+         "k": "text",
+         "text": "vừa",
+         "x": 110,
+         "y": -205,
+         "s": 46,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 99.73,
+         "t1": 100.08
+        },
+        {
+         "k": "text",
+         "text": "sang",
+         "x": 330,
+         "y": -205,
+         "s": 46,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 100.03,
+         "t1": 100.38
+        },
+        {
+         "k": "text",
+         "text": "mọi phân khúc",
+         "x": 0,
+         "y": 250,
+         "s": 50,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 99.93,
+         "t1": 100.84
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "01-25",
+     "vi": "Đầu thập niên tám mươi, riêng đồng hồ Omega có khoảng một nghìn sáu trăm mẫu khác nhau.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c36",
+      "c25"
+     ],
+     "kind": "fact",
+     "trace_row": "10.3",
+     "audio": {
+      "file": "voice-parts/s_025.mp3",
+      "start": 100.87,
+      "dur": 4.55
+     },
+     "evidence": [
+      "e38"
+     ],
+     "label": null,
+     "refs": {
+      "e38": "ref: Donzé, Neuchâtel 2011 (PDF tiếng Pháp)"
+     },
+     "marks": [
+      {
+       "evidence": "e38",
+       "type": "circle",
+       "target": "\"près de 1'600 au début des années 1980\"",
+       "ink": "black",
+       "keyword": "một nghìn sáu trăm",
+       "at": "keyword",
+       "keyword_est": 103.89,
+       "start": 103.59,
+       "timing": "aligned-approx",
+       "gloss": "gần 1.600 [mẫu] đầu những năm 1980",
+       "box": [
+        [
+         0.265,
+         0.19,
+         0.58,
+         0.39
+        ]
+       ]
+      }
+     ],
+     "density": "vừa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 100.87
+      },
+      {
+       "sound": "pen",
+       "at": 103.59
+      }
+     ],
+     "flags": [
+      "lời đổi \"hơn\" → \"khoảng\" (2026-12-15) cho khớp chữ \"près de 1'600\" trên e38. Đã render lại (2026-12-15)",
+      "căn từ ASR (mlx-whisper)"
+     ],
+     "lands": [
+      {
+       "evidence": "e38",
+       "at": 100.87
+      }
+     ],
+     "clear": [
+      {
+       "evidence": "gFirms",
+       "at": 100.87,
+       "how": "fade",
+       "ink": true
+      }
+     ],
+     "desk": [
+      "e24",
+      "e26",
+      "e38"
+     ],
+     "focus": "e38"
+    },
+    {
+     "id": "01-26",
+     "vi": "Nhớ giúp mình con số một nghìn sáu trăm.",
+     "en": "",
+     "tag": "clear",
+     "claims": [
+      "c36"
+     ],
+     "kind": "transition",
+     "trace_row": "11.1",
+     "audio": {
+      "file": "voice-parts/s_026.mp3",
+      "start": 105.94,
+      "dur": 2.14
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "vừa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "tick",
+       "at": 105.94
+      },
+      {
+       "sound": "pen",
+       "at": 106.84,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 107.44,
+       "dur": 0.5,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "ghi chú: đây là khoảnh khắc then chốt: tick; e38 vẫn nằm trên bàn",
+      "nét vẽ: nhóm gSku (mực độc lập trên giấy)"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e24",
+      "e26",
+      "e38"
+     ],
+     "focus": null,
+     "ink": [
+      {
+       "id": "gSku",
+       "start": 105.94,
+       "w": 960,
+       "h": 520,
+       "items": [
+        {
+         "k": "text",
+         "text": "1.600",
+         "x": 0,
+         "y": -110,
+         "s": 140,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 106.84,
+         "t1": 107.34
+        },
+        {
+         "k": "wave",
+         "c": "red",
+         "from": [
+          -190,
+          -50
+         ],
+         "to": [
+          190,
+          -50
+         ],
+         "t0": 107.44,
+         "t1": 107.94
+        },
+        {
+         "k": "text",
+         "text": "= số mẫu của riêng Omega",
+         "x": 0,
+         "y": 40,
+         "s": 52,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 109.01,
+         "t1": 110.69
+        },
+        {
+         "k": "text",
+         "text": "≠ số chiếc bán ra",
+         "x": 0,
+         "y": 125,
+         "s": 58,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 110.81,
+         "t1": 112.0
+        },
+        {
+         "k": "text",
+         "text": "sẽ quay lại",
+         "x": 0,
+         "y": 225,
+         "s": 56,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 112.78,
+         "t1": 113.55
+        },
+        {
+         "k": "curve",
+         "c": "red",
+         "pts": [
+          [
+           -235,
+           205
+          ],
+          [
+           -380,
+           60
+          ],
+          [
+           -250,
+           -80
+          ]
+         ],
+         "t0": 113.28,
+         "t1": 113.98
+        },
+        {
+         "k": "arrow",
+         "c": "red",
+         "from": [
+          -300,
+          -20
+         ],
+         "to": [
+          -250,
+          -85
+         ],
+         "amp": 0,
+         "t0": 113.93,
+         "t1": 114.23
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "01-27",
+     "vi": "Đó là số mẫu của riêng Omega, không phải số chiếc bán ra.",
+     "en": "",
+     "tag": "clear",
+     "claims": [
+      "c36"
+     ],
+     "kind": "fact",
+     "trace_row": "11.2",
+     "audio": {
+      "file": "voice-parts/s_027.mp3",
+      "start": 108.61,
+      "dur": 3.64
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "vừa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 109.01,
+       "dur": 1.68,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 110.81,
+       "dur": 1.19,
+       "ink": true
+      }
+     ],
+     "flags": [],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e24",
+      "e26",
+      "e38"
+     ],
+     "focus": null
+    },
+    {
+     "id": "01-28",
+     "vi": "Mình sẽ quay lại với nó.",
+     "en": "",
+     "tag": "clear",
+     "claims": [],
+     "kind": "transition",
+     "trace_row": "11.3",
+     "audio": {
+      "file": "voice-parts/s_028.mp3",
+      "start": 112.78,
+      "dur": 1.53
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "vừa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 112.78,
+       "dur": 0.77,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 113.28,
+       "dur": 0.7,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 113.93,
+       "dur": 0.3,
+       "ink": true
+      }
+     ],
+     "flags": [],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e24",
+      "e26",
+      "e38"
+     ],
+     "focus": null
+    },
+    {
+     "id": "01-29",
+     "vi": "Giữa lúc đó, các ngân hàng đã bơm tiền vào cả hai nhóm và muốn rút.",
+     "en": "",
+     "tag": "serious",
+     "claims": [
+      "c07"
+     ],
+     "kind": "fact",
+     "trace_row": "12.1",
+     "audio": {
+      "file": "voice-parts/s_029.mp3",
+      "start": 114.83,
+      "dur": 3.79
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "vừa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 115.73,
+       "dur": 0.9,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 115.83,
+       "dur": 0.63,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 116.53,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 116.63,
+       "dur": 0.56,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 116.73,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 116.73,
+       "dur": 0.6,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 116.83,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 117.03,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 117.13,
+       "dur": 0.6,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 118.13,
+       "dur": 0.6,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 118.13,
+       "dur": 0.56,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 118.18,
+       "dur": 0.6,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 118.63,
+       "dur": 0.25,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 118.68,
+       "dur": 0.25,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "thiếu ảnh: câu dữ kiện, trace không có ảnh",
+      "nét vẽ: nhóm gBank (mực độc lập trên giấy)"
+     ],
+     "lands": [],
+     "clear": [
+      {
+       "evidence": "gSku",
+       "at": 114.83,
+       "how": "fade",
+       "ink": true
+      }
+     ],
+     "desk": [
+      "e24",
+      "e26",
+      "e38"
+     ],
+     "focus": null,
+     "ink": [
+      {
+       "id": "gBank",
+       "start": 114.83,
+       "w": 960,
+       "h": 700,
+       "items": [
+        {
+         "k": "bank",
+         "c": "black",
+         "ctr": [
+          0,
+          -230
+         ],
+         "sc": 0.9,
+         "t0": 115.73,
+         "t1": 116.63
+        },
+        {
+         "k": "text",
+         "text": "ngân hàng",
+         "x": 0,
+         "y": -85,
+         "s": 48,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 115.83,
+         "t1": 116.46
+        },
+        {
+         "k": "rect",
+         "c": "black",
+         "r": [
+          -450,
+          120,
+          -60,
+          210
+         ],
+         "t0": 116.53,
+         "t1": 117.03
+        },
+        {
+         "k": "text",
+         "text": "nhóm Omega",
+         "x": -255,
+         "y": 178,
+         "s": 42,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 116.73,
+         "t1": 117.23
+        },
+        {
+         "k": "rect",
+         "c": "black",
+         "r": [
+          60,
+          120,
+          450,
+          210
+         ],
+         "t0": 116.83,
+         "t1": 117.33
+        },
+        {
+         "k": "text",
+         "text": "nhóm Longines",
+         "x": 255,
+         "y": 178,
+         "s": 42,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 117.03,
+         "t1": 117.53
+        },
+        {
+         "k": "arrow",
+         "c": "black",
+         "from": [
+          -70,
+          -55
+         ],
+         "to": [
+          -240,
+          105
+         ],
+         "t0": 116.73,
+         "t1": 117.33
+        },
+        {
+         "k": "arrow",
+         "c": "black",
+         "from": [
+          70,
+          -55
+         ],
+         "to": [
+          240,
+          105
+         ],
+         "t0": 117.13,
+         "t1": 117.73
+        },
+        {
+         "k": "text",
+         "text": "bơm tiền",
+         "x": 0,
+         "y": 40,
+         "s": 44,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 116.63,
+         "t1": 117.19
+        },
+        {
+         "k": "curve",
+         "c": "black",
+         "pts": [
+          [
+           -430,
+           112
+          ],
+          [
+           -480,
+           -95
+          ],
+          [
+           -170,
+           -95
+          ]
+         ],
+         "t0": 118.13,
+         "t1": 118.73
+        },
+        {
+         "k": "curve",
+         "c": "black",
+         "pts": [
+          [
+           430,
+           112
+          ],
+          [
+           480,
+           -95
+          ],
+          [
+           170,
+           -95
+          ]
+         ],
+         "t0": 118.18,
+         "t1": 118.78
+        },
+        {
+         "k": "arrow",
+         "c": "black",
+         "from": [
+          -215,
+          -95
+         ],
+         "to": [
+          -150,
+          -95
+         ],
+         "amp": 0,
+         "t0": 118.63,
+         "t1": 118.88
+        },
+        {
+         "k": "arrow",
+         "c": "black",
+         "from": [
+          215,
+          -95
+         ],
+         "to": [
+          150,
+          -95
+         ],
+         "amp": 0,
+         "t0": 118.68,
+         "t1": 118.93
+        },
+        {
+         "k": "text",
+         "text": "muốn rút",
+         "x": 0,
+         "y": 290,
+         "s": 56,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 118.13,
+         "t1": 118.69
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "01-30",
+     "vi": "Đầu năm một chín tám hai, họ cho nhóm Longines hoãn nợ tới giữa năm một chín tám ba.",
+     "en": "",
+     "tag": "serious",
+     "claims": [
+      "c07"
+     ],
+     "kind": "fact",
+     "trace_row": "12.2",
+     "audio": {
+      "file": "voice-parts/s_030.mp3",
+      "start": 119.14,
+      "dur": 4.6
+     },
+     "evidence": [
+      "e25"
+     ],
+     "label": null,
+     "refs": {
+      "e25": "ref: Feuille fédérale 14.9.1983"
+     },
+     "marks": [
+      {
+       "evidence": "e25",
+       "type": "circle",
+       "target": "\"jusqu'au 30 juin 1983\"",
+       "ink": "black",
+       "keyword": "hoãn nợ",
+       "at": "keyword",
+       "keyword_est": 121.68,
+       "start": 121.38,
+       "timing": "aligned",
+       "gloss": "đến 30.6.1983",
+       "box": [
+        [
+         0.185,
+         0.2,
+         0.435,
+         0.37
+        ]
+       ]
+      }
+     ],
+     "density": "vừa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 119.14
+      },
+      {
+       "sound": "pen",
+       "at": 121.38
+      }
+     ],
+     "flags": [
+      "căn từ ASR (mlx-whisper)"
+     ],
+     "lands": [
+      {
+       "evidence": "e25",
+       "at": 119.14
+      }
+     ],
+     "clear": [
+      {
+       "evidence": "e38",
+       "at": 119.14,
+       "how": "fade"
+      },
+      {
+       "evidence": "gBank",
+       "at": 119.14,
+       "how": "fade",
+       "ink": true
+      }
+     ],
+     "desk": [
+      "e24",
+      "e26",
+      "e25"
+     ],
+     "focus": "e25"
+    },
+    {
+     "id": "01-31",
+     "vi": "Theo SRF, đài truyền hình Thụy Sĩ, Nicolas Hayek lúc đầu là cố vấn cho các ngân hàng.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c07",
+      "c32"
+     ],
+     "kind": "fact",
+     "trace_row": "13.1",
+     "audio": {
+      "file": "voice-parts/s_031.mp3",
+      "start": 124.26,
+      "dur": 5.38
+     },
+     "evidence": [
+      "e46"
+     ],
+     "label": null,
+     "refs": {
+      "e46": "ref: Hansjürg Zumstein, SRF DOK, 7.3.2019"
+     },
+     "marks": [
+      {
+       "evidence": "e46",
+       "type": "underline",
+       "target": "\"Anfänglich war er nur als Berater für die Banken tätig\"",
+       "ink": "black",
+       "keyword": "cố vấn",
+       "at": "keyword",
+       "keyword_est": 128.26,
+       "start": 127.96,
+       "timing": "aligned",
+       "gloss": "lúc đầu ông chỉ là cố vấn cho các ngân hàng",
+       "box": [
+        [
+         0.51,
+         0.14,
+         0.94,
+         0.38
+        ],
+        [
+         0.035,
+         0.42,
+         0.55,
+         0.68
+        ]
+       ]
+      }
+     ],
+     "density": "vừa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 124.26
+      },
+      {
+       "sound": "pen",
+       "at": 127.96
+      }
+     ],
+     "flags": [
+      "ghi chú: e46 chỉ chứng minh SRF ghi Hayek là cố vấn cho ngân hàng (\"Berater für die Banken\"); \"giao việc\" là c07 theo SRF, nên mark chỉ vào chữ \"nhà tư vấn\"",
+      "căn từ ASR (mlx-whisper)"
+     ],
+     "lands": [
+      {
+       "evidence": "e46",
+       "at": 124.26
+      }
+     ],
+     "clear": [],
+     "desk": [
+      "e24",
+      "e26",
+      "e25",
+      "e46"
+     ],
+     "focus": "e46"
+    },
+    {
+     "id": "01-32",
+     "vi": "Văn bản liên bang chỉ ghi rằng công ty Hayek Engineering, ở Zurich, được giao phân tích nhóm ấy.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c07"
+     ],
+     "kind": "fact",
+     "trace_row": "13.2",
+     "audio": {
+      "file": "voice-parts/s_032.mp3",
+      "start": 130.16,
+      "dur": 5.45
+     },
+     "evidence": [
+      "e25"
+     ],
+     "label": null,
+     "refs": {
+      "e25": "ref: Feuille fédérale 14.9.1983"
+     },
+     "marks": [
+      {
+       "evidence": "e25",
+       "type": "underline",
+       "target": "\"Hayek Engineering SA à Zurich fut chargée d'analyser l'ASUAG\"",
+       "ink": "black",
+       "keyword": "Hayek Engineering",
+       "at": "keyword",
+       "keyword_est": 131.98,
+       "start": 131.68,
+       "timing": "aligned-approx",
+       "gloss": "Hayek Engineering ở Zurich được giao phân tích ASUAG",
+       "box": [
+        [
+         0.085,
+         0.5,
+         0.85,
+         0.63
+        ]
+       ]
+      }
+     ],
+     "density": "vừa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 131.68
+      }
+     ],
+     "flags": [
+      "ghi chú: e25 đã rơi ở 01-30, vẫn trên bàn",
+      "căn từ ASR (mlx-whisper)"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e24",
+      "e26",
+      "e25",
+      "e46"
+     ],
+     "focus": "e25"
+    },
+    {
+     "id": "01-33",
+     "vi": "Bản phân tích ấy viết gì thì chưa rõ.",
+     "en": "",
+     "tag": "steady",
+     "claims": [],
+     "kind": "fact",
+     "trace_row": "13.3",
+     "audio": {
+      "file": "voice-parts/s_033.mp3",
+      "start": 136.14,
+      "dur": 2.14
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "vừa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 136.14,
+       "dur": 1.19,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 136.44,
+       "dur": 0.7,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 137.04,
+       "dur": 0.91,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 137.64,
+       "dur": 0.5,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "nét vẽ: nhóm gHayek (mực độc lập trên giấy)"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e24",
+      "e26",
+      "e25",
+      "e46"
+     ],
+     "focus": null,
+     "ink": [
+      {
+       "id": "gHayek",
+       "start": 136.14,
+       "w": 960,
+       "h": 460,
+       "items": [
+        {
+         "k": "text",
+         "text": "Hayek Engineering",
+         "x": 0,
+         "y": -70,
+         "s": 60,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 136.14,
+         "t1": 137.33
+        },
+        {
+         "k": "rect",
+         "c": "black",
+         "r": [
+          -290,
+          -125,
+          290,
+          -30
+         ],
+         "t0": 136.44,
+         "t1": 137.14
+        },
+        {
+         "k": "text",
+         "text": "bản phân tích",
+         "x": -90,
+         "y": 70,
+         "s": 52,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 137.04,
+         "t1": 137.95
+        },
+        {
+         "k": "text",
+         "text": "= ?",
+         "x": 190,
+         "y": 82,
+         "s": 90,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 137.64,
+         "t1": 138.14
+        },
+        {
+         "k": "text",
+         "text": "nhớ cái tên này",
+         "x": 0,
+         "y": -165,
+         "s": 48,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 139.2,
+         "t1": 140.25
+        },
+        {
+         "k": "wave",
+         "c": "red",
+         "from": [
+          -280,
+          -12
+         ],
+         "to": [
+          280,
+          -12
+         ],
+         "t0": 139.8,
+         "t1": 140.4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "01-34",
+     "vi": "Chỉ cần nhớ cái tên này.",
+     "en": "",
+     "tag": "steady",
+     "claims": [],
+     "kind": "transition",
+     "trace_row": "13.4",
+     "audio": {
+      "file": "voice-parts/s_034.mp3",
+      "start": 138.8,
+      "dur": 1.44
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "vừa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 139.2,
+       "dur": 1.05,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 139.8,
+       "dur": 0.6,
+       "ink": true
+      }
+     ],
+     "flags": [],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e24",
+      "e26",
+      "e25",
+      "e46"
+     ],
+     "focus": null
+    },
+    {
+     "id": "01-35",
+     "vi": "Bây giờ bạn đặt mình vào chỗ ngân hàng.",
+     "en": "",
+     "tag": "curious",
+     "claims": [
+      "c07"
+     ],
+     "kind": "opinion",
+     "trace_row": "14.1",
+     "audio": {
+      "file": "voice-parts/s_035.mp3",
+      "start": 140.76,
+      "dur": 2.1
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 141.06,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 141.51,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 141.66,
+       "dur": 0.9,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 142.26,
+       "dur": 0.63,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "ý kiến thiếu \"theo mình\": câu hỏi gửi người xem (loại 5), không có đáp án; chủ kênh quyết có thêm \"theo mình\" hay xác nhận ngoại lệ",
+      "nét vẽ: nhóm gYou (mực độc lập trên giấy)"
+     ],
+     "lands": [],
+     "clear": [
+      {
+       "evidence": "e24",
+       "at": 140.76,
+       "how": "fade"
+      },
+      {
+       "evidence": "e26",
+       "at": 140.76,
+       "how": "fade"
+      },
+      {
+       "evidence": "e25",
+       "at": 140.76,
+       "how": "fade"
+      },
+      {
+       "evidence": "e46",
+       "at": 140.76,
+       "how": "fade"
+      },
+      {
+       "evidence": "gHayek",
+       "at": 140.76,
+       "how": "fade",
+       "ink": true
+      },
+      {
+       "evidence": "gHayek",
+       "at": 140.76,
+       "how": "fade",
+       "ink": true
+      }
+     ],
+     "desk": [],
+     "focus": null,
+     "ink": [
+      {
+       "id": "gYou",
+       "start": 140.76,
+       "w": 960,
+       "h": 900,
+       "items": [
+        {
+         "k": "text",
+         "text": "bạn",
+         "x": -330,
+         "y": -255,
+         "s": 80,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 141.06,
+         "t1": 141.56
+        },
+        {
+         "k": "arrow",
+         "c": "red",
+         "from": [
+          -250,
+          -270
+         ],
+         "to": [
+          -150,
+          -270
+         ],
+         "t0": 141.51,
+         "t1": 142.01
+        },
+        {
+         "k": "bank",
+         "c": "black",
+         "ctr": [
+          0,
+          -270
+         ],
+         "sc": 1.1,
+         "t0": 141.66,
+         "t1": 142.56
+        },
+        {
+         "k": "text",
+         "text": "ngân hàng",
+         "x": 0,
+         "y": -125,
+         "s": 52,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 142.26,
+         "t1": 142.89
+        },
+        {
+         "k": "rect",
+         "c": "black",
+         "r": [
+          -450,
+          10,
+          -60,
+          100
+         ],
+         "t0": 143.37,
+         "t1": 143.87
+        },
+        {
+         "k": "text",
+         "text": "nhóm Omega",
+         "x": -255,
+         "y": 70,
+         "s": 42,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 143.47,
+         "t1": 143.97
+        },
+        {
+         "k": "rect",
+         "c": "black",
+         "r": [
+          60,
+          10,
+          450,
+          100
+         ],
+         "t0": 143.67,
+         "t1": 144.17
+        },
+        {
+         "k": "text",
+         "text": "nhóm Longines",
+         "x": 255,
+         "y": 70,
+         "s": 42,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 143.77,
+         "t1": 144.27
+        },
+        {
+         "k": "arrow",
+         "c": "black",
+         "from": [
+          -255,
+          125
+         ],
+         "to": [
+          -255,
+          245
+         ],
+         "t0": 144.27,
+         "t1": 144.67
+        },
+        {
+         "k": "arrow",
+         "c": "black",
+         "from": [
+          255,
+          125
+         ],
+         "to": [
+          255,
+          245
+         ],
+         "t0": 144.37,
+         "t1": 144.77
+        },
+        {
+         "k": "arrow",
+         "c": "black",
+         "from": [
+          -60,
+          -95
+         ],
+         "to": [
+          -225,
+          0
+         ],
+         "t0": 145.35,
+         "t1": 145.85
+        },
+        {
+         "k": "arrow",
+         "c": "black",
+         "from": [
+          60,
+          -95
+         ],
+         "to": [
+          225,
+          0
+         ],
+         "t0": 145.7,
+         "t1": 146.2
+        },
+        {
+         "k": "text",
+         "text": "nợ",
+         "x": 0,
+         "y": -30,
+         "s": 52,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 145.55,
+         "t1": 146.05
+        },
+        {
+         "k": "text",
+         "text": "cứu",
+         "x": -230,
+         "y": 380,
+         "s": 84,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 147.65,
+         "t1": 148.15
+        },
+        {
+         "k": "circle",
+         "c": "red",
+         "ctr": [
+          -230,
+          355
+         ],
+         "rx": 105,
+         "ry": 62,
+         "t0": 147.95,
+         "t1": 148.45
+        },
+        {
+         "k": "text",
+         "text": "hay",
+         "x": 0,
+         "y": 380,
+         "s": 46,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 148.55,
+         "t1": 148.85
+        },
+        {
+         "k": "text",
+         "text": "chìm",
+         "x": 235,
+         "y": 380,
+         "s": 84,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 148.8,
+         "t1": 149.3
+        },
+        {
+         "k": "wave",
+         "c": "red",
+         "from": [
+          130,
+          410
+         ],
+         "to": [
+          345,
+          410
+         ],
+         "t0": 149.15,
+         "t1": 149.45
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "01-36",
+     "vi": "Hai tập đoàn đang sụt nặng.",
+     "en": "",
+     "tag": "curious",
+     "claims": [
+      "c07"
+     ],
+     "kind": "fact",
+     "trace_row": "14.2",
+     "audio": {
+      "file": "voice-parts/s_036.mp3",
+      "start": 143.37,
+      "dur": 1.46
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 143.37,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 143.47,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 143.67,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 143.77,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 144.27,
+       "dur": 0.4,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 144.37,
+       "dur": 0.4,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "thiếu ảnh: bàn cố ý dọn trống cho câu hỏi người xem; chủ kênh duyệt"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [],
+     "focus": null
+    },
+    {
+     "id": "01-37",
+     "vi": "Nợ của bạn nằm trong cả hai.",
+     "en": "",
+     "tag": "curious",
+     "claims": [
+      "c07"
+     ],
+     "kind": "fact",
+     "trace_row": "14.3",
+     "audio": {
+      "file": "voice-parts/s_037.mp3",
+      "start": 145.35,
+      "dur": 1.77
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 145.35,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 145.55,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 145.7,
+       "dur": 0.5,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "thiếu ảnh: bàn cố ý dọn trống cho câu hỏi người xem; chủ kênh duyệt"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [],
+     "focus": null
+    },
+    {
+     "id": "01-38",
+     "vi": "Bạn sẽ cứu, hay để chìm?",
+     "en": "",
+     "tag": "curious",
+     "claims": [
+      "c07"
+     ],
+     "kind": "opinion",
+     "trace_row": "14.4",
+     "audio": {
+      "file": "voice-parts/s_038.mp3",
+      "start": 147.65,
+      "dur": 1.79
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 147.65,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 147.95,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 148.55,
+       "dur": 0.3,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 148.8,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 149.15,
+       "dur": 0.3,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "ý kiến thiếu \"theo mình\": như 01-35"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [],
+     "focus": null
+    },
+    {
+     "id": "01-39",
+     "vi": "Tháng Một năm một chín tám ba, theo SRF, vài người thân tín họp kín ở một khách sạn tại Interlaken.",
+     "en": "",
+     "tag": "quiet",
+     "claims": [
+      "c31"
+     ],
+     "kind": "fact",
+     "trace_row": "15.1",
+     "audio": {
+      "file": "voice-parts/s_039.mp3",
+      "start": 149.96,
+      "dur": 5.8
+     },
+     "evidence": [
+      "e45",
+      "e15"
+     ],
+     "label": "ảnh 2011, không phải cuộc họp",
+     "refs": {
+      "e45": "ref: Hansjürg Zumstein, SRF DOK, 7.3.2019",
+      "e15": "ref: Claude Schild, 2011, CC BY-SA 3.0"
+     },
+     "marks": [
+      {
+       "evidence": "e45",
+       "type": "underline",
+       "target": "\"Eine Geheimsitzung im noblen Hotel Viktoria-Jungfrau\"",
+       "ink": "black",
+       "keyword": "họp kín",
+       "at": "keyword",
+       "keyword_est": 153.4,
+       "start": 153.1,
+       "timing": "aligned-approx",
+       "gloss": "một cuộc họp kín ở khách sạn Viktoria-Jungfrau sang trọng",
+       "box": [
+        [
+         0.365,
+         0.54,
+         0.9,
+         0.73
+        ],
+        [
+         0.035,
+         0.73,
+         0.27,
+         0.91
+        ]
+       ]
+      },
+      {
+       "evidence": "e15",
+       "type": "circle",
+       "target": "chữ VICTORIA trên mái toà nhà",
+       "ink": "black",
+       "keyword": "khách sạn",
+       "at": "keyword",
+       "keyword_est": 154.22,
+       "start": 153.92,
+       "timing": "aligned",
+       "gloss": null,
+       "box": [
+        [
+         0.14,
+         0.15,
+         0.37,
+         0.28
+        ]
+       ]
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 149.96
+      },
+      {
+       "sound": "paper",
+       "at": 151.16
+      },
+      {
+       "sound": "pen",
+       "at": 153.1
+      },
+      {
+       "sound": "pen",
+       "at": 153.92
+      }
+     ],
+     "flags": [
+      "ghi chú: e15 là ảnh khách sạn 2011, không phải cuộc họp; nhãn tay \"ảnh 2011, không phải cuộc họp\". Tên VICTORIA trên ảnh lấy từ SRF (e45, c31), lời chỉ nói \"một khách sạn\"",
+      "căn từ ASR (mlx-whisper)"
+     ],
+     "lands": [
+      {
+       "evidence": "e45",
+       "at": 149.96
+      },
+      {
+       "evidence": "e15",
+       "at": 151.16
+      }
+     ],
+     "clear": [
+      {
+       "evidence": "gYou",
+       "at": 149.96,
+       "how": "fade",
+       "ink": true
+      }
+     ],
+     "desk": [
+      "e45",
+      "e15"
+     ],
+     "focus": "e45",
+     "label_for": [
+      "e15"
+     ]
+    },
+    {
+     "id": "01-40",
+     "vi": "Trên bàn có ba phương án.",
+     "en": "",
+     "tag": "quiet",
+     "claims": [
+      "c31"
+     ],
+     "kind": "fact",
+     "trace_row": "15.2",
+     "audio": {
+      "file": "voice-parts/s_040.mp3",
+      "start": 156.28,
+      "dur": 1.48
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 156.78,
+       "dur": 0.4,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 156.88,
+       "dur": 0.84,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 156.98,
+       "dur": 0.25,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 157.08,
+       "dur": 0.4,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 157.28,
+       "dur": 0.25,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 157.38,
+       "dur": 0.4,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 157.58,
+       "dur": 0.25,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "nét vẽ: nhóm gThree (mực độc lập trên giấy)"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e45",
+      "e15"
+     ],
+     "focus": null,
+     "ink": [
+      {
+       "id": "gThree",
+       "start": 156.28,
+       "w": 960,
+       "h": 440,
+       "items": [
+        {
+         "k": "circle",
+         "c": "black",
+         "ctr": [
+          -270,
+          -40
+         ],
+         "rx": 85,
+         "ry": 85,
+         "t0": 156.78,
+         "t1": 157.18
+        },
+        {
+         "k": "text",
+         "text": "1",
+         "x": -270,
+         "y": -10,
+         "s": 96,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 156.98,
+         "t1": 157.23
+        },
+        {
+         "k": "circle",
+         "c": "black",
+         "ctr": [
+          0,
+          -40
+         ],
+         "rx": 85,
+         "ry": 85,
+         "t0": 157.08,
+         "t1": 157.48
+        },
+        {
+         "k": "text",
+         "text": "2",
+         "x": 0,
+         "y": -10,
+         "s": 96,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 157.28,
+         "t1": 157.53
+        },
+        {
+         "k": "circle",
+         "c": "black",
+         "ctr": [
+          270,
+          -40
+         ],
+         "rx": 85,
+         "ry": 85,
+         "t0": 157.38,
+         "t1": 157.78
+        },
+        {
+         "k": "text",
+         "text": "3",
+         "x": 270,
+         "y": -10,
+         "s": 96,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 157.58,
+         "t1": 157.83
+        },
+        {
+         "k": "text",
+         "text": "ba phương án",
+         "x": 0,
+         "y": 135,
+         "s": 48,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 156.88,
+         "t1": 157.72
+        },
+        {
+         "k": "text",
+         "text": "chọn cái nào?",
+         "x": 0,
+         "y": 205,
+         "s": 66,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 158.38,
+         "t1": 159.29
+        },
+        {
+         "k": "wave",
+         "c": "red",
+         "from": [
+          -250,
+          225
+         ],
+         "to": [
+          250,
+          225
+         ],
+         "t0": 159.18,
+         "t1": 159.58
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "01-41",
+     "vi": "Họ chọn cái nào?",
+     "en": "",
+     "tag": "quiet",
+     "claims": [],
+     "kind": "transition",
+     "trace_row": "15.3",
+     "audio": {
+      "file": "voice-parts/s_041.mp3",
+      "start": 158.28,
+      "dur": 1.11
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "tick",
+       "at": 158.28
+      },
+      {
+       "sound": "pen",
+       "at": 158.38,
+       "dur": 0.91,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 159.18,
+       "dur": 0.4,
+       "ink": true
+      }
+     ],
+     "flags": [],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e45",
+      "e15"
+     ],
+     "focus": null
+    }
+   ],
+   "timing_note": "Thời điểm câu tính từ độ dài thật của voice-parts (ffprobe) + gap 0,522 s. Thời điểm nét mực căn bằng mlx-whisper (word timestamps, từng câu), nét bắt đầu 0.3 s trước từ khoá; 'aligned-approx' = whisper nghe từ khoá khác chữ (số, tên riêng) nên lấy theo từ whisper ở cùng vị trí."
+  }
+ ]
 }
