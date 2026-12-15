@@ -132,7 +132,7 @@ def split_sentences(paras: list[str]) -> list[str]:
     return [s for p in paras for s in SENTENCE_RE.split(p) if s.strip()]
 
 
-def edge_render(text: str, voice: str, rate: str, timeout: float = 25, tries: int = 4) -> bytes:
+def edge_render(text: str, voice: str, rate: str, timeout: float = 25, tries: int = 6) -> bytes:
     """One sentence through edge-tts. A long request can stall and silently drop its tail,
     so we send one sentence at a time, time it out, and retry."""
     try:
@@ -156,8 +156,53 @@ def edge_render(text: str, voice: str, rate: str, timeout: float = 25, tries: in
             last = RuntimeError("empty audio")
         except Exception as exc:  # network stall, 403, timeout
             last = exc
-        time.sleep(2 * attempt)
+        if attempt < tries:
+            wait = min(5 * 2 ** (attempt - 1), 60)  # 5, 10, 20, 40, 60 s: ride out rate limits
+            print(f"  retry {attempt}/{tries - 1} in {wait}s ({last!r:.80})", flush=True)
+            time.sleep(wait)
     raise SystemExit(f"edge-tts failed after {tries} tries on: {text[:60]!r} ({last!r})")
+
+
+def azure_render(text: str, voice: str, rate: str, tries: int = 4) -> bytes:
+    """One sentence through the official Azure AI Speech REST API (no SDK needed).
+    Output format matches Edge, so silence/trim/stitch work unchanged."""
+    from xml.sax.saxutils import escape
+    key = os.environ.get("AZURE_SPEECH_KEY", "").strip()
+    region = os.environ.get("AZURE_SPEECH_REGION", "").strip()
+    if not key or not region:
+        raise SystemExit(f"Set AZURE_SPEECH_KEY and AZURE_SPEECH_REGION in {HERE / '.env'}")
+    ssml = (
+        f"<speak version='1.0' xml:lang='vi-VN'><voice name='{voice}'>"
+        f"<prosody rate='{rate}'>{escape(text)}</prosody></voice></speak>"
+    )
+    last: Exception | None = None
+    for attempt in range(1, tries + 1):
+        req = urllib.request.Request(
+            f"https://{region}.tts.speech.microsoft.com/cognitiveservices/v1",
+            data=ssml.encode("utf-8"),
+            headers={
+                "Ocp-Apim-Subscription-Key": key,
+                "Content-Type": "application/ssml+xml",
+                "X-Microsoft-OutputFormat": "audio-24khz-48kbitrate-mono-mp3",
+                "User-Agent": "ai-historical-video",
+            },
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                audio = resp.read()
+                if audio:
+                    return audio
+                last = RuntimeError("empty audio")
+        except urllib.error.HTTPError as exc:
+            if exc.code in (400, 401, 403):  # bad key/region/SSML or quota: retrying is useless
+                raise SystemExit(f"Azure {exc.code}: {exc.read().decode(errors='replace')}")
+            last = exc
+        except Exception as exc:
+            last = exc
+        if attempt < tries:
+            time.sleep(2 * attempt)
+    raise SystemExit(f"Azure TTS failed after {tries} tries on: {text[:60]!r} ({last!r})")
 
 
 def silence(path: Path, seconds: float) -> None:
@@ -202,9 +247,20 @@ def render_edge(args: argparse.Namespace) -> None:
     for i, text in enumerate(sentences, 1):
         part = part_dir / f"s_{i:03d}.mp3"
         raw = part_dir / f"raw_{i:03d}.mp3"
-        raw.write_bytes(edge_render(text, args.edge_voice, args.rate))
+        txt = part_dir / f"s_{i:03d}.txt"
+        # Cache key: plain text for edge (keeps older parts valid); engine+voice+rate prefix for azure,
+        # so switching engine never reuses the other engine's audio.
+        key = text if args.engine == "edge" else f"azure|{args.edge_voice}|{args.rate}\n{text}"
+        # Resume: reuse a finished sentence if its text has not changed.
+        if part.exists() and part.stat().st_size > 0 and txt.exists() and txt.read_text() == key:
+            parts += [part, gap]
+            print(f"{part.name}: cached", flush=True)
+            continue
+        render_fn = azure_render if args.engine == "azure" else edge_render
+        raw.write_bytes(render_fn(text, args.edge_voice, args.rate))
         trim_silence(raw, part)
         raw.unlink()
+        txt.write_text(key)
         parts += [part, gap]
         print(f"{part.name}: {len(text)} chars", flush=True)
     stitch(parts[:-1], out)
@@ -239,14 +295,17 @@ def main() -> None:
     ap.add_argument("--stability", type=float, default=None, help="default 0.75 (v3: 0.5)")
     ap.add_argument("--similarity", type=float, default=0.9)
     ap.add_argument("--style", type=float, default=0.0)
-    ap.add_argument("--engine", choices=["elevenlabs", "edge"], default="elevenlabs",
-                    help="edge = free Microsoft Edge TTS (unofficial endpoint; licence for commercial use unclear)")
-    ap.add_argument("--edge-voice", default=EDGE_VOICE)
-    ap.add_argument("--rate", default="+0%", help="edge speaking rate, e.g. -10%%")
-    ap.add_argument("--pause", type=float, default=0.25, help="edge: seconds of silence between sentences")
+    ap.add_argument("--engine", choices=["elevenlabs", "edge", "azure"], default="elevenlabs",
+                    help="edge = free Microsoft Edge TTS (unofficial endpoint; licence for commercial use unclear); "
+                         "azure = official Azure AI Speech (needs AZURE_SPEECH_KEY/REGION in .env)")
+    ap.add_argument("--edge-voice", "--azure-voice", dest="edge_voice", default=EDGE_VOICE,
+                    help="edge/azure voice name, e.g. vi-VN-NamMinhNeural")
+    ap.add_argument("--rate", default="+0%", help="edge/azure speaking rate, e.g. -10%%")
+    ap.add_argument("--pause", type=float, default=0.25, help="edge/azure: seconds of silence between sentences")
     args = ap.parse_args()
 
-    if args.engine == "edge":
+    if args.engine in ("edge", "azure"):
+        load_env(HERE / ".env")
         render_edge(args)
         return
 
