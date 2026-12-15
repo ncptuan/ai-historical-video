@@ -30,10 +30,10 @@ Stop and name the file when `voice.mp3`, `voice-parts/`, `chapters.json`, `scrip
 
 ## What the page does, and what it does not
 
-The page draws the desk, ink, camera, hand-written source lines (`refs`) and labels (`label`, only on the pictures in `label_for`; without it, all pictures of that sentence). English subtitles are drawn from each sentence's `en` and skipped when it is empty. They need `script.en.txt` (step 7), so say that subtitles are missing instead of rendering without a word about it. `gloss` (Vietnamese meaning of the circled foreign text) is not drawn: whether to show it is the owner's decision.
+The page draws the desk, ink, camera, hand-written source lines (`refs`) and labels (`label`, only on the pictures in `label_for`; without it, all pictures of that sentence). `gloss` (Vietnamese meaning of the circled foreign text) is not drawn: whether to show it is the owner's decision.
 
 Every sentence's camera comes from the plan (`in`, `hold`, `out`); the page also moves when a mark or a new picture would fall outside the frame. A plan that needs different framing is changed in `chapters.json` and re-rendered, not patched in the page.
 
 ## Report
 
-End with a short message in Vietnamese: where `video.mp4` and the parts are, its length, then four lists. Ink still estimated by eye (`box`), pictures whose text is small on a phone, what is missing (subtitles, `gloss`, pictures the plan flagged as absent), and the sentences whose wording changed since the plan. Leave git alone unless asked; `video-parts/` and `video.mp4` are large, so ask before committing them.
+End with a short message in Vietnamese: where `video.mp4` and the parts are, its length, then four lists. Ink still estimated by eye (`box`), pictures whose text is small on a phone, what is missing (`gloss`, pictures the plan flagged as absent), and the sentences whose wording changed since the plan. Leave git alone unless asked; `video-parts/` and `video.mp4` are large, so ask before committing them.

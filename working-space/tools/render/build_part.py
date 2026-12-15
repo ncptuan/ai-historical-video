@@ -58,7 +58,7 @@ for l in ch['lines']:
     for m in l['marks']:
         marks.append({**{x: m[x] for x in ('evidence', 'type', 'ink', 'start')}, 'box': m.get('box'), 'dur': PEN.get(m['type'], 0.8) * len(m.get('box') or [1])})
         if not m.get('box'): print('cảnh báo: nét', l['id'], m['evidence'], 'chưa có box, sẽ không vẽ', file=sys.stderr)
-    lines.append({'id': l['id'], 'start': s, 'dur': l['audio']['dur'], 'kind': l['kind'], 'en': l.get('en', ''), 'label': l['label'], 'label_for': l.get('label_for'), 'camera': l['camera'],
+    lines.append({'id': l['id'], 'start': s, 'dur': l['audio']['dur'], 'kind': l['kind'], 'label': l['label'], 'label_for': l.get('label_for'), 'camera': l['camera'],
                   'focus': l['focus'], 'lands': l['lands'], 'clear': l['clear'], 'ink': l.get('ink', []), 'marks': marks, 'refs': l['refs']})
 json.dump({'T0': T0, 'DUR': DUR, 'items': items, 'lines': lines}, open(os.path.join(d, 'data.json'), 'w'), ensure_ascii=False)
 

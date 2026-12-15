@@ -59,4 +59,4 @@ Per sentence in `chapters.json`: `lands` (`{evidence, at}`), `clear` (`{evidence
 
 ## Reply
 
-The review's path; the counts of A, B and C items and which are closed; the decisions that are the owner's, each explained so it reads without your notes; what stayed open (re-render, word alignment, `script.en.txt`, evidence not yet collected). The plan is approved only when the owner says so.
+The review's path; the counts of A, B and C items and which are closed; the decisions that are the owner's, each explained so it reads without your notes; what stayed open (re-render, word alignment, evidence not yet collected). The plan is approved only when the owner says so.

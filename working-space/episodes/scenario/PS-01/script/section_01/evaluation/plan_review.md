@@ -47,7 +47,7 @@ Còn thiếu ở ba nhóm:
 | C2 | **Không có thời điểm ảnh rơi (`lands_at`).** Chỉ có `start` của nét mực. | SFX `paper` không có điểm neo; không kiểm được quy tắc "không muộn hơn câu của nó" | Thêm `lands_at` (mặc định = đầu câu, hoặc 1 câu sớm hơn). |
 | C3 | **SFX là danh sách trống thời gian.** `["paper","paper","pen"]` không nói tiếng nào ở đâu; `tick` ở 01-26 và 01-41 chưa nêu lý do (2 lần/chương có thể nhiều so với "chỉ khoảnh khắc then chốt"). | Mix âm thanh sau này phải hỏi lại | Gắn `at` cho mỗi sfx; giữ một `tick` (01-26, đúng chỗ "Nhớ giúp mình con số") hay ghi vì sao 01-41 cũng cần. |
 | C4 | **Chưa có căn từ (ASR/TTS alignment).** Cả 7 nét là `estimated`. Plan đã nói điều này, ghi lại cho đủ danh sách việc. | Không thể duyệt thời điểm | Chạy bước căn từ trước khi render; kiểm lại B5. |
-| C5 | **`en` trống** (bước 7 chưa có). Phụ đề EN bắt buộc theo R8 trước khi render. | Chặn render, không chặn duyệt plan | Giữ trong "Còn mở". |
+| C5 | ~~`en` trống~~ **Bỏ 2026-12-15:** kênh không có phụ đề (R8.2); không còn chặn render. | — | — |
 | C6 | **Chưa có kế hoạch cho ảnh chữ Pháp trên 9:16.** Ảnh e24/e26/e25/e38 đều là văn bản tiếng Pháp; chỉ e24/e25/e26/e38 ghi "có" đọc được. Tiếng Pháp không có phụ đề; người xem VN chỉ hiểu nhờ lời. | Nét mực chỉ chứng minh, không giúp hiểu | Cân nhắc thêm nhãn nhỏ (hand label) dịch cụm được khoanh, hoặc xác nhận R8 đã đủ. |
 
 ## 5. Những chỗ đã đúng (không cần động)
@@ -111,5 +111,5 @@ Còn thiếu ở ba nhóm:
 | C2 | Mỗi ảnh có `lands` với `at` (ảnh thứ hai cùng câu rơi sau 0,7 s, e15 sau 1,2 s); script kiểm không nét mực nào bắt đầu trước lúc ảnh của nó rơi |
 | C3 | `sfx` là danh sách `{sound, at}`; vẫn 2 tick (01-26, 01-41), đã hỏi chủ kênh có bỏ tick 01-41 không |
 | C4 | Chưa làm: cần ASR sau khi render lại audio |
-| C5 | Chưa làm: chờ `script.en.txt` (bước 7) |
+| C5 | Bỏ: không còn phụ đề (R8.2, 2026-12-15) |
 | C6 | Mỗi nét mực có `gloss` tiếng Việt cho cụm được khoanh (trừ vòng VICTORIA); chủ kênh quyết có hiện trên hình không |

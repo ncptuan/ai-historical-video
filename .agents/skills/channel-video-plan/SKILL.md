@@ -11,7 +11,7 @@ Input: a slate id (`PS-01`), optionally one chapter (`section_01`). Default: eve
 
 ## Read first
 
-1. `working-space/rules/channel-rules.md`: R2 (no invention), R4 (evidence labels), R5, **R6** (three layers, ink, camera, desk density, sound), R8 (subtitles), R9 (source line), R10 (technical), R11.1 (the planner is not the reviewer of the same chapter), R12.7 (watch photos).
+1. `working-space/rules/channel-rules.md`: R2 (no invention), R4 (evidence labels), R5, **R6** (three layers, ink, camera, desk density, sound), R8 (voice), R9 (source line), R10 (technical), R11.1 (the planner is not the reviewer of the same chapter), R12.7 (watch photos).
 2. `working-space/docs/channel-spec.md` sections 6 (`chapters.json`) and 7 (review checklist).
 3. For each chapter, in `working-space/episodes/scenario/{ID}/script/section_NN/`: `script.vi.txt`, `script-trace.md`, `voice-parts/` (`s_NNN.mp3`, `gap.mp3`).
 4. `working-space/episodes/evidences/{ID}/evidence.md`, and the image files beside it (open the ones you plan to pick on: you must know where the picked words are).
@@ -54,8 +54,6 @@ Everything below follows the rules; where a rule and a taste clash, the rule win
 - Segments of 30–60 s are the render unit (R10.2): cut at a sentence boundary and fill `segments`.
 
 **Sound (R6)**: `sfx` per event: `paper` when a picture lands, `pen` for each mark, `tick` only at the key moment. SFX stay under the voice. Name them; do not mix anything.
-
-**Subtitles (R8)**: `en` stays empty until step 7 (`script.en.txt`) exists. Do not translate here; say that step 7 is open.
 
 ## Files you write
 

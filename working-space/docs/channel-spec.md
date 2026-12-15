@@ -17,7 +17,7 @@
 | Công thức mỗi tập | Động lực (cảm xúc) + một bài học kinh doanh dễ nhớ + ít nhất một điểm tranh luận (rule R5) |
 | Hình thức | Ảnh bằng chứng thật đặt trên giấy sổ tay, nét mực pick ý, giọng kể. Không hoạt hình |
 | Giọng đọc | Tiếng Việt, ElevenLabs, một giọng cố định (chưa chọn) |
-| Phụ đề | Tiếng Anh, viết tay trên dải giấy dán, kèm `.srt` |
+| Phụ đề | Không có (chủ kênh chốt 2026-12-15: nhiều chữ trên một màn hình làm rối mắt) |
 | Định dạng | 9:16, 1080×1920, 30 fps, −14 LUFS. Bản YouTube: ghép chương, **giữ 9:16** (không có bản ngang) |
 | Đơn vị | **Chương** = sản phẩm chính, khoảng 3–5 phút, đăng TikTok, chia theo nhịp truyện (R12). **Đoạn** 30–60 giây: đơn vị dựng và sửa trong chương. **Tập** = các chương của một `PS-xx` gộp lại khi hết nội dung (YouTube, 9:16); không quy định số chương hay độ dài |
 | Công cụ dựng | lemo-opuscar (ghim commit `439b98a`) làm render, âm thanh, ghép. Trang dựng tự viết |
@@ -37,7 +37,7 @@ Tai nhận 100% nội dung; mắt nhận ý chính và liên kết bằng chứn
 | Vai | Làm gì | Ai |
 |---|---|---|
 | Người duyệt | Chốt G1, xem G2, quyết các mục mở | Chủ kênh |
-| Biên tập | Research, thu evidence, kịch bản, dịch phụ đề | Claude (mặc định) |
+| Biên tập | Research, thu evidence, kịch bản | Claude (mặc định) |
 | Người dựng | Viết cấu hình và trang dựng chương, render | Chưa chốt (Claude hoặc model khác) |
 | Người review | Kiểm chương theo checklist mục 7 | Claude (khác với người dựng chương đó) |
 
@@ -47,17 +47,17 @@ Tai nhận 100% nội dung; mắt nhận ý chính và liên kết bằng chứn
 |---|---|---|---|---|---|---|
 | 1 | Ý tưởng | dòng trong `planning.md` | `brief.md` | | Hãng, thời kỳ, góc kể, "vực sâu" và "cú lật kèo", điểm tranh luận dự kiến | `research-to-planning` (chọn và xếp hạng dòng `PS-xx` vào `planning.md`; `brief.md` chưa có skill) |
 | 2 | Hồ sơ hãng (research) | `brief.md` | `research.md` | | Bảng mốc thời gian + trích dẫn gốc **trước**, kể chuyện **sau**. Mỗi claim có nhãn, nguồn, trích dẫn (R3) | `channel-slate-research` (ghi `deep-research/{ID}.md`) · `channel-slate-review` (kiểm lại nguồn, sửa file) |
-| 3 | Thu evidence | `research.md` | `evidence/` + `evidence.md` | | Mỗi tấm có nhãn ảnh/chữ, `ref`, mức rủi ro, câu cần pick (R4, R9) | _chưa có_ |
+| 3 | Thu evidence | `research.md` | `evidence/` + `evidence.md` | | Mỗi tấm có nhãn ảnh/chữ, `ref`, mức rủi ro, câu cần pick (R4, R9) | `channel-slate-evidence` (thu ảnh, ghi `evidences/{ID}/evidence.md`) · `channel-evidence-review` (kiểm thư mục evidence với research, bù chỗ thiếu) |
 | 4 | Fact-check độc lập | `research.md` (không đọc script) | `factcheck.md` | | Mỗi claim: giữ / sửa / bỏ, có lý do | _chưa có_ (`channel-slate-review` kiểm research, chưa phải fact-check độc lập) |
-| 5 | Kịch bản | `research.md`, `factcheck.md`, `evidence.md` | `script/section_NN/script.vi.txt` | | Chỉ dùng claim đã giữ; mỗi câu truy về claim; **tự đứng được khi chỉ nghe**; theo R12; mỗi chương có câu hỏi/điểm tranh luận; có bài học; được thêm ảnh đồng hồ vào `evidence/` (R12.7) 5a (lập kế hoạch và chuẩn bị): `channel-script-planning` (ghi `outline.md`, dừng chờ duyệt; sau duyệt thì kiểm nguồn, bổ sung claim, thu ảnh đồng hồ, ghi bảng "sẵn sàng"; không viết lời; trong `episodes/scenario/{ID}/`). 5b (viết hết các chương một lượt, mỗi chương một thư mục `script/section_NN/`, vào `script.vi.txt` + `script-trace.md`, cập nhật status `✍️ có kịch bản`): `channel-script-write` |
+| 5 | Kịch bản | `research.md`, `factcheck.md`, `evidence.md` | `script/section_NN/script.vi.txt` | | Chỉ dùng claim đã giữ; mỗi câu truy về claim; **tự đứng được khi chỉ nghe**; theo R12; mỗi chương có câu hỏi/điểm tranh luận; có bài học; được thêm ảnh đồng hồ vào `evidence/` (R12.7) 5a (lập kế hoạch và chuẩn bị): `channel-script-planning` (ghi `outline.md`, dừng chờ duyệt; sau duyệt thì kiểm nguồn, bổ sung claim, thu ảnh đồng hồ, ghi bảng "sẵn sàng"; không viết lời; trong `episodes/scenario/{ID}/`) · `channel-script-planning-review` (duyệt `outline.md`, làm mọi chương đủ điều kiện viết; không viết lời). 5b (viết hết các chương một lượt, mỗi chương một thư mục `script/section_NN/`, vào `script.vi.txt` + `script-trace.md`, cập nhật status `✍️ có kịch bản`): `channel-script-write` |
 | 6 | Duyệt người xem | `script.vi.txt` | `review.md` | | Danh sách chỗ chán/khó hiểu và đã sửa | `channel-script-viewer-review` (ghi `review.md`, đọc không kèm research) · `channel-script-honesty-check` (đối chiếu từng câu với claim, ghi `script-check.md`) · `channel-script-apply-review` (áp sửa vào `script.vi.txt`) |
 | **G1** | **Chốt** | `research.md`, `evidence.md`, `script.vi.txt` | dấu duyệt trong `LOG.md` | **Bắt buộc** | Chủ kênh ghi "duyệt" | _thủ công_ |
-| 7 | Dịch phụ đề | `script.vi.txt` | `script.en.txt` | | Một câu Việt ↔ đúng một câu Anh | _chưa có_ |
-| 8 | Chia chương + kế hoạch nét | script, `evidence.md` | `chapters.json` | | Chương khoảng 3–5 phút (theo nhịp truyện, không cắt cứng), chia đoạn 30–60 s, cắt ở ranh giới câu; mỗi câu có `marks` (mục 6) | `channel-video-plan` (ghi `episodes/scenario/{ID}/script/section_NN/chapters.json` + `plan.md`, mỗi chương một cặp trong thư mục chương; không render; chờ chủ kênh duyệt) |
-| 9 | Giọng đọc | `script.vi.txt`, `chapters.json` | `voice/*` | | Thu cả tập một lần, cắt theo chương; nghe lại từng chương | _chưa có_ |
-| 10 | Dựng chương | chương, voice, evidence, rule | `chapters/NN/` + `chuong_NN.mp4` | | Qua checklist mục 7 | _chưa có_ |
+| 7 | ~~Dịch phụ đề~~ | | | | Bỏ: video không có phụ đề (R8.2) | _bỏ_ |
+| 8 | Chia chương + kế hoạch nét | script, `evidence.md` | `chapters.json` | | Chương khoảng 3–5 phút (theo nhịp truyện, không cắt cứng), chia đoạn 30–60 s, cắt ở ranh giới câu; mỗi câu có `marks` (mục 6) | `channel-video-plan` (ghi `episodes/scenario/{ID}/script/section_NN/chapters.json` + `plan.md`, mỗi chương một cặp trong thư mục chương; không render; chờ chủ kênh duyệt) · `channel-video-plan-review` (duyệt `plan.md` và `chapters.json`, sửa phần nguồn cho phép) |
+| 9 | Giọng đọc | `script.vi.txt`, `chapters.json` | `voice/*` (hiện: `voice.mp3` + `voice-parts/` trong thư mục chương) | | Thu cả tập một lần, cắt theo chương; nghe lại từng chương | _chưa có_ (thu thủ công) |
+| 10 | Dựng chương | chương, voice, evidence, rule | `chapters/NN/` + `chuong_NN.mp4` (hiện: `video-parts/seg_NN.mp4` + `video.mp4` trong thư mục chương) | | Qua checklist mục 7 | `channel-video-render` (căn từ nét mực, vẽ `doodles.py`, render từng đoạn, ghép thành `video.mp4`) |
 | **G2** | **Xem chương** | `chuong_NN.mp4` | dấu duyệt trong `LOG.md` | **Bắt buộc** | Chủ kênh xem | _thủ công_ |
-| 11 | Ghép tập | các `chuong_NN.mp4` | `final/tap.mp4`, `final/tap.en.srt` | | Nối mượt (pipeline-spec 6.3) | _chưa có_ |
+| 11 | Ghép tập | các `chuong_NN.mp4` | `final/tap.mp4` | | Nối mượt (pipeline-spec 6.3) | _chưa có_ (`channel-video-render` mới ghép các đoạn trong một chương) |
 | 12 | Đăng | `final/` | `publish/*` | | Mô tả, thumbnail, tiêu đề | _chưa có_ |
 
 Điểm khác với pipeline-spec 0.1.0: **thêm bước 3 (thu evidence)**, bỏ khâu hoạt hình, bước chia chương gắn thêm `marks`.
@@ -83,8 +83,7 @@ working-space/
 │       ├── review.md              # channel-script-viewer-review
 │       ├── script-check.md        # channel-script-honesty-check
 │       └── LOG.md
-│   # các bước sau (chưa có, vị trí chưa chốt): script.en.txt,
-│   # voice/, chapters/NN/ (trang dựng, mix.py, build.sh, out/), final/, publish/
+│   # các bước sau (chưa có, vị trí chưa chốt): voice/, chapters/NN/ (trang dựng, mix.py, build.sh, out/), final/, publish/
 ├── films/                # demo; demo-so-tay-bang-chung là tham chiếu hình, hoang-sa-demo là cũ
 └── watch-kit/            # DỪNG (mục 9)
 ```
@@ -117,7 +116,6 @@ Quy tắc: `mục đích` chỉ một giá trị. `mục đích = chữ` thì `c
 {
   "episode": "001-ten-hang",
   "lang_voice": "vi",
-  "lang_subtitle": "en",
   "chapters": [
     {
       "id": "01",
@@ -126,7 +124,6 @@ Quy tắc: `mục đích` chỉ một giá trị. `mục đích = chữ` thì `c
         {
           "id": "01-1",
           "vi": "câu tiếng Việt",
-          "en": "English line",
           "claims": ["c01"],
           "kind": "fact",
           "marks": [
@@ -171,7 +168,7 @@ Giữ thông số kỹ thuật và ghép chương của [pipeline-spec 6.1, 6.3]
 
 **Nghe-không-nhìn**
 - [ ] Nghe riêng phần tiếng: nắm đủ nội dung, không câu nào phụ thuộc vào hình.
-- [ ] Xem riêng phần hình tắt tiếng (có phụ đề): hiểu được ý chính.
+- [ ] Xem riêng phần hình tắt tiếng (không phụ đề): hiểu được ý chính qua ảnh, nét mực và dòng nguồn.
 
 **Âm thanh**
 - [ ] SFX giấy/bút nhỏ hơn giọng (`SFX_LEVEL` = 0.55 trong `tools/render/mix_part.py`; nghe thử đoạn nhiều nét mực); −14 LUFS; true peak ≤ −1 dB.
@@ -179,7 +176,7 @@ Giữ thông số kỹ thuật và ghép chương của [pipeline-spec 6.1, 6.3]
 **Hài** (nếu có)
 - [ ] Chỉ đùa vào lời quảng cáo, quyết định, tình huống; không đùa người chịu thiệt.
 
-Các mục còn lại (1080×1920, 30 fps, khung đen, phụ đề không che vùng UI, `build.sh` chạy lại được, `CREDITS`, `TREATMENT.md`) giữ nguyên như pipeline-spec 6.1–6.2.
+Các mục còn lại (1080×1920, 30 fps, khung đen, `build.sh` chạy lại được, `CREDITS`, `TREATMENT.md`) giữ nguyên như pipeline-spec 6.1–6.2.
 
 ## 8. Đo token
 
@@ -220,5 +217,7 @@ Quy tắc chung: tài liệu brainstorm mới nhất thắng pipeline-spec; file
 
 | Ngày | Thay đổi |
 |---|---|
+| 2026-12-15 | Bỏ phụ đề tiếng Anh: bỏ bước 7 (dịch), `tap.en.srt`, trường `en` và `lang_subtitle`, R8.2 và R8.4 cũ. Lý do: quá nhiều chữ trên một màn hình |
+| 2026-12-15 | Cập nhật bảng dây chuyền (mục 4): thêm skill `channel-slate-evidence`, `channel-evidence-review`, `channel-script-planning-review`, `channel-video-plan-review`, `channel-video-render`; ghi đầu ra thực tế của bước 9–10 |
 | 2026-12-15 | v1.1.0: thêm `ink` (nét vẽ trên giấy) vào `chapters.json`, thư viện `tools/render/ink.py`, camera `ink` |
 | 2026-12-14 | v1.0.0: tổng hợp từ hai brainstorm và pipeline-spec 0.1.0 |

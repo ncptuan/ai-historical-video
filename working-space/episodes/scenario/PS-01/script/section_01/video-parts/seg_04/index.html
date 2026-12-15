@@ -311,23 +311,6 @@ window.render = function (tl) {
       ctx.fillStyle = `rgba(${RED},0.95)`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(txt, 0, 4); ctx.restore();
     }
   }
-  // phụ đề tiếng Anh (trường `en` của câu; trống thì không vẽ): viết tay trên dải giấy dán, ngoài vùng UI TikTok
-  if (ln && ln.en) {
-    const a = ss(seg(t, ln.start - 0.05, ln.start + 0.25)) * (1 - ss(seg(t, ln.start + ln.dur, ln.start + ln.dur + 0.3)));
-    if (a > 0) {
-      ctx.font = '54px Hand'; const words = ln.en.split(' '), rows = []; let cur = '';
-      for (const w of words) { const tt = cur ? cur + ' ' + w : w; if (ctx.measureText(tt).width > 900 && cur) { rows.push(cur); cur = w; } else cur = tt; }
-      rows.push(cur);
-      const ph = 40 + rows.length * 68, top = 1500;
-      ctx.save(); ctx.globalAlpha = a; ctx.translate(W / 2, top + ph / 2); ctx.rotate(-0.004);
-      ctx.shadowColor = 'rgba(40,30,20,0.28)'; ctx.shadowBlur = 22; ctx.shadowOffsetY = 8;
-      ctx.fillStyle = 'rgba(248,244,233,0.97)'; ctx.fillRect(-500, -ph / 2, 1000, ph); ctx.shadowColor = 'transparent';
-      ctx.strokeStyle = 'rgba(29,26,23,0.12)'; ctx.lineWidth = 2; ctx.strokeRect(-500, -ph / 2, 1000, ph);
-      const total = rows.join('').length, prog = clamp((t - ln.start) / Math.max(0.3, ln.dur * 0.6)); let chars = prog * total;
-      rows.forEach((r, i) => { const p = clamp(chars / r.length); chars -= r.length; if (p > 0) writeOn(r, 0, -ph / 2 + 20 + 52 + i * 68, p, '54px Hand', 'rgba(29,26,23,0.9)', 'center'); });
-      ctx.restore();
-    }
-  }
   const g = ctx.createRadialGradient(W / 2, H / 2, H * 0.35, W / 2, H / 2, H * 0.75);
   g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(60,45,30,0.18)'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
 };

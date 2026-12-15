@@ -1,6 +1,6 @@
 # PS-01 — kế hoạch dựng (video plan)
 
-> Trạng thái: **bản nháp sau review lần 1 (đã xử lý phần A, B, C), chưa duyệt (G-gate)**. Chỉ chương 01; chương 02–05 chưa lập. Agent lập: Claude (Sonnet 5.5); review: `evaluation/plan_review.md` (R11.1). Không đổi chữ kịch bản trong lượt lập plan; hai chỗ lời đổi ngày 2026-12-15 theo quyết định chủ kênh (01-16, 01-25). `en` để trống vì bước 7 (`script.en.txt`) chưa có.
+> Trạng thái: **bản nháp sau review lần 1 (đã xử lý phần A, B, C), chưa duyệt (G-gate)**. Chỉ chương 01; chương 02–05 chưa lập. Agent lập: Claude (Sonnet 5.5); review: `evaluation/plan_review.md` (R11.1). Không đổi chữ kịch bản trong lượt lập plan; hai chỗ lời đổi ngày 2026-12-15 theo quyết định chủ kênh (01-16, 01-25). Video không có phụ đề (chủ kênh chốt 2026-12-15, R8.2); trường `en` không dùng.
 > **Thời điểm đã tính lại 2026-12-15 theo audio mới** (`voice-parts` và `voice.mp3` đã render lại: s_016, s_025 và các câu lệch khác). Start/dur câu, đoạn dựng, `lands`, `clear`, `sfx` đã tính lại từ độ dài thật của từng `s_*.mp3`. Thời điểm nét mực đã **căn từ bằng mlx-whisper** (`tools/align/`, nét bắt đầu 0,3 s trước từ khoá); chữ whisper nghe khác (số, tên riêng) thì lấy theo từ cùng vị trí (`aligned-approx` trong JSON). **Lời trong plan đã đồng bộ với `script.vi.txt`** (kịch bản được sửa sau khi lập plan ở 9 câu: 01-3, 01-5, 01-10, 01-16, 01-29, 01-31, 01-32, 01-36, 01-40); nét mực 01-31 đổi từ khoá "nhà tư vấn" → "cố vấn".
 
 ## Chương 01 — Một nửa ngành biến mất
@@ -147,8 +147,8 @@ Còn chờ:
 7. **Dọn bàn** (chưa ai duyệt): xoá e35 ở 01-6; xoá e47, e09, e20, e18, e48 ở 01-15; xoá e43, e44 ở 01-23; xoá e38 ở 01-30; xoá tất cả ở 01-35 (bàn trống cho câu hỏi người xem 01-35…01-38). Chủ kênh duyệt ý đồ và cách ảnh rời bàn (hiện chọn `fade`).
 8. **Tick ở 01-41:** hiện có 2 tick/chương (01-26 và 01-41). R6 chỉ cho tick ở khoảnh khắc then chốt; giữ cả hai hay bỏ tick 01-41?
 9. **e47 (01-1…01-8)** là trang bản Pháp của Donzé 2011; research ghi số theo bản Anh (MPRA) chưa mở được, hai bản khớp số. e47 nằm trên bàn suốt 01-1…01-14 (làm ảnh nguồn cho "số liệu là của Donzé" ở 01-7); chủ kênh có muốn dọn sớm hơn không.
-10. **`gloss`** (nghĩa tiếng Việt cạnh cụm được khoanh): có hiện trên hình không, hay để phụ đề EN (bước 7) đảm nhiệm? Nếu hiện, cần nhãn tay thêm trên mỗi ảnh chữ.
+10. **`gloss`** (nghĩa tiếng Việt cạnh cụm được khoanh): có hiện trên hình không, hay không hiện (video không có phụ đề)? Nếu hiện, cần nhãn tay thêm trên mỗi ảnh chữ.
 11. Ảnh trace gán trước đây nhưng không dùng: e32b (76 388 → 38 151 không khớp "90.000"), e10 (01-6 không nói Tissot), e11, e42.
 
 ### Còn mở
-Căn thời điểm từng từ (ASR) và tính lại mọi mốc sau khi render lại s_016, s_025; `script.en.txt` (bước 7); builder render (cần hiểu các trường mới `lands`, `clear`, `desk`, `focus`, `sfx` dạng đối tượng, `gloss`); chương 02–05.
+Căn thời điểm từng từ (ASR) và tính lại mọi mốc sau khi render lại s_016, s_025; builder render (cần hiểu các trường mới `lands`, `clear`, `desk`, `focus`, `sfx` dạng đối tượng, `gloss`); chương 02–05.

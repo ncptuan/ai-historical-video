@@ -85,7 +85,7 @@ Loại 3–5 là ý kiến nên không vi phạm R2, miễn là nói rõ "theo m
 **Hai kênh độc lập:**
 - **Tai nhận đủ 100% nội dung.** Kịch bản **PHẢI** tự đứng được khi chỉ nghe: không viết "như bạn thấy ở đây", "nhìn vào hình này".
 - **Mắt chỉ nhận ý chính và liên kết giữa các bằng chứng**, là phần bổ trợ, không cố theo kịp từng chữ.
-- Nghe-không-nhìn và nhìn-không-nghe đều phải chấp nhận được. Phụ đề là cầu cho người tắt tiếng.
+- Nghe-không-nhìn và nhìn-không-nghe đều phải chấp nhận được. Video không có phụ đề (chủ kênh chốt 2026-12-15: quá nhiều chữ trên một màn hình làm rối mắt); chữ trên hình chỉ là ảnh bằng chứng, nét mực và dòng nguồn.
 - Mục tiêu cảm nhận của khán giả: *"kênh này làm tốt quá"*: đủ thông tin, hình dẫn mắt gọn tới điều quan trọng.
 
 **Nét mực:**
@@ -120,13 +120,12 @@ Loại 3–5 là ý kiến nên không vi phạm R2, miễn là nói rõ "theo m
 - Hài là ý kiến: nét đỏ, giọng kể, không nhân danh sự kiện.
 - *(Còn mở: viết quy tắc chi tiết hơn sau khi chạy một tập thật.)*
 
-## R8. Giọng kể và phụ đề
+## R8. Giọng kể
 
 1. Một giọng tiếng Việt cố định cho cả kênh (ElevenLabs). Chưa chọn giọng cụ thể.
-2. Phụ đề **tiếng Anh**, là **bản dịch**, không phải chép lại. Mỗi câu Việt có đúng một câu Anh, không thêm bớt ý. Cần bước dịch và duyệt riêng.
-3. Tên riêng trên hình ghi tiếng Việt; lần đầu xuất hiện kèm tên Anh trong phụ đề. *(Chính sách tên riêng chi tiết: còn mở. Với đồng hồ, tên hãng và dòng giữ nguyên gốc, ví dụ Rolex Daytona.)*
-4. Phụ đề viết tay trên dải giấy dán, đặt ngoài vùng UI TikTok che; không lẫn với chữ trong ảnh.
-5. Tiếng Việt không có kiểm tra giọng tự động: **nghe bằng tai**, đối chiếu phụ đề Anh với script Việt.
+2. Không có phụ đề, ở mọi ngôn ngữ.
+3. Tên riêng trên hình ghi tiếng Việt. *(Chính sách tên riêng chi tiết: còn mở. Với đồng hồ, tên hãng và dòng giữ nguyên gốc, ví dụ Rolex Daytona.)*
+4. Tiếng Việt không có kiểm tra giọng tự động: **nghe bằng tai**, đối chiếu với script Việt.
 
 ## R9. Bản quyền và nguồn ảnh
 
