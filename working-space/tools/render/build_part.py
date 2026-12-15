@@ -2,6 +2,7 @@
 """Dựng một đoạn của chương thành video-parts/seg_NN.mp4 (hình + tiếng), hoặc ghép các đoạn thành video.mp4.
   build_part.py <section_dir> <seg 1..N> [--stills t1,t2,..]   render một đoạn (hoặc chỉ xuất ảnh kiểm tra)
   build_part.py <section_dir> --concat                          ghép mọi seg_NN thành video.mp4 (master -14 LUFS một lần)
+  build_part.py <section_dir> <seg> --audio-only                chỉ trộn lại tiếng (hình giữ nguyên); sau đó chạy --concat
   build_part.py <section_dir> --all                             render mọi đoạn rồi ghép
 Cần lemo-opuscar ở ~/lemo-opuscar (node + .venv) và ffmpeg. Mốc đoạn lấy từ chapters.json, cắt tròn theo khung hình
 (30 fps); mỗi đoạn kéo dài tới đầu đoạn sau để khoảng nghỉ giữa các câu không bị mất khi ghép."""
@@ -67,7 +68,8 @@ if '--stills' in sys.argv:
 
 os.makedirs(os.path.join(d, 'out'), exist_ok=True)
 vid = os.path.join(parts, f'seg_{k:02d}.video.mp4')
-print(sh('node', 'core/render/video.mjs', d, '--fps', str(FPS), '--workers', '4', '--size', '1080x1920', '--out', vid, cwd=LEMO))
+if '--audio-only' not in sys.argv:  # --audio-only: chỉ trộn lại tiếng + mux, giữ hình đã render (đổi mức SFX)
+  print(sh('node', 'core/render/video.mjs', d, '--fps', str(FPS), '--workers', '4', '--size', '1080x1920', '--out', vid, cwd=LEMO))
 # tiếng: cắt voice.mp3 theo đoạn + sfx giấy/bút theo chapters.json
 wav = os.path.join(parts, f'seg_{k:02d}.mix.wav')
 ev = []

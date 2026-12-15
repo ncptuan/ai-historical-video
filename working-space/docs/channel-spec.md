@@ -174,7 +174,7 @@ Giữ thông số kỹ thuật và ghép chương của [pipeline-spec 6.1, 6.3]
 - [ ] Xem riêng phần hình tắt tiếng (có phụ đề): hiểu được ý chính.
 
 **Âm thanh**
-- [ ] SFX giấy/bút nhỏ hơn giọng; −14 LUFS; true peak ≤ −1 dB.
+- [ ] SFX giấy/bút nhỏ hơn giọng (`SFX_LEVEL` = 0.55 trong `tools/render/mix_part.py`; nghe thử đoạn nhiều nét mực); −14 LUFS; true peak ≤ −1 dB.
 
 **Hài** (nếu có)
 - [ ] Chỉ đùa vào lời quảng cáo, quyết định, tình huống; không đùa người chịu thiệt.

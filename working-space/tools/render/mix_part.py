@@ -5,6 +5,8 @@ from scipy.signal import butter, sosfilt
 cfg = json.load(open(sys.argv[1])); voice = sys.argv[2]; out = sys.argv[3]
 T0, DUR, SR = cfg['T0'], cfg['DUR'], 44100
 rng = np.random.default_rng(7)
+# Mức SFX giấy/bút so với mức đã chỉnh trước đó (1.0 = cũ). Chủ kênh chốt 2026-12-15: sột soạt chỉ ~55% (0.5–0.6) để không át giọng.
+SFX_LEVEL = 0.55
 buf = np.zeros((int(round(SR * DUR)), 2))
 def add(x, at, gain=1.0, pan=0.0):
     i = int(round(at * SR)); n = min(len(x), len(buf) - i)
@@ -24,9 +26,9 @@ for e in cfg['sfx']:
         n = int(0.5 * SR); t = np.arange(n) / SR
         body = np.sin(2 * np.pi * (95 - 40 * t) * t) * np.exp(-t * 18); slap = lp(rng.standard_normal(n), 2500) * np.exp(-t * 45)
         sw = bp(rng.standard_normal(n), 1200, 5000) * np.exp(-t * 14) * 0.25
-        add(0.5 * body + 0.35 * slap + sw, at - 0.02, 0.55)
+        add(0.5 * body + 0.35 * slap + sw, at - 0.02, 0.55 * SFX_LEVEL)
     elif e['sound'] == 'pen':
         d = max(e.get('dur', 0.7), 0.2); n = int(d * SR); t = np.arange(n) / SR
         noise = bp(rng.standard_normal(n), 1800, 7000); mod = 0.55 + 0.45 * np.abs(np.sin(2 * np.pi * (7 + 5 * rng.random()) * t + rng.random() * 6))
-        add(noise * mod * np.minimum(1, t / 0.06) * np.minimum(1, (d - t) / 0.08), at, 0.10, pan=(rng.random() - 0.5) * 0.3)
+        add(noise * mod * np.minimum(1, t / 0.06) * np.minimum(1, (d - t) / 0.08), at, 0.10 * SFX_LEVEL, pan=(rng.random() - 0.5) * 0.3)
 sf.write(out, np.clip(buf, -1, 1), SR); print('mix ok', out)
