@@ -1,0 +1,1549 @@
+{
+ "episode": "PS-01",
+ "lang_voice": "vi",
+ "lang_subtitle": "en",
+ "chapters": [
+  {
+   "id": "02",
+   "title": "Interlaken và ba cái tên núi",
+   "est_seconds": 103.0,
+   "segments": [
+    {
+     "from": "02-1",
+     "to": "02-14",
+     "start": 0.0,
+     "dur": 57.0
+    },
+    {
+     "from": "02-15",
+     "to": "02-27",
+     "start": 57.52,
+     "dur": 45.48
+    }
+   ],
+   "lines": [
+    {
+     "id": "02-1",
+     "vi": "Cuộc họp tháng Một năm một chín tám ba ấy diễn ra tại khách sạn sang Victoria-Jungfrau ở Interlaken.",
+     "en": "",
+     "tag": "curious",
+     "claims": [
+      "c31"
+     ],
+     "kind": "fact",
+     "trace_row": "1.1",
+     "audio": {
+      "file": "voice-parts/s_001.mp3",
+      "start": 0.0,
+      "dur": 5.62,
+      "stale": true
+     },
+     "evidence": [
+      "e15"
+     ],
+     "label": "ảnh 2011, không phải cuộc họp",
+     "refs": {
+      "e15": "ref: Claude Schild, 2011, CC BY-SA 3.0 (Wikimedia Commons)"
+     },
+     "marks": [
+      {
+       "evidence": "e15",
+       "type": "circle",
+       "target": "chữ vàng \"VICTORIA\" trên bảng mặt tiền (góc trên trái; bên phải là \"GRAND HO…\", cờ xanh ở dưới có chữ Victoria Jungfrau)",
+       "ink": "black",
+       "keyword": "Victoria-Jungfrau",
+       "gloss": "khách sạn Victoria-Jungfrau",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 3.88,
+       "start": 3.28
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 0.0
+      },
+      {
+       "sound": "pen",
+       "at": 3.28
+      }
+     ],
+     "flags": [
+      "nhãn tay \"ảnh 2011, không phải cuộc họp\" phải hiện cùng lúc ảnh rơi (evidence.md: không có ảnh cuộc họp)"
+     ],
+     "lands": [
+      {
+       "evidence": "e15",
+       "at": 0.0
+      }
+     ],
+     "clear": [],
+     "desk": [
+      "e15"
+     ],
+     "focus": "e15",
+     "ink_plan": []
+    },
+    {
+     "id": "02-2",
+     "vi": "Theo SRF, trong phòng có ít nhất hai nhà ngân hàng.",
+     "en": "",
+     "tag": "curious",
+     "claims": [
+      "c31"
+     ],
+     "kind": "fact",
+     "trace_row": "1.2",
+     "audio": {
+      "file": "voice-parts/s_002.mp3",
+      "start": 6.14,
+      "dur": 2.86,
+      "stale": true
+     },
+     "evidence": [
+      "e45"
+     ],
+     "label": null,
+     "refs": {
+      "e45": "ref: Hansjürg Zumstein, SRF DOK, 7.3.2019 (trang web)"
+     },
+     "marks": [
+      {
+       "evidence": "e45",
+       "type": "underline",
+       "target": "\"Generaldirektor beim Bankverein\" (dòng 1)",
+       "ink": "black",
+       "keyword": "hai",
+       "gloss": "tổng giám đốc ngân hàng Bankverein",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 7.99,
+       "start": 7.39
+      },
+      {
+       "evidence": "e45",
+       "type": "underline",
+       "target": "\"Generaldirektor der Schweizerischen Bankgesellschaft\" (dòng 2-3)",
+       "ink": "black",
+       "keyword": "ngân hàng",
+       "gloss": "tổng giám đốc ngân hàng Bankgesellschaft",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 8.44,
+       "start": 7.84
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 6.14
+      },
+      {
+       "sound": "pen",
+       "at": 7.39
+      },
+      {
+       "sound": "pen",
+       "at": 7.84
+      }
+     ],
+     "flags": [
+      "e45 là trang SRF tiếng Đức: ảnh chứng minh \"hai tổng giám đốc ngân hàng họp ở Interlaken tháng 1/1983\", không nói họ có mặt cả ở đó vì lý do gì; hai nét mực kèm gloss tiếng Việt",
+      "thêm sau review (A5): trace chưa từng gán e45 cho câu này"
+     ],
+     "lands": [
+      {
+       "evidence": "e45",
+       "at": 6.14
+      }
+     ],
+     "clear": [],
+     "desk": [
+      "e15",
+      "e45"
+     ],
+     "focus": "e45",
+     "ink_plan": []
+    },
+    {
+     "id": "02-3",
+     "vi": "Theo SRF, trên bàn là ba kịch bản, tên mã Eiger, Jungfrau và Mönch.",
+     "en": "",
+     "tag": "curious",
+     "claims": [
+      "c31"
+     ],
+     "kind": "fact",
+     "trace_row": "2.1",
+     "audio": {
+      "file": "voice-parts/s_003.mp3",
+      "start": 9.52,
+      "dur": 3.76,
+      "stale": true
+     },
+     "evidence": [
+      "e54"
+     ],
+     "label": null,
+     "refs": {
+      "e54": "ref: Hansjürg Zumstein, SRF DOK, 7.3.2019 (trang web)"
+     },
+     "marks": [
+      {
+       "evidence": "e54",
+       "type": "underline",
+       "target": "\"drei Szenarien, um die Uhrenindustrie zu retten, alle unter Codenamen\" (dòng 1-2)",
+       "ink": "black",
+       "keyword": "ba kịch bản",
+       "gloss": "ba kịch bản cứu ngành đồng hồ, đều có mật danh",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 10.75,
+       "start": 10.15
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 9.52
+      },
+      {
+       "sound": "pen",
+       "at": 10.15
+      }
+     ],
+     "flags": [
+      "e54 tiếng Đức; câu đã thêm \"Theo SRF,\" (A4)"
+     ],
+     "lands": [
+      {
+       "evidence": "e54",
+       "at": 9.52
+      }
+     ],
+     "clear": [
+      {
+       "evidence": "e15",
+       "at": 9.52,
+       "how": "fade"
+      }
+     ],
+     "desk": [
+      "e45",
+      "e54"
+     ],
+     "focus": "e54",
+     "ink_plan": []
+    },
+    {
+     "id": "02-4",
+     "vi": "Eiger là giải pháp nhỏ, còn Jungfrau và Mönch là giải pháp lớn.",
+     "en": "",
+     "tag": "curious",
+     "claims": [
+      "c31"
+     ],
+     "kind": "fact",
+     "trace_row": "2.2",
+     "audio": {
+      "file": "voice-parts/s_004.mp3",
+      "start": 13.81,
+      "dur": 3.54,
+      "stale": true
+     },
+     "evidence": [
+      "e54"
+     ],
+     "label": null,
+     "refs": {},
+     "marks": [
+      {
+       "evidence": "e54",
+       "type": "underline",
+       "target": "\"«Eiger» für eine Mini-Lösung, «Jungfrau» und «Mönch» für die Maxi-Lösung\" (dòng 2-3)",
+       "ink": "black",
+       "keyword": "giải pháp nhỏ",
+       "gloss": "Eiger: giải pháp nhỏ; Jungfrau và Mönch: giải pháp lớn",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 14.32,
+       "start": 13.81
+      }
+     ],
+     "density": "thưa",
+     "camera": "hold",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 13.81
+      }
+     ],
+     "flags": [
+      "câu mới theo quyết định chủ kênh (A9): phân loại nhỏ/lớn lấy từ SRF"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e45",
+      "e54"
+     ],
+     "focus": "e54",
+     "ink_plan": []
+    },
+    {
+     "id": "02-5",
+     "vi": "Chi tiết hơn thì mình không có.",
+     "en": "",
+     "tag": "curious",
+     "claims": [
+      "c31"
+     ],
+     "kind": "fact",
+     "trace_row": "2.3",
+     "audio": {
+      "file": "voice-parts/s_005.mp3",
+      "start": 17.87,
+      "dur": 1.74,
+      "stale": true
+     },
+     "evidence": [
+      "e54"
+     ],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "hold",
+     "sfx": [],
+     "flags": [
+      "câu nói giới hạn tư liệu: không có ảnh nào để chứng minh, chỉ có mực trên giấy"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e45",
+      "e54"
+     ],
+     "focus": "e54",
+     "ink_plan": [
+      {
+       "id": "gMount",
+       "draws": "\"?\" dưới Eiger và Jungfrau + \"chi tiết: mình không có\" (đỏ: lời của người kể)",
+       "from": "02-5",
+       "until": "02-6"
+      }
+     ]
+    },
+    {
+     "id": "02-6",
+     "vi": "Mönch, tiếng Đức nghĩa là thầy tu.",
+     "en": "",
+     "tag": "curious",
+     "claims": [
+      "c31"
+     ],
+     "kind": "fact",
+     "trace_row": "2.4",
+     "audio": {
+      "file": "voice-parts/s_006.mp3",
+      "start": 20.13,
+      "dur": 1.91,
+      "stale": true
+     },
+     "evidence": [
+      "e54"
+     ],
+     "label": null,
+     "refs": {},
+     "marks": [
+      {
+       "evidence": "e54",
+       "type": "circle",
+       "target": "«Mönch» (dòng 4: \"«Mönch» oder, wie Walter Frehner sagt\")",
+       "ink": "black",
+       "keyword": "tiếng Đức",
+       "gloss": "Mönch = thầy tu",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 20.52,
+       "start": 20.13
+      }
+     ],
+     "density": "thưa",
+     "camera": "hold",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 20.13
+      }
+     ],
+     "flags": [
+      "nghĩa \"thầy tu\" là nghĩa từ điển, không nằm trên trang SRF: ảnh chỉ chỉ ra chữ «Mönch»"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e45",
+      "e54"
+     ],
+     "focus": "e54",
+     "ink_plan": []
+    },
+    {
+     "id": "02-7",
+     "vi": "Khẩu hiệu của nó: tất cả dưới một chiếc áo thầy tu.",
+     "en": "",
+     "tag": "curious",
+     "claims": [
+      "c31"
+     ],
+     "kind": "fact",
+     "trace_row": "2.5",
+     "audio": {
+      "file": "voice-parts/s_007.mp3",
+      "start": 22.56,
+      "dur": 2.86,
+      "stale": true
+     },
+     "evidence": [
+      "e54"
+     ],
+     "label": null,
+     "refs": {},
+     "marks": [
+      {
+       "evidence": "e54",
+       "type": "underline",
+       "target": "«Alles unter einer Kutte» (tiêu đề đoạn)",
+       "ink": "black",
+       "keyword": "tất cả dưới",
+       "gloss": "tất cả dưới một chiếc áo thầy tu",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 23.57,
+       "start": 22.97
+      }
+     ],
+     "density": "thưa",
+     "camera": "hold",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 22.97
+      }
+     ],
+     "flags": [
+      "khẩu hiệu là câu của Frehner theo SRF (\"wie Walter Frehner sagt\")"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e45",
+      "e54"
+     ],
+     "focus": "e54",
+     "ink_plan": []
+    },
+    {
+     "id": "02-8",
+     "vi": "Phương án Mönch là hợp nhất hai nhóm ấy thành một.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c31"
+     ],
+     "kind": "fact",
+     "trace_row": "3.1",
+     "audio": {
+      "file": "voice-parts/s_008.mp3",
+      "start": 25.94,
+      "dur": 2.81,
+      "stale": true
+     },
+     "evidence": [
+      "e54"
+     ],
+     "label": null,
+     "refs": {},
+     "marks": [
+      {
+       "evidence": "e54",
+       "type": "underline",
+       "target": "\"Fusion der beiden Unternehmen SSIH (Omega und Tissot) und ASUAG (Rado, Longines\" (dòng 4-5)",
+       "ink": "black",
+       "keyword": "hợp nhất",
+       "gloss": "hợp nhất SSIH (Omega, Tissot) và ASUAG (Rado, Longines)",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 27.01,
+       "start": 26.41
+      }
+     ],
+     "density": "thưa",
+     "camera": "hold",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 26.41
+      }
+     ],
+     "flags": [
+      "câu mới theo quyết định chủ kênh (A3): \"Phương án Mönch là hợp nhất…\""
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e45",
+      "e54"
+     ],
+     "focus": "e54",
+     "ink_plan": []
+    },
+    {
+     "id": "02-9",
+     "vi": "Theo SRF, họ chọn phương án này.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c31"
+     ],
+     "kind": "fact",
+     "trace_row": "3.2",
+     "audio": {
+      "file": "voice-parts/s_009.mp3",
+      "start": 29.28,
+      "dur": 1.8,
+      "stale": true
+     },
+     "evidence": [
+      "e54"
+     ],
+     "label": null,
+     "refs": {},
+     "marks": [
+      {
+       "evidence": "e54",
+       "type": "circle",
+       "target": "\"Schliesslich entscheiden sie sich für «Mönch»\" (dòng 3-4)",
+       "ink": "black",
+       "keyword": "chọn",
+       "gloss": "cuối cùng họ chọn Mönch",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 30.01,
+       "start": 29.41
+      }
+     ],
+     "density": "thưa",
+     "camera": "hold",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 29.41
+      }
+     ],
+     "flags": [],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e45",
+      "e54"
+     ],
+     "focus": "e54",
+     "ink_plan": []
+    },
+    {
+     "id": "02-10",
+     "vi": "Theo sử gia Pierre-Yves Donzé, chính nhà tư vấn Nicolas Hayek là người đề xuất hợp nhất.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c39"
+     ],
+     "kind": "fact",
+     "trace_row": "4.1",
+     "audio": {
+      "file": "voice-parts/s_010.mp3",
+      "start": 31.6,
+      "dur": 4.94,
+      "stale": true
+     },
+     "evidence": [
+      "e55"
+     ],
+     "label": null,
+     "refs": {
+      "e55": "ref: Donzé, Revista de Historia Industrial 66, 2017, tr. 202"
+     },
+     "marks": [
+      {
+       "evidence": "e55",
+       "type": "underline",
+       "target": "\"Nicolas G. Hayek, who proposed merging the two biggest watch groups\" (dòng 2-3)",
+       "ink": "black",
+       "keyword": "Nicolas Hayek",
+       "gloss": "Hayek đề xuất hợp nhất hai nhóm lớn nhất",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 34.29,
+       "start": 33.69
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 31.6
+      },
+      {
+       "sound": "pen",
+       "at": 33.69
+      }
+     ],
+     "flags": [
+      "e55 tiếng Anh; ảnh nói Hayek \"đề xuất\", không nói ai quyết và không nói thứ tự so với cuộc họp"
+     ],
+     "lands": [
+      {
+       "evidence": "e55",
+       "at": 31.6
+      }
+     ],
+     "clear": [
+      {
+       "evidence": "e45",
+       "at": 31.6,
+       "how": "fade"
+      },
+      {
+       "evidence": "e54",
+       "at": 31.6,
+       "how": "fade"
+      }
+     ],
+     "desk": [
+      "e55"
+     ],
+     "focus": "e55",
+     "ink_plan": []
+    },
+    {
+     "id": "02-11",
+     "vi": "Ý ấy có trước hay sau cuộc họp thì chưa rõ.",
+     "en": "",
+     "tag": "steady",
+     "claims": [],
+     "kind": "fact",
+     "trace_row": "4.2",
+     "audio": {
+      "file": "voice-parts/s_011.mp3",
+      "start": 37.06,
+      "dur": 2.42,
+      "stale": true
+     },
+     "evidence": [
+      "e55"
+     ],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "hold",
+     "sfx": [],
+     "flags": [
+      "câu nói giới hạn tư liệu: không có ảnh nào chứng minh thứ tự, chỉ có mực trên giấy"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e55"
+     ],
+     "focus": "e55",
+     "ink_plan": [
+      {
+       "id": "gHayek",
+       "draws": "vạch thời gian: mốc \"họp 1/1983\" (đen); \"ý của Hayek: trước ? sau ?\" và \"chưa rõ\" (đỏ, lời rào đón)",
+       "from": "02-11",
+       "until": "02-11"
+      }
+     ]
+    },
+    {
+     "id": "02-12",
+     "vi": "Ngày hai mươi chín tháng Sáu năm một chín tám ba, đại hội cổ đông của nhóm Longines thông qua việc tái cấu trúc và hợp nhất với nhóm Omega.",
+     "en": "",
+     "tag": "serious",
+     "claims": [
+      "c09"
+     ],
+     "kind": "fact",
+     "trace_row": "5.1",
+     "audio": {
+      "file": "voice-parts/s_012.mp3",
+      "start": 40.0,
+      "dur": 7.81,
+      "stale": true
+     },
+     "evidence": [
+      "e23"
+     ],
+     "label": null,
+     "refs": {
+      "e23": "ref: Feuille fédérale 14.9.1983"
+     },
+     "marks": [
+      {
+       "evidence": "e23",
+       "type": "circle",
+       "target": "\"le 29 juin 1983\" (cuối dòng 3 sang đầu dòng 4)",
+       "ink": "black",
+       "keyword": "tháng Sáu",
+       "gloss": "29/6/1983",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 41.07,
+       "start": 40.47
+      },
+      {
+       "evidence": "e23",
+       "type": "underline",
+       "target": "\"sa fusion avec la Société suisse pour l'industrie horlogère SA (SSIH)\" (dòng 4-5)",
+       "ink": "black",
+       "keyword": "hợp nhất",
+       "gloss": "hợp nhất với SSIH (nhóm Omega)",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 46.46,
+       "start": 45.86
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 40.0
+      },
+      {
+       "sound": "pen",
+       "at": 40.47
+      },
+      {
+       "sound": "pen",
+       "at": 45.86
+      }
+     ],
+     "flags": [
+      "ảnh nói \"la société\" = ASUAG; lời nói \"nhóm Longines\" (tên gọi của kênh từ chương 1)",
+      "ảnh rơi ở đầu câu mà ngày nằm ngay đầu câu: nét mực đầu chỉ cách ảnh rơi ~0,5 s"
+     ],
+     "lands": [
+      {
+       "evidence": "e23",
+       "at": 40.0
+      }
+     ],
+     "clear": [
+      {
+       "evidence": "e55",
+       "at": 40.0,
+       "how": "fade"
+      }
+     ],
+     "desk": [
+      "e23"
+     ],
+     "focus": "e23",
+     "ink_plan": []
+    },
+    {
+     "id": "02-13",
+     "vi": "Ngân hàng xoá một phần nợ.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c09"
+     ],
+     "kind": "fact",
+     "trace_row": "6.1",
+     "audio": {
+      "file": "voice-parts/s_013.mp3",
+      "start": 48.33,
+      "dur": 1.46,
+      "stale": true
+     },
+     "evidence": [
+      "e56"
+     ],
+     "label": null,
+     "refs": {
+      "e56": "ref: Feuille fédérale 14.9.1983"
+     },
+     "marks": [
+      {
+       "evidence": "e56",
+       "type": "underline",
+       "target": "\"Les banques renoncent à leurs créances\" (dòng 2)",
+       "ink": "black",
+       "keyword": "xoá",
+       "gloss": "ngân hàng từ bỏ các khoản nợ",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 48.89,
+       "start": 48.33
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 48.33
+      },
+      {
+       "sound": "pen",
+       "at": 48.33
+      }
+     ],
+     "flags": [
+      "câu mới của review (A7): ảnh e56 thu mới; con số 30 triệu nằm trên ảnh nhưng lời không nói"
+     ],
+     "lands": [
+      {
+       "evidence": "e56",
+       "at": 48.33
+      }
+     ],
+     "clear": [],
+     "desk": [
+      "e23",
+      "e56"
+     ],
+     "focus": "e56",
+     "ink_plan": []
+    },
+    {
+     "id": "02-14",
+     "vi": "Gần bốn trăm triệu franc nợ nữa được đổi thành vốn: ngân hàng thôi đòi tiền, đổi lại họ thành chủ của một phần công ty.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c09"
+     ],
+     "kind": "fact",
+     "trace_row": "6.2",
+     "audio": {
+      "file": "voice-parts/s_014.mp3",
+      "start": 50.32,
+      "dur": 6.68,
+      "stale": true
+     },
+     "evidence": [
+      "e28"
+     ],
+     "label": null,
+     "refs": {
+      "e28": "ref: Feuille fédérale 14.9.1983"
+     },
+     "marks": [
+      {
+       "evidence": "e28",
+       "type": "circle",
+       "target": "\"392,5 autres millions par imputation de créances\" (dòng 2)",
+       "ink": "black",
+       "keyword": "bốn trăm triệu",
+       "gloss": "392,5 triệu nợ đổi thành vốn",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 50.54,
+       "start": 50.32
+      }
+     ],
+     "density": "vừa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 50.32
+      },
+      {
+       "sound": "pen",
+       "at": 50.32
+      }
+     ],
+     "flags": [
+      "\"gần bốn trăm triệu\" = làm tròn 392,5; chỉ khoanh 392,5, không khoanh \"400 millions\" (nền vốn mới, số khác)",
+      "câu mới (A7): \"nợ nữa\" thay \"nợ còn lại\", đúng chữ \"autres\" trên ảnh"
+     ],
+     "lands": [
+      {
+       "evidence": "e28",
+       "at": 50.32
+      }
+     ],
+     "clear": [],
+     "desk": [
+      "e23",
+      "e56",
+      "e28"
+     ],
+     "focus": "e28",
+     "ink_plan": [
+      {
+       "id": "gDebt",
+       "draws": "\"nợ → cổ phần\", \"ngân hàng = chủ một phần\" (đen)",
+       "from": "02-14",
+       "until": "02-14"
+      }
+     ]
+    },
+    {
+     "id": "02-15",
+     "vi": "Nhưng ai trả giá?",
+     "en": "",
+     "tag": "serious",
+     "claims": [],
+     "kind": "transition",
+     "trace_row": "7.1",
+     "audio": {
+      "file": "voice-parts/s_015.mp3",
+      "start": 57.52,
+      "dur": 0.95,
+      "stale": true
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "out",
+     "sfx": [],
+     "flags": [],
+     "lands": [],
+     "clear": [
+      {
+       "evidence": "e23",
+       "at": 57.52,
+       "how": "fade"
+      },
+      {
+       "evidence": "e56",
+       "at": 57.52,
+       "how": "fade"
+      },
+      {
+       "evidence": "e28",
+       "at": 57.52,
+       "how": "fade"
+      }
+     ],
+     "desk": [],
+     "focus": null,
+     "ink_plan": []
+    },
+    {
+     "id": "02-16",
+     "vi": "Cổ đông cũ của nhóm Longines mất chín phần mười vốn.",
+     "en": "",
+     "tag": "serious",
+     "claims": [
+      "c10"
+     ],
+     "kind": "fact",
+     "trace_row": "7.2",
+     "audio": {
+      "file": "voice-parts/s_016.mp3",
+      "start": 58.99,
+      "dur": 2.92,
+      "stale": true
+     },
+     "evidence": [
+      "e27"
+     ],
+     "label": null,
+     "refs": {
+      "e27": "ref: Feuille fédérale 14.9.1983"
+     },
+     "marks": [
+      {
+       "evidence": "e27",
+       "type": "circle",
+       "target": "\"de 90 pour cent de sa valeur ou de 67,5 millions de francs\" (dòng 4)",
+       "ink": "black",
+       "keyword": "chín phần mười",
+       "gloss": "giảm 90% giá trị",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 60.84,
+       "start": 60.24
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 58.99
+      },
+      {
+       "sound": "pen",
+       "at": 60.24
+      },
+      {
+       "sound": "tick",
+       "at": 60.84
+      }
+     ],
+     "flags": [
+      "khoảnh khắc then chốt của chương: tick duy nhất"
+     ],
+     "lands": [
+      {
+       "evidence": "e27",
+       "at": 58.99
+      }
+     ],
+     "clear": [],
+     "desk": [
+      "e27"
+     ],
+     "focus": "e27",
+     "ink_plan": []
+    },
+    {
+     "id": "02-17",
+     "vi": "Chính phủ liên bang cũng chịu.",
+     "en": "",
+     "tag": "steady",
+     "claims": [],
+     "kind": "transition",
+     "trace_row": "8.1",
+     "audio": {
+      "file": "voice-parts/s_017.mp3",
+      "start": 62.43,
+      "dur": 1.69,
+      "stale": true
+     },
+     "evidence": [
+      "e27"
+     ],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "hold",
+     "sfx": [],
+     "flags": [
+      "câu chuyển ngắn (~1,6 s), không nét"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e27"
+     ],
+     "focus": "e27",
+     "ink_plan": []
+    },
+    {
+     "id": "02-18",
+     "vi": "Nhà nước đã góp sáu triệu franc vào đó.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c02"
+     ],
+     "kind": "fact",
+     "trace_row": "8.2",
+     "audio": {
+      "file": "voice-parts/s_018.mp3",
+      "start": 64.64,
+      "dur": 2.19,
+      "stale": true
+     },
+     "evidence": [
+      "e21"
+     ],
+     "label": null,
+     "refs": {
+      "e21": "ref: Feuille fédérale 14.9.1983"
+     },
+     "marks": [
+      {
+       "evidence": "e21",
+       "type": "circle",
+       "target": "\"6 millions de francs\" (dòng 2, bên phải)",
+       "ink": "black",
+       "keyword": "sáu triệu",
+       "gloss": "6 triệu franc",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 65.54,
+       "start": 64.94
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 64.64
+      },
+      {
+       "sound": "pen",
+       "at": 64.94
+      }
+     ],
+     "flags": [
+      "ảnh e21 có năm 1931 nhưng lời không nói năm; chỉ khoanh số",
+      "câu mới (A8): \"đã góp\""
+     ],
+     "lands": [
+      {
+       "evidence": "e21",
+       "at": 64.64
+      }
+     ],
+     "clear": [],
+     "desk": [
+      "e27",
+      "e21"
+     ],
+     "focus": "e21",
+     "ink_plan": []
+    },
+    {
+     "id": "02-19",
+     "vi": "Sau hợp nhất, nếu liên bang không góp thêm, phần ấy chỉ còn khoảng không phẩy hai phần trăm vốn của tập đoàn mới.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c12"
+     ],
+     "kind": "fact",
+     "trace_row": "8.3",
+     "audio": {
+      "file": "voice-parts/s_019.mp3",
+      "start": 67.36,
+      "dur": 6.35,
+      "stale": true
+     },
+     "evidence": [
+      "e57"
+     ],
+     "label": null,
+     "refs": {
+      "e57": "ref: Feuille fédérale 14.9.1983"
+     },
+     "marks": [
+      {
+       "evidence": "e57",
+       "type": "underline",
+       "target": "\"si la Confédération continuait de s'abstenir de souscrire\" (dòng 3)",
+       "ink": "black",
+       "keyword": "không góp thêm",
+       "gloss": "nếu liên bang tiếp tục không mua thêm cổ phần",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 68.93,
+       "start": 68.33
+      },
+      {
+       "evidence": "e57",
+       "type": "circle",
+       "target": "\"0,2 pour cent du capi-tal-actions\" (dòng 2, bên phải)",
+       "ink": "black",
+       "keyword": "không phẩy hai",
+       "gloss": "0,2% vốn",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 71.13,
+       "start": 70.53
+      }
+     ],
+     "density": "vừa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 67.36
+      },
+      {
+       "sound": "pen",
+       "at": 68.33
+      },
+      {
+       "sound": "pen",
+       "at": 70.53
+      }
+     ],
+     "flags": [
+      "câu giữ nguyên (A2): vế điều kiện nằm trên trang 980 (e57); e22 (cùng văn bản, trang khác) không dùng vì nó nói quá khứ"
+     ],
+     "lands": [
+      {
+       "evidence": "e57",
+       "at": 67.36
+      }
+     ],
+     "clear": [],
+     "desk": [
+      "e27",
+      "e21",
+      "e57"
+     ],
+     "focus": "e57",
+     "ink_plan": []
+    },
+    {
+     "id": "02-20",
+     "vi": "Chính phủ nhận là có rủi ro, nhưng gọi vụ hợp nhất là \"có lẽ là lối thoát duy nhất\" của hai doanh nghiệp, và là cơ hội cứu cả ngành cùng nhiều việc làm.",
+     "en": "",
+     "tag": "clear",
+     "claims": [
+      "c11"
+     ],
+     "kind": "fact",
+     "trace_row": "9.1",
+     "audio": {
+      "file": "voice-parts/s_020.mp3",
+      "start": 74.23,
+      "dur": 8.54,
+      "stale": true
+     },
+     "evidence": [
+      "e31"
+     ],
+     "label": null,
+     "refs": {
+      "e31": "ref: Feuille fédérale 14.9.1983"
+     },
+     "marks": [
+      {
+       "evidence": "e31",
+       "type": "circle",
+       "target": "\"probablement la seule issue\" (dòng 2)",
+       "ink": "black",
+       "keyword": "lối thoát duy nhất",
+       "gloss": "có lẽ là lối thoát duy nhất",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 77.83,
+       "start": 77.23
+      },
+      {
+       "evidence": "e31",
+       "type": "underline",
+       "target": "\"une chance de sauver l'industrie horlogère suisse\" (dòng 5-6)",
+       "ink": "black",
+       "keyword": "cơ hội cứu cả ngành",
+       "gloss": "một cơ hội cứu ngành đồng hồ Thụy Sĩ",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 80.52,
+       "start": 79.92
+      }
+     ],
+     "density": "vừa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 74.23
+      },
+      {
+       "sound": "pen",
+       "at": 77.23
+      },
+      {
+       "sound": "pen",
+       "at": 79.92
+      }
+     ],
+     "flags": [
+      "câu của Hội đồng Liên bang (e31), không phải của ban lãnh đạo; không dùng e29"
+     ],
+     "lands": [
+      {
+       "evidence": "e31",
+       "at": 74.23
+      }
+     ],
+     "clear": [],
+     "desk": [
+      "e27",
+      "e21",
+      "e57",
+      "e31"
+     ],
+     "focus": "e31",
+     "ink_plan": []
+    },
+    {
+     "id": "02-21",
+     "vi": "Nhưng câu hỏi vẫn là thật.",
+     "en": "",
+     "tag": "curious",
+     "claims": [],
+     "kind": "transition",
+     "trace_row": "10.1",
+     "audio": {
+      "file": "voice-parts/s_021.mp3",
+      "start": 83.29,
+      "dur": 1.46,
+      "stale": true
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "out",
+     "sfx": [],
+     "flags": [
+      "dọn bàn cho câu hỏi người xem; ~1,5 s không nét, chấp nhận (câu chuyển ngắn)"
+     ],
+     "lands": [],
+     "clear": [
+      {
+       "evidence": "e27",
+       "at": 83.29,
+       "how": "fade"
+      },
+      {
+       "evidence": "e21",
+       "at": 83.29,
+       "how": "fade"
+      },
+      {
+       "evidence": "e57",
+       "at": 83.29,
+       "how": "fade"
+      },
+      {
+       "evidence": "e31",
+       "at": 83.29,
+       "how": "fade"
+      }
+     ],
+     "desk": [],
+     "focus": null,
+     "ink_plan": []
+    },
+    {
+     "id": "02-22",
+     "vi": "Xoá chín mươi phần trăm vốn cổ đông cũ để, như chính phủ nói, cứu cả ngành: có công bằng không?",
+     "en": "",
+     "tag": "curious",
+     "claims": [
+      "c10",
+      "c11"
+     ],
+     "kind": "transition",
+     "trace_row": "10.2",
+     "audio": {
+      "file": "voice-parts/s_022.mp3",
+      "start": 85.27,
+      "dur": 5.34,
+      "stale": true
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [],
+     "flags": [
+      "câu hỏi gửi người xem (loại 3), kind transition theo trace mới (A1); tiền đề c10, c11 đã nói ở trên; không có lập trường của kênh (chưa chốt)"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [],
+     "focus": null,
+     "ink_plan": [
+      {
+       "id": "gFair",
+       "draws": "\"xoá 90% vốn cổ đông cũ\" → \"cứu cả ngành\" (đen); \"công bằng?\" (đỏ, câu hỏi gửi người xem); hai cột \"ngân hàng: nợ → vốn\" | \"cổ đông cũ: mất\" (đen); \"bạn nghĩ sao?\" (đỏ)",
+       "from": "02-22",
+       "until": "02-24"
+      }
+     ]
+    },
+    {
+     "id": "02-23",
+     "vi": "Ngân hàng đã đổi nợ thành vốn, còn cổ đông cũ là người mất.",
+     "en": "",
+     "tag": "curious",
+     "claims": [
+      "c09",
+      "c10"
+     ],
+     "kind": "fact",
+     "trace_row": "10.3",
+     "audio": {
+      "file": "voice-parts/s_023.mp3",
+      "start": 91.13,
+      "dur": 3.31,
+      "stale": true
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [],
+     "flags": [
+      "thiếu ảnh: câu nói lại, nguồn đã nằm ở 02-14 và 02-16; bàn trống có chủ ý"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [],
+     "focus": null,
+     "ink_plan": []
+    },
+    {
+     "id": "02-24",
+     "vi": "Bạn nghĩ sao?",
+     "en": "",
+     "tag": "curious",
+     "claims": [],
+     "kind": "transition",
+     "trace_row": "10.4",
+     "audio": {
+      "file": "voice-parts/s_024.mp3",
+      "start": 94.97,
+      "dur": 0.73,
+      "stale": true
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [],
+     "flags": [],
+     "lands": [],
+     "clear": [],
+     "desk": [],
+     "focus": null,
+     "ink_plan": []
+    },
+    {
+     "id": "02-25",
+     "vi": "Hai nhóm đã thành một.",
+     "en": "",
+     "tag": "quiet",
+     "claims": [
+      "c09"
+     ],
+     "kind": "fact",
+     "trace_row": "11.1",
+     "audio": {
+      "file": "voice-parts/s_025.mp3",
+      "start": 96.22,
+      "dur": 1.24,
+      "stale": true
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [],
+     "flags": [
+      "thiếu ảnh: câu nói lại; ba khối của c13 (e30) thuộc bản kịch bản cũ, câu hiện tại không nói"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [],
+     "focus": null,
+     "ink_plan": [
+      {
+       "id": "gOne",
+       "draws": "hai khung nhỏ \"Longines\" + \"Omega\" nhập thành một khung (đen); nhãn \"tập đoàn hợp nhất\" (đỏ: quy ước gọi tên của người kể)",
+       "from": "02-25",
+       "until": "02-26"
+      }
+     ]
+    },
+    {
+     "id": "02-26",
+     "vi": "Từ đây mình gọi nó là tập đoàn hợp nhất.",
+     "en": "",
+     "tag": "quiet",
+     "claims": [],
+     "kind": "transition",
+     "trace_row": "11.2",
+     "audio": {
+      "file": "voice-parts/s_026.mp3",
+      "start": 97.98,
+      "dur": 2.25,
+      "stale": true
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [],
+     "flags": [],
+     "lands": [],
+     "clear": [],
+     "desk": [],
+     "focus": null,
+     "ink_plan": []
+    },
+    {
+     "id": "02-27",
+     "vi": "Ai làm ra chiếc Swatch, và ai nhận công?",
+     "en": "",
+     "tag": "quiet",
+     "claims": [],
+     "kind": "transition",
+     "trace_row": "11.3",
+     "audio": {
+      "file": "voice-parts/s_027.mp3",
+      "start": 100.75,
+      "dur": 2.25,
+      "stale": true
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [],
+     "flags": [
+      "chương không có ảnh đồng hồ (R12.7): lời chưa nói \"cùng mẫu\"; trace cũ có e05, e06 cho câu này, không dùng"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [],
+     "focus": null,
+     "ink_plan": [
+      {
+       "id": "gWho",
+       "draws": "chữ \"Swatch\" (đen) + \"ai làm ra?\" \"ai nhận công?\" (đỏ, câu hỏi gửi người xem); không vẽ đồng hồ",
+       "from": "02-27",
+       "until": "02-27"
+      }
+     ]
+    }
+   ],
+   "timing_note": "CHƯA CÓ voice-parts: mọi thời điểm (start, dur, lands, clear, sfx, mark.start) là ước lượng theo số ký tự (0,05617 s/ký tự, hệ số rút từ chương 01 đo thật) + gap 0,522 s; audio.stale = true ở mọi câu. Kịch bản đổi ngày 2026-12-15 (02-3, 02-4/5, 02-8, 02-14, 02-18): phải render lại voice-parts (27 file s_001…s_027) rồi chạy tools/align trước khi dựng. Nét mực bắt đầu 0,6 s trước từ khoá ước lượng (hoặc ngay đầu câu/khi ảnh rơi nếu từ khoá nằm sát đầu câu: 02-6, 02-12, 02-14); biên thật chỉ biết sau căn từ."
+  }
+ ]
+}

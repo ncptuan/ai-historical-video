@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><title>Module intro/outtro</title>
+<style>@font-face{font-family:'Hand';src:url(assets/PatrickHand.ttf);}html,body{margin:0;background:#F4EFE4;overflow:hidden}canvas{display:block}</style></head>
+<body><canvas id="c"></canvas>
+<script>
+// Trang dựng module (intro/outtro): cùng giấy kẻ ô, mực đen/đỏ, font tay và cách vẽ nét như trang dựng chương (tools/render/page.html).
+// Dữ liệu: data.json do build_module.py sinh từ scenes.py. Tất định theo thời gian, không dùng Math.random.
+const W=1080,H=1920,cv=document.getElementById('c');cv.width=W;cv.height=H;const ctx=cv.getContext('2d');
+window.DUR=1;window.READY=false;
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),lerp=(a,b,t)=>a+(b-a)*t,seg=(t,a,b)=>clamp((t-a)/(b-a)),ss=t=>{t=clamp(t);return t*t*(3-2*t)};
+const hash=n=>{n=Math.sin(n*127.1+311.7)*43758.5453;return n-Math.floor(n)};
+const vnoise=x=>{const i=Math.floor(x),f=x-i,u=f*f*(3-2*f);return lerp(hash(i),hash(i+1),u)};
+const INK='29,26,23',RED='179,38,30',inkOf=k=>k==='red'?RED:INK;
+const TILE=512,tile=document.createElement('canvas');tile.width=tile.height=TILE;
+(function(){const g=tile.getContext('2d'),d=g.createImageData(TILE,TILE),waves=[];
+for(let i=0;i<24;i++)waves.push({kx:1+Math.floor(hash(i*3.1)*9)*(hash(i*1.7)>0.5?1:-1),ky:1+Math.floor(hash(i*5.7)*9),ph:hash(i*9.3)*6.283,a:0.5+hash(i*2.2)});
+for(let y=0;y<TILE;y++)for(let x=0;x<TILE;x++){let m=0;for(const w of waves)m+=w.a*Math.sin(6.283*(w.kx*x+w.ky*y)/TILE+w.ph);m/=24;
+const v=m*4+(hash(x*12.9898+y*78.233)-0.5)*7,k=(y*TILE+x)*4;d.data[k]=244+v;d.data[k+1]=239+v;d.data[k+2]=228+v*1.1;d.data[k+3]=255;}
+g.putImageData(d,0,0)})();
+let pat=null;
+function ellipse(cx,cy,rx,ry,turns=1.12,a0=-1.9,seed=1){const pts=[],N=110;for(let i=0;i<=N;i++){const u=i/N,a=a0+turns*6.283*u,w=1+0.045*Math.sin(u*9+seed)+0.05*u;pts.push([cx+Math.cos(a)*rx*w,cy+Math.sin(a)*ry*w]);}return pts}
+function line(a,b,amp=3,seed=1,n=50){const pts=[],dx=b[0]-a[0],dy=b[1]-a[1],L=Math.hypot(dx,dy)||1,nx=-dy/L,ny=dx/L;
+for(let i=0;i<=n;i++){const u=i/n,o=amp*Math.sin(u*7+seed)*(0.6+0.4*Math.sin(u*3+seed*2));pts.push([a[0]+dx*u+nx*o,a[1]+dy*u+ny*o]);}return pts}
+function poly(P,seed){let o=[];for(let i=0;i<P.length-1;i++){const n=Math.max(4,Math.round(Math.hypot(P[i+1][0]-P[i][0],P[i+1][1]-P[i][1])/14));o=o.concat(line(P[i],P[i+1],1.6,seed+i,n));}return o}
+function parts(it,sd){switch(it.k){
+ case 'circle':return[ellipse(it.ctr[0],it.ctr[1],it.rx,it.ry||it.rx,1.1,-1.9,sd)];
+ case 'line':return[line(it.from,it.to,2.5,sd)];
+ case 'wave':{const[a,b]=[it.from,it.to],n=60,o=[];for(let i=0;i<=n;i++){const u=i/n;o.push([lerp(a[0],b[0],u),lerp(a[1],b[1],u)+7*Math.sin(u*Math.hypot(b[0]-a[0],b[1]-a[1])/14)]);}return[o]}
+ case 'curve':{const[a,c,b]=it.pts,n=40,o=[];for(let i=0;i<=n;i++){const u=i/n,v=1-u;o.push([v*v*a[0]+2*u*v*c[0]+u*u*b[0],v*v*a[1]+2*u*v*c[1]+u*u*b[1]]);}return[o]}
+ case 'path':return[poly(it.pts,sd)];
+ case 'rect':{const[x0,y0,x1,y1]=it.r,P=[[x0,y0],[x1,y0],[x1,y1],[x0,y1],[x0-3,y0+2]];return[poly(P,sd)]}
+ case 'hatch':{const[x0,y0,x1,y1]=it.r,g=it.gap||20,o=[];let up=true;for(let x=x0-(y1-y0);x<x1;x+=g){let a=[x,y1],b=[x+(y1-y0),y0];
+   const clip=p=>[clamp(p[0],x0,x1),p[1]];if(b[0]<x0||a[0]>x1)continue;
+   // cắt đoạn chéo theo khung ngang
+   let ax=a[0],ay=a[1],bx=b[0],by=b[1];if(ax<x0){ay-=(x0-ax);ax=x0}if(bx>x1){by+=(bx-x1);bx=x1}
+   o.push(up?[ax,ay]:[bx,by],up?[bx,by]:[ax,ay]);up=!up}
+   return[o.length?o:[[x0,y0]]]}
+ case 'burst':{const n=it.n,a0=it.a0==null?0:it.a0,sp=it.span==null?6.283:it.span,o=[];for(let i=0;i<n;i++){const a=a0+(n>1?sp*i/(sp>=6.28?n:n-1):0)-(it.span==null?0:0)+(sp<6.28?-Math.PI/2:0);
+   o.push([[it.ctr[0]+it.r0*Math.cos(a),it.ctr[1]+it.r0*Math.sin(a)],[it.ctr[0]+it.r1*Math.cos(a),it.ctr[1]+it.r1*Math.sin(a)]]);}return o}
+}return[]}
+const strokes=[],texts=[];let D;
+function build(){let k=0;for(const it of D.items){if(it.k==='text'){texts.push(it);continue}
+ const ps=parts(it,(k++)*1.7+1),lens=ps.map(p=>p.reduce((s,q,i)=>i?s+Math.hypot(q[0]-p[i-1][0],q[1]-p[i-1][1]):0,0)+30),tot=lens.reduce((a,b)=>a+b,0);let c=it.t0;
+ ps.forEach((pts,i)=>{const d=(it.t1-it.t0)*lens[i]/tot;strokes.push({pts,t0:c,t1:c+d,color:inkOf(it.c),w:it.w||6.5,seed:k*5.31+i});c+=d})}}
+function drawStroke(s,t){const u=clamp((t-s.t0)/(s.t1-s.t0));if(u<=0)return;
+ const e=u<0.5?2*u*u:1-Math.pow(-2*u+2,2)/2,eu=lerp(u,e,0.6),n=s.pts.length-1,upto=eu*n;ctx.lineCap='round';ctx.lineJoin='round';
+ for(let pass=-1;pass<2;pass++){const st=pass===-1?'rgba(250,246,236,0.36)':pass===0?`rgba(${s.color},0.14)`:`rgba(${s.color},0.93)`,wm=pass===-1?3:pass===0?1.9:1;
+  for(let i=0;i<=Math.floor(upto)&&i<n;i++){const a=s.pts[i],b=s.pts[i+1],f=Math.min(1,upto-i),pr=0.72+0.55*vnoise(i*0.33+s.seed);
+   ctx.strokeStyle=st;ctx.lineWidth=s.w*wm*(i<Math.floor(upto)?pr:0.9);ctx.beginPath();ctx.moveTo(a[0],a[1]);ctx.lineTo(lerp(a[0],b[0],f),lerp(a[1],b[1],f));ctx.stroke();}}}
+function writeOn(text,x,y,prog,font,fill,align){ctx.font=font;ctx.textBaseline='alphabetic';ctx.textAlign='left';
+ const full=ctx.measureText(text).width,part=text.slice(0,Math.floor(text.length*prog+1e-6)),left=align==='right'?x-full:align==='center'?x-full/2:x;ctx.fillStyle=fill;ctx.fillText(part,left,y)}
+window.render=function(t){
+ ctx.setTransform(1,0,0,1,0,0);ctx.fillStyle='#F4EFE4';ctx.fillRect(0,0,W,H);
+ const z=1+0.03*t/D.dur;ctx.setTransform(z,0,0,z,W/2*(1-z),H*0.5*(1-z));
+ if(!pat)pat=ctx.createPattern(tile,'repeat');ctx.fillStyle=pat;ctx.fillRect(-40,-40,W+80,H+80);
+ {const G=52;ctx.strokeStyle='rgba(96,128,168,0.24)';ctx.lineWidth=1.5;ctx.beginPath();for(let x=0;x<W+60;x+=G){ctx.moveTo(x,-40);ctx.lineTo(x,H+40)}for(let y=0;y<H+60;y+=G){ctx.moveTo(-40,y);ctx.lineTo(W+40,y)}ctx.stroke()}
+ for(const s of strokes)drawStroke(s,t);
+ for(const x of texts){if(t<x.t0)continue;ctx.save();ctx.translate(x.x,x.y);ctx.rotate(x.r||0);
+  writeOn(x.text,0,0,clamp((t-x.t0)/Math.max(0.2,x.t1-x.t0)),(x.s||56)+'px Hand',`rgba(${inkOf(x.c)},0.93)`,x.a||'left');ctx.restore()}
+ const sh=D.second_hand;if(sh&&t>sh.t0){const a=-Math.PI/2+(t-sh.t0)*1.05,al=ss(seg(t,sh.t0,sh.t0+0.3));ctx.save();ctx.globalAlpha=al;ctx.strokeStyle=`rgba(${RED},0.9)`;ctx.lineWidth=4;ctx.lineCap='round';
+  ctx.beginPath();ctx.moveTo(sh.ctr[0]-Math.cos(a)*30,sh.ctr[1]-Math.sin(a)*30);ctx.lineTo(sh.ctr[0]+Math.cos(a)*sh.r,sh.ctr[1]+Math.sin(a)*sh.r);ctx.stroke();ctx.restore()}
+ ctx.setTransform(1,0,0,1,0,0);
+ const g=ctx.createRadialGradient(W/2,H/2,H*0.35,W/2,H/2,H*0.75);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(60,45,30,0.18)');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+ const fi=1-ss(seg(t,0,0.35));if(fi>0){ctx.fillStyle=`rgba(244,239,228,${fi})`;ctx.fillRect(0,0,W,H)}
+ const fo=ss(seg(t,D.dur-0.4,D.dur));if(fo>0){ctx.fillStyle=`rgba(244,239,228,${fo})`;ctx.fillRect(0,0,W,H)}
+};
+fetch('data.json').then(r=>r.json()).then(async d=>{D=d;window.DUR=d.dur;build();await document.fonts.load('40px Hand','Thích câu chuyện này đồng hồ ');window.READY=true;window.render(0)});
+</script></body></html>

@@ -1,0 +1,1139 @@
+{
+ "episode": "PS-01",
+ "lang_voice": "vi",
+ "lang_subtitle": "en",
+ "chapters": [
+  {
+   "id": "03",
+   "title": "Ai làm ra chiếc Swatch?",
+   "est_seconds": 106.93,
+   "segments": [
+    {
+     "from": "03-1",
+     "to": "03-11",
+     "start": 0.0,
+     "dur": 55.36
+    },
+    {
+     "from": "03-12",
+     "to": "03-23",
+     "start": 55.88,
+     "dur": 51.05
+    }
+   ],
+   "timing_note": "CHƯA CÓ voice-parts và voice.mp3: mọi thời điểm là ước lượng theo số ký tự (0,0562 s/ký tự, hệ số của chương 01 đo thật) + gap 0,522 s. Nét mực bắt đầu 0,6 s trước từ khoá ước lượng. Cần render giọng rồi chạy tools/align trước khi dựng.",
+   "lines": [
+    {
+     "id": "03-1",
+     "vi": "Hãng Swatch gọi chiếc đồng hồ nhựa của họ là tia lửa cho đà đi lên của cả ngành đồng hồ Thụy Sĩ.",
+     "en": "",
+     "tag": "serious",
+     "claims": [
+      "c21"
+     ],
+     "kind": "fact",
+     "trace_row": "1.1",
+     "trace_match": "note-or-order",
+     "audio": null,
+     "est": {
+      "start": 0.0,
+      "dur": 5.4
+     },
+     "evidence": [
+      "e06"
+     ],
+     "label": "minh hoạ",
+     "refs": {
+      "e06": "ref: Clyde94, 2020, CC BY-SA 4.0 (Wikimedia Commons)"
+     },
+     "marks": [],
+     "density": "thưa",
+     "camera": "hold",
+     "sfx": [
+      "paper",
+      "pen"
+     ],
+     "flags": [
+      "nhãn minh hoạ chưa có trong lời: e06 là ảnh 2020 của một chiếc vỏ nhựa; nhãn tay \"minh hoạ\" phải hiện cùng lúc ảnh rơi, lời chưa nói (R12.7): đóng bằng một vế ngắn trong lời hoặc chủ kênh chấp nhận nhãn tay",
+      "ước lượng thời điểm"
+     ],
+     "lands": [
+      {
+       "evidence": "e06",
+       "at": 0.0
+      }
+     ],
+     "clear": [],
+     "desk": [
+      "e06"
+     ],
+     "focus": "e06",
+     "ink_plan": [
+      {
+       "id": "gSpark",
+       "draws": "\"tia lửa của ngành\" (đen) + \"theo hãng\" (đỏ, rào đón)"
+      }
+     ]
+    },
+    {
+     "id": "03-2",
+     "vi": "Họ gắn nó với chiến lược của ông Hayek.",
+     "en": "",
+     "tag": "serious",
+     "claims": [
+      "c21"
+     ],
+     "kind": "fact",
+     "trace_row": "2.1/2.2",
+     "trace_match": "inferred",
+     "audio": null,
+     "est": {
+      "start": 5.92,
+      "dur": 2.19
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      "pen"
+     ],
+     "flags": [
+      "thiếu ảnh: trang hãng không có trong evidence.md; e35 (trace gán cho dòng 1.1) là trang Donzé nói về \"huyền thoại\", đưa lên đây sẽ nói trước lời; để dành cho 03-14 (xem Cần người xem 3)",
+      "ước lượng thời điểm"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e06"
+     ],
+     "focus": "e06",
+     "ink_plan": [
+      {
+       "id": "gSpark",
+       "draws": "mũi tên \"Swatch → chiến lược Hayek\" (đen)"
+      }
+     ]
+    },
+    {
+     "id": "03-3",
+     "vi": "Nhưng theo đài SRF, tên người phát minh nằm ở chỗ khác: hai kỹ sư ở ETA, xưởng làm bộ máy đồng hồ của tập đoàn, Elmar Mock và Jacques Müller.",
+     "en": "",
+     "tag": "curious",
+     "claims": [
+      "c44",
+      "c23"
+     ],
+     "kind": "fact",
+     "trace_row": "3.1/3.3",
+     "trace_match": "note-or-order",
+     "audio": null,
+     "est": {
+      "start": 8.63,
+      "dur": 7.92
+     },
+     "evidence": [
+      "e07"
+     ],
+     "label": "ảnh 2009, không phải xưởng 1983",
+     "refs": {
+      "e07": "ref: landrit.jan.kenan, 2009, CC BY-SA 3.0 (Wikimedia Commons)"
+     },
+     "marks": [
+      {
+       "evidence": "e07",
+       "type": "circle",
+       "target": "chữ ETA: ba hình tròn cam xếp dọc ở mép phải ảnh (E trên, T giữa, A dưới)",
+       "ink": "black",
+       "keyword": "ETA",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 12.45,
+       "start": 11.85
+      }
+     ],
+     "density": "vừa",
+     "camera": "in",
+     "sfx": [
+      "paper",
+      "pen",
+      "pen"
+     ],
+     "flags": [
+      "chữ ETA nằm sát mép phải ảnh: camera/crop phải lấy mép phải, không để cắt mất chữ A (kiểm ở 9:16)",
+      "nét \"hai kỹ sư\" không có ảnh để pick (e07 là toà nhà, không có người); chuyển sang nét vẽ trên giấy",
+      "ước lượng thời điểm"
+     ],
+     "lands": [
+      {
+       "evidence": "e07",
+       "at": 8.63
+      }
+     ],
+     "clear": [],
+     "desk": [
+      "e06",
+      "e07"
+     ],
+     "focus": "e07",
+     "ink_plan": [
+      {
+       "id": "gTeam",
+       "draws": "\"Mock + Müller\" (đen) + \"theo SRF\" (đỏ, rào đón)"
+      }
+     ]
+    },
+    {
+     "id": "03-4",
+     "vi": "Không phải Hayek.",
+     "en": "",
+     "tag": "curious",
+     "claims": [
+      "c44"
+     ],
+     "kind": "fact",
+     "trace_row": "3.2",
+     "trace_match": "note-or-order",
+     "audio": null,
+     "est": {
+      "start": 17.08,
+      "dur": 0.96
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "vừa",
+     "camera": "ink",
+     "sfx": [
+      "pen",
+      "tick"
+     ],
+     "flags": [
+      "thiếu ảnh: c44 chỉ có e07 (toà nhà); không có ảnh nào ghi tên hai kỹ sư; nét vẽ giữ cho câu khỏi trống",
+      "ước lượng thời điểm"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e06",
+      "e07"
+     ],
+     "focus": "e07",
+     "ink_plan": [
+      {
+       "id": "gTeam",
+       "draws": "\"Mock + Müller\" ≠ \"Hayek\" (đen, quan hệ A ≠ B)"
+      }
+     ]
+    },
+    {
+     "id": "03-5",
+     "vi": "Vậy ai làm ra chiếc Swatch?",
+     "en": "",
+     "tag": "steady",
+     "claims": [],
+     "kind": "transition",
+     "trace_row": "4.1",
+     "trace_match": "note-or-order",
+     "audio": null,
+     "est": {
+      "start": 18.56,
+      "dur": 1.52
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "vừa",
+     "camera": "hold",
+     "sfx": [],
+     "flags": [
+      "ước lượng thời điểm"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e06",
+      "e07"
+     ],
+     "focus": "e07",
+     "ink_plan": []
+    },
+    {
+     "id": "03-6",
+     "vi": "Mình quay lại năm một chín tám ba, năm diễn ra cuộc họp ở Interlaken.",
+     "en": "",
+     "tag": "steady",
+     "claims": [],
+     "kind": "transition",
+     "trace_row": "4.2",
+     "trace_match": "note-or-order",
+     "audio": null,
+     "est": {
+      "start": 20.6,
+      "dur": 3.88
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "vừa",
+     "camera": "hold",
+     "sfx": [],
+     "flags": [
+      "không vẽ \"1983\" lên giấy: trace dòng 4.2 là transition, không có claim, nên số năm không có claim của câu đó (R6.1.4)",
+      "ước lượng thời điểm"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e06",
+      "e07"
+     ],
+     "focus": "e07",
+     "ink_plan": []
+    },
+    {
+     "id": "03-7",
+     "vi": "Hai nhóm sụt nặng vừa hợp nhất, và Hayek khi đó mới chỉ là cố vấn của các ngân hàng.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c09",
+      "c18",
+      "c32"
+     ],
+     "kind": "fact",
+     "trace_row": "4.3",
+     "trace_match": "note-or-order",
+     "audio": null,
+     "est": {
+      "start": 25.0,
+      "dur": 4.72
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "vừa",
+     "camera": "ink",
+     "sfx": [
+      "pen"
+     ],
+     "flags": [
+      "thiếu ảnh: trace không gán ảnh cho 4.3; e46 (SRF: Hayek làm cố vấn cho các ngân hàng, c32) và e34 (Donzé: cố vấn đến 1986, c18) khớp câu này; cần cập nhật trace nếu chủ kênh muốn dùng",
+      "ước lượng thời điểm"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e06",
+      "e07"
+     ],
+     "focus": "e07",
+     "ink_plan": [
+      {
+       "id": "gBack",
+       "draws": "\"2 nhóm → 1\" + \"Hayek: cố vấn (ngân hàng)\" (đen)"
+      }
+     ]
+    },
+    {
+     "id": "03-8",
+     "vi": "Theo Donzé và đài SRF, chiếc Swatch ra đời năm một chín tám ba, dù Từ điển Lịch sử Thụy Sĩ ghi một chín tám hai.",
+     "en": "",
+     "tag": "clear",
+     "claims": [
+      "c22"
+     ],
+     "kind": "fact",
+     "trace_row": "11.1-11.3",
+     "trace_match": "inferred",
+     "audio": null,
+     "est": {
+      "start": 30.24,
+      "dur": 6.29
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "vừa",
+     "camera": "ink",
+     "sfx": [
+      "pen"
+     ],
+     "flags": [
+      "thiếu ảnh: trace không gán ảnh cho c22; e35 (Donzé) có câu \"lancée sur le marché en 1983\" ở dòng 2 và khớp \"theo Donzé\", nhưng chưa có trong trace; Từ điển Lịch sử Thụy Sĩ và SRF không có ảnh trong evidence.md",
+      "claims suy từ nội dung câu (trace lệch)",
+      "ước lượng thời điểm"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e06",
+      "e07"
+     ],
+     "focus": "e07",
+     "ink_plan": [
+      {
+       "id": "gYears",
+       "draws": "\"1983 (Donzé, SRF)\" ≠ \"1982 (Từ điển Lịch sử Thụy Sĩ)\" (đen)"
+      }
+     ]
+    },
+    {
+     "id": "03-9",
+     "vi": "Nó là một chiếc đồng hồ quartz vỏ nhựa, chỉ có năm mươi mốt linh kiện, và được làm ở ETA, tại Grenchen.",
+     "en": "",
+     "tag": "clear",
+     "claims": [
+      "c20"
+     ],
+     "kind": "fact",
+     "trace_row": "5.1/5.2",
+     "trace_match": "note-or-order",
+     "audio": null,
+     "est": {
+      "start": 37.06,
+      "dur": 5.79
+     },
+     "evidence": [
+      "e05"
+     ],
+     "label": "cùng mẫu, không phải chiếc trong vụ này",
+     "refs": {
+      "e05": "ref: Luekk, 2008, CC BY-SA 3.0 (Wikimedia Commons)"
+     },
+     "marks": [
+      {
+       "evidence": "e05",
+       "type": "circle",
+       "target": "chữ \"swatch QUARTZ\" trên mặt số (giữa mặt số, phía trên tâm kim)",
+       "ink": "black",
+       "keyword": "quartz",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 38.41,
+       "start": 37.81
+      }
+     ],
+     "density": "vừa",
+     "camera": "in",
+     "sfx": [
+      "paper",
+      "pen",
+      "pen"
+     ],
+     "flags": [
+      "nhãn minh hoạ chưa có trong lời: e05 là \"cùng mẫu\" (GB101, 1983 theo chú thích, năm không in trên mặt) và lời không nói; nhãn tay \"cùng mẫu, không phải chiếc trong vụ này\" phải hiện cùng lúc ảnh rơi",
+      "không khoanh năm trên e05: năm 1983 không in trên mặt đồng hồ",
+      "ước lượng thời điểm"
+     ],
+     "lands": [
+      {
+       "evidence": "e05",
+       "at": 37.06
+      }
+     ],
+     "clear": [],
+     "desk": [
+      "e06",
+      "e07",
+      "e05"
+     ],
+     "focus": "e05",
+     "ink_plan": [
+      {
+       "id": "gQuartz",
+       "draws": "\"51 linh kiện\" (đen)"
+      }
+     ]
+    },
+    {
+     "id": "03-10",
+     "vi": "Ý tưởng, theo một cuốn sách viết về chiếc đồng hồ này, là của hai kỹ sư Mock và Müller.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c23"
+     ],
+     "kind": "fact",
+     "trace_row": "6.1-6.3/7.1",
+     "trace_match": "note-or-order",
+     "audio": null,
+     "est": {
+      "start": 43.37,
+      "dur": 4.89
+     },
+     "evidence": [
+      "e03"
+     ],
+     "label": "minh hoạ, không phải ảnh dự án này",
+     "refs": {
+      "e03": "ref: Max92 fr, CC BY-SA 3.0 (Wikimedia Commons)"
+     },
+     "marks": [],
+     "density": "vừa",
+     "camera": "ink",
+     "sfx": [
+      "paper",
+      "pen"
+     ],
+     "flags": [
+      "nhãn minh hoạ chưa có trong lời: e03 là ảnh prototype do người đăng ghi \"ký Mazlo\", mặt không ghi Swatch, KHÔNG phải ảnh dự án của Mock và Müller; đặt cạnh câu \"ý tưởng là của hai kỹ sư\" dễ bị hiểu là ảnh dự án đó; nhãn tay \"minh hoạ, không phải ảnh dự án này\" bắt buộc; chủ kênh quyết định giữ hay bỏ (Cần người xem 4)",
+      "ảnh không có chữ để pick, nét vẽ trên giấy thay",
+      "ước lượng thời điểm"
+     ],
+     "lands": [
+      {
+       "evidence": "e03",
+       "at": 43.37
+      }
+     ],
+     "clear": [
+      "e06",
+      "e07"
+     ],
+     "desk": [
+      "e05",
+      "e03"
+     ],
+     "focus": "e03",
+     "ink_plan": [
+      {
+       "id": "gIdea",
+       "draws": "\"Mock + Müller → ý tưởng\" (đen) + \"theo sách 2016\" (đỏ, rào đón)"
+      }
+     ]
+    },
+    {
+     "id": "03-11",
+     "vi": "Ông sếp Ernst Thomke, người phụ trách sản xuất đồng hồ của tập đoàn hợp nhất, nhận ý tưởng ấy và đẩy nó vào sản xuất.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c18",
+      "c23"
+     ],
+     "kind": "fact",
+     "trace_row": "7.2",
+     "trace_match": "note-or-order",
+     "audio": null,
+     "est": {
+      "start": 48.78,
+      "dur": 6.58
+     },
+     "evidence": [
+      "e41"
+     ],
+     "label": "ảnh 1994, không phải thời ETA",
+     "refs": {
+      "e41": "ref: Hochschule St. Gallen, 1994, CC BY-SA 4.0 (Wikimedia Commons)"
+     },
+     "marks": [],
+     "density": "vừa",
+     "camera": "hold",
+     "sfx": [
+      "paper",
+      "pen"
+     ],
+     "flags": [
+      "lời chưa nói e41 là ảnh 1994 (Hội nghị St. Gallen), không phải thời ETA 1983 (outline chương 3 yêu cầu); nhãn tay \"ảnh 1994, không phải thời ETA\"; tên người trong ảnh chỉ có ở chú thích Commons",
+      "ước lượng thời điểm"
+     ],
+     "lands": [
+      {
+       "evidence": "e41",
+       "at": 48.78
+      }
+     ],
+     "clear": [],
+     "desk": [
+      "e05",
+      "e03",
+      "e41"
+     ],
+     "focus": "e41",
+     "ink_plan": [
+      {
+       "id": "gChain",
+       "draws": "\"Mock + Müller → Thomke → sản xuất\" (đen)"
+      }
+     ]
+    },
+    {
+     "id": "03-12",
+     "vi": "Hai năm sau, năm một chín tám lăm, Hayek cùng một nhóm nhà đầu tư mua đa số vốn.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c17"
+     ],
+     "kind": "fact",
+     "trace_row": "9.1",
+     "trace_match": "note-or-order",
+     "audio": null,
+     "est": {
+      "start": 55.88,
+      "dur": 4.5
+     },
+     "evidence": [
+      "e39"
+     ],
+     "label": null,
+     "refs": {
+      "e39": "ref: Laudatio Neuchâtel 1996 (PDF unine.ch)"
+     },
+     "marks": [
+      {
+       "evidence": "e39",
+       "type": "circle",
+       "target": "\"en 1985\" ở dòng 4 của đoạn (\"avant, en 1985, de reprendre la\")",
+       "ink": "black",
+       "keyword": "một chín tám lăm",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 56.84,
+       "start": 56.24
+      }
+     ],
+     "density": "vừa",
+     "camera": "in",
+     "sfx": [
+      "paper",
+      "pen"
+     ],
+     "flags": [
+      "e39 rơi sớm 0,6 s (cuối câu 03-11, tối đa 1 câu sớm) vì từ khoá đứng gần đầu câu và nét phải đến trước",
+      "ước lượng thời điểm"
+     ],
+     "lands": [
+      {
+       "evidence": "e39",
+       "at": 55.28
+      }
+     ],
+     "clear": [
+      "e05",
+      "e03"
+     ],
+     "desk": [
+      "e41",
+      "e39"
+     ],
+     "focus": "e39",
+     "ink_plan": []
+    },
+    {
+     "id": "03-13",
+     "vi": "Còn ghế chủ tịch và điều hành, đa số nguồn ghi một chín tám sáu; riêng trang lịch sử của hãng ghi ông làm CEO từ một chín tám lăm.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c19"
+     ],
+     "kind": "fact",
+     "trace_row": "9.2/10.1-10.3",
+     "trace_match": "note-or-order",
+     "audio": null,
+     "est": {
+      "start": 60.9,
+      "dur": 7.31
+     },
+     "evidence": [
+      "e34",
+      "e39"
+     ],
+     "label": null,
+     "refs": {
+      "e34": "ref: Donzé, Neuchâtel 2011 (PDF unine.ch)"
+     },
+     "marks": [
+      {
+       "evidence": "e34",
+       "type": "link",
+       "target": "nối \"présidence en 1986\" (dòng 7 của đoạn e34: \"Hayek en prend la présidence en 1986\") với \"en 1986, il est nommé Président\" (dòng 5 của e39)",
+       "ink": "black",
+       "keyword": "một chín tám sáu",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 63.54,
+       "start": 62.94
+      }
+     ],
+     "density": "đầy",
+     "camera": "in",
+     "sfx": [
+      "paper",
+      "pen",
+      "pen"
+     ],
+     "flags": [
+      "thiếu ảnh: \"trang lịch sử của hãng ghi CEO từ 1985\" không có ảnh trong evidence.md; chỉ nét vẽ trên giấy (e39 chỉ nói 1985 là năm mua đa số vốn, không phải CEO)",
+      "e34 nói \"présidence en 1986\" và e39 nói \"Président et Administrateur-délégué\" năm 1986: hai nguồn, nối bằng một nét link",
+      "trang e34 ghi tên Ernest Thomke, lời nói Ernst",
+      "ước lượng thời điểm"
+     ],
+     "lands": [
+      {
+       "evidence": "e34",
+       "at": 60.9
+      }
+     ],
+     "clear": [],
+     "desk": [
+      "e41",
+      "e39",
+      "e34"
+     ],
+     "focus": "e34",
+     "ink_plan": [
+      {
+       "id": "gYear",
+       "draws": "\"đa số nguồn: 1986\" ≠ \"trang hãng: CEO 1985\" (đen)"
+      }
+     ]
+    },
+    {
+     "id": "03-14",
+     "vi": "Sử gia Pierre-Yves Donzé coi chuyện Hayek tung ra một chiếc đồng hồ rẻ, thứ các chủ hãng cũ không tin, rồi nhờ đó cứu ngành, là một lầm tưởng phổ biến.",
+     "en": "",
+     "tag": "clear",
+     "claims": [
+      "c23"
+     ],
+     "kind": "fact",
+     "trace_row": "12.1/12.2",
+     "trace_match": "note-or-order",
+     "audio": null,
+     "est": {
+      "start": 68.74,
+      "dur": 8.49
+     },
+     "evidence": [
+      "e35"
+     ],
+     "label": null,
+     "refs": {
+      "e35": "ref: Donzé, Neuchâtel 2011 (PDF unine.ch)"
+     },
+     "marks": [
+      {
+       "evidence": "e35",
+       "type": "circle",
+       "target": "\"La « légende de la Swatch »\" (đầu dòng 5 của đoạn: \"La « légende de la Swatch » veut ainsi que ce soit le lancement par Hayek\")",
+       "ink": "black",
+       "keyword": "lầm tưởng phổ biến",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 76.16,
+       "start": 75.56
+      }
+     ],
+     "density": "đầy",
+     "camera": "in",
+     "sfx": [
+      "paper",
+      "pen"
+     ],
+     "flags": [
+      "chủ kênh xác nhận: ảnh nói \"légende\", lời nói \"lầm tưởng phổ biến\"; trace dòng 12.2 đã ghi cần xác nhận nghĩa không mạnh hơn nguồn",
+      "e35 bị cắt dòng đầu (chỉ thấy nửa dưới chữ); không khoanh dòng đó",
+      "ước lượng thời điểm"
+     ],
+     "lands": [
+      {
+       "evidence": "e35",
+       "at": 68.74
+      }
+     ],
+     "clear": [
+      "e41"
+     ],
+     "desk": [
+      "e39",
+      "e34",
+      "e35"
+     ],
+     "focus": "e35",
+     "ink_plan": []
+    },
+    {
+     "id": "03-15",
+     "vi": "Câu hỏi chỗ này là về người.",
+     "en": "",
+     "tag": "curious",
+     "claims": [],
+     "kind": "transition",
+     "trace_row": "13.1",
+     "trace_match": "inferred",
+     "audio": null,
+     "est": {
+      "start": 77.75,
+      "dur": 1.57
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [],
+     "flags": [
+      "bàn quá thưa kéo dài: 03-15…03-21 (7 câu) chỉ có nét vẽ trên giấy, cố ý để người xem tập trung vào câu hỏi; chủ kênh quyết định",
+      "ước lượng thời điểm"
+     ],
+     "lands": [],
+     "clear": [
+      "e39",
+      "e34",
+      "e35"
+     ],
+     "desk": [],
+     "focus": null,
+     "ink_plan": [
+      {
+       "id": "gQ",
+       "draws": "ô trống chia đôi bàn (chuẩn bị cho câu hỏi)"
+      }
+     ]
+    },
+    {
+     "id": "03-16",
+     "vi": "Vậy công của chiếc Swatch thuộc về ai?",
+     "en": "",
+     "tag": "curious",
+     "claims": [
+      "c21",
+      "c23"
+     ],
+     "kind": "opinion",
+     "trace_row": "13.1",
+     "trace_match": "inferred",
+     "audio": null,
+     "est": {
+      "start": 79.84,
+      "dur": 2.14
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      "pen"
+     ],
+     "flags": [
+      "ý kiến thiếu \"theo mình\": trace 13.1 ghi kind opinion nhưng câu là câu hỏi gửi người xem; đóng bằng cách chủ kênh xác nhận kind = transition/câu hỏi (không đổi lời)",
+      "trace lệch: 3 câu kịch bản (8.1-8.3) với 2 dòng trace (13.1, 13.2)",
+      "ước lượng thời điểm"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [],
+     "focus": null,
+     "ink_plan": [
+      {
+       "id": "gQ",
+       "draws": "\"công của Swatch → ?\" (đỏ, câu hỏi gửi người xem)"
+      }
+     ]
+    },
+    {
+     "id": "03-17",
+     "vi": "Về Mock và Müller dưới quyền Thomke, hay về chiến lược Hayek như hãng kể?",
+     "en": "",
+     "tag": "curious",
+     "claims": [
+      "c21",
+      "c23"
+     ],
+     "kind": "fact",
+     "trace_row": "13.2",
+     "trace_match": "note-or-order",
+     "audio": null,
+     "est": {
+      "start": 82.5,
+      "dur": 4.1
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      "pen",
+      "pen"
+     ],
+     "flags": [
+      "ước lượng thời điểm"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [],
+     "focus": null,
+     "ink_plan": [
+      {
+       "id": "gQ",
+       "draws": "hai cột: \"Mock + Müller (dưới Thomke)\" và \"chiến lược Hayek (theo hãng)\" (đen); dấu \"?\" ở giữa (đỏ)"
+      }
+     ]
+    },
+    {
+     "id": "03-18",
+     "vi": "Theo mình, người làm ra chiếc đồng hồ nên được ghi tên trước.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c23"
+     ],
+     "kind": "opinion",
+     "trace_row": "14.1",
+     "trace_match": "note-or-order",
+     "audio": null,
+     "est": {
+      "start": 87.12,
+      "dur": 3.43
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      "pen"
+     ],
+     "flags": [
+      "ước lượng thời điểm"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [],
+     "focus": null,
+     "ink_plan": [
+      {
+       "id": "gCredit",
+       "draws": "khoanh tên \"Mock + Müller\" và viết \"ghi tên trước\" (đỏ, ý kiến)"
+      }
+     ]
+    },
+    {
+     "id": "03-19",
+     "vi": "Còn Hayek góp gì cho chính chiếc đồng hồ ấy thì chưa rõ.",
+     "en": "",
+     "tag": "steady",
+     "claims": [],
+     "kind": "fact",
+     "trace_row": "14.2",
+     "trace_match": "note-or-order",
+     "audio": null,
+     "est": {
+      "start": 91.08,
+      "dur": 3.15
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      "pen"
+     ],
+     "flags": [
+      "câu nói về giới hạn tư liệu, không có claim id trong trace; không cần ảnh",
+      "ước lượng thời điểm"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [],
+     "focus": null,
+     "ink_plan": [
+      {
+       "id": "gCredit",
+       "draws": "\"Hayek góp gì?\" + \"chưa rõ\" (đỏ, giới hạn tư liệu)"
+      }
+     ]
+    },
+    {
+     "id": "03-20",
+     "vi": "Một câu hỏi giả định: nếu ngân hàng không hợp nhất hai nhóm, hai kỹ sư này có còn xưởng để làm Swatch không?",
+     "en": "",
+     "tag": "steady",
+     "claims": [],
+     "kind": "transition",
+     "trace_row": "14.3",
+     "trace_match": "inferred",
+     "audio": null,
+     "est": {
+      "start": 94.75,
+      "dur": 6.07
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      "pen"
+     ],
+     "flags": [
+      "câu dài ~6 s kể giả định, nên có nét vẽ (R6.1.1); \"giả định\" ghi tay đúng nhãn R2.3; trace chỉ 3 dòng cho 4 câu (14.1-14.3 vs 9.1-9.4)",
+      "ước lượng thời điểm"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [],
+     "focus": null,
+     "ink_plan": [
+      {
+       "id": "gIf",
+       "draws": "\"giả định: không hợp nhất → có xưởng cho Mock + Müller?\" (đỏ, nhãn giả định)"
+      }
+     ]
+    },
+    {
+     "id": "03-21",
+     "vi": "Bạn thì sao?",
+     "en": "",
+     "tag": "steady",
+     "claims": [],
+     "kind": "transition",
+     "trace_row": null,
+     "trace_match": "none",
+     "audio": null,
+     "est": {
+      "start": 101.34,
+      "dur": 0.67
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "hold",
+     "sfx": [],
+     "flags": [
+      "lệch số câu: câu 9.4 không có dòng trace; coi là transition",
+      "ước lượng thời điểm"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [],
+     "focus": null,
+     "ink_plan": []
+    },
+    {
+     "id": "03-22",
+     "vi": "Vậy Swatch thật sự chiếm bao nhiêu?",
+     "en": "",
+     "tag": "curious",
+     "claims": [],
+     "kind": "transition",
+     "trace_row": "15.1",
+     "trace_match": "inferred",
+     "audio": null,
+     "est": {
+      "start": 102.53,
+      "dur": 1.97
+     },
+     "evidence": [
+      "e05",
+      "e06"
+     ],
+     "label": {
+      "e05": "cùng mẫu, không phải chiếc trong vụ này",
+      "e06": "minh hoạ"
+     },
+     "refs": {
+      "e05": "ref: Luekk, 2008, CC BY-SA 3.0 (Wikimedia Commons)",
+      "e06": "ref: Clyde94, 2020, CC BY-SA 4.0 (Wikimedia Commons)"
+     },
+     "marks": [],
+     "density": "gọn",
+     "camera": "hold",
+     "sfx": [
+      "paper",
+      "paper",
+      "pen"
+     ],
+     "flags": [
+      "nhãn minh hoạ chưa có trong lời: e05 \"cùng mẫu\", e06 \"minh hoạ\" quay lại cuối chương, lời không nói; nhãn tay bắt buộc",
+      "trace 15.1 (fact, c21) là câu cũ \"kết ở câu tuyên bố của hãng\"; câu mới là câu treo, không có claim; xếp transition (suy luận)",
+      "ảnh nhỏ w ≤ 440, đứng cạnh nhau (R6.1.6)",
+      "ước lượng thời điểm"
+     ],
+     "lands": [
+      {
+       "evidence": "e05",
+       "at": 102.53
+      },
+      {
+       "evidence": "e06",
+       "at": 102.53
+      }
+     ],
+     "clear": [],
+     "desk": [
+      "e05",
+      "e06"
+     ],
+     "focus": "e05",
+     "ink_plan": [
+      {
+       "id": "gNext",
+       "draws": "\"Swatch: bao nhiêu?\" (đỏ, câu hỏi gửi người xem)"
+      }
+     ]
+    },
+    {
+     "id": "03-23",
+     "vi": "Có con số, và nó làm mình bất ngờ.",
+     "en": "",
+     "tag": "curious",
+     "claims": [],
+     "kind": "transition",
+     "trace_row": null,
+     "trace_match": "none",
+     "audio": null,
+     "est": {
+      "start": 105.02,
+      "dur": 1.91
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "gọn",
+     "camera": "out",
+     "sfx": [],
+     "flags": [
+      "lệch số câu: không có dòng trace; \"làm mình bất ngờ\" là cảm xúc người kể, không phải nhận định nên không cần \"theo mình\"",
+      "ước lượng thời điểm"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e05",
+      "e06"
+     ],
+     "focus": "e05",
+     "ink_plan": [
+      {
+       "id": "gNext",
+       "draws": "dấu \"!\" (đỏ, cảm xúc của người kể)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
