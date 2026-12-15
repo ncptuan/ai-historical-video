@@ -14,13 +14,13 @@
    },
    {
     "w": "nhóm",
-    "start": 1.32,
+    "start": 1.3,
     "end": 1.54
    },
    {
     "w": "Omega,",
     "start": 1.54,
-    "end": 2.0
+    "end": 2.02
    },
    {
     "w": "chủ",
@@ -49,7 +49,7 @@
    },
    {
     "w": "bán",
-    "start": 4.48,
+    "start": 4.5,
     "end": 4.64
    },
    {
@@ -154,7 +154,7 @@
    },
    {
     "w": "cả",
-    "start": 0.72,
+    "start": 0.74,
     "end": 0.86
    },
    {
@@ -390,7 +390,7 @@
    {
     "w": "mẹ,",
     "start": 1.14,
-    "end": 1.46
+    "end": 1.44
    },
    {
     "w": "còn",
@@ -455,11 +455,11 @@
    {
     "w": "của",
     "start": 0.64,
-    "end": 0.88
+    "end": 0.86
    },
    {
     "w": "sử",
-    "start": 0.88,
+    "start": 0.86,
     "end": 1.1
    },
    {
@@ -685,11 +685,11 @@
    {
     "w": "của",
     "start": 0.86,
-    "end": 1.06
+    "end": 1.04
    },
    {
     "w": "ngành",
-    "start": 1.06,
+    "start": 1.04,
     "end": 1.28
    },
    {
@@ -750,27 +750,27 @@
    {
     "w": "làm",
     "start": 0.44,
-    "end": 0.62
+    "end": 0.64
    },
    {
     "w": "máy",
-    "start": 0.62,
+    "start": 0.64,
     "end": 0.9
    },
    {
     "w": "và",
     "start": 0.9,
-    "end": 1.1
+    "end": 1.08
    },
    {
     "w": "linh",
-    "start": 1.1,
+    "start": 1.08,
     "end": 1.3
    },
    {
     "w": "kiện,",
     "start": 1.3,
-    "end": 1.58
+    "end": 1.6
    },
    {
     "w": "trong",
@@ -930,11 +930,11 @@
    {
     "w": "mức",
     "start": 4.46,
-    "end": 4.68
+    "end": 4.66
    },
    {
     "w": "vốn",
-    "start": 4.68,
+    "start": 4.66,
     "end": 4.92
    },
    {
@@ -1000,11 +1000,11 @@
    {
     "w": "vào",
     "start": 1.18,
-    "end": 1.44
+    "end": 1.42
    },
    {
     "w": "chỗ",
-    "start": 1.44,
+    "start": 1.42,
     "end": 1.72
    },
    {
@@ -1015,152 +1015,87 @@
   ]
  },
  "s_016.mp3": {
-  "text": "Câu trả lời quen thuộc là đồng hồ quắc, loại chạy bằng pin, của Nhật, hai chiếc Omega minh họa, một quắc một cơ, chỉ để làm hình.",
+  "text": "Câu trả lời quen thuộc là đồng hồ quắc, loại chạy bằng pin của Nhật.",
   "words": [
    {
     "w": "Câu",
     "start": 0.0,
-    "end": 0.14
+    "end": 0.16
    },
    {
     "w": "trả",
-    "start": 0.14,
+    "start": 0.16,
     "end": 0.36
    },
    {
     "w": "lời",
     "start": 0.36,
-    "end": 0.56
+    "end": 0.58
    },
    {
     "w": "quen",
-    "start": 0.56,
-    "end": 0.8
+    "start": 0.58,
+    "end": 0.84
    },
    {
     "w": "thuộc",
-    "start": 0.8,
-    "end": 1.02
+    "start": 0.84,
+    "end": 1.06
    },
    {
     "w": "là",
-    "start": 1.02,
-    "end": 1.14
+    "start": 1.06,
+    "end": 1.22
    },
    {
     "w": "đồng",
-    "start": 1.14,
-    "end": 1.32
+    "start": 1.22,
+    "end": 1.42
    },
    {
     "w": "hồ",
-    "start": 1.32,
-    "end": 1.52
+    "start": 1.42,
+    "end": 1.64
    },
    {
     "w": "quắc,",
-    "start": 1.52,
-    "end": 1.72
+    "start": 1.64,
+    "end": 1.86
    },
    {
     "w": "loại",
-    "start": 1.88,
-    "end": 2.2
+    "start": 2.04,
+    "end": 2.34
    },
    {
     "w": "chạy",
-    "start": 2.2,
-    "end": 2.44
+    "start": 2.34,
+    "end": 2.58
    },
    {
     "w": "bằng",
-    "start": 2.44,
-    "end": 2.62
+    "start": 2.58,
+    "end": 2.82
    },
    {
-    "w": "pin,",
-    "start": 2.62,
-    "end": 2.84
+    "w": "pin",
+    "start": 2.82,
+    "end": 3.0
    },
    {
     "w": "của",
-    "start": 3.06,
-    "end": 3.32
+    "start": 3.0,
+    "end": 3.46
    },
    {
-    "w": "Nhật,",
-    "start": 3.32,
-    "end": 3.54
-   },
-   {
-    "w": "hai",
-    "start": 3.88,
-    "end": 4.02
-   },
-   {
-    "w": "chiếc",
-    "start": 4.02,
-    "end": 4.32
-   },
-   {
-    "w": "Omega",
-    "start": 4.32,
-    "end": 4.66
-   },
-   {
-    "w": "minh",
-    "start": 4.66,
-    "end": 5.04
-   },
-   {
-    "w": "họa,",
-    "start": 5.04,
-    "end": 5.32
-   },
-   {
-    "w": "một",
-    "start": 5.64,
-    "end": 5.74
-   },
-   {
-    "w": "quắc",
-    "start": 5.74,
-    "end": 5.94
-   },
-   {
-    "w": "một",
-    "start": 5.94,
-    "end": 6.06
-   },
-   {
-    "w": "cơ,",
-    "start": 6.06,
-    "end": 6.38
-   },
-   {
-    "w": "chỉ",
-    "start": 6.56,
-    "end": 6.78
-   },
-   {
-    "w": "để",
-    "start": 6.78,
-    "end": 6.96
-   },
-   {
-    "w": "làm",
-    "start": 6.96,
-    "end": 7.18
-   },
-   {
-    "w": "hình.",
-    "start": 7.18,
-    "end": 7.36
+    "w": "Nhật.",
+    "start": 3.46,
+    "end": 3.68
    }
   ]
  },
  "s_017.mp3": {
-  "text": "Nhưng theo Đông Dê, đó là một huyền thoại.",
+  "text": "Nhưng theo đôn dê, đó chỉ là một lầm tưởng phổ biến.",
   "words": [
    {
     "w": "Nhưng",
@@ -1170,42 +1105,57 @@
    {
     "w": "theo",
     "start": 0.24,
-    "end": 0.5
+    "end": 0.46
    },
    {
-    "w": "Đông",
-    "start": 0.5,
-    "end": 0.74
+    "w": "đôn",
+    "start": 0.46,
+    "end": 0.66
    },
    {
-    "w": "Dê,",
-    "start": 0.74,
-    "end": 0.98
+    "w": "dê,",
+    "start": 0.66,
+    "end": 0.92
    },
    {
     "w": "đó",
-    "start": 1.22,
-    "end": 1.46
+    "start": 1.08,
+    "end": 1.38
+   },
+   {
+    "w": "chỉ",
+    "start": 1.38,
+    "end": 1.58
    },
    {
     "w": "là",
-    "start": 1.46,
-    "end": 1.66
+    "start": 1.58,
+    "end": 1.8
    },
    {
     "w": "một",
-    "start": 1.66,
-    "end": 1.9
+    "start": 1.8,
+    "end": 2.0
    },
    {
-    "w": "huyền",
-    "start": 1.9,
-    "end": 2.2
+    "w": "lầm",
+    "start": 2.0,
+    "end": 2.24
    },
    {
-    "w": "thoại.",
-    "start": 2.2,
-    "end": 2.44
+    "w": "tưởng",
+    "start": 2.24,
+    "end": 2.46
+   },
+   {
+    "w": "phổ",
+    "start": 2.46,
+    "end": 2.7
+   },
+   {
+    "w": "biến.",
+    "start": 2.7,
+    "end": 2.94
    }
   ]
  },
@@ -1240,11 +1190,11 @@
    {
     "w": "thủ",
     "start": 1.0,
-    "end": 1.2
+    "end": 1.18
    },
    {
     "w": "phạm",
-    "start": 1.2,
+    "start": 1.18,
     "end": 1.48
    },
    {
@@ -1300,11 +1250,11 @@
    {
     "w": "cô",
     "start": 0.2,
-    "end": 0.36
+    "end": 0.34
    },
    {
     "w": "ra",
-    "start": 0.36,
+    "start": 0.34,
     "end": 0.6
    },
    {
@@ -1425,11 +1375,11 @@
    {
     "w": "sản",
     "start": 3.26,
-    "end": 3.46
+    "end": 3.48
    },
    {
     "w": "lượng",
-    "start": 3.46,
+    "start": 3.48,
     "end": 3.68
    },
    {
@@ -1470,11 +1420,11 @@
    {
     "w": "Thụy",
     "start": 5.64,
-    "end": 5.86
+    "end": 5.84
    },
    {
     "w": "Sĩ",
-    "start": 5.86,
+    "start": 5.84,
     "end": 6.06
    },
    {
@@ -1534,7 +1484,7 @@
    },
    {
     "w": "chứ",
-    "start": 2.18,
+    "start": 2.2,
     "end": 2.44
    },
    {
@@ -1560,7 +1510,7 @@
    {
     "w": "nó.",
     "start": 3.24,
-    "end": 3.44
+    "end": 3.46
    }
   ]
  },
@@ -1990,37 +1940,97 @@
   ]
  },
  "s_028.mp3": {
-  "text": "Mình sẽ quay lại với nó.",
+  "text": "Mấy chiếc trên bàn là vài mẫu Omega cùng thời, còn con số này mình sẽ quay lại.",
   "words": [
    {
-    "w": "Mình",
+    "w": "Mấy",
     "start": 0.0,
-    "end": 0.22
+    "end": 0.18
+   },
+   {
+    "w": "chiếc",
+    "start": 0.18,
+    "end": 0.42
+   },
+   {
+    "w": "trên",
+    "start": 0.42,
+    "end": 0.56
+   },
+   {
+    "w": "bàn",
+    "start": 0.56,
+    "end": 0.8
+   },
+   {
+    "w": "là",
+    "start": 0.8,
+    "end": 0.96
+   },
+   {
+    "w": "vài",
+    "start": 0.96,
+    "end": 1.18
+   },
+   {
+    "w": "mẫu",
+    "start": 1.18,
+    "end": 1.46
+   },
+   {
+    "w": "Omega",
+    "start": 1.46,
+    "end": 1.86
+   },
+   {
+    "w": "cùng",
+    "start": 1.86,
+    "end": 2.24
+   },
+   {
+    "w": "thời,",
+    "start": 2.24,
+    "end": 2.5
+   },
+   {
+    "w": "còn",
+    "start": 2.8,
+    "end": 3.02
+   },
+   {
+    "w": "con",
+    "start": 3.02,
+    "end": 3.22
+   },
+   {
+    "w": "số",
+    "start": 3.22,
+    "end": 3.42
+   },
+   {
+    "w": "này",
+    "start": 3.42,
+    "end": 3.62
+   },
+   {
+    "w": "mình",
+    "start": 3.62,
+    "end": 3.8
    },
    {
     "w": "sẽ",
-    "start": 0.22,
-    "end": 0.44
+    "start": 3.8,
+    "end": 4.04
    },
    {
     "w": "quay",
-    "start": 0.44,
-    "end": 0.72
+    "start": 4.04,
+    "end": 4.28
    },
    {
-    "w": "lại",
-    "start": 0.72,
-    "end": 0.94
-   },
-   {
-    "w": "với",
-    "start": 0.94,
-    "end": 1.16
-   },
-   {
-    "w": "nó.",
-    "start": 1.16,
-    "end": 1.4
+    "w": "lại.",
+    "start": 4.28,
+    "end": 4.48
    }
   ]
  },
@@ -2050,11 +2060,11 @@
    {
     "w": "ngân",
     "start": 1.1,
-    "end": 1.3
+    "end": 1.28
    },
    {
     "w": "hàng",
-    "start": 1.3,
+    "start": 1.28,
     "end": 1.5
    },
    {
@@ -2110,7 +2120,7 @@
   ]
  },
  "s_030.mp3": {
-  "text": "Đầu năm 1982, họ cho nhóm Long Green hoãn nợ tới giữa năm 1983.",
+  "text": "Đầu năm 1982, họ cho nhóm Long Viên hoãn nợ tới giữa năm 1983.",
   "words": [
    {
     "w": "Đầu",
@@ -2129,7 +2139,7 @@
    },
    {
     "w": "họ",
-    "start": 1.46,
+    "start": 1.44,
     "end": 1.72
    },
    {
@@ -2140,21 +2150,21 @@
    {
     "w": "nhóm",
     "start": 1.9,
-    "end": 2.16
+    "end": 2.14
    },
    {
     "w": "Long",
-    "start": 2.16,
+    "start": 2.14,
     "end": 2.34
    },
    {
-    "w": "Green",
+    "w": "Viên",
     "start": 2.34,
-    "end": 2.54
+    "end": 2.58
    },
    {
     "w": "hoãn",
-    "start": 2.54,
+    "start": 2.58,
     "end": 2.86
    },
    {
@@ -2199,7 +2209,7 @@
    },
    {
     "w": "Đài",
-    "start": 0.86,
+    "start": 0.88,
     "end": 1.18
    },
    {
@@ -2280,7 +2290,7 @@
   ]
  },
  "s_032.mp3": {
-  "text": "Tăng bản liên bang chỉ ghi rằng công ty 2FMG NIRIN ở Duy Rít được giao phân tích nhóm ấy.",
+  "text": "Tăng bản liên bang chỉ ghi rằng công ty 2FMG NIRIN ở duy trích được giao phân tích nhóm ấy.",
   "words": [
    {
     "w": "Tăng",
@@ -2325,11 +2335,11 @@
    {
     "w": "ty",
     "start": 1.64,
-    "end": 1.82
+    "end": 1.8
    },
    {
     "w": "2FMG",
-    "start": 1.82,
+    "start": 1.8,
     "end": 2.58
    },
    {
@@ -2343,33 +2353,33 @@
     "end": 3.5
    },
    {
-    "w": "Duy",
+    "w": "duy",
     "start": 3.5,
-    "end": 3.76
+    "end": 3.7
    },
    {
-    "w": "Rít",
-    "start": 3.76,
-    "end": 3.9
+    "w": "trích",
+    "start": 3.7,
+    "end": 3.94
    },
    {
     "w": "được",
-    "start": 3.9,
-    "end": 4.34
+    "start": 3.94,
+    "end": 4.32
    },
    {
     "w": "giao",
-    "start": 4.34,
+    "start": 4.32,
     "end": 4.54
    },
    {
     "w": "phân",
     "start": 4.54,
-    "end": 4.76
+    "end": 4.74
    },
    {
     "w": "tích",
-    "start": 4.76,
+    "start": 4.74,
     "end": 4.92
    },
    {
@@ -2525,21 +2535,21 @@
    {
     "w": "Hai",
     "start": 0.0,
-    "end": 0.18
+    "end": 0.16
    },
    {
     "w": "tập",
-    "start": 0.18,
+    "start": 0.16,
     "end": 0.4
    },
    {
     "w": "đoàn",
     "start": 0.4,
-    "end": 0.68
+    "end": 0.66
    },
    {
     "w": "đang",
-    "start": 0.68,
+    "start": 0.66,
     "end": 0.92
    },
    {
@@ -2640,11 +2650,11 @@
    {
     "w": "1",
     "start": 0.16,
-    "end": 0.34
+    "end": 0.32
    },
    {
     "w": "năm",
-    "start": 0.34,
+    "start": 0.32,
     "end": 0.54
    },
    {
@@ -2654,7 +2664,7 @@
    },
    {
     "w": "theo",
-    "start": 1.66,
+    "start": 1.6,
     "end": 1.84
    },
    {
@@ -2720,7 +2730,7 @@
    {
     "w": "Interlaken.",
     "start": 4.94,
-    "end": 5.66
+    "end": 5.64
    }
   ]
  },
@@ -2740,11 +2750,11 @@
    {
     "w": "có",
     "start": 0.42,
-    "end": 0.66
+    "end": 0.68
    },
    {
     "w": "3",
-    "start": 0.66,
+    "start": 0.68,
     "end": 0.92
    },
    {
