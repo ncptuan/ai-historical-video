@@ -1,0 +1,740 @@
+{
+ "long": {
+  "size": [
+   1280,
+   720
+  ],
+  "grid": 48,
+  "layers": [
+   {
+    "k": "card",
+    "file": "e72-swatch-trong-suot-1985.jpg",
+    "x": 330,
+    "y": 372,
+    "w": 400,
+    "h": 520,
+    "rot": -4,
+    "border": 18
+   },
+   {
+    "k": "text",
+    "text": "Swatch cứu",
+    "x": 560,
+    "y": 250,
+    "s": 150,
+    "c": "ink",
+    "a": "left",
+    "r": 0,
+    "bold": 2,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "cả ngành?",
+    "x": 560,
+    "y": 392,
+    "s": 150,
+    "c": "ink",
+    "a": "left",
+    "r": 0,
+    "bold": 2,
+    "halo": 0
+   },
+   {
+    "k": "wave",
+    "to": [
+     1210,
+     452
+    ],
+    "c": "red",
+    "w": 8,
+    "from": [
+     570,
+     452
+    ]
+   },
+   {
+    "k": "text",
+    "text": "16%",
+    "x": 585,
+    "y": 585,
+    "s": 170,
+    "c": "red",
+    "a": "left",
+    "r": 0,
+    "bold": 3,
+    "halo": 0
+   },
+   {
+    "k": "circle",
+    "ctr": [
+     690,
+     538
+    ],
+    "rx": 150,
+    "ry": 92,
+    "c": "red",
+    "w": 8,
+    "seed": 5
+   },
+   {
+    "k": "text",
+    "text": "doanh thu tập đoàn",
+    "x": 850,
+    "y": 538,
+    "s": 56,
+    "c": "ink",
+    "a": "left",
+    "r": 0,
+    "bold": 0,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "theo sử gia Donzé · hàng đồng hồ nhựa, TB 1985–90",
+    "x": 585,
+    "y": 662,
+    "s": 34,
+    "c": "ink",
+    "a": "left",
+    "r": 0,
+    "bold": 0,
+    "halo": 0
+   }
+  ]
+ },
+ "1": {
+  "size": [
+   1080,
+   1920
+  ],
+  "grid": 52,
+  "layers": [
+   {
+    "k": "text",
+    "text": "Chương 1/5",
+    "x": 80,
+    "y": 150,
+    "s": 52,
+    "c": "red",
+    "a": "left",
+    "r": -2,
+    "bold": 0,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "MỘT NỬA",
+    "x": 70,
+    "y": 350,
+    "s": 180,
+    "c": "ink",
+    "a": "left",
+    "r": 0,
+    "bold": 3,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "NGÀNH",
+    "x": 70,
+    "y": 530,
+    "s": 180,
+    "c": "ink",
+    "a": "left",
+    "r": 0,
+    "bold": 3,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "BIẾN MẤT",
+    "x": 70,
+    "y": 710,
+    "s": 180,
+    "c": "ink",
+    "a": "left",
+    "r": 0,
+    "bold": 3,
+    "halo": 0
+   },
+   {
+    "k": "wave",
+    "to": [
+     700,
+     760
+    ],
+    "c": "red",
+    "w": 8,
+    "from": [
+     80,
+     760
+    ]
+   },
+   {
+    "k": "card",
+    "file": "e09-omega-biel-nha-may.jpg",
+    "x": 540,
+    "y": 1130,
+    "w": 860,
+    "h": 560,
+    "rot": 2,
+    "border": 20,
+    "fx": 0.5,
+    "fy": 0.45
+   },
+   {
+    "k": "text",
+    "text": "mất hơn một nửa việc làm",
+    "x": 540,
+    "y": 1500,
+    "s": 70,
+    "c": "red",
+    "a": "center",
+    "r": 0,
+    "bold": 1.5,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "ngành đồng hồ Thụy Sĩ",
+    "x": 540,
+    "y": 1575,
+    "s": 48,
+    "c": "ink",
+    "a": "center",
+    "r": 0,
+    "bold": 0,
+    "halo": 0
+   }
+  ]
+ },
+ "2": {
+  "size": [
+   1080,
+   1920
+  ],
+  "grid": 52,
+  "layers": [
+   {
+    "k": "text",
+    "text": "Chương 2/5",
+    "x": 80,
+    "y": 150,
+    "s": 52,
+    "c": "red",
+    "a": "left",
+    "r": -2,
+    "bold": 0,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "HỌP KÍN",
+    "x": 70,
+    "y": 370,
+    "s": 190,
+    "c": "ink",
+    "a": "left",
+    "r": 0,
+    "bold": 3,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "Ở INTERLAKEN",
+    "x": 70,
+    "y": 530,
+    "s": 130,
+    "c": "ink",
+    "a": "left",
+    "r": 0,
+    "bold": 3,
+    "halo": 0
+   },
+   {
+    "k": "card",
+    "file": "e15-victoria-jungfrau-cong.jpg",
+    "x": 320,
+    "y": 1030,
+    "w": 480,
+    "h": 700,
+    "rot": -3,
+    "border": 20,
+    "fx": 0.5,
+    "fy": 0.35
+   },
+   {
+    "k": "text",
+    "text": "3 phương án",
+    "x": 800,
+    "y": 880,
+    "s": 58,
+    "c": "ink",
+    "a": "center",
+    "r": 4,
+    "bold": 0,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "Eiger",
+    "x": 800,
+    "y": 965,
+    "s": 64,
+    "c": "ink",
+    "a": "center",
+    "r": 4,
+    "bold": 0,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "Jungfrau",
+    "x": 800,
+    "y": 1045,
+    "s": 64,
+    "c": "ink",
+    "a": "center",
+    "r": 4,
+    "bold": 0,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "Mönch",
+    "x": 800,
+    "y": 1160,
+    "s": 70,
+    "c": "red",
+    "a": "center",
+    "r": 4,
+    "bold": 1.5,
+    "halo": 0
+   },
+   {
+    "k": "circle",
+    "ctr": [
+     800,
+     1138
+    ],
+    "rx": 130,
+    "ry": 52,
+    "c": "red",
+    "w": 8,
+    "seed": 7
+   },
+   {
+    "k": "text",
+    "text": "xoá 90% vốn cổ đông cũ?",
+    "x": 540,
+    "y": 1490,
+    "s": 72,
+    "c": "red",
+    "a": "center",
+    "r": 0,
+    "bold": 1.5,
+    "halo": 0
+   }
+  ]
+ },
+ "3": {
+  "size": [
+   1080,
+   1920
+  ],
+  "grid": 52,
+  "layers": [
+   {
+    "k": "text",
+    "text": "Chương 3/5",
+    "x": 80,
+    "y": 150,
+    "s": 52,
+    "c": "red",
+    "a": "left",
+    "r": -2,
+    "bold": 0,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "AI LÀM RA",
+    "x": 70,
+    "y": 350,
+    "s": 180,
+    "c": "ink",
+    "a": "left",
+    "r": 0,
+    "bold": 3,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "CHIẾC",
+    "x": 70,
+    "y": 520,
+    "s": 180,
+    "c": "ink",
+    "a": "left",
+    "r": 0,
+    "bold": 3,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "SWATCH?",
+    "x": 70,
+    "y": 690,
+    "s": 180,
+    "c": "red",
+    "a": "left",
+    "r": 0,
+    "bold": 3,
+    "halo": 0
+   },
+   {
+    "k": "wave",
+    "to": [
+     700,
+     735
+    ],
+    "c": "ink",
+    "w": 8,
+    "from": [
+     80,
+     735
+    ]
+   },
+   {
+    "k": "card",
+    "file": "e05-swatch-gb101-1983.jpg",
+    "x": 710,
+    "y": 1150,
+    "w": 390,
+    "h": 620,
+    "rot": 4,
+    "border": 18,
+    "fy": 0.55
+   },
+   {
+    "k": "text",
+    "text": "Hayek?",
+    "x": 250,
+    "y": 1030,
+    "s": 88,
+    "c": "ink",
+    "a": "center",
+    "r": -4,
+    "bold": 1.5,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "hay hai kỹ sư",
+    "x": 250,
+    "y": 1140,
+    "s": 56,
+    "c": "ink",
+    "a": "center",
+    "r": -4,
+    "bold": 0,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "ở ETA?",
+    "x": 250,
+    "y": 1220,
+    "s": 88,
+    "c": "ink",
+    "a": "center",
+    "r": -4,
+    "bold": 1.5,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "hãng kể một nẻo, SRF ghi một nẻo",
+    "x": 540,
+    "y": 1555,
+    "s": 52,
+    "c": "red",
+    "a": "center",
+    "r": 0,
+    "bold": 1,
+    "halo": 0
+   }
+  ]
+ },
+ "4": {
+  "size": [
+   1080,
+   1920
+  ],
+  "grid": 52,
+  "layers": [
+   {
+    "k": "text",
+    "text": "Chương 4/5",
+    "x": 80,
+    "y": 150,
+    "s": 52,
+    "c": "red",
+    "a": "left",
+    "r": -2,
+    "bold": 0,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "SWATCH CHIẾM",
+    "x": 70,
+    "y": 340,
+    "s": 150,
+    "c": "ink",
+    "a": "left",
+    "r": 0,
+    "bold": 3,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "BAO NHIÊU?",
+    "x": 70,
+    "y": 490,
+    "s": 150,
+    "c": "ink",
+    "a": "left",
+    "r": 0,
+    "bold": 3,
+    "halo": 0
+   },
+   {
+    "k": "card",
+    "file": "e71-swatch-compas-gb105-1983.jpg",
+    "x": 270,
+    "y": 1010,
+    "w": 500,
+    "h": 600,
+    "rot": -4,
+    "border": 18,
+    "fx": 0.5,
+    "fy": 0.5
+   },
+   {
+    "k": "text",
+    "text": "16%",
+    "x": 770,
+    "y": 1000,
+    "s": 270,
+    "c": "red",
+    "a": "center",
+    "r": 5,
+    "bold": 4,
+    "halo": 0
+   },
+   {
+    "k": "circle",
+    "ctr": [
+     770,
+     915
+    ],
+    "rx": 195,
+    "ry": 140,
+    "c": "red",
+    "w": 8,
+    "seed": 4
+   },
+   {
+    "k": "text",
+    "text": "doanh thu",
+    "x": 770,
+    "y": 1100,
+    "s": 54,
+    "c": "ink",
+    "a": "center",
+    "r": 5,
+    "bold": 0,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "tập đoàn",
+    "x": 770,
+    "y": 1165,
+    "s": 54,
+    "c": "ink",
+    "a": "center",
+    "r": 5,
+    "bold": 0,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "hàng đồng hồ nhựa, TB 1985–90",
+    "x": 540,
+    "y": 1450,
+    "s": 48,
+    "c": "ink",
+    "a": "center",
+    "r": 0,
+    "bold": 0,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "ước tính của sử gia Donzé",
+    "x": 540,
+    "y": 1515,
+    "s": 48,
+    "c": "ink",
+    "a": "center",
+    "r": 0,
+    "bold": 0,
+    "halo": 0
+   }
+  ]
+ },
+ "5": {
+  "size": [
+   1080,
+   1920
+  ],
+  "grid": 52,
+  "layers": [
+   {
+    "k": "text",
+    "text": "Chương 5/5",
+    "x": 80,
+    "y": 150,
+    "s": 52,
+    "c": "red",
+    "a": "left",
+    "r": -2,
+    "bold": 0,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "OMEGA CẮT MẪU",
+    "x": 70,
+    "y": 330,
+    "s": 140,
+    "c": "ink",
+    "a": "left",
+    "r": 0,
+    "bold": 3,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "1.600",
+    "x": 70,
+    "y": 620,
+    "s": 240,
+    "c": "ink",
+    "a": "left",
+    "r": 0,
+    "bold": 4,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "→",
+    "x": 520,
+    "y": 600,
+    "s": 190,
+    "c": "red",
+    "a": "left",
+    "r": 0,
+    "bold": 3,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "284",
+    "x": 640,
+    "y": 620,
+    "s": 240,
+    "c": "red",
+    "a": "left",
+    "r": 0,
+    "bold": 4,
+    "halo": 0
+   },
+   {
+    "k": "wave",
+    "to": [
+     950,
+     668
+    ],
+    "c": "red",
+    "w": 8,
+    "from": [
+     80,
+     668
+    ]
+   },
+   {
+    "k": "card",
+    "file": "e51-omega-seamaster-quartz-cuoi-70.jpg",
+    "x": 330,
+    "y": 1150,
+    "w": 380,
+    "h": 640,
+    "rot": -4,
+    "border": 18,
+    "fy": 0.5
+   },
+   {
+    "k": "text",
+    "text": "1986:",
+    "x": 790,
+    "y": 1060,
+    "s": 80,
+    "c": "ink",
+    "a": "center",
+    "r": 4,
+    "bold": 1.5,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "có lãi",
+    "x": 790,
+    "y": 1150,
+    "s": 100,
+    "c": "red",
+    "a": "center",
+    "r": 4,
+    "bold": 2,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "lần đầu sau nhiều năm",
+    "x": 790,
+    "y": 1225,
+    "s": 42,
+    "c": "ink",
+    "a": "center",
+    "r": 4,
+    "bold": 0,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "theo sử gia Donzé · còn là cách đọc, chưa phải bằng chứng",
+    "x": 540,
+    "y": 1530,
+    "s": 38,
+    "c": "ink",
+    "a": "center",
+    "r": 0,
+    "bold": 0,
+    "halo": 0
+   }
+  ]
+ }
+}
