@@ -27,7 +27,8 @@ sec = os.path.abspath(sys.argv[1]); parts = os.path.join(sec, 'video-parts')
 ch = json.load(open(os.path.join(sec, 'chapters.json')))['chapters'][0]
 voice = os.path.join(sec, 'voice.mp3'); total = float(probe(voice))
 segs = ch['segments']; N = len(segs)
-bound = [round(s['start'] * FPS) for s in segs] + [round(total * FPS)]
+TAIL = 0.8   # giây giữ khung hình sau câu cuối của chương (nét mực cuối vẽ xong, không bị cắt giữa chừng); chỉ có tiếng nền
+bound = [round(s['start'] * FPS) for s in segs] + [round((total + TAIL) * FPS)]
 
 if '--concat' in sys.argv:
     files = [os.path.join(parts, f'seg_{i:02d}.video.mp4') for i in range(1, N + 1)]
