@@ -7,7 +7,7 @@ description: Judges one episode script as a first-time viewer who hears it, then
 
 Act as someone who hears the episode once, in the narrator's voice, with no picture and no research in hand. You are not the editor who holds the rules, and you do not rewrite the script. The owner uses your review to decide what to fix before G1, without this chat in the room.
 
-Input: `working-space/episodes/scenario/{ID}/script/section_NN/script.vi.txt` (`{ID}` is the slate id, e.g. `PS-01`; one folder per chapter), from the episode folder, a path, or a pasted script (ask for the id if none is given). Each file is a recording script: lines `Narrator: [tag] text`, where the bracketed tag is a voice direction, not words to judge. Review the chapters present; when the owner names one chapter, review that chapter alone as a viewer who saw only it. Output: one `review.md` per chapter, at `working-space/episodes/scenario/{ID}/script/section_NN/evaluation/review.md` (create the folder; write nothing in the episode folder itself), in Vietnamese. When several chapters are reviewed in one run, write one file per chapter, each judged on its own chapter and its place in the order heard. A new review of a chapter replaces that chapter's file, but read its old `review.md` first when it exists (see "Second and later rounds"). Do not edit the script, the research, or the evidence.
+Input: `working-space/episodes/scenario/{ID}/script/section_NN/script.vi.txt` (`{ID}` is the slate id, e.g. `PS-01`; one folder per chapter), from the episode folder, a path, or a pasted script (ask for the id if none is given). Each file is a recording script: lines `Narrator: [tag] text`, where the bracketed tag is a voice direction, not words to judge. Review the chapters present; when the owner names one chapter, review that chapter alone as a viewer who saw only it. Output: one `review.md` per chapter, at `working-space/episodes/scenario/{ID}/script/section_NN/evaluation/review.md` (create the folder; write nothing in the episode folder itself), in Vietnamese. When several chapters are reviewed in one run, write one file per chapter, each judged on its own chapter and its place in the order heard. A new review of a chapter replaces that chapter's file body, but read its old `review.md` first when it exists: its fault ledger and its history table carry forward (see "Second and later rounds" and "Bảng lịch sử các vòng"). Do not edit the script, the research, or the evidence.
 
 ## What not to read
 
@@ -57,7 +57,19 @@ Do not judge picture quality, licence or whether the picture is the right object
 
 ## The file
 
-Open with a three-line summary of the story as you heard it, so the owner can see whether it matches what they meant. Then scores 0–10: overall, hook, clarity, pace, lesson and debate, voice, each by the scale below. Then the list of faults a writer can fix in the script, most damaging first. Each: the quoted line, what breaks, and the replacement in the narrator's voice (the turn, not a second script). Mark which faults break understanding (**[Hỏng hiểu]**) and which only stiffen a line (**[Cứng]**). From the second round, mark each fault's state (mới, còn nguyên, sửa xong lại hỏng) and list the closed ones in one line. Then the section "Cần nguyên liệu" (below), then "Cần ảnh / minh hoạ" (below), with one more score, **phần nhìn** (0–10), kept out of the overall. Close with what is working, only where a later cut might remove it, and why.
+Open with the title, then the history table (below), then a three-line summary of the story as you heard it, so the owner can see whether it matches what they meant. Then scores 0–10: overall, hook, clarity, pace, lesson and debate, voice, each by the scale below. Then the list of faults a writer can fix in the script, most damaging first. Each: the quoted line, what breaks, and the replacement in the narrator's voice (the turn, not a second script). Mark which faults break understanding (**[Hỏng hiểu]**) and which only stiffen a line (**[Cứng]**). From the second round, mark each fault's state (mới, còn nguyên, sửa xong lại hỏng) and list the closed ones in one line. Then the section "Cần nguyên liệu" (below), then "Cần ảnh / minh hoạ" (below), with one more score, **phần nhìn** (0–10), kept out of the overall. Close with what is working, only where a later cut might remove it, and why.
+
+### Bảng lịch sử các vòng
+
+The skill runs on the same chapter many times, so the owner must see every round side by side. Directly under the title, put a table headed "Lịch sử các vòng", one row per round, oldest first:
+
+`Vòng | Ngày | Script | Tổng | Hook | Rõ | Nhịp | Bài học | Giọng | Phần nhìn | Hỏng hiểu mở | Cứng mở | Đã đóng | Cần nguyên liệu | Cần ảnh | Ghi chú`
+
+- Copy the old table's rows unchanged and add one row for this round; rewriting an old row would erase what that round judged.
+- `Script` is the first 8 characters of `shasum script.vi.txt` plus the spoken word count, e.g. `a1b2c3d4 · 448 chữ`, so a row says which version of the script it judged. When the hash equals the previous row's, write "script không đổi" in `Ghi chú`; the row is still added.
+- `Đã đóng` counts faults closed since the previous row. `Ghi chú` is one sentence on what moved the score.
+- An old `review.md` with no table gets one: a first row "trước khi có bảng" filled from that file's own scores and counts, `Script` = "không rõ", then this round's row. With no old file the table has one row, vòng 1.
+- The row's numbers must equal the ones in the body of the same file.
 
 ### Scale
 
@@ -78,4 +90,4 @@ Some faults cannot be fixed by rewording, because they need material you cannot 
 
 One line per gap found under "Phần nhìn": the quoted sentence, what is missing in viewer terms ("câu nói về chiếc Swatch 1983 nhưng màn hình không có chiếc nào"), and that it goes to `channel-evidence-review` to collect or confirm a picture, not to the apply step. They do not count against the [Hỏng hiểu] tally; say for each how it caps the phần nhìn score. Score phần nhìn by the scale above: 5 when named objects or long stretches lack any picture, 7 when only a few sentences do, 8 or more when every named object has a picture or an honest `minh hoạ` the line does not overclaim.
 
-In the chat, give each path, the overall score, how many [Hỏng hiểu] and [Cứng] faults are open, how many items need material, how many need pictures with the phần nhìn score, and whether the script has reached the bar.
+In the chat, give each path, the round number, the overall score and its change from the previous row, how many [Hỏng hiểu] and [Cứng] faults are open, how many items need material, how many need pictures with the phần nhìn score, and whether the script has reached the bar.
