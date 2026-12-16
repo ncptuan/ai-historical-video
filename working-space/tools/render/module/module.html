@@ -35,11 +35,12 @@ function parts(it,sd){switch(it.k){
    let ax=a[0],ay=a[1],bx=b[0],by=b[1];if(ax<x0){ay-=(x0-ax);ax=x0}if(bx>x1){by+=(bx-x1);bx=x1}
    o.push(up?[ax,ay]:[bx,by],up?[bx,by]:[ax,ay]);up=!up}
    return[o.length?o:[[x0,y0]]]}
- case 'burst':{const n=it.n,a0=it.a0==null?0:it.a0,sp=it.span==null?6.283:it.span,o=[];for(let i=0;i<n;i++){const a=a0+(n>1?sp*i/(sp>=6.28?n:n-1):0)-(it.span==null?0:0)+(sp<6.28?-Math.PI/2:0);
+ case 'burst':{const n=it.n,o=[];for(let i=0;i<n;i++){const a=it.span==null?6.283*i/n+(it.a0||0):-Math.PI/2+(it.a0||0)+it.span*(n>1?i/(n-1)-0.5:0);
    o.push([[it.ctr[0]+it.r0*Math.cos(a),it.ctr[1]+it.r0*Math.sin(a)],[it.ctr[0]+it.r1*Math.cos(a),it.ctr[1]+it.r1*Math.sin(a)]]);}return o}
 }return[]}
 const strokes=[],texts=[];let D;
 function build(){let k=0;for(const it of D.items){if(it.k==='text'){texts.push(it);continue}
+ if(D.appear){for(const pts of parts(it,(k++)*1.7+1))strokes.push({pts,t0:0,t1:1,fade:it.t0,color:inkOf(it.c),w:it.w||6.5,seed:k*5.31});continue}
  const ps=parts(it,(k++)*1.7+1),lens=ps.map(p=>p.reduce((s,q,i)=>i?s+Math.hypot(q[0]-p[i-1][0],q[1]-p[i-1][1]):0,0)+30),tot=lens.reduce((a,b)=>a+b,0);let c=it.t0;
  ps.forEach((pts,i)=>{const d=(it.t1-it.t0)*lens[i]/tot;strokes.push({pts,t0:c,t1:c+d,color:inkOf(it.c),w:it.w||6.5,seed:k*5.31+i});c+=d})}}
 function drawStroke(s,t){const u=clamp((t-s.t0)/(s.t1-s.t0));if(u<=0)return;
@@ -47,22 +48,24 @@ function drawStroke(s,t){const u=clamp((t-s.t0)/(s.t1-s.t0));if(u<=0)return;
  for(let pass=-1;pass<2;pass++){const st=pass===-1?'rgba(250,246,236,0.36)':pass===0?`rgba(${s.color},0.14)`:`rgba(${s.color},0.93)`,wm=pass===-1?3:pass===0?1.9:1;
   for(let i=0;i<=Math.floor(upto)&&i<n;i++){const a=s.pts[i],b=s.pts[i+1],f=Math.min(1,upto-i),pr=0.72+0.55*vnoise(i*0.33+s.seed);
    ctx.strokeStyle=st;ctx.lineWidth=s.w*wm*(i<Math.floor(upto)?pr:0.9);ctx.beginPath();ctx.moveTo(a[0],a[1]);ctx.lineTo(lerp(a[0],b[0],f),lerp(a[1],b[1],f));ctx.stroke();}}}
-function writeOn(text,x,y,prog,font,fill,align){ctx.font=font;ctx.textBaseline='alphabetic';ctx.textAlign='left';
- const full=ctx.measureText(text).width,part=text.slice(0,Math.floor(text.length*prog+1e-6)),left=align==='right'?x-full:align==='center'?x-full/2:x;ctx.fillStyle=fill;ctx.fillText(part,left,y)}
+function writeOn(text,x,y,prog,font,fill,align,halo){ctx.font=font;ctx.textBaseline='alphabetic';ctx.textAlign='left';
+ const full=ctx.measureText(text).width,part=text.slice(0,Math.floor(text.length*prog+1e-6)),left=align==='right'?x-full:align==='center'?x-full/2:x;
+ if(halo){ctx.lineJoin='round';ctx.strokeStyle='rgba(244,239,228,0.96)';ctx.lineWidth=18;ctx.strokeText(part,left,y)}ctx.fillStyle=fill;ctx.fillText(part,left,y)}
 window.render=function(t){
  ctx.setTransform(1,0,0,1,0,0);ctx.fillStyle='#F4EFE4';ctx.fillRect(0,0,W,H);
  const z=1+0.03*t/D.dur;ctx.setTransform(z,0,0,z,W/2*(1-z),H*0.5*(1-z));
  if(!pat)pat=ctx.createPattern(tile,'repeat');ctx.fillStyle=pat;ctx.fillRect(-40,-40,W+80,H+80);
  {const G=52;ctx.strokeStyle='rgba(96,128,168,0.24)';ctx.lineWidth=1.5;ctx.beginPath();for(let x=0;x<W+60;x+=G){ctx.moveTo(x,-40);ctx.lineTo(x,H+40)}for(let y=0;y<H+60;y+=G){ctx.moveTo(-40,y);ctx.lineTo(W+40,y)}ctx.stroke()}
- for(const s of strokes)drawStroke(s,t);
+ for(const s of strokes){if(s.fade!=null){ctx.globalAlpha=ss(seg(t,s.fade,s.fade+(D.fade||0.5)));ctx.save();ctx.translate(0,14*(1-ss(seg(t,s.fade,s.fade+(D.fade||0.5)))));drawStroke(s,9);ctx.restore();ctx.globalAlpha=1}else drawStroke(s,t)}
  for(const x of texts){if(t<x.t0)continue;ctx.save();ctx.translate(x.x,x.y);ctx.rotate(x.r||0);
-  writeOn(x.text,0,0,clamp((t-x.t0)/Math.max(0.2,x.t1-x.t0)),(x.s||56)+'px Hand',`rgba(${inkOf(x.c)},0.93)`,x.a||'left');ctx.restore()}
+  ctx.globalAlpha=D.appear?ss(seg(t,x.t0,x.t0+(D.fade||0.5))):1;if(D.appear)ctx.translate(0,14*(1-ctx.globalAlpha));
+  writeOn(x.text,0,0,D.appear?1:clamp((t-x.t0)/Math.max(0.2,x.t1-x.t0)),(x.s||56)+'px Hand',`rgba(${inkOf(x.c)},0.93)`,x.a||'left',x.halo);ctx.restore()}
  const sh=D.second_hand;if(sh&&t>sh.t0){const a=-Math.PI/2+(t-sh.t0)*1.05,al=ss(seg(t,sh.t0,sh.t0+0.3));ctx.save();ctx.globalAlpha=al;ctx.strokeStyle=`rgba(${RED},0.9)`;ctx.lineWidth=4;ctx.lineCap='round';
   ctx.beginPath();ctx.moveTo(sh.ctr[0]-Math.cos(a)*30,sh.ctr[1]-Math.sin(a)*30);ctx.lineTo(sh.ctr[0]+Math.cos(a)*sh.r,sh.ctr[1]+Math.sin(a)*sh.r);ctx.stroke();ctx.restore()}
  ctx.setTransform(1,0,0,1,0,0);
  const g=ctx.createRadialGradient(W/2,H/2,H*0.35,W/2,H/2,H*0.75);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(60,45,30,0.18)');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
- const fi=1-ss(seg(t,0,0.35));if(fi>0){ctx.fillStyle=`rgba(244,239,228,${fi})`;ctx.fillRect(0,0,W,H)}
- const fo=ss(seg(t,D.dur-0.4,D.dur));if(fo>0){ctx.fillStyle=`rgba(244,239,228,${fo})`;ctx.fillRect(0,0,W,H)}
+ const fi=1-ss(seg(t,0,D.fade>0.5?0.6:0.3));if(fi>0){ctx.fillStyle=`rgba(244,239,228,${fi})`;ctx.fillRect(0,0,W,H)}
+ const fo=ss(seg(t,D.dur-(D.fade>0.5?0.7:0.4),D.dur));if(fo>0){ctx.fillStyle=`rgba(244,239,228,${fo})`;ctx.fillRect(0,0,W,H)}
 };
 fetch('data.json').then(r=>r.json()).then(async d=>{D=d;window.DUR=d.dur;build();await document.fonts.load('40px Hand','Thích câu chuyện này đồng hồ ');window.READY=true;window.render(0)});
 </script></body></html>

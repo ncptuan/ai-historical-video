@@ -132,7 +132,7 @@ def split_sentences(paras: list[str]) -> list[str]:
     return [s for p in paras for s in SENTENCE_RE.split(p) if s.strip()]
 
 
-def edge_render(text: str, voice: str, rate: str, timeout: float = 25, tries: int = 6) -> bytes:
+def edge_render(text: str, voice: str, rate: str, timeout: float = 25, tries: int = 6, pitch: str = "+0Hz", volume: str = "+0%") -> bytes:
     """One sentence through edge-tts. A long request can stall and silently drop its tail,
     so we send one sentence at a time, time it out, and retry."""
     try:
@@ -142,7 +142,7 @@ def edge_render(text: str, voice: str, rate: str, timeout: float = 25, tries: in
 
     async def once() -> bytes:
         audio = b""
-        async for msg in edge_tts.Communicate(text, voice, rate=rate).stream():
+        async for msg in edge_tts.Communicate(text, voice, rate=rate, pitch=pitch, volume=volume).stream():
             if msg["type"] == "audio":
                 audio += msg["data"]
         return audio
@@ -250,14 +250,14 @@ def render_edge(args: argparse.Namespace) -> None:
         txt = part_dir / f"s_{i:03d}.txt"
         # Cache key: plain text for edge (keeps older parts valid); engine+voice+rate prefix for azure,
         # so switching engine never reuses the other engine's audio.
-        key = text if args.engine == "edge" else f"azure|{args.edge_voice}|{args.rate}\n{text}"
+        key = (text if (args.pitch, args.volume) == ("+0Hz", "+0%") else f"edge|{args.pitch}|{args.volume}|{args.rate}\n{text}") if args.engine == "edge" else f"azure|{args.edge_voice}|{args.rate}\n{text}"
         # Resume: reuse a finished sentence if its text has not changed.
         if part.exists() and part.stat().st_size > 0 and txt.exists() and txt.read_text() == key:
             parts += [part, gap]
             print(f"{part.name}: cached", flush=True)
             continue
         render_fn = azure_render if args.engine == "azure" else edge_render
-        raw.write_bytes(render_fn(text, args.edge_voice, args.rate))
+        raw.write_bytes(render_fn(text, args.edge_voice, args.rate, **({"pitch": args.pitch, "volume": args.volume} if args.engine == "edge" else {})))
         trim_silence(raw, part)
         raw.unlink()
         txt.write_text(key)
@@ -300,6 +300,8 @@ def main() -> None:
                          "azure = official Azure AI Speech (needs AZURE_SPEECH_KEY/REGION in .env)")
     ap.add_argument("--edge-voice", "--azure-voice", dest="edge_voice", default=EDGE_VOICE,
                     help="edge/azure voice name, e.g. vi-VN-NamMinhNeural")
+    ap.add_argument("--pitch", default="+0Hz", help="edge: pitch, e.g. +8Hz (higher = brighter) or -5Hz")
+    ap.add_argument("--volume", default="+0%", help="edge: volume, e.g. +10%%")
     ap.add_argument("--rate", default="+0%", help="edge/azure speaking rate, e.g. -10%%")
     ap.add_argument("--pause", type=float, default=0.25, help="edge/azure: seconds of silence between sentences")
     args = ap.parse_args()
