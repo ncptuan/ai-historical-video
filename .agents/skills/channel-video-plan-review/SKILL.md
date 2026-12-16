@@ -30,6 +30,7 @@ Each of these has cost a chapter before:
 - **A sentence the viewer cannot read.** A page in French, German or English needs a Vietnamese gloss, or the owner decides it does not.
 - **The desk is not in the JSON.** A renderer needs, per sentence, which pictures land and when, which leave, which are on the desk, which is sharp, and when each sound plays. Density words that the desk count does not support are decoration.
 - **Segments.** 30-60 s, cut at a sentence boundary, not opening on a pronoun whose noun sits in the previous segment.
+- **Ink running past the end.** Ink or marks of the chapter's last sentence whose end time is later than the end of the voice + 0.8 s hold (`TAIL` in `build_part.py`): the chapter would end mid-stroke. Shorten the ink or flag it.
 - **Stale text.** Flags that say a gap is closed while the JSON still holds the gap; counts in `Phủ ảnh` that differ from the JSON; audio that no longer matches the script, so every later start time is wrong until it is re-rendered.
 
 ## Write the review

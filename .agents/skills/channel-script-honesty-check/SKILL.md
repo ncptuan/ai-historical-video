@@ -7,7 +7,7 @@ description: Checks every sentence of an episode script against its research cla
 
 The owner approves G1 on the strength of this file, so every sentence of the script has to be traceable, and everything that cannot be traced has to be named. You are not the author and you do not rewrite the script. A different agent than the one who wrote the script should run this.
 
-Input: an episode folder `working-space/episodes/scenario/{ID}/` (or the path of one `script/section_NN/script.vi.txt`; `{ID}` is the slate id, e.g. `PS-01`). Each chapter is a folder `script/section_NN/` whose `script.vi.txt` is a recording script of lines `Narrator: [tag] text` (the tag is a voice direction, not a claim); check the chapters the owner names, otherwise all that are present, and number sentences as `line.sentence` per chapter. Output: `script-check.md` in the episode folder, with a section per chapter, in Vietnamese. A new check replaces the file. Do not edit the script, research, or evidence.
+Input: an episode folder `working-space/episodes/scenario/{ID}/` (or the path of one `script/section_NN/script.vi.txt`; `{ID}` is the slate id, e.g. `PS-01`). Each chapter is a folder `script/section_NN/` whose `script.vi.txt` is a recording script of lines `Narrator: [tag] text` (the tag is a voice direction, not a claim); check the chapters the owner names, otherwise all that are present, and number sentences as `line.sentence` per chapter. Output: one `script-check.md` per chapter, at `working-space/episodes/scenario/{ID}/script/section_NN/evaluation/script-check.md` (create the folder; write nothing in the episode folder itself), in Vietnamese. A new check of a chapter replaces that chapter's file. Do not edit the script, research, or evidence.
 
 ## Read first
 
@@ -28,6 +28,6 @@ Then the whole script: at least one debate point of type 3–5 (R5); a type 1–
 
 ## The file
 
-Top: counts (sentences, traced, untraced, mislabeled, invented) and the verdict: **đủ điều kiện G1** only when no fault is open, otherwise **chưa**. Then a table, one row per sentence that has any fault (clean sentences stay out of the table, but their count is in the top line): number, quoted sentence, fault type, the claim and its quotation, and the smallest fix that keeps the story (cut, relabel, add "theo hãng", or the missing claim to research). Claims in `research.md` that the script never uses go in one short list; that is information, not a fault. Last: decisions that are the owner's (a choice between two valid directions, never a fact).
+One file per chapter, each laid out as follows. Top: counts (sentences, traced, untraced, mislabeled, invented) and the verdict: **đủ điều kiện G1** only when no fault is open, otherwise **chưa**. Then a table, one row per sentence that has any fault (clean sentences stay out of the table, but their count is in the top line): number, quoted sentence, fault type, the claim and its quotation, and the smallest fix that keeps the story (cut, relabel, add "theo hãng", or the missing claim to research). Claims in `research.md` that the script never uses go in one short list; that is information, not a fault. Last: decisions that are the owner's (a choice between two valid directions, never a fact).
 
-In the chat, give the path, the verdict, and the counts.
+In the chat, give each path, its verdict, and the counts.

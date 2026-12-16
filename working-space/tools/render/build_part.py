@@ -5,7 +5,7 @@
   build_part.py <section_dir> <seg> --audio-only                chỉ trộn lại tiếng (hình giữ nguyên); sau đó chạy --concat
   build_part.py <section_dir> --all                             render mọi đoạn rồi ghép
 Cần lemo-opuscar ở ~/lemo-opuscar (node + .venv) và ffmpeg. Mốc đoạn lấy từ chapters.json, cắt tròn theo khung hình
-(30 fps); mỗi đoạn kéo dài tới đầu đoạn sau để khoảng nghỉ giữa các câu không bị mất khi ghép."""
+(30 fps); đoạn cuối kéo dài thêm TAIL giây sau giọng; mỗi đoạn kéo dài tới đầu đoạn sau để khoảng nghỉ giữa các câu không bị mất khi ghép."""
 import sys, os, json, shutil, subprocess, glob
 HERE = os.path.dirname(os.path.abspath(__file__))
 LEMO = os.path.expanduser('~/lemo-opuscar')

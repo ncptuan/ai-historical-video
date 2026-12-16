@@ -15,7 +15,7 @@ Input: a slate id (`PS-01`), optionally one chapter (`section_01`). Default: eve
 2. `working-space/docs/channel-spec.md` sections 6 (`chapters.json`) and 7 (review checklist).
 3. For each chapter, in `working-space/episodes/scenario/{ID}/script/section_NN/`: `script.vi.txt`, `script-trace.md`, `voice-parts/` (`s_NNN.mp3`, `gap.mp3`).
 4. `working-space/episodes/evidences/{ID}/evidence.md`, and the image files beside it (open the ones you plan to pick on: you must know where the picked words are).
-5. `outline.md` (the beat and the emotion of each chapter) and `review.md` / `script-check.md` if present: a sentence they flag as unproven stays plain, with no mark that asserts it.
+5. `outline.md` (the beat and the emotion of each chapter) and each chapter's `evaluation/review.md` / `evaluation/script-check.md` if present: a sentence they flag as unproven stays plain, with no mark that asserts it.
 
 Stop and name what is missing if there is no script, no trace, or no `evidence.md`. A missing `voice-parts/` is not a stop: plan without timing.
 

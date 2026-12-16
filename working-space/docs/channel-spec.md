@@ -50,7 +50,7 @@ Tai nhận 100% nội dung; mắt nhận ý chính và liên kết bằng chứn
 | 3 | Thu evidence | `research.md` | `evidence/` + `evidence.md` | | Mỗi tấm có nhãn ảnh/chữ, `ref`, mức rủi ro, câu cần pick (R4, R9) | `channel-slate-evidence` (thu ảnh, ghi `evidences/{ID}/evidence.md`) · `channel-evidence-review` (kiểm thư mục evidence với research, bù chỗ thiếu) |
 | 4 | Fact-check độc lập | `research.md` (không đọc script) | `factcheck.md` | | Mỗi claim: giữ / sửa / bỏ, có lý do | _chưa có_ (`channel-slate-review` kiểm research, chưa phải fact-check độc lập) |
 | 5 | Kịch bản | `research.md`, `factcheck.md`, `evidence.md` | `script/section_NN/script.vi.txt` | | Chỉ dùng claim đã giữ; mỗi câu truy về claim; **tự đứng được khi chỉ nghe**; theo R12; mỗi chương có câu hỏi/điểm tranh luận; có bài học; được thêm ảnh đồng hồ vào `evidence/` (R12.7) 5a (lập kế hoạch và chuẩn bị): `channel-script-planning` (ghi `outline.md`, dừng chờ duyệt; sau duyệt thì kiểm nguồn, bổ sung claim, thu ảnh đồng hồ, ghi bảng "sẵn sàng"; không viết lời; trong `episodes/scenario/{ID}/`) · `channel-script-planning-review` (duyệt `outline.md`, làm mọi chương đủ điều kiện viết; không viết lời). 5b (viết hết các chương một lượt, mỗi chương một thư mục `script/section_NN/`, vào `script.vi.txt` + `script-trace.md`, cập nhật status `✍️ có kịch bản`): `channel-script-write` |
-| 6 | Duyệt người xem | `script.vi.txt` | `review.md` | | Danh sách chỗ chán/khó hiểu và đã sửa | `channel-script-viewer-review` (ghi `review.md`, đọc không kèm research) · `channel-script-honesty-check` (đối chiếu từng câu với claim, ghi `script-check.md`) · `channel-script-apply-review` (áp sửa vào `script.vi.txt`) |
+| 6 | Duyệt người xem | `script.vi.txt` | `review.md` | | Danh sách chỗ chán/khó hiểu và đã sửa | `channel-script-viewer-review` (ghi `script/section_NN/evaluation/review.md`, đọc không kèm research) · `channel-script-honesty-check` (đối chiếu từng câu với claim, ghi `script/section_NN/evaluation/script-check.md`) · `channel-script-apply-review` (áp sửa vào `script.vi.txt`) |
 | **G1** | **Chốt** | `research.md`, `evidence.md`, `script.vi.txt` | dấu duyệt trong `LOG.md` | **Bắt buộc** | Chủ kênh ghi "duyệt" | _thủ công_ |
 | 7 | ~~Dịch phụ đề~~ | | | | Bỏ: video không có phụ đề (R8.2) | _bỏ_ |
 | 8 | Chia chương + kế hoạch nét | script, `evidence.md` | `chapters.json` | | Chương khoảng 3–5 phút (theo nhịp truyện, không cắt cứng), chia đoạn 30–60 s, cắt ở ranh giới câu; mỗi câu có `marks` (mục 6) | `channel-video-plan` (ghi `episodes/scenario/{ID}/script/section_NN/chapters.json` + `plan.md`, mỗi chương một cặp trong thư mục chương; không render; chờ chủ kênh duyệt) · `channel-video-plan-review` (duyệt `plan.md` và `chapters.json`, sửa phần nguồn cho phép) |
@@ -79,9 +79,11 @@ working-space/
 │       │   ├── script.vi.txt      # lời thu âm: mỗi dòng `Narrator: [tag] lời đọc`
 │       │   ├── script-trace.md    # mỗi câu dựa vào claim và ảnh nào
 │       │   ├── chapters.json      # kế hoạch dựng của chương này (bước 8, channel-video-plan)
-│       │   └── plan.md            # bảng kế hoạch để chủ kênh đọc (bước 8)
-│       ├── review.md              # channel-script-viewer-review
-│       ├── script-check.md        # channel-script-honesty-check
+│       │   ├── plan.md            # bảng kế hoạch để chủ kênh đọc (bước 8)
+│       │   └── evaluation/        # đánh giá của chương này
+│       │       ├── review.md      # channel-script-viewer-review
+│       │       ├── script-check.md # channel-script-honesty-check
+│       │       └── plan_review.md # channel-video-plan-review
 │       └── LOG.md
 │   # các bước sau (chưa có, vị trí chưa chốt): voice/, chapters/NN/ (trang dựng, mix.py, build.sh, out/), final/, publish/
 ├── films/                # demo; demo-so-tay-bang-chung là tham chiếu hình, hoang-sa-demo là cũ

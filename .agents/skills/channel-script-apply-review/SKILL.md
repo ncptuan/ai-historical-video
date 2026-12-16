@@ -7,7 +7,7 @@ description: Applies review.md and script-check.md fixes to an episode's script.
 
 Act as the editor who carries a review's fixes into the script. The reviews already propose the replacement lines; you are applying them faithfully and catching what each fix breaks. You are not re-judging the review and you do not write a new one.
 
-Input: an episode folder `working-space/episodes/scenario/{ID}/` (`{ID}` is the slate id, e.g. `PS-01`). Read every `script/section_NN/script.vi.txt` (lines `Narrator: [tag] text`; keep that form and the tags valid) and whichever of `review.md` (viewer) and `script-check.md` (honesty) exist; if neither exists, say so and stop. Edit only those `script.vi.txt` files. Answer in Vietnamese.
+Input: an episode folder `working-space/episodes/scenario/{ID}/` (`{ID}` is the slate id, e.g. `PS-01`). Read every `script/section_NN/script.vi.txt` (lines `Narrator: [tag] text`; keep that form and the tags valid) and whichever of `script/section_NN/evaluation/review.md` (viewer) and `evaluation/script-check.md` (honesty) exist for that chapter; if neither exists, say so and stop. Edit only those `script.vi.txt` files. Answer in Vietnamese.
 
 ## Apply
 
