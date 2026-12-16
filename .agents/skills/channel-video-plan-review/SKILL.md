@@ -56,7 +56,7 @@ Record each answer and each change in the review file's closing table (`Tình tr
 
 ## Plan schema
 
-Per sentence in `chapters.json`: `lands` (`{evidence, at}`), `clear` (`{evidence, at, how}`), `desk` (ids on the desk after those events), `focus` (the sharp picture), `sfx` (`{sound, at}` with sound `paper`, `pen` or `tick`), `label`, `marks` (each with `keyword`, `keyword_est`, `start`, `timing`, `gloss`), `density` from the desk count (up to 2 thưa, 3-4 vừa, 5-6 đầy, 7 or more chồng), `audio.stale`; per chapter `segments` and `timing_note`. A second picture landing in the same sentence follows the first by about 0.7 s.
+Per sentence in `chapters.json`: `lands` (`{evidence, at}`), `clear` (`{evidence, at, how}`), `desk` (ids on the desk after those events), `focus` (the sharp picture, or a list when several pictures carry marks in the sentence: anything drawn on must be sharp; illustration photos are never blurred, are small via `lands[].w` ≈ 380, and sit under camera `out`), `sfx` (`{sound, at}` with sound `paper`, `pen` or `tick`), `label`, `marks` (each with `keyword`, `keyword_est`, `start`, `timing`, `gloss`), `density` from the desk count (up to 2 thưa, 3-4 vừa, 5-6 đầy, 7 or more chồng), `audio.stale`; per chapter `segments` and `timing_note`. A second picture landing in the same sentence follows the first by about 0.7 s.
 
 ## Reply
 

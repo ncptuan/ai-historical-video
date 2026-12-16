@@ -50,13 +50,21 @@
       "start": 0.0,
       "dur": 5.1
      },
-     "evidence": [],
-     "label": null,
-     "refs": {},
+     "evidence": [
+      "e71"
+     ],
+     "label": "cùng mẫu",
+     "refs": {
+      "e71": "ref: Ciaubud, CC BY-SA 4.0 (Commons)"
+     },
      "marks": [],
      "density": "thưa",
-     "camera": "ink",
+     "camera": "out",
      "sfx": [
+      {
+       "sound": "paper",
+       "at": 0.0
+      },
       {
        "sound": "pen",
        "at": 1.0,
@@ -79,11 +87,21 @@
      "flags": [
       "câu hỏi mở đầu ~5 s, trace ghi transition: giấy vẽ chữ đỏ để không để trống; bỏ được nếu chủ kênh muốn bàn trống ở câu đầu",
       "ước lượng thời điểm: chưa có voice-parts/, thời điểm câu theo độ dài chữ (~17,7 chữ/giây, gap 0,522 s), thời điểm từ khoá theo tỉ lệ vị trí chữ; nét bắt đầu 0,6 s trước từ khoá ước lượng",
-      "nét vẽ: nhóm gQ (mực độc lập trên giấy)"
+      "nét vẽ: nhóm gQ (mực độc lập trên giấy)",
+      "video-review 2026-12-16: thêm ảnh Swatch mới e71 (GB105 1983, cùng mẫu) ở 04-1, e72 (vỏ trong suốt, minh hoạ) ở 04-2, e73 (ảnh 1984 tấm phủ Swatch khổng lồ, minh hoạ) ở 04-3; không dùng lại e03–e06"
      ],
-     "lands": [],
+     "lands": [
+      {
+       "evidence": "e71",
+       "at": 0.0,
+       "w": 430,
+       "dx": -235
+      }
+     ],
      "clear": [],
-     "desk": [],
+     "desk": [
+      "e71"
+     ],
      "focus": null,
      "ink_plan": [
       {
@@ -93,7 +111,9 @@
        "until": "04-1"
       }
      ],
-     "labels": {},
+     "labels": {
+      "e71": "cùng mẫu"
+     },
      "ink": [
       {
        "id": "gQ",
@@ -165,13 +185,21 @@
       "start": 5.62,
       "dur": 3.06
      },
-     "evidence": [],
-     "label": null,
-     "refs": {},
+     "evidence": [
+      "e72"
+     ],
+     "label": "minh hoạ",
+     "refs": {
+      "e72": "ref: H. Grobe, 2011, CC BY 3.0 (Commons)"
+     },
      "marks": [],
      "density": "thưa",
-     "camera": "ink",
+     "camera": "out",
      "sfx": [
+      {
+       "sound": "paper",
+       "at": 4.6
+      },
       {
        "sound": "pen",
        "at": 5.3,
@@ -189,7 +217,15 @@
       "thiếu ảnh: lời hãng (c21), trace không có ảnh; evidence.md không có trang nào của hãng. Review vòng 3 gợi ý e05 (cùng mẫu) hoặc e06 (minh hoạ, ảnh 2020): chỉ dùng nếu chủ kênh thêm vào trace, kèm nhãn tay trên hình",
       "nét vẽ: nhóm gSpark (mực độc lập trên giấy)"
      ],
-     "lands": [],
+     "lands": [
+      {
+       "evidence": "e72",
+       "at": 4.6,
+       "w": 430,
+       "dx": 235,
+       "same_row": true
+      }
+     ],
      "clear": [
       {
        "evidence": "gQ",
@@ -198,7 +234,10 @@
        "ink": true
       }
      ],
-     "desk": [],
+     "desk": [
+      "e71",
+      "e72"
+     ],
      "focus": null,
      "ink_plan": [
       {
@@ -208,7 +247,9 @@
        "until": "04-2"
       }
      ],
-     "labels": {},
+     "labels": {
+      "e72": "minh hoạ"
+     },
      "ink": [
       {
        "id": "gSpark",
@@ -242,6 +283,9 @@
         }
        ]
       }
+     ],
+     "label_for": [
+      "e72"
      ]
     },
     {
@@ -266,13 +310,21 @@
       "start": 9.2,
       "dur": 3.23
      },
-     "evidence": [],
-     "label": null,
-     "refs": {},
+     "evidence": [
+      "e73"
+     ],
+     "label": "minh hoạ: ảnh quảng bá 1984",
+     "refs": {
+      "e73": "ref: Commerzbank AG, 1984, CC BY-SA (Commons)"
+     },
      "marks": [],
      "density": "thưa",
-     "camera": "ink",
+     "camera": "out",
      "sfx": [
+      {
+       "sound": "paper",
+       "at": 7.89
+      },
       {
        "sound": "pen",
        "at": 8.29,
@@ -290,8 +342,25 @@
       "thiếu ảnh: không có ảnh Donzé trong evidence.md (e36, e37 chỉ là trang của ông, đặt ở câu sau); giấy mực thay chỗ",
       "nét vẽ: nhóm gDonze (mực độc lập trên giấy)"
      ],
-     "lands": [],
+     "lands": [
+      {
+       "evidence": "e73",
+       "at": 7.89,
+       "w": 470,
+       "dx": 0
+      }
+     ],
      "clear": [
+      {
+       "evidence": "e71",
+       "at": 7.89,
+       "how": "fade"
+      },
+      {
+       "evidence": "e72",
+       "at": 7.89,
+       "how": "fade"
+      },
       {
        "evidence": "gSpark",
        "at": 7.89,
@@ -299,7 +368,9 @@
        "ink": true
       }
      ],
-     "desk": [],
+     "desk": [
+      "e73"
+     ],
      "focus": null,
      "ink_plan": [
       {
@@ -309,7 +380,9 @@
        "until": "04-3"
       }
      ],
-     "labels": {},
+     "labels": {
+      "e73": "minh hoạ: ảnh quảng bá 1984"
+     },
      "ink": [
       {
        "id": "gDonze",
@@ -426,6 +499,11 @@
       }
      ],
      "clear": [
+      {
+       "evidence": "e73",
+       "at": 12.69,
+       "how": "fade"
+      },
       {
        "evidence": "gDonze",
        "at": 12.69,
@@ -2534,7 +2612,7 @@
      "marks": [
       {
        "evidence": "e70",
-       "type": "circle",
+       "type": "underline",
        "target": "chữ \"stratégie marketing\" (cuối dòng 1 của ảnh)",
        "ink": "black",
        "keyword": "thương hiệu mới",
@@ -2546,7 +2624,7 @@
        "box": [
         [
          0.716,
-         0.036,
+         0.03,
          0.934,
          0.175
         ]
@@ -2554,7 +2632,7 @@
       },
       {
        "evidence": "e70",
-       "type": "circle",
+       "type": "underline",
        "target": "chữ \"transformation du système de production\" (dòng 4-5 của ảnh)",
        "ink": "black",
        "keyword": "sản xuất",
@@ -2566,15 +2644,15 @@
        "box": [
         [
          0.675,
-         0.649,
+         0.62,
          0.988,
-         0.789
+         0.78
         ]
        ]
       }
      ],
      "density": "thưa",
-     "camera": "in",
+     "camera": "out",
      "sfx": [
       {
        "sound": "paper",
@@ -2592,7 +2670,8 @@
      "flags": [
       "e70 tiếng Pháp (kết luận của Donzé ở mục 2.2): nét kèm gloss. Ảnh nói \"stratégie marketing\", lời nói \"thương hiệu\"; ảnh nói \"d'abord … production\", không có chữ \"then chốt\": đỡ ý, không trùng chữ. Thay e64 (tóm tắt bài) theo chủ kênh 2026-12-16",
       "ảnh mới e70 (thu 2026-12-16); trace hàng 13.2 đã cập nhật",
-      "căn từ ASR (mlx-whisper)"
+      "căn từ ASR (mlx-whisper)",
+      "video-review 2026-12-16: e70 đổi vòng tròn thành gạch dưới; trang chỉ cao ~194 px, vòng tròn tràn sang dòng kế và tô mờ chữ"
      ],
      "lands": [
       {
@@ -2694,7 +2773,7 @@
       }
      ],
      "density": "thưa",
-     "camera": "in",
+     "camera": "out",
      "sfx": [
       {
        "sound": "paper",

@@ -161,7 +161,9 @@ Giữ thông số kỹ thuật và ghép chương của [pipeline-spec 6.1, 6.3]
 - [ ] Mỗi ảnh có `ref` viết tay dưới ảnh; không có nguồn "chưa xác định".
 - [ ] Ảnh không bị chỉnh sửa nội dung.
 - [ ] Evidence `chữ`: đọc được ở kích thước điện thoại; câu pick đã zoom đủ lớn.
-- [ ] Tấm chìm (nền) mờ; chỉ tấm đang pick sắc nét.
+- [ ] Tấm chìm (nền) mờ; chỉ tấm đang pick sắc nét. **Không bao giờ mờ** (chủ kênh chốt 2026-12-16, PS-01 ch.5): ảnh đang có nét khoanh/gạch trong câu (kể cả hai ảnh cùng được pick: `focus` là mảng), và ảnh minh hoạ (`lands[].w`). Cái gì đang được vẽ viết lên thì phải sắc nét.
+- [ ] Ảnh minh hoạ (đồng hồ…) nhỏ (`lands[].w` ≈ 380, không để ảnh dọc cao 1000) và nằm trọn khung cùng ảnh đang pick: câu có ảnh minh hoạ dùng camera `out`, không `in` (zoom vào nét làm ảnh minh hoạ ra khỏi khung hoặc to tràn màn hình).
+- [ ] Không chớp cảnh: trong một cụm câu liền nhau (ảnh minh hoạ nối tiếp) giữ một kiểu camera, không đổi `in`/`out` xen kẽ từng câu.
 
 **Nét mực và đồng bộ**
 - [ ] Mỗi ý lớn một nét; nét không bao giờ trễ so với từ khoá.

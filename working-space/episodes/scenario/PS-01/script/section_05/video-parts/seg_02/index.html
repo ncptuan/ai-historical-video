@@ -114,7 +114,7 @@ function layout() {
       else if (here.length) cy = Math.max(...here.map(p => p.cy + p.h / 2)) + 78 + h / 2;
       else cy = lastPlaced ? lastPlaced.cy : 0;
       const cx = ld.dx != null ? ld.dx : [0, 46, -46, 28, -28][n % 5], rot = (hash(n * 3.3) - 0.5) * 0.04;
-      placed[ld.evidence] = { id: ld.evidence, cx, cy, w, h, rot, tin: ld.at, tout: 1e9, ref: (l.refs || {})[ld.evidence] || '', label: (l.label && (!l.label_for || l.label_for.includes(ld.evidence))) ? l.label : null };
+      placed[ld.evidence] = { id: ld.evidence, cx, cy, w, h, rot, illus: !!ld.w, tin: ld.at, tout: 1e9, ref: (l.refs || {})[ld.evidence] || '', label: (l.label && (!l.label_for || l.label_for.includes(ld.evidence))) ? l.label : null };
       lastLanded = lastPlaced = placed[ld.evidence]; n++;
     }
     // nét vẽ độc lập trên giấy: mỗi nhóm là một mảng bàn trống (w×h) để viết/vẽ lên, đặt dưới mọi thứ đang nằm trên bàn
@@ -179,7 +179,7 @@ function buildCamera() {
         const r = union(lineMarks.flatMap(m => m.box.map(b => rectOf(placed[m.evidence], b))));
         st = { cx: (r[0] + r[2]) / 2, cy: (r[1] + r[3]) / 2, z: clamp(900 / Math.max(r[2] - r[0], 1), 1.25, 2.3) };
       } else {
-        const f = placed[l.focus] || live[live.length - 1];
+        const f = placed[[].concat(l.focus || [])[0]] || live[live.length - 1];
         if (f) st = { cx: f.cx, cy: f.cy, z: clamp(Math.min(940 / f.w, 1480 / f.h), 0.9, 1.8) };
       }
     }
@@ -236,7 +236,12 @@ function writeOn(text, x, y, prog, font, fill, align = 'left') {
 }
 function lineAt(t) { let k = 0; LINES.forEach((l, i) => { if (t >= l.start - 0.2) k = i; }); return k; }
 function dimAmount(p, t) {
-  const k = lineAt(t), f = id => (LINES[id] && LINES[id].focus) ? (LINES[id].focus !== p.id ? 1 : 0) : 0;
+  // Quy tắc (chủ kênh chốt 2026-12-16): chỉ mờ ảnh KHÔNG được tương tác trong câu. Không bao giờ mờ: ảnh minh hoạ (lands.w),
+  // ảnh có nét mực/khoanh trong câu đó, ảnh nằm trong `focus` (chuỗi hoặc mảng).
+  const k = lineAt(t);
+  const f = i => { const L = LINES[i]; if (!L || !L.focus || p.illus) return 0;
+    if ((L.marks || []).some(m => m.evidence === p.id)) return 0;
+    return [].concat(L.focus).includes(p.id) ? 0 : 1; };
   const cur = f(k), prev = k > 0 ? f(k - 1) : cur;
   return lerp(prev, cur, ss(seg(t, LINES[k].start - 0.2, LINES[k].start + 0.3)));
 }

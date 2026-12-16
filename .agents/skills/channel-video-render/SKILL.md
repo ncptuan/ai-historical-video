@@ -31,6 +31,8 @@ Stop and name the file when `voice.mp3`, `voice-parts/`, `chapters.json`, `scrip
 
 ## What the page does, and what it does not
 
+`page.html` blurs a picture only when the sentence has a `focus`, the picture is not in it, carries no `marks` in that sentence, and is not an illustration (`lands[].w`). Before rendering, check every sentence whose marks sit on two pictures lists both in `focus`; check illustration photos have `lands[].w` (≈ 380) and a camera `out`; look at stills for anything blurred that ink is touching, a picture bigger than the frame, and `in`/`out` flicker between neighbouring sentences. These were the owner's chapter-5 defects (2026-12-16).
+
 The page draws the desk, ink, camera, hand-written source lines (`refs`) and labels (`label`, only on the pictures in `label_for`; without it, all pictures of that sentence). `gloss` (Vietnamese meaning of the circled foreign text) is not drawn: whether to show it is the owner's decision.
 
 Every sentence's camera comes from the plan (`in`, `hold`, `out`); the page also moves when a mark or a new picture would fall outside the frame. A plan that needs different framing is changed in `chapters.json` and re-rendered, not patched in the page.
