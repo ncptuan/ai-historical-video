@@ -1,0 +1,2242 @@
+{
+ "s_001.mp3": {
+  "text": "Bạn nghĩ hàng đồng hồ nhựa kiểu suất chiếm bao nhiêu phần doanh thu của cả suất group?",
+  "words": [
+   {
+    "w": "Bạn",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "w": "nghĩ",
+    "start": 0.2,
+    "end": 0.4
+   },
+   {
+    "w": "hàng",
+    "start": 0.4,
+    "end": 0.64
+   },
+   {
+    "w": "đồng",
+    "start": 0.64,
+    "end": 0.9
+   },
+   {
+    "w": "hồ",
+    "start": 0.9,
+    "end": 1.1
+   },
+   {
+    "w": "nhựa",
+    "start": 1.1,
+    "end": 1.42
+   },
+   {
+    "w": "kiểu",
+    "start": 1.42,
+    "end": 1.6
+   },
+   {
+    "w": "suất",
+    "start": 1.6,
+    "end": 1.8
+   },
+   {
+    "w": "chiếm",
+    "start": 1.8,
+    "end": 2.1
+   },
+   {
+    "w": "bao",
+    "start": 2.1,
+    "end": 2.26
+   },
+   {
+    "w": "nhiêu",
+    "start": 2.26,
+    "end": 2.46
+   },
+   {
+    "w": "phần",
+    "start": 2.46,
+    "end": 2.68
+   },
+   {
+    "w": "doanh",
+    "start": 2.68,
+    "end": 2.88
+   },
+   {
+    "w": "thu",
+    "start": 2.88,
+    "end": 3.06
+   },
+   {
+    "w": "của",
+    "start": 3.06,
+    "end": 3.3
+   },
+   {
+    "w": "cả",
+    "start": 3.3,
+    "end": 3.48
+   },
+   {
+    "w": "suất",
+    "start": 3.48,
+    "end": 3.72
+   },
+   {
+    "w": "group?",
+    "start": 3.72,
+    "end": 3.9
+   }
+  ]
+ },
+ "s_002.mp3": {
+  "text": "Chính tập đoàn này gọi suất là ti lửa của cả ngành.",
+  "words": [
+   {
+    "w": "Chính",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "w": "tập",
+    "start": 0.16,
+    "end": 0.36
+   },
+   {
+    "w": "đoàn",
+    "start": 0.36,
+    "end": 0.58
+   },
+   {
+    "w": "này",
+    "start": 0.58,
+    "end": 0.78
+   },
+   {
+    "w": "gọi",
+    "start": 0.78,
+    "end": 1.06
+   },
+   {
+    "w": "suất",
+    "start": 1.06,
+    "end": 1.28
+   },
+   {
+    "w": "là",
+    "start": 1.28,
+    "end": 1.5
+   },
+   {
+    "w": "ti",
+    "start": 1.5,
+    "end": 1.7
+   },
+   {
+    "w": "lửa",
+    "start": 1.7,
+    "end": 2.08
+   },
+   {
+    "w": "của",
+    "start": 2.08,
+    "end": 2.22
+   },
+   {
+    "w": "cả",
+    "start": 2.22,
+    "end": 2.44
+   },
+   {
+    "w": "ngành.",
+    "start": 2.44,
+    "end": 2.68
+   }
+  ]
+ },
+ "s_003.mp3": {
+  "text": "Một sử gia Thụy Sĩ, Pierre Ivers-Donier, đem số liệu ra đo.",
+  "words": [
+   {
+    "w": "Một",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "w": "sử",
+    "start": 0.2,
+    "end": 0.4
+   },
+   {
+    "w": "gia",
+    "start": 0.4,
+    "end": 0.6
+   },
+   {
+    "w": "Thụy",
+    "start": 0.6,
+    "end": 0.88
+   },
+   {
+    "w": "Sĩ,",
+    "start": 0.88,
+    "end": 1.2
+   },
+   {
+    "w": "Pierre",
+    "start": 1.38,
+    "end": 1.78
+   },
+   {
+    "w": "Ivers",
+    "start": 1.78,
+    "end": 2.3
+   },
+   {
+    "w": "-Donier,",
+    "start": 2.3,
+    "end": 2.7
+   },
+   {
+    "w": "đem",
+    "start": 2.96,
+    "end": 3.32
+   },
+   {
+    "w": "số",
+    "start": 3.32,
+    "end": 3.52
+   },
+   {
+    "w": "liệu",
+    "start": 3.52,
+    "end": 3.78
+   },
+   {
+    "w": "ra",
+    "start": 3.78,
+    "end": 3.98
+   },
+   {
+    "w": "đo.",
+    "start": 3.98,
+    "end": 4.24
+   }
+  ]
+ },
+ "s_004.mp3": {
+  "text": "Ông lấy toàn bộ đồng hồ xuất khẩu có vỏ phi kim loại, phần lớn là suất.",
+  "words": [
+   {
+    "w": "Ông",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "w": "lấy",
+    "start": 0.2,
+    "end": 0.38
+   },
+   {
+    "w": "toàn",
+    "start": 0.38,
+    "end": 0.62
+   },
+   {
+    "w": "bộ",
+    "start": 0.62,
+    "end": 0.82
+   },
+   {
+    "w": "đồng",
+    "start": 0.82,
+    "end": 1.02
+   },
+   {
+    "w": "hồ",
+    "start": 1.02,
+    "end": 1.2
+   },
+   {
+    "w": "xuất",
+    "start": 1.2,
+    "end": 1.44
+   },
+   {
+    "w": "khẩu",
+    "start": 1.44,
+    "end": 1.7
+   },
+   {
+    "w": "có",
+    "start": 1.7,
+    "end": 1.92
+   },
+   {
+    "w": "vỏ",
+    "start": 1.92,
+    "end": 2.16
+   },
+   {
+    "w": "phi",
+    "start": 2.16,
+    "end": 2.36
+   },
+   {
+    "w": "kim",
+    "start": 2.36,
+    "end": 2.58
+   },
+   {
+    "w": "loại,",
+    "start": 2.58,
+    "end": 2.88
+   },
+   {
+    "w": "phần",
+    "start": 3.1,
+    "end": 3.38
+   },
+   {
+    "w": "lớn",
+    "start": 3.38,
+    "end": 3.64
+   },
+   {
+    "w": "là",
+    "start": 3.64,
+    "end": 3.82
+   },
+   {
+    "w": "suất.",
+    "start": 3.82,
+    "end": 4.02
+   }
+  ]
+ },
+ "s_005.mp3": {
+  "text": "Mình gọi tắt nó là hàng đồng hồ nhựa.",
+  "words": [
+   {
+    "w": "Mình",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "w": "gọi",
+    "start": 0.22,
+    "end": 0.48
+   },
+   {
+    "w": "tắt",
+    "start": 0.48,
+    "end": 0.72
+   },
+   {
+    "w": "nó",
+    "start": 0.72,
+    "end": 0.9
+   },
+   {
+    "w": "là",
+    "start": 0.9,
+    "end": 1.18
+   },
+   {
+    "w": "hàng",
+    "start": 1.18,
+    "end": 1.44
+   },
+   {
+    "w": "đồng",
+    "start": 1.44,
+    "end": 1.66
+   },
+   {
+    "w": "hồ",
+    "start": 1.66,
+    "end": 1.92
+   },
+   {
+    "w": "nhựa.",
+    "start": 1.92,
+    "end": 2.2
+   }
+  ]
+ },
+ "s_006.mp3": {
+  "text": "So với doanh thu của cả tập đoàn, con số là 16%.",
+  "words": [
+   {
+    "w": "So",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "w": "với",
+    "start": 0.16,
+    "end": 0.42
+   },
+   {
+    "w": "doanh",
+    "start": 0.42,
+    "end": 0.66
+   },
+   {
+    "w": "thu",
+    "start": 0.66,
+    "end": 0.84
+   },
+   {
+    "w": "của",
+    "start": 0.84,
+    "end": 1.08
+   },
+   {
+    "w": "cả",
+    "start": 1.08,
+    "end": 1.28
+   },
+   {
+    "w": "tập",
+    "start": 1.28,
+    "end": 1.5
+   },
+   {
+    "w": "đoàn,",
+    "start": 1.5,
+    "end": 1.78
+   },
+   {
+    "w": "con",
+    "start": 2.14,
+    "end": 2.28
+   },
+   {
+    "w": "số",
+    "start": 2.28,
+    "end": 2.5
+   },
+   {
+    "w": "là",
+    "start": 2.5,
+    "end": 2.74
+   },
+   {
+    "w": "16%.",
+    "start": 2.74,
+    "end": 3.5
+   }
+  ]
+ },
+ "s_007.mp3": {
+  "text": "Đó là trung bình các năm từ 1985 đến năm 90.",
+  "words": [
+   {
+    "w": "Đó",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "w": "là",
+    "start": 0.18,
+    "end": 0.36
+   },
+   {
+    "w": "trung",
+    "start": 0.36,
+    "end": 0.58
+   },
+   {
+    "w": "bình",
+    "start": 0.58,
+    "end": 0.74
+   },
+   {
+    "w": "các",
+    "start": 0.74,
+    "end": 0.92
+   },
+   {
+    "w": "năm",
+    "start": 0.92,
+    "end": 1.14
+   },
+   {
+    "w": "từ",
+    "start": 1.14,
+    "end": 1.36
+   },
+   {
+    "w": "1985",
+    "start": 1.36,
+    "end": 2.0
+   },
+   {
+    "w": "đến",
+    "start": 2.0,
+    "end": 2.42
+   },
+   {
+    "w": "năm",
+    "start": 2.42,
+    "end": 2.64
+   },
+   {
+    "w": "90.",
+    "start": 2.64,
+    "end": 2.98
+   }
+  ]
+ },
+ "s_008.mp3": {
+  "text": "Và là tỷ lệ của cả hàng đồng hồ nhựa, không phải doanh thu riêng của soát.",
+  "words": [
+   {
+    "w": "Và",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "w": "là",
+    "start": 0.12,
+    "end": 0.34
+   },
+   {
+    "w": "tỷ",
+    "start": 0.34,
+    "end": 0.56
+   },
+   {
+    "w": "lệ",
+    "start": 0.56,
+    "end": 0.78
+   },
+   {
+    "w": "của",
+    "start": 0.78,
+    "end": 0.98
+   },
+   {
+    "w": "cả",
+    "start": 0.98,
+    "end": 1.18
+   },
+   {
+    "w": "hàng",
+    "start": 1.18,
+    "end": 1.4
+   },
+   {
+    "w": "đồng",
+    "start": 1.4,
+    "end": 1.62
+   },
+   {
+    "w": "hồ",
+    "start": 1.62,
+    "end": 1.86
+   },
+   {
+    "w": "nhựa,",
+    "start": 1.86,
+    "end": 2.2
+   },
+   {
+    "w": "không",
+    "start": 2.36,
+    "end": 2.64
+   },
+   {
+    "w": "phải",
+    "start": 2.64,
+    "end": 2.86
+   },
+   {
+    "w": "doanh",
+    "start": 2.86,
+    "end": 3.08
+   },
+   {
+    "w": "thu",
+    "start": 3.08,
+    "end": 3.24
+   },
+   {
+    "w": "riêng",
+    "start": 3.24,
+    "end": 3.54
+   },
+   {
+    "w": "của",
+    "start": 3.54,
+    "end": 3.74
+   },
+   {
+    "w": "soát.",
+    "start": 3.74,
+    "end": 3.88
+   }
+  ]
+ },
+ "s_009.mp3": {
+  "text": "Hàng đồng hồ nhựa ấy lớn lên rất nhanh.",
+  "words": [
+   {
+    "w": "Hàng",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "w": "đồng",
+    "start": 0.22,
+    "end": 0.42
+   },
+   {
+    "w": "hồ",
+    "start": 0.42,
+    "end": 0.68
+   },
+   {
+    "w": "nhựa",
+    "start": 0.68,
+    "end": 1.0
+   },
+   {
+    "w": "ấy",
+    "start": 1.0,
+    "end": 1.14
+   },
+   {
+    "w": "lớn",
+    "start": 1.14,
+    "end": 1.48
+   },
+   {
+    "w": "lên",
+    "start": 1.48,
+    "end": 1.66
+   },
+   {
+    "w": "rất",
+    "start": 1.66,
+    "end": 1.92
+   },
+   {
+    "w": "nhanh.",
+    "start": 1.92,
+    "end": 2.2
+   }
+  ]
+ },
+ "s_010.mp3": {
+  "text": "Từ năm 1980 đến năm 1985, nó tăng từ khoảng 13 triệu lên hơn 200 triệu franc.",
+  "words": [
+   {
+    "w": "Từ",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "w": "năm",
+    "start": 0.14,
+    "end": 0.3
+   },
+   {
+    "w": "1980",
+    "start": 0.3,
+    "end": 0.88
+   },
+   {
+    "w": "đến",
+    "start": 0.88,
+    "end": 1.22
+   },
+   {
+    "w": "năm",
+    "start": 1.22,
+    "end": 1.44
+   },
+   {
+    "w": "1985,",
+    "start": 1.44,
+    "end": 2.12
+   },
+   {
+    "w": "nó",
+    "start": 2.46,
+    "end": 2.76
+   },
+   {
+    "w": "tăng",
+    "start": 2.76,
+    "end": 3.0
+   },
+   {
+    "w": "từ",
+    "start": 3.0,
+    "end": 3.2
+   },
+   {
+    "w": "khoảng",
+    "start": 3.2,
+    "end": 3.44
+   },
+   {
+    "w": "13",
+    "start": 3.44,
+    "end": 3.7
+   },
+   {
+    "w": "triệu",
+    "start": 3.7,
+    "end": 4.04
+   },
+   {
+    "w": "lên",
+    "start": 4.04,
+    "end": 4.2
+   },
+   {
+    "w": "hơn",
+    "start": 4.2,
+    "end": 4.46
+   },
+   {
+    "w": "200",
+    "start": 4.46,
+    "end": 4.76
+   },
+   {
+    "w": "triệu",
+    "start": 4.76,
+    "end": 5.12
+   },
+   {
+    "w": "franc.",
+    "start": 5.12,
+    "end": 5.32
+   }
+  ]
+ },
+ "s_011.mp3": {
+  "text": "Vách lớn thật.",
+  "words": [
+   {
+    "w": "Vách",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "w": "lớn",
+    "start": 0.2,
+    "end": 0.52
+   },
+   {
+    "w": "thật.",
+    "start": 0.52,
+    "end": 0.68
+   }
+  ]
+ },
+ "s_012.mp3": {
+  "text": "Đông dê gọi soát là một nguồn lợi lớn.",
+  "words": [
+   {
+    "w": "Đông",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "w": "dê",
+    "start": 0.24,
+    "end": 0.46
+   },
+   {
+    "w": "gọi",
+    "start": 0.46,
+    "end": 0.74
+   },
+   {
+    "w": "soát",
+    "start": 0.74,
+    "end": 0.98
+   },
+   {
+    "w": "là",
+    "start": 0.98,
+    "end": 1.22
+   },
+   {
+    "w": "một",
+    "start": 1.22,
+    "end": 1.46
+   },
+   {
+    "w": "nguồn",
+    "start": 1.46,
+    "end": 1.72
+   },
+   {
+    "w": "lợi",
+    "start": 1.72,
+    "end": 1.96
+   },
+   {
+    "w": "lớn.",
+    "start": 1.96,
+    "end": 2.26
+   }
+  ]
+ },
+ "s_013.mp3": {
+  "text": "Nhưng theo ông, nó không đóng vai trò áp đảo như người ta thường nghĩ.",
+  "words": [
+   {
+    "w": "Nhưng",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "w": "theo",
+    "start": 0.22,
+    "end": 0.44
+   },
+   {
+    "w": "ông,",
+    "start": 0.44,
+    "end": 0.66
+   },
+   {
+    "w": "nó",
+    "start": 0.94,
+    "end": 1.16
+   },
+   {
+    "w": "không",
+    "start": 1.16,
+    "end": 1.4
+   },
+   {
+    "w": "đóng",
+    "start": 1.4,
+    "end": 1.6
+   },
+   {
+    "w": "vai",
+    "start": 1.6,
+    "end": 1.82
+   },
+   {
+    "w": "trò",
+    "start": 1.82,
+    "end": 2.04
+   },
+   {
+    "w": "áp",
+    "start": 2.04,
+    "end": 2.26
+   },
+   {
+    "w": "đảo",
+    "start": 2.26,
+    "end": 2.46
+   },
+   {
+    "w": "như",
+    "start": 2.46,
+    "end": 2.68
+   },
+   {
+    "w": "người",
+    "start": 2.68,
+    "end": 2.9
+   },
+   {
+    "w": "ta",
+    "start": 2.9,
+    "end": 3.12
+   },
+   {
+    "w": "thường",
+    "start": 3.12,
+    "end": 3.38
+   },
+   {
+    "w": "nghĩ.",
+    "start": 3.38,
+    "end": 3.58
+   }
+  ]
+ },
+ "s_014.mp3": {
+  "text": "Con số này chỉ là ước tính, và nếu dùng nó để đo riêng soát, nó có thể lệch cả hai phía.",
+  "words": [
+   {
+    "w": "Con",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "w": "số",
+    "start": 0.16,
+    "end": 0.36
+   },
+   {
+    "w": "này",
+    "start": 0.36,
+    "end": 0.56
+   },
+   {
+    "w": "chỉ",
+    "start": 0.56,
+    "end": 0.76
+   },
+   {
+    "w": "là",
+    "start": 0.76,
+    "end": 0.96
+   },
+   {
+    "w": "ước",
+    "start": 0.96,
+    "end": 1.14
+   },
+   {
+    "w": "tính,",
+    "start": 1.14,
+    "end": 1.4
+   },
+   {
+    "w": "và",
+    "start": 1.6,
+    "end": 1.9
+   },
+   {
+    "w": "nếu",
+    "start": 1.9,
+    "end": 2.1
+   },
+   {
+    "w": "dùng",
+    "start": 2.1,
+    "end": 2.3
+   },
+   {
+    "w": "nó",
+    "start": 2.3,
+    "end": 2.48
+   },
+   {
+    "w": "để",
+    "start": 2.48,
+    "end": 2.7
+   },
+   {
+    "w": "đo",
+    "start": 2.7,
+    "end": 2.94
+   },
+   {
+    "w": "riêng",
+    "start": 2.94,
+    "end": 3.18
+   },
+   {
+    "w": "soát,",
+    "start": 3.18,
+    "end": 3.36
+   },
+   {
+    "w": "nó",
+    "start": 3.56,
+    "end": 3.82
+   },
+   {
+    "w": "có",
+    "start": 3.82,
+    "end": 4.02
+   },
+   {
+    "w": "thể",
+    "start": 4.02,
+    "end": 4.2
+   },
+   {
+    "w": "lệch",
+    "start": 4.2,
+    "end": 4.46
+   },
+   {
+    "w": "cả",
+    "start": 4.46,
+    "end": 4.62
+   },
+   {
+    "w": "hai",
+    "start": 4.62,
+    "end": 4.84
+   },
+   {
+    "w": "phía.",
+    "start": 4.84,
+    "end": 5.12
+   }
+  ]
+ },
+ "s_015.mp3": {
+  "text": "Trong con số có cả hàng của hãng khác, nên có thể cao, dù đôn dê ước phần này rất nhỏ.",
+  "words": [
+   {
+    "w": "Trong",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "w": "con",
+    "start": 0.16,
+    "end": 0.34
+   },
+   {
+    "w": "số",
+    "start": 0.34,
+    "end": 0.58
+   },
+   {
+    "w": "có",
+    "start": 0.58,
+    "end": 0.8
+   },
+   {
+    "w": "cả",
+    "start": 0.8,
+    "end": 0.94
+   },
+   {
+    "w": "hàng",
+    "start": 0.94,
+    "end": 1.16
+   },
+   {
+    "w": "của",
+    "start": 1.16,
+    "end": 1.36
+   },
+   {
+    "w": "hãng",
+    "start": 1.36,
+    "end": 1.6
+   },
+   {
+    "w": "khác,",
+    "start": 1.6,
+    "end": 1.86
+   },
+   {
+    "w": "nên",
+    "start": 2.04,
+    "end": 2.32
+   },
+   {
+    "w": "có",
+    "start": 2.32,
+    "end": 2.54
+   },
+   {
+    "w": "thể",
+    "start": 2.54,
+    "end": 2.7
+   },
+   {
+    "w": "cao,",
+    "start": 2.7,
+    "end": 3.08
+   },
+   {
+    "w": "dù",
+    "start": 3.18,
+    "end": 3.56
+   },
+   {
+    "w": "đôn",
+    "start": 3.56,
+    "end": 3.74
+   },
+   {
+    "w": "dê",
+    "start": 3.74,
+    "end": 3.96
+   },
+   {
+    "w": "ước",
+    "start": 3.96,
+    "end": 4.14
+   },
+   {
+    "w": "phần",
+    "start": 4.14,
+    "end": 4.38
+   },
+   {
+    "w": "này",
+    "start": 4.38,
+    "end": 4.58
+   },
+   {
+    "w": "rất",
+    "start": 4.58,
+    "end": 4.8
+   },
+   {
+    "w": "nhỏ.",
+    "start": 4.8,
+    "end": 5.08
+   }
+  ]
+ },
+ "s_016.mp3": {
+  "text": "Nhưng thiếu xuất bán ngay trong Thụy Sĩ, nên so với riêng xuất, con số cũng có thể thấp.",
+  "words": [
+   {
+    "w": "Nhưng",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "w": "thiếu",
+    "start": 0.22,
+    "end": 0.48
+   },
+   {
+    "w": "xuất",
+    "start": 0.48,
+    "end": 0.62
+   },
+   {
+    "w": "bán",
+    "start": 0.62,
+    "end": 0.9
+   },
+   {
+    "w": "ngay",
+    "start": 0.9,
+    "end": 1.12
+   },
+   {
+    "w": "trong",
+    "start": 1.12,
+    "end": 1.34
+   },
+   {
+    "w": "Thụy",
+    "start": 1.34,
+    "end": 1.54
+   },
+   {
+    "w": "Sĩ,",
+    "start": 1.54,
+    "end": 1.84
+   },
+   {
+    "w": "nên",
+    "start": 2.06,
+    "end": 2.36
+   },
+   {
+    "w": "so",
+    "start": 2.36,
+    "end": 2.58
+   },
+   {
+    "w": "với",
+    "start": 2.58,
+    "end": 2.84
+   },
+   {
+    "w": "riêng",
+    "start": 2.84,
+    "end": 3.08
+   },
+   {
+    "w": "xuất,",
+    "start": 3.08,
+    "end": 3.26
+   },
+   {
+    "w": "con",
+    "start": 3.5,
+    "end": 3.68
+   },
+   {
+    "w": "số",
+    "start": 3.68,
+    "end": 3.92
+   },
+   {
+    "w": "cũng",
+    "start": 3.92,
+    "end": 4.12
+   },
+   {
+    "w": "có",
+    "start": 4.12,
+    "end": 4.38
+   },
+   {
+    "w": "thể",
+    "start": 4.38,
+    "end": 4.56
+   },
+   {
+    "w": "thấp.",
+    "start": 4.56,
+    "end": 4.72
+   }
+  ]
+ },
+ "s_017.mp3": {
+  "text": "Nói cho dễ hình dung, cứ 100 đồng tập đoàn thu về, trung bình khoảng 16 đồng ứng với giá trị xuất khẩu của hàng đồng hồ như ấy.",
+  "words": [
+   {
+    "w": "Nói",
+    "start": 0.0,
+    "end": 0.26
+   },
+   {
+    "w": "cho",
+    "start": 0.26,
+    "end": 0.42
+   },
+   {
+    "w": "dễ",
+    "start": 0.42,
+    "end": 0.66
+   },
+   {
+    "w": "hình",
+    "start": 0.66,
+    "end": 0.84
+   },
+   {
+    "w": "dung,",
+    "start": 0.84,
+    "end": 1.08
+   },
+   {
+    "w": "cứ",
+    "start": 1.3,
+    "end": 1.56
+   },
+   {
+    "w": "100",
+    "start": 1.56,
+    "end": 1.88
+   },
+   {
+    "w": "đồng",
+    "start": 1.88,
+    "end": 2.16
+   },
+   {
+    "w": "tập",
+    "start": 2.16,
+    "end": 2.38
+   },
+   {
+    "w": "đoàn",
+    "start": 2.38,
+    "end": 2.56
+   },
+   {
+    "w": "thu",
+    "start": 2.56,
+    "end": 2.72
+   },
+   {
+    "w": "về,",
+    "start": 2.72,
+    "end": 3.02
+   },
+   {
+    "w": "trung",
+    "start": 3.44,
+    "end": 3.56
+   },
+   {
+    "w": "bình",
+    "start": 3.56,
+    "end": 3.7
+   },
+   {
+    "w": "khoảng",
+    "start": 3.7,
+    "end": 3.92
+   },
+   {
+    "w": "16",
+    "start": 3.92,
+    "end": 4.24
+   },
+   {
+    "w": "đồng",
+    "start": 4.24,
+    "end": 4.54
+   },
+   {
+    "w": "ứng",
+    "start": 4.54,
+    "end": 4.7
+   },
+   {
+    "w": "với",
+    "start": 4.7,
+    "end": 4.98
+   },
+   {
+    "w": "giá",
+    "start": 4.98,
+    "end": 5.24
+   },
+   {
+    "w": "trị",
+    "start": 5.24,
+    "end": 5.4
+   },
+   {
+    "w": "xuất",
+    "start": 5.4,
+    "end": 5.62
+   },
+   {
+    "w": "khẩu",
+    "start": 5.62,
+    "end": 5.86
+   },
+   {
+    "w": "của",
+    "start": 5.86,
+    "end": 6.04
+   },
+   {
+    "w": "hàng",
+    "start": 6.04,
+    "end": 6.22
+   },
+   {
+    "w": "đồng",
+    "start": 6.22,
+    "end": 6.44
+   },
+   {
+    "w": "hồ",
+    "start": 6.44,
+    "end": 6.66
+   },
+   {
+    "w": "như",
+    "start": 6.66,
+    "end": 6.82
+   },
+   {
+    "w": "ấy.",
+    "start": 6.82,
+    "end": 7.02
+   }
+  ]
+ },
+ "s_018.mp3": {
+  "text": "Hồi đỉnh, giai đoạn 1990-95, con số ấy lên khoảng 23 đồng.",
+  "words": [
+   {
+    "w": "Hồi",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "w": "đỉnh,",
+    "start": 0.2,
+    "end": 0.54
+   },
+   {
+    "w": "giai",
+    "start": 0.66,
+    "end": 1.0
+   },
+   {
+    "w": "đoạn",
+    "start": 1.0,
+    "end": 1.18
+   },
+   {
+    "w": "1990",
+    "start": 1.18,
+    "end": 1.64
+   },
+   {
+    "w": "-95,",
+    "start": 1.64,
+    "end": 2.58
+   },
+   {
+    "w": "con",
+    "start": 2.98,
+    "end": 3.16
+   },
+   {
+    "w": "số",
+    "start": 3.16,
+    "end": 3.36
+   },
+   {
+    "w": "ấy",
+    "start": 3.36,
+    "end": 3.54
+   },
+   {
+    "w": "lên",
+    "start": 3.54,
+    "end": 3.76
+   },
+   {
+    "w": "khoảng",
+    "start": 3.76,
+    "end": 4.04
+   },
+   {
+    "w": "23",
+    "start": 4.04,
+    "end": 4.44
+   },
+   {
+    "w": "đồng.",
+    "start": 4.44,
+    "end": 4.78
+   }
+  ]
+ },
+ "s_019.mp3": {
+  "text": "Còn theo đôn dê, suốt thập niên 80 và 90, khoảng 3 phần 4 đến 4 phần 5 doanh thu của cả tập đoàn đến từ những hoạt động khác, không phải từ chiếc đồng hồ nhựa nổi tiếng.",
+  "words": [
+   {
+    "w": "Còn",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "w": "theo",
+    "start": 0.18,
+    "end": 0.38
+   },
+   {
+    "w": "đôn",
+    "start": 0.38,
+    "end": 0.58
+   },
+   {
+    "w": "dê,",
+    "start": 0.58,
+    "end": 0.82
+   },
+   {
+    "w": "suốt",
+    "start": 1.16,
+    "end": 1.34
+   },
+   {
+    "w": "thập",
+    "start": 1.34,
+    "end": 1.46
+   },
+   {
+    "w": "niên",
+    "start": 1.46,
+    "end": 1.66
+   },
+   {
+    "w": "80",
+    "start": 1.66,
+    "end": 1.94
+   },
+   {
+    "w": "và",
+    "start": 1.94,
+    "end": 2.22
+   },
+   {
+    "w": "90,",
+    "start": 2.22,
+    "end": 2.52
+   },
+   {
+    "w": "khoảng",
+    "start": 2.9,
+    "end": 3.2
+   },
+   {
+    "w": "3",
+    "start": 3.2,
+    "end": 3.36
+   },
+   {
+    "w": "phần",
+    "start": 3.36,
+    "end": 3.56
+   },
+   {
+    "w": "4",
+    "start": 3.56,
+    "end": 3.74
+   },
+   {
+    "w": "đến",
+    "start": 3.74,
+    "end": 3.92
+   },
+   {
+    "w": "4",
+    "start": 3.92,
+    "end": 4.18
+   },
+   {
+    "w": "phần",
+    "start": 4.18,
+    "end": 4.38
+   },
+   {
+    "w": "5",
+    "start": 4.38,
+    "end": 4.54
+   },
+   {
+    "w": "doanh",
+    "start": 4.54,
+    "end": 4.72
+   },
+   {
+    "w": "thu",
+    "start": 4.72,
+    "end": 4.88
+   },
+   {
+    "w": "của",
+    "start": 4.88,
+    "end": 5.1
+   },
+   {
+    "w": "cả",
+    "start": 5.1,
+    "end": 5.28
+   },
+   {
+    "w": "tập",
+    "start": 5.28,
+    "end": 5.5
+   },
+   {
+    "w": "đoàn",
+    "start": 5.5,
+    "end": 5.74
+   },
+   {
+    "w": "đến",
+    "start": 5.74,
+    "end": 5.9
+   },
+   {
+    "w": "từ",
+    "start": 5.9,
+    "end": 6.1
+   },
+   {
+    "w": "những",
+    "start": 6.1,
+    "end": 6.26
+   },
+   {
+    "w": "hoạt",
+    "start": 6.26,
+    "end": 6.52
+   },
+   {
+    "w": "động",
+    "start": 6.52,
+    "end": 6.66
+   },
+   {
+    "w": "khác,",
+    "start": 6.66,
+    "end": 6.9
+   },
+   {
+    "w": "không",
+    "start": 7.16,
+    "end": 7.36
+   },
+   {
+    "w": "phải",
+    "start": 7.36,
+    "end": 7.54
+   },
+   {
+    "w": "từ",
+    "start": 7.54,
+    "end": 7.72
+   },
+   {
+    "w": "chiếc",
+    "start": 7.72,
+    "end": 7.98
+   },
+   {
+    "w": "đồng",
+    "start": 7.98,
+    "end": 8.12
+   },
+   {
+    "w": "hồ",
+    "start": 8.12,
+    "end": 8.32
+   },
+   {
+    "w": "nhựa",
+    "start": 8.32,
+    "end": 8.58
+   },
+   {
+    "w": "nổi",
+    "start": 8.58,
+    "end": 8.8
+   },
+   {
+    "w": "tiếng.",
+    "start": 8.8,
+    "end": 9.08
+   }
+  ]
+ },
+ "s_020.mp3": {
+  "text": "Theo mình, vậy là hàng đồng hồ nhựa không nhỏ, nhưng cũng không phải phần lớn.",
+  "words": [
+   {
+    "w": "Theo",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "w": "mình,",
+    "start": 0.14,
+    "end": 0.4
+   },
+   {
+    "w": "vậy",
+    "start": 0.76,
+    "end": 0.94
+   },
+   {
+    "w": "là",
+    "start": 0.94,
+    "end": 1.12
+   },
+   {
+    "w": "hàng",
+    "start": 1.12,
+    "end": 1.32
+   },
+   {
+    "w": "đồng",
+    "start": 1.32,
+    "end": 1.54
+   },
+   {
+    "w": "hồ",
+    "start": 1.54,
+    "end": 1.74
+   },
+   {
+    "w": "nhựa",
+    "start": 1.74,
+    "end": 2.06
+   },
+   {
+    "w": "không",
+    "start": 2.06,
+    "end": 2.2
+   },
+   {
+    "w": "nhỏ,",
+    "start": 2.2,
+    "end": 2.54
+   },
+   {
+    "w": "nhưng",
+    "start": 2.74,
+    "end": 3.02
+   },
+   {
+    "w": "cũng",
+    "start": 3.02,
+    "end": 3.24
+   },
+   {
+    "w": "không",
+    "start": 3.24,
+    "end": 3.48
+   },
+   {
+    "w": "phải",
+    "start": 3.48,
+    "end": 3.68
+   },
+   {
+    "w": "phần",
+    "start": 3.68,
+    "end": 3.92
+   },
+   {
+    "w": "lớn.",
+    "start": 3.92,
+    "end": 4.24
+   }
+  ]
+ },
+ "s_021.mp3": {
+  "text": "Vậy Soách có cứu ngành không?",
+  "words": [
+   {
+    "w": "Vậy",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "w": "Soách",
+    "start": 0.22,
+    "end": 0.48
+   },
+   {
+    "w": "có",
+    "start": 0.48,
+    "end": 0.7
+   },
+   {
+    "w": "cứu",
+    "start": 0.7,
+    "end": 1.02
+   },
+   {
+    "w": "ngành",
+    "start": 1.02,
+    "end": 1.24
+   },
+   {
+    "w": "không?",
+    "start": 1.24,
+    "end": 1.44
+   }
+  ]
+ },
+ "s_022.mp3": {
+  "text": "Phần số liệu là của đôn dê.",
+  "words": [
+   {
+    "w": "Phần",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "w": "số",
+    "start": 0.2,
+    "end": 0.44
+   },
+   {
+    "w": "liệu",
+    "start": 0.44,
+    "end": 0.7
+   },
+   {
+    "w": "là",
+    "start": 0.7,
+    "end": 0.96
+   },
+   {
+    "w": "của",
+    "start": 0.96,
+    "end": 1.22
+   },
+   {
+    "w": "đôn",
+    "start": 1.22,
+    "end": 1.5
+   },
+   {
+    "w": "dê.",
+    "start": 1.5,
+    "end": 1.74
+   }
+  ]
+ },
+ "s_023.mp3": {
+  "text": "Phần kết luận là của mình.",
+  "words": [
+   {
+    "w": "Phần",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "w": "kết",
+    "start": 0.22,
+    "end": 0.48
+   },
+   {
+    "w": "luận",
+    "start": 0.48,
+    "end": 0.7
+   },
+   {
+    "w": "là",
+    "start": 0.7,
+    "end": 0.96
+   },
+   {
+    "w": "của",
+    "start": 0.96,
+    "end": 1.18
+   },
+   {
+    "w": "mình.",
+    "start": 1.18,
+    "end": 1.38
+   }
+  ]
+ },
+ "s_024.mp3": {
+  "text": "Theo mình, con số này đủ để nghi ngờ câu xuất cứu cả ngành.",
+  "words": [
+   {
+    "w": "Theo",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "w": "mình,",
+    "start": 0.14,
+    "end": 0.38
+   },
+   {
+    "w": "con",
+    "start": 0.74,
+    "end": 0.92
+   },
+   {
+    "w": "số",
+    "start": 0.92,
+    "end": 1.12
+   },
+   {
+    "w": "này",
+    "start": 1.12,
+    "end": 1.32
+   },
+   {
+    "w": "đủ",
+    "start": 1.32,
+    "end": 1.56
+   },
+   {
+    "w": "để",
+    "start": 1.56,
+    "end": 1.74
+   },
+   {
+    "w": "nghi",
+    "start": 1.74,
+    "end": 1.92
+   },
+   {
+    "w": "ngờ",
+    "start": 1.92,
+    "end": 2.22
+   },
+   {
+    "w": "câu",
+    "start": 2.22,
+    "end": 2.5
+   },
+   {
+    "w": "xuất",
+    "start": 2.5,
+    "end": 2.66
+   },
+   {
+    "w": "cứu",
+    "start": 2.66,
+    "end": 2.98
+   },
+   {
+    "w": "cả",
+    "start": 2.98,
+    "end": 3.12
+   },
+   {
+    "w": "ngành.",
+    "start": 3.12,
+    "end": 3.34
+   }
+  ]
+ },
+ "s_025.mp3": {
+  "text": "Nhưng chưa đủ để nói xoách vô nghĩa.",
+  "words": [
+   {
+    "w": "Nhưng",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "w": "chưa",
+    "start": 0.22,
+    "end": 0.44
+   },
+   {
+    "w": "đủ",
+    "start": 0.44,
+    "end": 0.7
+   },
+   {
+    "w": "để",
+    "start": 0.7,
+    "end": 0.88
+   },
+   {
+    "w": "nói",
+    "start": 0.88,
+    "end": 1.14
+   },
+   {
+    "w": "xoách",
+    "start": 1.14,
+    "end": 1.38
+   },
+   {
+    "w": "vô",
+    "start": 1.38,
+    "end": 1.64
+   },
+   {
+    "w": "nghĩa.",
+    "start": 1.64,
+    "end": 1.94
+   }
+  ]
+ },
+ "s_026.mp3": {
+  "text": "Vậy nếu suất chỉ là một phần, thì phần còn lại là việc gì?",
+  "words": [
+   {
+    "w": "Vậy",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "w": "nếu",
+    "start": 0.24,
+    "end": 0.5
+   },
+   {
+    "w": "suất",
+    "start": 0.5,
+    "end": 0.68
+   },
+   {
+    "w": "chỉ",
+    "start": 0.68,
+    "end": 0.86
+   },
+   {
+    "w": "là",
+    "start": 0.86,
+    "end": 1.08
+   },
+   {
+    "w": "một",
+    "start": 1.08,
+    "end": 1.3
+   },
+   {
+    "w": "phần,",
+    "start": 1.3,
+    "end": 1.54
+   },
+   {
+    "w": "thì",
+    "start": 1.74,
+    "end": 2.0
+   },
+   {
+    "w": "phần",
+    "start": 2.0,
+    "end": 2.22
+   },
+   {
+    "w": "còn",
+    "start": 2.22,
+    "end": 2.42
+   },
+   {
+    "w": "lại",
+    "start": 2.42,
+    "end": 2.68
+   },
+   {
+    "w": "là",
+    "start": 2.68,
+    "end": 2.88
+   },
+   {
+    "w": "việc",
+    "start": 2.88,
+    "end": 3.14
+   },
+   {
+    "w": "gì?",
+    "start": 3.14,
+    "end": 3.3
+   }
+  ]
+ },
+ "s_027.mp3": {
+  "text": "Đông dê nói then chốt gồm hai việc, chiến lược thương hiệu mới và dọn gọn khâu sản xuất.",
+  "words": [
+   {
+    "w": "Đông",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "w": "dê",
+    "start": 0.2,
+    "end": 0.36
+   },
+   {
+    "w": "nói",
+    "start": 0.36,
+    "end": 0.56
+   },
+   {
+    "w": "then",
+    "start": 0.56,
+    "end": 0.74
+   },
+   {
+    "w": "chốt",
+    "start": 0.74,
+    "end": 1.0
+   },
+   {
+    "w": "gồm",
+    "start": 1.0,
+    "end": 1.28
+   },
+   {
+    "w": "hai",
+    "start": 1.28,
+    "end": 1.44
+   },
+   {
+    "w": "việc,",
+    "start": 1.44,
+    "end": 1.68
+   },
+   {
+    "w": "chiến",
+    "start": 1.98,
+    "end": 2.18
+   },
+   {
+    "w": "lược",
+    "start": 2.18,
+    "end": 2.34
+   },
+   {
+    "w": "thương",
+    "start": 2.34,
+    "end": 2.54
+   },
+   {
+    "w": "hiệu",
+    "start": 2.54,
+    "end": 2.74
+   },
+   {
+    "w": "mới",
+    "start": 2.74,
+    "end": 3.02
+   },
+   {
+    "w": "và",
+    "start": 3.02,
+    "end": 3.48
+   },
+   {
+    "w": "dọn",
+    "start": 3.48,
+    "end": 3.7
+   },
+   {
+    "w": "gọn",
+    "start": 3.7,
+    "end": 3.94
+   },
+   {
+    "w": "khâu",
+    "start": 3.94,
+    "end": 4.2
+   },
+   {
+    "w": "sản",
+    "start": 4.2,
+    "end": 4.42
+   },
+   {
+    "w": "xuất.",
+    "start": 4.42,
+    "end": 4.58
+   }
+  ]
+ },
+ "s_028.mp3": {
+  "text": "Việc thứ hai là cắt bớt số mẫu đồng hồ, và dùng việc làm mẫu máy bên trong về cùng một nhà máy là ETA.",
+  "words": [
+   {
+    "w": "Việc",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "w": "thứ",
+    "start": 0.18,
+    "end": 0.3
+   },
+   {
+    "w": "hai",
+    "start": 0.3,
+    "end": 0.58
+   },
+   {
+    "w": "là",
+    "start": 0.58,
+    "end": 0.78
+   },
+   {
+    "w": "cắt",
+    "start": 0.78,
+    "end": 0.98
+   },
+   {
+    "w": "bớt",
+    "start": 0.98,
+    "end": 1.22
+   },
+   {
+    "w": "số",
+    "start": 1.22,
+    "end": 1.36
+   },
+   {
+    "w": "mẫu",
+    "start": 1.36,
+    "end": 1.66
+   },
+   {
+    "w": "đồng",
+    "start": 1.66,
+    "end": 1.82
+   },
+   {
+    "w": "hồ,",
+    "start": 1.82,
+    "end": 2.06
+   },
+   {
+    "w": "và",
+    "start": 2.2,
+    "end": 2.56
+   },
+   {
+    "w": "dùng",
+    "start": 2.56,
+    "end": 2.74
+   },
+   {
+    "w": "việc",
+    "start": 2.74,
+    "end": 2.94
+   },
+   {
+    "w": "làm",
+    "start": 2.94,
+    "end": 3.12
+   },
+   {
+    "w": "mẫu",
+    "start": 3.12,
+    "end": 3.36
+   },
+   {
+    "w": "máy",
+    "start": 3.36,
+    "end": 3.54
+   },
+   {
+    "w": "bên",
+    "start": 3.54,
+    "end": 3.74
+   },
+   {
+    "w": "trong",
+    "start": 3.74,
+    "end": 3.98
+   },
+   {
+    "w": "về",
+    "start": 3.98,
+    "end": 4.18
+   },
+   {
+    "w": "cùng",
+    "start": 4.18,
+    "end": 4.36
+   },
+   {
+    "w": "một",
+    "start": 4.36,
+    "end": 4.54
+   },
+   {
+    "w": "nhà",
+    "start": 4.54,
+    "end": 4.7
+   },
+   {
+    "w": "máy",
+    "start": 4.7,
+    "end": 5.02
+   },
+   {
+    "w": "là",
+    "start": 5.02,
+    "end": 5.2
+   },
+   {
+    "w": "ETA.",
+    "start": 5.2,
+    "end": 5.6
+   }
+  ]
+ }
+}

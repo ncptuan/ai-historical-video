@@ -11,22 +11,22 @@
      "from": "04-1",
      "to": "04-10",
      "start": 0.0,
-     "dur": 42.31
+     "dur": 40.74
     },
     {
      "from": "04-11",
      "to": "04-18",
-     "start": 42.83,
-     "dur": 38.8
+     "start": 41.26,
+     "dur": 37.55
     },
     {
      "from": "04-19",
      "to": "04-28",
-     "start": 82.16,
-     "dur": 43.88
+     "start": 79.33,
+     "dur": 42.1
     }
    ],
-   "timing_note": "CHƯA CÓ voice-parts/: mọi thời điểm là ước lượng theo độ dài chữ (~17,66 chữ/giây, hiệu chỉnh từ chương 03) + gap 0,522 s; thời điểm từ khoá theo tỉ lệ vị trí chữ trong câu, nét bắt đầu 0,6 s trước từ khoá. Câu 04-14, 04-15 và 04-16 đổi lời ngày 2026-12-16 (04-15 thêm \"dù Donzé ước phần này rất nhỏ\"; 04-14 thêm \"nếu dùng nó để đo riêng Swatch\"; 04-16 thêm \"so với riêng Swatch\"): mọi thời điểm sau đó dời theo ước lượng. Render giọng cả chương từ bản script mới (s_001…s_028), rồi đo lại bằng ffprobe và căn từ bằng tools/align.",
+   "timing_note": "Thời điểm câu tính từ độ dài thật của voice-parts (ffprobe) + gap 0,522 s. Thời điểm nét mực căn bằng mlx-whisper (word timestamps, từng câu), nét bắt đầu 0.3 s trước từ khoá; 'aligned-approx' = whisper nghe từ khoá khác chữ (số, tên riêng) nên lấy theo từ whisper ở cùng vị trí.",
    "lines": [
     {
      "id": "04-1",
@@ -42,7 +42,7 @@
      "audio": {
       "file": "voice-parts/s_001.mp3",
       "start": 0.0,
-      "dur": 5.1,
+      "dur": 4.08,
       "estimated": true,
       "status": "none"
      },
@@ -56,10 +56,30 @@
      "marks": [],
      "density": "thưa",
      "camera": "ink",
-     "sfx": [],
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 1.0,
+       "dur": 0.9,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 2.0,
+       "dur": 0.4,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 2.45,
+       "dur": 1.3,
+       "ink": true
+      }
+     ],
      "flags": [
       "câu hỏi mở đầu ~5 s, trace ghi transition: giấy vẽ chữ đỏ để không để trống; bỏ được nếu chủ kênh muốn bàn trống ở câu đầu",
-      "ước lượng thời điểm: chưa có voice-parts/, thời điểm câu theo độ dài chữ (~17,7 chữ/giây, gap 0,522 s), thời điểm từ khoá theo tỉ lệ vị trí chữ; nét bắt đầu 0,6 s trước từ khoá ước lượng"
+      "ước lượng thời điểm: chưa có voice-parts/, thời điểm câu theo độ dài chữ (~17,7 chữ/giây, gap 0,522 s), thời điểm từ khoá theo tỉ lệ vị trí chữ; nét bắt đầu 0,6 s trước từ khoá ước lượng",
+      "nét vẽ: nhóm gQ (mực độc lập trên giấy)"
      ],
      "lands": [],
      "clear": [],
@@ -73,7 +93,55 @@
        "until": "04-1"
       }
      ],
-     "labels": {}
+     "labels": {},
+     "ink": [
+      {
+       "id": "gQ",
+       "start": 0.0,
+       "w": 960,
+       "h": 340,
+       "items": [
+        {
+         "k": "text",
+         "text": "hàng nhựa",
+         "x": 0,
+         "y": -90,
+         "s": 96,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 1.0,
+         "t1": 1.9
+        },
+        {
+         "k": "arrow",
+         "c": "red",
+         "from": [
+          0,
+          -30
+         ],
+         "to": [
+          0,
+          40
+         ],
+         "t0": 2.0,
+         "t1": 2.4
+        },
+        {
+         "k": "text",
+         "text": "? % doanh thu",
+         "x": 0,
+         "y": 130,
+         "s": 90,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 2.45,
+         "t1": 3.75
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "04-2",
@@ -88,8 +156,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_002.mp3",
-      "start": 5.62,
-      "dur": 3.06,
+      "start": 4.6,
+      "dur": 2.77,
       "estimated": true,
       "status": "none"
      },
@@ -103,12 +171,33 @@
      "marks": [],
      "density": "thưa",
      "camera": "ink",
-     "sfx": [],
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 5.3,
+       "dur": 0.6,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 6.0,
+       "dur": 1.2,
+       "ink": true
+      }
+     ],
      "flags": [
-      "thiếu ảnh: lời hãng (c21), trace không có ảnh; evidence.md không có trang nào của hãng. Review vòng 3 gợi ý e05 (cùng mẫu) hoặc e06 (minh hoạ, ảnh 2020): chỉ dùng nếu chủ kênh thêm vào trace, kèm nhãn tay trên hình"
+      "thiếu ảnh: lời hãng (c21), trace không có ảnh; evidence.md không có trang nào của hãng. Review vòng 3 gợi ý e05 (cùng mẫu) hoặc e06 (minh hoạ, ảnh 2020): chỉ dùng nếu chủ kênh thêm vào trace, kèm nhãn tay trên hình",
+      "nét vẽ: nhóm gSpark (mực độc lập trên giấy)"
      ],
      "lands": [],
-     "clear": [],
+     "clear": [
+      {
+       "evidence": "gQ",
+       "at": 4.6,
+       "how": "fade",
+       "ink": true
+      }
+     ],
      "desk": [],
      "focus": null,
      "ink_plan": [
@@ -119,7 +208,41 @@
        "until": "04-2"
       }
      ],
-     "labels": {}
+     "labels": {},
+     "ink": [
+      {
+       "id": "gSpark",
+       "start": 4.6,
+       "w": 960,
+       "h": 340,
+       "items": [
+        {
+         "k": "text",
+         "text": "theo hãng",
+         "x": 0,
+         "y": -100,
+         "s": 60,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 5.3,
+         "t1": 5.9
+        },
+        {
+         "k": "text",
+         "text": "tia lửa của ngành",
+         "x": 0,
+         "y": 10,
+         "s": 86,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 6.0,
+         "t1": 7.2
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "04-3",
@@ -134,8 +257,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_003.mp3",
-      "start": 9.2,
-      "dur": 3.23,
+      "start": 7.89,
+      "dur": 4.28,
       "estimated": true,
       "status": "none"
      },
@@ -149,12 +272,33 @@
      "marks": [],
      "density": "thưa",
      "camera": "ink",
-     "sfx": [],
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 8.29,
+       "dur": 0.9,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 9.19,
+       "dur": 1.4,
+       "ink": true
+      }
+     ],
      "flags": [
-      "thiếu ảnh: không có ảnh Donzé trong evidence.md (e36, e37 chỉ là trang của ông, đặt ở câu sau); giấy mực thay chỗ"
+      "thiếu ảnh: không có ảnh Donzé trong evidence.md (e36, e37 chỉ là trang của ông, đặt ở câu sau); giấy mực thay chỗ",
+      "nét vẽ: nhóm gDonze (mực độc lập trên giấy)"
      ],
      "lands": [],
-     "clear": [],
+     "clear": [
+      {
+       "evidence": "gSpark",
+       "at": 7.89,
+       "how": "fade",
+       "ink": true
+      }
+     ],
      "desk": [],
      "focus": null,
      "ink_plan": [
@@ -165,7 +309,41 @@
        "until": "04-3"
       }
      ],
-     "labels": {}
+     "labels": {},
+     "ink": [
+      {
+       "id": "gDonze",
+       "start": 7.89,
+       "w": 960,
+       "h": 340,
+       "items": [
+        {
+         "k": "text",
+         "text": "sử gia Thụy Sĩ",
+         "x": 0,
+         "y": -90,
+         "s": 66,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 8.29,
+         "t1": 9.19
+        },
+        {
+         "k": "text",
+         "text": "Pierre-Yves Donzé",
+         "x": 0,
+         "y": 30,
+         "s": 84,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 9.19,
+         "t1": 10.59
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "04-4",
@@ -180,8 +358,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_004.mp3",
-      "start": 12.96,
-      "dur": 4.13,
+      "start": 12.69,
+      "dur": 4.05,
       "estimated": true,
       "status": "none"
      },
@@ -205,9 +383,23 @@
        "keyword": "phi kim loại",
        "gloss": "đồng hồ phi kim loại (montres non-métalliques)",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 15.22,
-       "start": 14.62
+       "timing": "aligned",
+       "keyword_est": 14.85,
+       "start": 14.55,
+       "box": [
+        [
+         0.9,
+         0.196,
+         0.992,
+         0.271
+        ],
+        [
+         0.008,
+         0.304,
+         0.135,
+         0.38
+        ]
+       ]
       }
      ],
      "density": "thưa",
@@ -215,24 +407,32 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 12.96
+       "at": 12.69
       },
       {
        "sound": "pen",
-       "at": 14.62
+       "at": 14.55
       }
      ],
      "flags": [
       "e37 tiếng Pháp: nét kèm gloss. Chủ kênh chọn 2026-12-16: e37 rơi ở 04-4 (thay e36, vốn không có chữ \"non-métalliques\"); dòng 1 của crop bị cắt nửa trên, nét đặt ở dòng 3-4 cho dễ đọc",
-      "\"phần lớn là Swatch\": e37 không nói điều này; chỉ e62 (hãng khác \"sans doute très faible\") và e36 (\"place de choix\") gần ý đó, và chúng đến sau. Lời có hedge \"phần lớn\"; ảnh không chứng minh ở câu này"
+      "\"phần lớn là Swatch\": e37 không nói điều này; chỉ e62 (hãng khác \"sans doute très faible\") và e36 (\"place de choix\") gần ý đó, và chúng đến sau. Lời có hedge \"phần lớn\"; ảnh không chứng minh ở câu này",
+      "căn từ ASR (mlx-whisper)"
      ],
      "lands": [
       {
        "evidence": "e37",
-       "at": 12.96
+       "at": 12.69
       }
      ],
-     "clear": [],
+     "clear": [
+      {
+       "evidence": "gDonze",
+       "at": 12.69,
+       "how": "fade",
+       "ink": true
+      }
+     ],
      "desk": [
       "e37"
      ],
@@ -255,8 +455,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_005.mp3",
-      "start": 17.61,
-      "dur": 2.1,
+      "start": 17.26,
+      "dur": 2.24,
       "estimated": true,
       "status": "none"
      },
@@ -270,9 +470,17 @@
      "marks": [],
      "density": "thưa",
      "camera": "ink",
-     "sfx": [],
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 17.86,
+       "dur": 1.5,
+       "ink": true
+      }
+     ],
      "flags": [
-      "câu chuyển ngắn (~3 s); chữ giấy gDef là tên gọi tắt, không nét trên ảnh (transition)"
+      "câu chuyển ngắn (~3 s); chữ giấy gDef là tên gọi tắt, không nét trên ảnh (transition)",
+      "nét vẽ: nhóm gDef (mực độc lập trên giấy)"
      ],
      "lands": [],
      "clear": [],
@@ -288,7 +496,29 @@
        "until": "04-5"
       }
      ],
-     "labels": {}
+     "labels": {},
+     "ink": [
+      {
+       "id": "gDef",
+       "start": 17.26,
+       "w": 960,
+       "h": 240,
+       "items": [
+        {
+         "k": "text",
+         "text": "= hàng đồng hồ nhựa",
+         "x": 0,
+         "y": 0,
+         "s": 70,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 17.86,
+         "t1": 19.36
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "04-6",
@@ -303,8 +533,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_006.mp3",
-      "start": 20.23,
-      "dur": 3.57,
+      "start": 20.02,
+      "dur": 3.73,
       "estimated": true,
       "status": "none"
      },
@@ -328,28 +558,44 @@
        "keyword": "mười sáu phần trăm",
        "gloss": "16,0% (trung bình 1985–1990, trên doanh thu tập đoàn)",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 22.72,
-       "start": 22.12
+       "timing": "aligned-approx",
+       "keyword_est": 22.76,
+       "start": 22.46,
+       "box": [
+        [
+         0.915,
+         0.413,
+         0.982,
+         0.489
+        ]
+       ]
       }
      ],
      "density": "thưa",
      "camera": "in",
      "sfx": [
       {
-       "sound": "pen",
-       "at": 22.12
+       "sound": "tick",
+       "at": 21.91
       },
       {
-       "sound": "tick",
-       "at": 22.12
+       "sound": "pen",
+       "at": 22.46
       }
      ],
      "flags": [
-      "e37 tiếng Pháp: nét kèm gloss. e40 (biểu đồ) bỏ khỏi chương theo chủ kênh 2026-12-16: không in số 16.0 và đường đỏ đỉnh ~29% (1993) dễ nhầm với \"khoảng hai mươi ba\""
+      "e37 tiếng Pháp: nét kèm gloss. e40 (biểu đồ) bỏ khỏi chương theo chủ kênh 2026-12-16: không in số 16.0 và đường đỏ đỉnh ~29% (1993) dễ nhầm với \"khoảng hai mươi ba\"",
+      "căn từ ASR (mlx-whisper)"
      ],
      "lands": [],
-     "clear": [],
+     "clear": [
+      {
+       "evidence": "gDef",
+       "at": 20.02,
+       "how": "fade",
+       "ink": true
+      }
+     ],
      "desk": [
       "e37"
      ],
@@ -374,8 +620,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_007.mp3",
-      "start": 24.32,
-      "dur": 3.57,
+      "start": 24.27,
+      "dur": 3.16,
       "estimated": true,
       "status": "none"
      },
@@ -399,9 +645,17 @@
        "keyword": "một chín tám lăm",
        "gloss": "các năm 1985–1990",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 25.91,
-       "start": 25.31
+       "timing": "aligned-approx",
+       "keyword_est": 25.63,
+       "start": 25.33,
+       "box": [
+        [
+         0.305,
+         0.413,
+         0.578,
+         0.489
+        ]
+       ]
       }
      ],
      "density": "thưa",
@@ -409,11 +663,12 @@
      "sfx": [
       {
        "sound": "pen",
-       "at": 25.31
+       "at": 25.33
       }
      ],
      "flags": [
-      "e37 tiếng Pháp: nét kèm gloss; trace hàng 5.1 đã ghi e37 (2026-12-16)"
+      "e37 tiếng Pháp: nét kèm gloss; trace hàng 5.1 đã ghi e37 (2026-12-16)",
+      "căn từ ASR (mlx-whisper)"
      ],
      "lands": [],
      "clear": [],
@@ -441,8 +696,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_008.mp3",
-      "start": 28.41,
-      "dur": 4.3,
+      "start": 27.95,
+      "dur": 3.95,
       "estimated": true,
       "status": "none"
      },
@@ -456,9 +711,29 @@
      "marks": [],
      "density": "thưa",
      "camera": "ink",
-     "sfx": [],
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 28.85,
+       "dur": 1.0,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 30.15,
+       "dur": 0.4,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 30.95,
+       "dur": 0.8,
+       "ink": true
+      }
+     ],
      "flags": [
-      "giới hạn bắt buộc (R2): không có ảnh nói điều này; e37 chìm mờ, nét trên giấy"
+      "giới hạn bắt buộc (R2): không có ảnh nói điều này; e37 chìm mờ, nét trên giấy",
+      "nét vẽ: nhóm gCaveat (mực độc lập trên giấy)"
      ],
      "lands": [],
      "clear": [],
@@ -474,7 +749,53 @@
        "until": "04-8"
       }
      ],
-     "labels": {}
+     "labels": {},
+     "ink": [
+      {
+       "id": "gCaveat",
+       "start": 27.95,
+       "w": 960,
+       "h": 440,
+       "items": [
+        {
+         "k": "text",
+         "text": "cả hàng nhựa",
+         "x": 0,
+         "y": -100,
+         "s": 88,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 28.85,
+         "t1": 29.85
+        },
+        {
+         "k": "text",
+         "text": "≠",
+         "x": 0,
+         "y": 10,
+         "s": 96,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 30.15,
+         "t1": 30.55
+        },
+        {
+         "k": "text",
+         "text": "riêng Swatch",
+         "x": 0,
+         "y": 130,
+         "s": 88,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 30.95,
+         "t1": 31.75
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "04-9",
@@ -489,8 +810,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_009.mp3",
-      "start": 33.24,
-      "dur": 2.21,
+      "start": 32.42,
+      "dur": 2.22,
       "estimated": true,
       "status": "none"
      },
@@ -511,7 +832,7 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 33.24
+       "at": 32.42
       }
      ],
      "flags": [
@@ -520,10 +841,17 @@
      "lands": [
       {
        "evidence": "e36",
-       "at": 33.24
+       "at": 32.42
       }
      ],
-     "clear": [],
+     "clear": [
+      {
+       "evidence": "gCaveat",
+       "at": 32.42,
+       "how": "fade",
+       "ink": true
+      }
+     ],
      "desk": [
       "e37",
       "e36"
@@ -545,8 +873,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_010.mp3",
-      "start": 35.97,
-      "dur": 6.34,
+      "start": 35.16,
+      "dur": 5.58,
       "estimated": true,
       "status": "none"
      },
@@ -570,9 +898,17 @@
        "keyword": "mười ba triệu",
        "gloss": "13,4 triệu franc năm 1980",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 39.88,
-       "start": 39.28
+       "timing": "aligned-approx",
+       "keyword_est": 38.6,
+       "start": 38.3,
+       "box": [
+        [
+         0.65,
+         0.32,
+         0.97,
+         0.472
+        ]
+       ]
       },
       {
        "evidence": "e36",
@@ -582,9 +918,17 @@
        "keyword": "hai trăm triệu",
        "gloss": "225,9 triệu franc năm 1985",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 41.12,
-       "start": 40.52
+       "timing": "aligned-approx",
+       "keyword_est": 39.62,
+       "start": 39.32,
+       "box": [
+        [
+         0.008,
+         0.539,
+         0.252,
+         0.68
+        ]
+       ]
       }
      ],
      "density": "thưa",
@@ -592,16 +936,17 @@
      "sfx": [
       {
        "sound": "pen",
-       "at": 39.28
+       "at": 38.3
       },
       {
        "sound": "pen",
-       "at": 40.52
+       "at": 39.32
       }
      ],
      "flags": [
       "lời làm tròn (\"khoảng mười ba triệu\", \"hơn hai trăm triệu\"): số đúng 13,4 và 225,9 nằm trên hình (trace); giữ hai nét, mỗi nét một con số",
-      "e36 tiếng Pháp: hai nét kèm gloss"
+      "e36 tiếng Pháp: hai nét kèm gloss",
+      "căn từ ASR (mlx-whisper)"
      ],
      "lands": [],
      "clear": [],
@@ -630,8 +975,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_011.mp3",
-      "start": 42.83,
-      "dur": 0.91,
+      "start": 41.26,
+      "dur": 0.72,
       "estimated": true,
       "status": "none"
      },
@@ -673,8 +1018,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_012.mp3",
-      "start": 44.26,
-      "dur": 2.15,
+      "start": 42.5,
+      "dur": 2.29,
       "estimated": true,
       "status": "none"
      },
@@ -698,9 +1043,17 @@
        "keyword": "nguồn lợi lớn",
        "gloss": "biên lợi nhuận đáng kể (Donzé, bản Pháp)",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 45.62,
-       "start": 45.02
+       "timing": "aligned",
+       "keyword_est": 43.96,
+       "start": 43.66,
+       "box": [
+        [
+         0.516,
+         0.069,
+         0.83,
+         0.237
+        ]
+       ]
       }
      ],
      "density": "thưa",
@@ -708,27 +1061,28 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 44.26
+       "at": 42.5
       },
       {
        "sound": "pen",
-       "at": 45.02
+       "at": 43.66
       }
      ],
      "flags": [
       "e61 tiếng Pháp: nét kèm gloss. Trang nói \"marge bénéficiaire importante\" (biên lợi nhuận đáng kể), không có chữ \"nguồn lợi lớn\" (cách nói của research c46, bản tiếng Anh chưa mở lại): ảnh đỡ ý, không trùng chữ",
-      "ảnh mới e61 (thu 2026-12-16) chưa có trong trace bản cũ; trace hàng 7.1 đã cập nhật"
+      "ảnh mới e61 (thu 2026-12-16) chưa có trong trace bản cũ; trace hàng 7.1 đã cập nhật",
+      "căn từ ASR (mlx-whisper)"
      ],
      "lands": [
       {
        "evidence": "e61",
-       "at": 44.26
+       "at": 42.5
       }
      ],
      "clear": [
       {
        "evidence": "e36",
-       "at": 44.26,
+       "at": 42.5,
        "how": "fade"
       }
      ],
@@ -757,8 +1111,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_013.mp3",
-      "start": 46.93,
-      "dur": 3.96,
+      "start": 45.31,
+      "dur": 3.71,
       "estimated": true,
       "status": "none"
      },
@@ -782,9 +1136,23 @@
        "keyword": "áp đảo",
        "gloss": "không phải nhờ tác động tài chính mà Swatch quan trọng (mà là vai trò marketing)",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 49.08,
-       "start": 48.48
+       "timing": "aligned",
+       "keyword_est": 47.35,
+       "start": 47.05,
+       "box": [
+        [
+         0.824,
+         0.319,
+         0.989,
+         0.487
+        ],
+        [
+         0.008,
+         0.569,
+         0.228,
+         0.738
+        ]
+       ]
       }
      ],
      "density": "thưa",
@@ -792,11 +1160,12 @@
      "sfx": [
       {
        "sound": "pen",
-       "at": 48.48
+       "at": 47.05
       }
      ],
      "flags": [
-      "e61 nói thêm \"mais plutôt en tant qu'objet de marketing\": ảnh dài hơn lời, người đọc tiếng Pháp thấy vế marketing mà lời chương này không nói (chương 05 hoặc câu 04-27 có thể gánh); nét chỉ pick vế \"không phải tác động tài chính\""
+      "e61 nói thêm \"mais plutôt en tant qu'objet de marketing\": ảnh dài hơn lời, người đọc tiếng Pháp thấy vế marketing mà lời chương này không nói (chương 05 hoặc câu 04-27 có thể gánh); nét chỉ pick vế \"không phải tác động tài chính\"",
+      "căn từ ASR (mlx-whisper)"
      ],
      "lands": [],
      "clear": [],
@@ -825,8 +1194,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_014.mp3",
-      "start": 51.42,
-      "dur": 5.09,
+      "start": 49.54,
+      "dur": 5.21,
       "estimated": true,
       "status": "none"
      },
@@ -850,9 +1219,17 @@
        "keyword": "ước tính",
        "gloss": "chỉ gần đúng (très imparfaitement)",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 52.44,
-       "start": 51.84
+       "timing": "aligned",
+       "keyword_est": 50.5,
+       "start": 50.2,
+       "box": [
+        [
+         0.356,
+         0.14,
+         0.559,
+         0.453
+        ]
+       ]
       }
      ],
      "density": "thưa",
@@ -860,27 +1237,28 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 51.42
+       "at": 49.54
       },
       {
        "sound": "pen",
-       "at": 51.84
+       "at": 50.2
       }
      ],
      "flags": [
       "e62 tiếng Pháp: nét kèm gloss",
-      "lời mới 2026-12-16 (chủ kênh chọn): nêu mốc so sánh \"nếu dùng nó để đo riêng Swatch\"; chưa có voice-parts nên thời điểm là ước lượng, render giọng từ script mới"
+      "lời mới 2026-12-16 (chủ kênh chọn): nêu mốc so sánh \"nếu dùng nó để đo riêng Swatch\"; chưa có voice-parts nên thời điểm là ước lượng, render giọng từ script mới",
+      "căn từ ASR (mlx-whisper)"
      ],
      "lands": [
       {
        "evidence": "e62",
-       "at": 51.42
+       "at": 49.54
       }
      ],
      "clear": [
       {
        "evidence": "e61",
-       "at": 51.42,
+       "at": 49.54,
        "how": "fade"
       }
      ],
@@ -909,8 +1287,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_015.mp3",
-      "start": 57.03,
-      "dur": 4.82,
+      "start": 55.27,
+      "dur": 5.19,
       "estimated": true,
       "status": "none"
      },
@@ -934,9 +1312,17 @@
        "keyword": "hãng khác",
        "gloss": "sản phẩm của hãng khác",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 58.62,
-       "start": 58.02
+       "timing": "aligned",
+       "keyword_est": 56.63,
+       "start": 56.33,
+       "box": [
+        [
+         0.269,
+         0.605,
+         0.528,
+         0.919
+        ]
+       ]
       },
       {
        "evidence": "e62",
@@ -946,9 +1332,17 @@
        "keyword": "rất nhỏ",
        "gloss": "rất nhỏ (très faible)",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 61.4,
-       "start": 60.8
+       "timing": "aligned",
+       "keyword_est": 59.85,
+       "start": 59.55,
+       "box": [
+        [
+         0.868,
+         0.605,
+         0.989,
+         0.919
+        ]
+       ]
       }
      ],
      "density": "thưa",
@@ -956,15 +1350,16 @@
      "sfx": [
       {
        "sound": "pen",
-       "at": 58.02
+       "at": 56.33
       },
       {
        "sound": "pen",
-       "at": 60.8
+       "at": 59.55
       }
      ],
      "flags": [
-      "lời mới 2026-12-16 (chủ kênh chọn): thêm \"dù Donzé ước phần này rất nhỏ\"; chưa có voice-parts nên thời điểm là ước lượng, khi render giọng dùng bản script này"
+      "lời mới 2026-12-16 (chủ kênh chọn): thêm \"dù Donzé ước phần này rất nhỏ\"; chưa có voice-parts nên thời điểm là ước lượng, khi render giọng dùng bản script này",
+      "căn từ ASR (mlx-whisper)"
      ],
      "lands": [],
      "clear": [],
@@ -993,8 +1388,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_016.mp3",
-      "start": 62.37,
-      "dur": 5.2,
+      "start": 60.98,
+      "dur": 4.75,
       "estimated": true,
       "status": "none"
      },
@@ -1018,9 +1413,17 @@
        "keyword": "Thụy Sĩ",
        "gloss": "thị trường Thụy Sĩ (marché suisse)",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 64.29,
-       "start": 63.69
+       "timing": "aligned",
+       "keyword_est": 62.32,
+       "start": 62.02,
+       "box": [
+        [
+         0.797,
+         0.312,
+         0.978,
+         0.487
+        ]
+       ]
       }
      ],
      "density": "thưa",
@@ -1028,27 +1431,28 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 62.37
+       "at": 60.98
       },
       {
        "sound": "pen",
-       "at": 63.69
+       "at": 62.02
       }
      ],
      "flags": [
       "e63 tiếng Pháp: nét kèm gloss; ảnh có thêm \"Swatch kim loại (ligne Ivory)\" mà lời cố ý không nêu (research c47)",
-      "lời mới 2026-12-16 (chủ kênh chọn): thêm \"so với riêng Swatch\" để nói rõ mốc so sánh; render giọng từ script mới"
+      "lời mới 2026-12-16 (chủ kênh chọn): thêm \"so với riêng Swatch\" để nói rõ mốc so sánh; render giọng từ script mới",
+      "căn từ ASR (mlx-whisper)"
      ],
      "lands": [
       {
        "evidence": "e63",
-       "at": 62.37
+       "at": 60.98
       }
      ],
      "clear": [
       {
        "evidence": "e62",
-       "at": 62.37,
+       "at": 60.98,
        "how": "fade"
       }
      ],
@@ -1077,8 +1481,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_017.mp3",
-      "start": 68.09,
-      "dur": 7.87,
+      "start": 66.25,
+      "dur": 7.17,
       "estimated": true,
       "status": "none"
      },
@@ -1092,16 +1496,42 @@
      "marks": [],
      "density": "thưa",
      "camera": "ink",
-     "sfx": [],
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 66.45,
+       "dur": 1.1,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 67.65,
+       "dur": 0.8,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 69.15,
+       "dur": 0.4,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 69.8,
+       "dur": 0.9,
+       "ink": true
+      }
+     ],
      "flags": [
       "\"100 đồng\" không phải số liệu (trace 9.1): chữ vẽ ghi \"ví dụ\" bằng mực đỏ (R6.1.4); chỉ 16 có trong claim c24",
-      "thiếu ảnh: câu diễn đạt lại 16,0% bằng ví dụ; e37 vẫn nằm mờ trên bàn"
+      "thiếu ảnh: câu diễn đạt lại 16,0% bằng ví dụ; e37 vẫn nằm mờ trên bàn",
+      "nét vẽ: nhóm gHundred (mực độc lập trên giấy)"
      ],
      "lands": [],
      "clear": [
       {
        "evidence": "e63",
-       "at": 68.09,
+       "at": 66.25,
        "how": "fade"
       }
      ],
@@ -1117,7 +1547,67 @@
        "until": "04-17"
       }
      ],
-     "labels": {}
+     "labels": {},
+     "ink": [
+      {
+       "id": "gHundred",
+       "start": 66.25,
+       "w": 960,
+       "h": 640,
+       "items": [
+        {
+         "k": "text",
+         "text": "ví dụ cho dễ hình dung",
+         "x": 0,
+         "y": -230,
+         "s": 56,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 66.45,
+         "t1": 67.55
+        },
+        {
+         "k": "text",
+         "text": "cứ 100 đồng",
+         "x": 0,
+         "y": -90,
+         "s": 92,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 67.65,
+         "t1": 68.45
+        },
+        {
+         "k": "arrow",
+         "c": "black",
+         "from": [
+          0,
+          -20
+         ],
+         "to": [
+          0,
+          50
+         ],
+         "t0": 69.15,
+         "t1": 69.55
+        },
+        {
+         "k": "text",
+         "text": "≈ 16 đồng",
+         "x": 0,
+         "y": 150,
+         "s": 100,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 69.8,
+         "t1": 70.7
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "04-18",
@@ -1132,8 +1622,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_018.mp3",
-      "start": 76.48,
-      "dur": 5.15,
+      "start": 73.95,
+      "dur": 4.86,
       "estimated": true,
       "status": "none"
      },
@@ -1157,9 +1647,17 @@
        "keyword": "hai mươi ba",
        "gloss": "22,8% (đỉnh, trung bình 1990–1995)",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 80.67,
-       "start": 80.07
+       "timing": "aligned-approx",
+       "keyword_est": 77.99,
+       "start": 77.69,
+       "box": [
+        [
+         0.233,
+         0.631,
+         0.298,
+         0.707
+        ]
+       ]
       }
      ],
      "density": "thưa",
@@ -1167,14 +1665,22 @@
      "sfx": [
       {
        "sound": "pen",
-       "at": 80.07
+       "at": 77.69
       }
      ],
      "flags": [
-      "lời làm tròn 22,8% thành \"khoảng hai mươi ba\"; số đúng trên hình; e37 tiếng Pháp: nét kèm gloss"
+      "lời làm tròn 22,8% thành \"khoảng hai mươi ba\"; số đúng trên hình; e37 tiếng Pháp: nét kèm gloss",
+      "căn từ ASR (mlx-whisper)"
      ],
      "lands": [],
-     "clear": [],
+     "clear": [
+      {
+       "evidence": "gHundred",
+       "at": 73.95,
+       "how": "fade",
+       "ink": true
+      }
+     ],
      "desk": [
       "e37"
      ],
@@ -1199,8 +1705,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_019.mp3",
-      "start": 82.16,
-      "dur": 10.59,
+      "start": 79.33,
+      "dur": 9.11,
       "estimated": true,
       "status": "none"
      },
@@ -1224,9 +1730,17 @@
        "keyword": "ba phần tư",
        "gloss": "khoảng 75–80% doanh thu 1980–1990 đến từ hoạt động khác",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 85.61,
-       "start": 85.01
+       "timing": "aligned-approx",
+       "keyword_est": 82.53,
+       "start": 82.23,
+       "box": [
+        [
+         0.326,
+         0.74,
+         0.485,
+         0.816
+        ]
+       ]
       }
      ],
      "density": "thưa",
@@ -1234,11 +1748,12 @@
      "sfx": [
       {
        "sound": "pen",
-       "at": 85.01
+       "at": 82.23
       }
      ],
      "flags": [
-      "câu dài (~10 s) chỉ có một nét: chọn \"75-80%\" cho tai nghe theo; kịch bản có hai lần \"khoảng\" và hai mốc thập niên; e37 tiếng Pháp: nét kèm gloss"
+      "câu dài (~10 s) chỉ có một nét: chọn \"75-80%\" cho tai nghe theo; kịch bản có hai lần \"khoảng\" và hai mốc thập niên; e37 tiếng Pháp: nét kèm gloss",
+      "căn từ ASR (mlx-whisper)"
      ],
      "lands": [],
      "clear": [],
@@ -1267,8 +1782,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_020.mp3",
-      "start": 93.27,
-      "dur": 4.42,
+      "start": 88.96,
+      "dur": 4.27,
       "estimated": true,
       "status": "none"
      },
@@ -1282,9 +1797,29 @@
      "marks": [],
      "density": "thưa",
      "camera": "ink",
-     "sfx": [],
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 89.06,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 90.86,
+       "dur": 0.7,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 91.96,
+       "dur": 1.1,
+       "ink": true
+      }
+     ],
      "flags": [
-      "ý kiến có \"theo mình\" (có trong lời); không nét đỏ trên ảnh: ảnh e37 chỉ chứng minh số, không chứng minh nhận định"
+      "ý kiến có \"theo mình\" (có trong lời); không nét đỏ trên ảnh: ảnh e37 chỉ chứng minh số, không chứng minh nhận định",
+      "nét vẽ: nhóm gOpinion (mực độc lập trên giấy)"
      ],
      "lands": [],
      "clear": [],
@@ -1300,7 +1835,53 @@
        "until": "04-20"
       }
      ],
-     "labels": {}
+     "labels": {},
+     "ink": [
+      {
+       "id": "gOpinion",
+       "start": 88.96,
+       "w": 960,
+       "h": 440,
+       "items": [
+        {
+         "k": "text",
+         "text": "theo mình",
+         "x": 0,
+         "y": -190,
+         "s": 54,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 89.06,
+         "t1": 89.56
+        },
+        {
+         "k": "text",
+         "text": "không nhỏ",
+         "x": 0,
+         "y": -60,
+         "s": 96,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 90.86,
+         "t1": 91.56
+        },
+        {
+         "k": "text",
+         "text": "không phải phần lớn",
+         "x": 0,
+         "y": 80,
+         "s": 84,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 91.96,
+         "t1": 93.06
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "04-21",
@@ -1315,8 +1896,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_021.mp3",
-      "start": 98.21,
-      "dur": 1.7,
+      "start": 93.76,
+      "dur": 1.55,
       "estimated": true,
       "status": "none"
      },
@@ -1330,16 +1911,30 @@
      "marks": [],
      "density": "thưa",
      "camera": "ink",
-     "sfx": [],
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 93.96,
+       "dur": 1.1,
+       "ink": true
+      }
+     ],
      "flags": [
-      "dọn bàn đầu câu để vẽ hai cột; câu chuyển, ngắn (~2 s)"
+      "dọn bàn đầu câu để vẽ hai cột; câu chuyển, ngắn (~2 s)",
+      "nét vẽ: nhóm gSplit (mực độc lập trên giấy)"
      ],
      "lands": [],
      "clear": [
       {
        "evidence": "e37",
-       "at": 98.21,
+       "at": 93.76,
        "how": "fade"
+      },
+      {
+       "evidence": "gOpinion",
+       "at": 93.76,
+       "how": "fade",
+       "ink": true
       }
      ],
      "desk": [],
@@ -1352,7 +1947,119 @@
        "until": "04-21"
       }
      ],
-     "labels": {}
+     "labels": {},
+     "ink": [
+      {
+       "id": "gSplit",
+       "start": 93.76,
+       "w": 960,
+       "h": 560,
+       "items": [
+        {
+         "k": "text",
+         "text": "Swatch cứu ngành?",
+         "x": 0,
+         "y": -210,
+         "s": 80,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 93.96,
+         "t1": 95.06
+        },
+        {
+         "k": "line",
+         "c": "black",
+         "from": [
+          0,
+          -130
+         ],
+         "to": [
+          0,
+          230
+         ],
+         "t0": 95.83,
+         "t1": 96.23
+        },
+        {
+         "k": "text",
+         "text": "số liệu",
+         "x": -230,
+         "y": -60,
+         "s": 72,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 95.98,
+         "t1": 96.48
+        },
+        {
+         "k": "arrow",
+         "c": "black",
+         "from": [
+          -230,
+          -10
+         ],
+         "to": [
+          -230,
+          55
+         ],
+         "t0": 96.58,
+         "t1": 96.88
+        },
+        {
+         "k": "text",
+         "text": "Donzé",
+         "x": -230,
+         "y": 140,
+         "s": 84,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 96.93,
+         "t1": 97.48
+        },
+        {
+         "k": "text",
+         "text": "kết luận",
+         "x": 230,
+         "y": -60,
+         "s": 72,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 98.26,
+         "t1": 98.81
+        },
+        {
+         "k": "arrow",
+         "c": "red",
+         "from": [
+          230,
+          -10
+         ],
+         "to": [
+          230,
+          55
+         ],
+         "t0": 98.86,
+         "t1": 99.16
+        },
+        {
+         "k": "text",
+         "text": "mình",
+         "x": 230,
+         "y": 140,
+         "s": 84,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 99.16,
+         "t1": 99.56
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "04-22",
@@ -1368,8 +2075,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_022.mp3",
-      "start": 100.43,
-      "dur": 1.47,
+      "start": 95.83,
+      "dur": 1.8,
       "estimated": true,
       "status": "none"
      },
@@ -1383,7 +2090,32 @@
      "marks": [],
      "density": "thưa",
      "camera": "ink",
-     "sfx": [],
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 95.83,
+       "dur": 0.4,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 95.98,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 96.58,
+       "dur": 0.3,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 96.93,
+       "dur": 0.55,
+       "ink": true
+      }
+     ],
      "flags": [
       "câu chuyển ngắn (~2 s); nét giấy là quan hệ, không chép lời"
      ],
@@ -1415,8 +2147,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_023.mp3",
-      "start": 102.42,
-      "dur": 1.47,
+      "start": 98.16,
+      "dur": 1.5,
       "estimated": true,
       "status": "none"
      },
@@ -1430,7 +2162,26 @@
      "marks": [],
      "density": "thưa",
      "camera": "ink",
-     "sfx": [],
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 98.26,
+       "dur": 0.55,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 98.86,
+       "dur": 0.3,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 99.16,
+       "dur": 0.4,
+       "ink": true
+      }
+     ],
      "flags": [
       "câu chuyển ngắn (~2 s)"
      ],
@@ -1462,8 +2213,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_024.mp3",
-      "start": 104.42,
-      "dur": 3.45,
+      "start": 100.18,
+      "dur": 3.43,
       "estimated": true,
       "status": "none"
      },
@@ -1477,12 +2228,39 @@
      "marks": [],
      "density": "thưa",
      "camera": "ink",
-     "sfx": [],
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 100.28,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 101.78,
+       "dur": 0.55,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 102.33,
+       "dur": 1.1,
+       "ink": true
+      }
+     ],
      "flags": [
-      "ý kiến có \"theo mình\" (có trong lời)"
+      "ý kiến có \"theo mình\" (có trong lời)",
+      "nét vẽ: nhóm gConc (mực độc lập trên giấy)"
      ],
      "lands": [],
-     "clear": [],
+     "clear": [
+      {
+       "evidence": "gSplit",
+       "at": 100.18,
+       "how": "fade",
+       "ink": true
+      }
+     ],
      "desk": [],
      "focus": null,
      "ink_plan": [
@@ -1493,7 +2271,65 @@
        "until": "04-24"
       }
      ],
-     "labels": {}
+     "labels": {},
+     "ink": [
+      {
+       "id": "gConc",
+       "start": 100.18,
+       "w": 960,
+       "h": 560,
+       "items": [
+        {
+         "k": "text",
+         "text": "theo mình",
+         "x": 0,
+         "y": -210,
+         "s": 54,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 100.28,
+         "t1": 100.78
+        },
+        {
+         "k": "text",
+         "text": "nghi ngờ",
+         "x": 0,
+         "y": -110,
+         "s": 92,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 101.78,
+         "t1": 102.33
+        },
+        {
+         "k": "text",
+         "text": "Swatch cứu ngành",
+         "x": 0,
+         "y": -10,
+         "s": 76,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 102.33,
+         "t1": 103.43
+        },
+        {
+         "k": "text",
+         "text": "≠ vô nghĩa",
+         "x": 0,
+         "y": 120,
+         "s": 100,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 105.18,
+         "t1": 105.98
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "04-25",
@@ -1509,8 +2345,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_025.mp3",
-      "start": 108.39,
-      "dur": 2.1,
+      "start": 104.13,
+      "dur": 1.97,
       "estimated": true,
       "status": "none"
      },
@@ -1524,7 +2360,14 @@
      "marks": [],
      "density": "thưa",
      "camera": "ink",
-     "sfx": [],
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 105.18,
+       "dur": 0.8,
+       "ink": true
+      }
+     ],
      "flags": [
       "ý kiến thiếu \"theo mình\": câu nối liền sau câu 04-24 có \"theo mình\" (\"Nhưng chưa đủ…\"); chấp nhận nếu reviewer cho là còn trong cùng nhận định, hoặc thêm \"theo mình\" (đổi kịch bản, ngoài quyền plan)"
      ],
@@ -1553,8 +2396,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_026.mp3",
-      "start": 111.01,
-      "dur": 3.4,
+      "start": 106.62,
+      "dur": 3.41,
       "estimated": true,
       "status": "none"
      },
@@ -1568,12 +2411,39 @@
      "marks": [],
      "density": "thưa",
      "camera": "ink",
-     "sfx": [],
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 107.07,
+       "dur": 1.2,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 108.52,
+       "dur": 0.9,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 109.42,
+       "dur": 0.4,
+       "ink": true
+      }
+     ],
      "flags": [
-      "câu chuyển ~4 s, giấy vẽ để khỏi trống"
+      "câu chuyển ~4 s, giấy vẽ để khỏi trống",
+      "nét vẽ: nhóm gRest (mực độc lập trên giấy)"
      ],
      "lands": [],
-     "clear": [],
+     "clear": [
+      {
+       "evidence": "gConc",
+       "at": 106.62,
+       "how": "fade",
+       "ink": true
+      }
+     ],
      "desk": [],
      "focus": null,
      "ink_plan": [
@@ -1584,7 +2454,53 @@
        "until": "04-26"
       }
      ],
-     "labels": {}
+     "labels": {},
+     "ink": [
+      {
+       "id": "gRest",
+       "start": 106.62,
+       "w": 960,
+       "h": 400,
+       "items": [
+        {
+         "k": "text",
+         "text": "Swatch = một phần",
+         "x": 0,
+         "y": -140,
+         "s": 72,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 107.07,
+         "t1": 108.27
+        },
+        {
+         "k": "text",
+         "text": "phần còn lại",
+         "x": 0,
+         "y": -20,
+         "s": 90,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 108.52,
+         "t1": 109.42
+        },
+        {
+         "k": "text",
+         "text": "= ?",
+         "x": 0,
+         "y": 120,
+         "s": 130,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 109.42,
+         "t1": 109.82
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "04-27",
@@ -1599,8 +2515,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_027.mp3",
-      "start": 114.93,
-      "dur": 4.93,
+      "start": 110.56,
+      "dur": 4.61,
       "estimated": true,
       "status": "none"
      },
@@ -1624,9 +2540,17 @@
        "keyword": "thương hiệu mới",
        "gloss": "chiến lược marketing (Swatch lớn về marketing)",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 117.48,
-       "start": 116.88
+       "timing": "aligned",
+       "keyword_est": 112.9,
+       "start": 112.6,
+       "box": [
+        [
+         0.716,
+         0.036,
+         0.934,
+         0.175
+        ]
+       ]
       },
       {
        "evidence": "e70",
@@ -1636,9 +2560,17 @@
        "keyword": "sản xuất",
        "gloss": "chuyển đổi hệ thống sản xuất",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 119.35,
-       "start": 118.75
+       "timing": "aligned",
+       "keyword_est": 114.76,
+       "start": 114.46,
+       "box": [
+        [
+         0.675,
+         0.649,
+         0.988,
+         0.789
+        ]
+       ]
       }
      ],
      "density": "thưa",
@@ -1646,28 +2578,36 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 114.93
+       "at": 110.56
       },
       {
        "sound": "pen",
-       "at": 116.88
+       "at": 112.6
       },
       {
        "sound": "pen",
-       "at": 118.75
+       "at": 114.46
       }
      ],
      "flags": [
       "e70 tiếng Pháp (kết luận của Donzé ở mục 2.2): nét kèm gloss. Ảnh nói \"stratégie marketing\", lời nói \"thương hiệu\"; ảnh nói \"d'abord … production\", không có chữ \"then chốt\": đỡ ý, không trùng chữ. Thay e64 (tóm tắt bài) theo chủ kênh 2026-12-16",
-      "ảnh mới e70 (thu 2026-12-16); trace hàng 13.2 đã cập nhật"
+      "ảnh mới e70 (thu 2026-12-16); trace hàng 13.2 đã cập nhật",
+      "căn từ ASR (mlx-whisper)"
      ],
      "lands": [
       {
        "evidence": "e70",
-       "at": 114.93
+       "at": 110.56
       }
      ],
-     "clear": [],
+     "clear": [
+      {
+       "evidence": "gRest",
+       "at": 110.56,
+       "how": "fade",
+       "ink": true
+      }
+     ],
      "desk": [
       "e70"
      ],
@@ -1693,8 +2633,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_028.mp3",
-      "start": 120.38,
-      "dur": 5.66,
+      "start": 115.69,
+      "dur": 5.74,
       "estimated": true,
       "status": "none"
      },
@@ -1720,9 +2660,17 @@
        "keyword": "cắt bớt số mẫu",
        "gloss": "giảm mạnh số mẫu (réduction drastique du nombre de modèles)",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 121.29,
-       "start": 120.69
+       "timing": "aligned",
+       "keyword_est": 116.47,
+       "start": 116.17,
+       "box": [
+        [
+         0.008,
+         0.058,
+         0.434,
+         0.16
+        ]
+       ]
       },
       {
        "evidence": "e65",
@@ -1732,9 +2680,17 @@
        "keyword": "ETA",
        "gloss": "phải mua máy của Eta SA (Omega, Longines)",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 125.81,
-       "start": 125.21
+       "timing": "aligned",
+       "keyword_est": 120.89,
+       "start": 120.59,
+       "box": [
+        [
+         0.428,
+         0.4,
+         0.76,
+         0.535
+        ]
+       ]
       }
      ],
      "density": "thưa",
@@ -1742,39 +2698,40 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 120.38
+       "at": 115.69
+      },
+      {
+       "sound": "pen",
+       "at": 116.17
       },
       {
        "sound": "paper",
-       "at": 122.51
+       "at": 117.82
       },
       {
        "sound": "pen",
-       "at": 120.69
-      },
-      {
-       "sound": "pen",
-       "at": 125.21
+       "at": 120.59
       }
      ],
      "flags": [
       "e38 là ví dụ Omega (1'600 → 850 → 284 mẫu): ảnh có số mà lời không đọc; chỉ chứng minh Omega, không chứng minh cắt mẫu toàn ngành",
-      "e65 nói riêng Omega và Longines phải mua máy của Eta SA; không nói ETA là nơi duy nhất. e38, e65 tiếng Pháp: nét kèm gloss; ảnh mới e65 do lượt review chương 05 thu"
+      "e65 nói riêng Omega và Longines phải mua máy của Eta SA; không nói ETA là nơi duy nhất. e38, e65 tiếng Pháp: nét kèm gloss; ảnh mới e65 do lượt review chương 05 thu",
+      "căn từ ASR (mlx-whisper)"
      ],
      "lands": [
       {
        "evidence": "e38",
-       "at": 120.38
+       "at": 115.69
       },
       {
        "evidence": "e65",
-       "at": 122.51
+       "at": 117.82
       }
      ],
      "clear": [
       {
        "evidence": "e70",
-       "at": 120.38,
+       "at": 115.69,
        "how": "fade"
       }
      ],
@@ -1792,7 +2749,7 @@
     }
    ],
    "total_seconds": 126.04,
-   "est_seconds": 126.04
+   "est_seconds": 121.43
   }
  ]
 }

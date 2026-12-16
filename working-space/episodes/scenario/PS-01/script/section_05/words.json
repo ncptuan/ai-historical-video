@@ -1,0 +1,2052 @@
+{
+ "s_001.mp3": {
+  "text": "Omega, hãng đồng hồ Thụy Sĩ, từng làm khoảng 1.600 mẫu, theo sử gia Pierre Ivers-Donier.",
+  "words": [
+   {
+    "w": "Omega,",
+    "start": 0.0,
+    "end": 0.46
+   },
+   {
+    "w": "hãng",
+    "start": 0.78,
+    "end": 1.06
+   },
+   {
+    "w": "đồng",
+    "start": 1.06,
+    "end": 1.2
+   },
+   {
+    "w": "hồ",
+    "start": 1.2,
+    "end": 1.4
+   },
+   {
+    "w": "Thụy",
+    "start": 1.4,
+    "end": 1.64
+   },
+   {
+    "w": "Sĩ,",
+    "start": 1.64,
+    "end": 1.92
+   },
+   {
+    "w": "từng",
+    "start": 2.16,
+    "end": 2.48
+   },
+   {
+    "w": "làm",
+    "start": 2.48,
+    "end": 2.6
+   },
+   {
+    "w": "khoảng",
+    "start": 2.6,
+    "end": 2.84
+   },
+   {
+    "w": "1",
+    "start": 2.84,
+    "end": 3.06
+   },
+   {
+    "w": ".600",
+    "start": 3.06,
+    "end": 3.48
+   },
+   {
+    "w": "mẫu,",
+    "start": 3.48,
+    "end": 3.98
+   },
+   {
+    "w": "theo",
+    "start": 4.1,
+    "end": 4.38
+   },
+   {
+    "w": "sử",
+    "start": 4.38,
+    "end": 4.56
+   },
+   {
+    "w": "gia",
+    "start": 4.56,
+    "end": 4.78
+   },
+   {
+    "w": "Pierre",
+    "start": 4.78,
+    "end": 5.14
+   },
+   {
+    "w": "Ivers",
+    "start": 5.14,
+    "end": 5.62
+   },
+   {
+    "w": "-Donier.",
+    "start": 5.62,
+    "end": 6.0
+   }
+  ]
+ },
+ "s_002.mp3": {
+  "text": "Rồi hạn cách.",
+  "words": [
+   {
+    "w": "Rồi",
+    "start": 0.0,
+    "end": 0.26
+   },
+   {
+    "w": "hạn",
+    "start": 0.26,
+    "end": 0.48
+   },
+   {
+    "w": "cách.",
+    "start": 0.48,
+    "end": 0.7
+   }
+  ]
+ },
+ "s_003.mp3": {
+  "text": "Cắt mạnh.",
+  "words": [
+   {
+    "w": "Cắt",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "w": "mạnh.",
+    "start": 0.2,
+    "end": 0.4
+   }
+  ]
+ },
+ "s_004.mp3": {
+  "text": "Năm 1985, còn 850.",
+  "words": [
+   {
+    "w": "Năm",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "w": "1985,",
+    "start": 0.22,
+    "end": 0.86
+   },
+   {
+    "w": "còn",
+    "start": 1.3,
+    "end": 1.6
+   },
+   {
+    "w": "850.",
+    "start": 1.6,
+    "end": 2.36
+   }
+  ]
+ },
+ "s_005.mp3": {
+  "text": "Năm 1986, còn 284.",
+  "words": [
+   {
+    "w": "Năm",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "w": "1986,",
+    "start": 0.22,
+    "end": 0.88
+   },
+   {
+    "w": "còn",
+    "start": 1.4,
+    "end": 1.62
+   },
+   {
+    "w": "284.",
+    "start": 1.62,
+    "end": 2.64
+   }
+  ]
+ },
+ "s_006.mp3": {
+  "text": "Chỉ còn chưa đầy một phần năm.",
+  "words": [
+   {
+    "w": "Chỉ",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "w": "còn",
+    "start": 0.14,
+    "end": 0.38
+   },
+   {
+    "w": "chưa",
+    "start": 0.38,
+    "end": 0.6
+   },
+   {
+    "w": "đầy",
+    "start": 0.6,
+    "end": 0.9
+   },
+   {
+    "w": "một",
+    "start": 0.9,
+    "end": 1.08
+   },
+   {
+    "w": "phần",
+    "start": 1.08,
+    "end": 1.36
+   },
+   {
+    "w": "năm.",
+    "start": 1.36,
+    "end": 1.52
+   }
+  ]
+ },
+ "s_007.mp3": {
+  "text": "Cũng năm 1986, Omega có lại.",
+  "words": [
+   {
+    "w": "Cũng",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "w": "năm",
+    "start": 0.18,
+    "end": 0.34
+   },
+   {
+    "w": "1986,",
+    "start": 0.34,
+    "end": 1.0
+   },
+   {
+    "w": "Omega",
+    "start": 1.64,
+    "end": 1.98
+   },
+   {
+    "w": "có",
+    "start": 1.98,
+    "end": 2.38
+   },
+   {
+    "w": "lại.",
+    "start": 2.38,
+    "end": 2.6
+   }
+  ]
+ },
+ "s_008.mp3": {
+  "text": "Lần đầu tiên sau nhiều năm",
+  "words": [
+   {
+    "w": "Lần",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "w": "đầu",
+    "start": 0.22,
+    "end": 0.42
+   },
+   {
+    "w": "tiên",
+    "start": 0.42,
+    "end": 0.76
+   },
+   {
+    "w": "sau",
+    "start": 0.76,
+    "end": 1.04
+   },
+   {
+    "w": "nhiều",
+    "start": 1.04,
+    "end": 1.32
+   },
+   {
+    "w": "năm",
+    "start": 1.32,
+    "end": 1.52
+   }
+  ]
+ },
+ "s_009.mp3": {
+  "text": "Cùng lúc, Omega thôi tự làm cái ruột đồng hồ, tức bộ máy, phần đó chuyển sang ETA, hãng chuyên làm bộ máy, cùng tập đoàn với Omega.",
+  "words": [
+   {
+    "w": "Cùng",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "w": "lúc,",
+    "start": 0.16,
+    "end": 0.4
+   },
+   {
+    "w": "Omega",
+    "start": 0.72,
+    "end": 1.0
+   },
+   {
+    "w": "thôi",
+    "start": 1.0,
+    "end": 1.32
+   },
+   {
+    "w": "tự",
+    "start": 1.32,
+    "end": 1.54
+   },
+   {
+    "w": "làm",
+    "start": 1.54,
+    "end": 1.74
+   },
+   {
+    "w": "cái",
+    "start": 1.74,
+    "end": 1.94
+   },
+   {
+    "w": "ruột",
+    "start": 1.94,
+    "end": 2.18
+   },
+   {
+    "w": "đồng",
+    "start": 2.18,
+    "end": 2.36
+   },
+   {
+    "w": "hồ,",
+    "start": 2.36,
+    "end": 2.6
+   },
+   {
+    "w": "tức",
+    "start": 2.8,
+    "end": 3.04
+   },
+   {
+    "w": "bộ",
+    "start": 3.04,
+    "end": 3.22
+   },
+   {
+    "w": "máy,",
+    "start": 3.22,
+    "end": 3.54
+   },
+   {
+    "w": "phần",
+    "start": 3.74,
+    "end": 4.0
+   },
+   {
+    "w": "đó",
+    "start": 4.0,
+    "end": 4.2
+   },
+   {
+    "w": "chuyển",
+    "start": 4.2,
+    "end": 4.46
+   },
+   {
+    "w": "sang",
+    "start": 4.46,
+    "end": 4.68
+   },
+   {
+    "w": "ETA,",
+    "start": 4.68,
+    "end": 5.08
+   },
+   {
+    "w": "hãng",
+    "start": 5.4,
+    "end": 5.64
+   },
+   {
+    "w": "chuyên",
+    "start": 5.64,
+    "end": 5.8
+   },
+   {
+    "w": "làm",
+    "start": 5.8,
+    "end": 5.96
+   },
+   {
+    "w": "bộ",
+    "start": 5.96,
+    "end": 6.16
+   },
+   {
+    "w": "máy,",
+    "start": 6.16,
+    "end": 6.5
+   },
+   {
+    "w": "cùng",
+    "start": 6.62,
+    "end": 6.88
+   },
+   {
+    "w": "tập",
+    "start": 6.88,
+    "end": 7.12
+   },
+   {
+    "w": "đoàn",
+    "start": 7.12,
+    "end": 7.32
+   },
+   {
+    "w": "với",
+    "start": 7.32,
+    "end": 7.58
+   },
+   {
+    "w": "Omega.",
+    "start": 7.58,
+    "end": 7.82
+   }
+  ]
+ },
+ "s_010.mp3": {
+  "text": "Theo đôn dê, quyết định ấy năm 1985 và năm sau một phần nhân viên chuyển sang ETA.",
+  "words": [
+   {
+    "w": "Theo",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "w": "đôn",
+    "start": 0.16,
+    "end": 0.36
+   },
+   {
+    "w": "dê,",
+    "start": 0.36,
+    "end": 0.64
+   },
+   {
+    "w": "quyết",
+    "start": 0.94,
+    "end": 1.1
+   },
+   {
+    "w": "định",
+    "start": 1.1,
+    "end": 1.28
+   },
+   {
+    "w": "ấy",
+    "start": 1.28,
+    "end": 1.44
+   },
+   {
+    "w": "năm",
+    "start": 1.44,
+    "end": 1.7
+   },
+   {
+    "w": "1985",
+    "start": 1.7,
+    "end": 2.32
+   },
+   {
+    "w": "và",
+    "start": 2.32,
+    "end": 3.04
+   },
+   {
+    "w": "năm",
+    "start": 3.04,
+    "end": 3.24
+   },
+   {
+    "w": "sau",
+    "start": 3.24,
+    "end": 3.48
+   },
+   {
+    "w": "một",
+    "start": 3.48,
+    "end": 3.62
+   },
+   {
+    "w": "phần",
+    "start": 3.62,
+    "end": 3.82
+   },
+   {
+    "w": "nhân",
+    "start": 3.82,
+    "end": 3.98
+   },
+   {
+    "w": "viên",
+    "start": 3.98,
+    "end": 4.24
+   },
+   {
+    "w": "chuyển",
+    "start": 4.24,
+    "end": 4.48
+   },
+   {
+    "w": "sang",
+    "start": 4.48,
+    "end": 4.76
+   },
+   {
+    "w": "ETA.",
+    "start": 4.76,
+    "end": 5.1
+   }
+  ]
+ },
+ "s_011.mp3": {
+  "text": "Longin, cũng cùng tập đoàn, đi đường ấy, cũng theo ông, Eta dần quản cả khâu sản xuất rồi làm luôn máy.",
+  "words": [
+   {
+    "w": "Longin,",
+    "start": 0.0,
+    "end": 0.42
+   },
+   {
+    "w": "cũng",
+    "start": 0.66,
+    "end": 0.86
+   },
+   {
+    "w": "cùng",
+    "start": 0.86,
+    "end": 1.1
+   },
+   {
+    "w": "tập",
+    "start": 1.1,
+    "end": 1.32
+   },
+   {
+    "w": "đoàn,",
+    "start": 1.32,
+    "end": 1.58
+   },
+   {
+    "w": "đi",
+    "start": 1.8,
+    "end": 2.06
+   },
+   {
+    "w": "đường",
+    "start": 2.06,
+    "end": 2.28
+   },
+   {
+    "w": "ấy,",
+    "start": 2.28,
+    "end": 2.52
+   },
+   {
+    "w": "cũng",
+    "start": 2.74,
+    "end": 2.96
+   },
+   {
+    "w": "theo",
+    "start": 2.96,
+    "end": 3.16
+   },
+   {
+    "w": "ông,",
+    "start": 3.16,
+    "end": 3.38
+   },
+   {
+    "w": "Eta",
+    "start": 3.8,
+    "end": 4.04
+   },
+   {
+    "w": "dần",
+    "start": 4.04,
+    "end": 4.28
+   },
+   {
+    "w": "quản",
+    "start": 4.28,
+    "end": 4.52
+   },
+   {
+    "w": "cả",
+    "start": 4.52,
+    "end": 4.7
+   },
+   {
+    "w": "khâu",
+    "start": 4.7,
+    "end": 4.92
+   },
+   {
+    "w": "sản",
+    "start": 4.92,
+    "end": 5.14
+   },
+   {
+    "w": "xuất",
+    "start": 5.14,
+    "end": 5.36
+   },
+   {
+    "w": "rồi",
+    "start": 5.36,
+    "end": 5.56
+   },
+   {
+    "w": "làm",
+    "start": 5.56,
+    "end": 5.78
+   },
+   {
+    "w": "luôn",
+    "start": 5.78,
+    "end": 5.94
+   },
+   {
+    "w": "máy.",
+    "start": 5.94,
+    "end": 6.26
+   }
+  ]
+ },
+ "s_012.mp3": {
+  "text": "ETA bán bộ máy cho các hãng khác.",
+  "words": [
+   {
+    "w": "ETA",
+    "start": 0.0,
+    "end": 0.34
+   },
+   {
+    "w": "bán",
+    "start": 0.34,
+    "end": 0.62
+   },
+   {
+    "w": "bộ",
+    "start": 0.62,
+    "end": 0.82
+   },
+   {
+    "w": "máy",
+    "start": 0.82,
+    "end": 1.1
+   },
+   {
+    "w": "cho",
+    "start": 1.1,
+    "end": 1.32
+   },
+   {
+    "w": "các",
+    "start": 1.32,
+    "end": 1.56
+   },
+   {
+    "w": "hãng",
+    "start": 1.56,
+    "end": 1.82
+   },
+   {
+    "w": "khác.",
+    "start": 1.82,
+    "end": 2.0
+   }
+  ]
+ },
+ "s_013.mp3": {
+  "text": "Riêng năm 1986 khoảng này mang về gần 18% doanh thu tập đoàn, ngang tầm giá trị xuất khẩu đồng hồ phi kim loại của Thụy Sĩ cùng năm.",
+  "words": [
+   {
+    "w": "Riêng",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "w": "năm",
+    "start": 0.2,
+    "end": 0.3
+   },
+   {
+    "w": "1986",
+    "start": 0.3,
+    "end": 0.84
+   },
+   {
+    "w": "khoảng",
+    "start": 0.84,
+    "end": 1.28
+   },
+   {
+    "w": "này",
+    "start": 1.28,
+    "end": 1.46
+   },
+   {
+    "w": "mang",
+    "start": 1.46,
+    "end": 1.7
+   },
+   {
+    "w": "về",
+    "start": 1.7,
+    "end": 1.86
+   },
+   {
+    "w": "gần",
+    "start": 1.86,
+    "end": 2.06
+   },
+   {
+    "w": "18",
+    "start": 2.06,
+    "end": 2.32
+   },
+   {
+    "w": "%",
+    "start": 2.32,
+    "end": 2.74
+   },
+   {
+    "w": "doanh",
+    "start": 2.74,
+    "end": 2.96
+   },
+   {
+    "w": "thu",
+    "start": 2.96,
+    "end": 3.12
+   },
+   {
+    "w": "tập",
+    "start": 3.12,
+    "end": 3.36
+   },
+   {
+    "w": "đoàn,",
+    "start": 3.36,
+    "end": 3.64
+   },
+   {
+    "w": "ngang",
+    "start": 3.98,
+    "end": 4.18
+   },
+   {
+    "w": "tầm",
+    "start": 4.18,
+    "end": 4.4
+   },
+   {
+    "w": "giá",
+    "start": 4.4,
+    "end": 4.58
+   },
+   {
+    "w": "trị",
+    "start": 4.58,
+    "end": 4.78
+   },
+   {
+    "w": "xuất",
+    "start": 4.78,
+    "end": 4.98
+   },
+   {
+    "w": "khẩu",
+    "start": 4.98,
+    "end": 5.22
+   },
+   {
+    "w": "đồng",
+    "start": 5.22,
+    "end": 5.36
+   },
+   {
+    "w": "hồ",
+    "start": 5.36,
+    "end": 5.58
+   },
+   {
+    "w": "phi",
+    "start": 5.58,
+    "end": 5.76
+   },
+   {
+    "w": "kim",
+    "start": 5.76,
+    "end": 5.94
+   },
+   {
+    "w": "loại",
+    "start": 5.94,
+    "end": 6.2
+   },
+   {
+    "w": "của",
+    "start": 6.2,
+    "end": 6.4
+   },
+   {
+    "w": "Thụy",
+    "start": 6.4,
+    "end": 6.64
+   },
+   {
+    "w": "Sĩ",
+    "start": 6.64,
+    "end": 6.84
+   },
+   {
+    "w": "cùng",
+    "start": 6.84,
+    "end": 7.06
+   },
+   {
+    "w": "năm.",
+    "start": 7.06,
+    "end": 7.26
+   }
+  ]
+ },
+ "s_014.mp3": {
+  "text": "Theo mình, nghĩa là dùng việc làm máy về một chỗ cũng tạo ra một nguồn danh thu thật.",
+  "words": [
+   {
+    "w": "Theo",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "w": "mình,",
+    "start": 0.14,
+    "end": 0.38
+   },
+   {
+    "w": "nghĩa",
+    "start": 0.7,
+    "end": 1.02
+   },
+   {
+    "w": "là",
+    "start": 1.02,
+    "end": 1.12
+   },
+   {
+    "w": "dùng",
+    "start": 1.12,
+    "end": 1.32
+   },
+   {
+    "w": "việc",
+    "start": 1.32,
+    "end": 1.52
+   },
+   {
+    "w": "làm",
+    "start": 1.52,
+    "end": 1.7
+   },
+   {
+    "w": "máy",
+    "start": 1.7,
+    "end": 1.98
+   },
+   {
+    "w": "về",
+    "start": 1.98,
+    "end": 2.18
+   },
+   {
+    "w": "một",
+    "start": 2.18,
+    "end": 2.34
+   },
+   {
+    "w": "chỗ",
+    "start": 2.34,
+    "end": 2.64
+   },
+   {
+    "w": "cũng",
+    "start": 2.64,
+    "end": 2.84
+   },
+   {
+    "w": "tạo",
+    "start": 2.84,
+    "end": 3.08
+   },
+   {
+    "w": "ra",
+    "start": 3.08,
+    "end": 3.28
+   },
+   {
+    "w": "một",
+    "start": 3.28,
+    "end": 3.5
+   },
+   {
+    "w": "nguồn",
+    "start": 3.5,
+    "end": 3.74
+   },
+   {
+    "w": "danh",
+    "start": 3.74,
+    "end": 3.98
+   },
+   {
+    "w": "thu",
+    "start": 3.98,
+    "end": 4.1
+   },
+   {
+    "w": "thật.",
+    "start": 4.1,
+    "end": 4.28
+   }
+  ]
+ },
+ "s_015.mp3": {
+  "text": "Cũng lúc này, năm 1985, 2S, nhà tư vấn cho các ngân hàng, cùng nhà đầu tư mua đa số vốn của tập đoàn.",
+  "words": [
+   {
+    "w": "Cũng",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "w": "lúc",
+    "start": 0.16,
+    "end": 0.32
+   },
+   {
+    "w": "này,",
+    "start": 0.32,
+    "end": 0.54
+   },
+   {
+    "w": "năm",
+    "start": 0.9,
+    "end": 1.04
+   },
+   {
+    "w": "1985,",
+    "start": 1.04,
+    "end": 1.66
+   },
+   {
+    "w": "2S,",
+    "start": 2.1,
+    "end": 2.62
+   },
+   {
+    "w": "nhà",
+    "start": 2.9,
+    "end": 3.04
+   },
+   {
+    "w": "tư",
+    "start": 3.04,
+    "end": 3.24
+   },
+   {
+    "w": "vấn",
+    "start": 3.24,
+    "end": 3.46
+   },
+   {
+    "w": "cho",
+    "start": 3.46,
+    "end": 3.64
+   },
+   {
+    "w": "các",
+    "start": 3.64,
+    "end": 3.84
+   },
+   {
+    "w": "ngân",
+    "start": 3.84,
+    "end": 4.04
+   },
+   {
+    "w": "hàng,",
+    "start": 4.04,
+    "end": 4.28
+   },
+   {
+    "w": "cùng",
+    "start": 4.46,
+    "end": 4.74
+   },
+   {
+    "w": "nhà",
+    "start": 4.74,
+    "end": 4.9
+   },
+   {
+    "w": "đầu",
+    "start": 4.9,
+    "end": 5.08
+   },
+   {
+    "w": "tư",
+    "start": 5.08,
+    "end": 5.28
+   },
+   {
+    "w": "mua",
+    "start": 5.28,
+    "end": 5.52
+   },
+   {
+    "w": "đa",
+    "start": 5.52,
+    "end": 5.68
+   },
+   {
+    "w": "số",
+    "start": 5.68,
+    "end": 5.86
+   },
+   {
+    "w": "vốn",
+    "start": 5.86,
+    "end": 6.12
+   },
+   {
+    "w": "của",
+    "start": 6.12,
+    "end": 6.32
+   },
+   {
+    "w": "tập",
+    "start": 6.32,
+    "end": 6.54
+   },
+   {
+    "w": "đoàn.",
+    "start": 6.54,
+    "end": 6.8
+   }
+  ]
+ },
+ "s_016.mp3": {
+  "text": "Rồi ông lên lãnh đạo tập đoàn, nhưng năm nào thì các nguồn kể lệch nhau, 1985 hay 1986?",
+  "words": [
+   {
+    "w": "Rồi",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "w": "ông",
+    "start": 0.22,
+    "end": 0.4
+   },
+   {
+    "w": "lên",
+    "start": 0.4,
+    "end": 0.58
+   },
+   {
+    "w": "lãnh",
+    "start": 0.58,
+    "end": 0.8
+   },
+   {
+    "w": "đạo",
+    "start": 0.8,
+    "end": 1.0
+   },
+   {
+    "w": "tập",
+    "start": 1.0,
+    "end": 1.22
+   },
+   {
+    "w": "đoàn,",
+    "start": 1.22,
+    "end": 1.5
+   },
+   {
+    "w": "nhưng",
+    "start": 1.7,
+    "end": 2.02
+   },
+   {
+    "w": "năm",
+    "start": 2.02,
+    "end": 2.24
+   },
+   {
+    "w": "nào",
+    "start": 2.24,
+    "end": 2.46
+   },
+   {
+    "w": "thì",
+    "start": 2.46,
+    "end": 2.64
+   },
+   {
+    "w": "các",
+    "start": 2.64,
+    "end": 2.82
+   },
+   {
+    "w": "nguồn",
+    "start": 2.82,
+    "end": 3.06
+   },
+   {
+    "w": "kể",
+    "start": 3.06,
+    "end": 3.24
+   },
+   {
+    "w": "lệch",
+    "start": 3.24,
+    "end": 3.44
+   },
+   {
+    "w": "nhau,",
+    "start": 3.44,
+    "end": 3.72
+   },
+   {
+    "w": "1985",
+    "start": 3.98,
+    "end": 4.62
+   },
+   {
+    "w": "hay",
+    "start": 4.62,
+    "end": 5.02
+   },
+   {
+    "w": "1986?",
+    "start": 5.02,
+    "end": 5.48
+   }
+  ]
+ },
+ "s_017.mp3": {
+  "text": "Vậy ông có ký quyết định cắt mẫu không?",
+  "words": [
+   {
+    "w": "Vậy",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "w": "ông",
+    "start": 0.24,
+    "end": 0.46
+   },
+   {
+    "w": "có",
+    "start": 0.46,
+    "end": 0.72
+   },
+   {
+    "w": "ký",
+    "start": 0.72,
+    "end": 0.92
+   },
+   {
+    "w": "quyết",
+    "start": 0.92,
+    "end": 1.18
+   },
+   {
+    "w": "định",
+    "start": 1.18,
+    "end": 1.38
+   },
+   {
+    "w": "cắt",
+    "start": 1.38,
+    "end": 1.6
+   },
+   {
+    "w": "mẫu",
+    "start": 1.6,
+    "end": 1.88
+   },
+   {
+    "w": "không?",
+    "start": 1.88,
+    "end": 2.0
+   }
+  ]
+ },
+ "s_018.mp3": {
+  "text": "Mình không có nguồn nào nói vậy, nên không dám gán cho ông.",
+  "words": [
+   {
+    "w": "Mình",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "w": "không",
+    "start": 0.2,
+    "end": 0.38
+   },
+   {
+    "w": "có",
+    "start": 0.38,
+    "end": 0.6
+   },
+   {
+    "w": "nguồn",
+    "start": 0.6,
+    "end": 0.86
+   },
+   {
+    "w": "nào",
+    "start": 0.86,
+    "end": 1.02
+   },
+   {
+    "w": "nói",
+    "start": 1.02,
+    "end": 1.28
+   },
+   {
+    "w": "vậy,",
+    "start": 1.28,
+    "end": 1.54
+   },
+   {
+    "w": "nên",
+    "start": 1.78,
+    "end": 2.06
+   },
+   {
+    "w": "không",
+    "start": 2.06,
+    "end": 2.3
+   },
+   {
+    "w": "dám",
+    "start": 2.3,
+    "end": 2.64
+   },
+   {
+    "w": "gán",
+    "start": 2.64,
+    "end": 2.84
+   },
+   {
+    "w": "cho",
+    "start": 2.84,
+    "end": 3.04
+   },
+   {
+    "w": "ông.",
+    "start": 3.04,
+    "end": 3.24
+   }
+  ]
+ },
+ "s_019.mp3": {
+  "text": "Vậy cái gì kéo ômega về có lãi?",
+  "words": [
+   {
+    "w": "Vậy",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "w": "cái",
+    "start": 0.24,
+    "end": 0.46
+   },
+   {
+    "w": "gì",
+    "start": 0.46,
+    "end": 0.66
+   },
+   {
+    "w": "kéo",
+    "start": 0.66,
+    "end": 0.94
+   },
+   {
+    "w": "ômega",
+    "start": 0.94,
+    "end": 1.5
+   },
+   {
+    "w": "về",
+    "start": 1.5,
+    "end": 1.82
+   },
+   {
+    "w": "có",
+    "start": 1.82,
+    "end": 2.02
+   },
+   {
+    "w": "lãi?",
+    "start": 2.02,
+    "end": 2.3
+   }
+  ]
+ },
+ "s_020.mp3": {
+  "text": "Theo đôn dê, là việc giảm số mẫu, cùng đợt hợp lý hóa sản xuất.",
+  "words": [
+   {
+    "w": "Theo",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "w": "đôn",
+    "start": 0.18,
+    "end": 0.38
+   },
+   {
+    "w": "dê,",
+    "start": 0.38,
+    "end": 0.66
+   },
+   {
+    "w": "là",
+    "start": 0.84,
+    "end": 1.16
+   },
+   {
+    "w": "việc",
+    "start": 1.16,
+    "end": 1.38
+   },
+   {
+    "w": "giảm",
+    "start": 1.38,
+    "end": 1.62
+   },
+   {
+    "w": "số",
+    "start": 1.62,
+    "end": 1.8
+   },
+   {
+    "w": "mẫu,",
+    "start": 1.8,
+    "end": 2.18
+   },
+   {
+    "w": "cùng",
+    "start": 2.3,
+    "end": 2.6
+   },
+   {
+    "w": "đợt",
+    "start": 2.6,
+    "end": 2.84
+   },
+   {
+    "w": "hợp",
+    "start": 2.84,
+    "end": 3.04
+   },
+   {
+    "w": "lý",
+    "start": 3.04,
+    "end": 3.22
+   },
+   {
+    "w": "hóa",
+    "start": 3.22,
+    "end": 3.5
+   },
+   {
+    "w": "sản",
+    "start": 3.5,
+    "end": 3.74
+   },
+   {
+    "w": "xuất.",
+    "start": 3.74,
+    "end": 3.92
+   }
+  ]
+ },
+ "s_021.mp3": {
+  "text": "Mình nghiêng về cách đọc đó hơn là câu chuyện chiếc phách cứu ngành.",
+  "words": [
+   {
+    "w": "Mình",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "w": "nghiêng",
+    "start": 0.18,
+    "end": 0.44
+   },
+   {
+    "w": "về",
+    "start": 0.44,
+    "end": 0.62
+   },
+   {
+    "w": "cách",
+    "start": 0.62,
+    "end": 0.84
+   },
+   {
+    "w": "đọc",
+    "start": 0.84,
+    "end": 1.06
+   },
+   {
+    "w": "đó",
+    "start": 1.06,
+    "end": 1.24
+   },
+   {
+    "w": "hơn",
+    "start": 1.24,
+    "end": 1.52
+   },
+   {
+    "w": "là",
+    "start": 1.52,
+    "end": 1.72
+   },
+   {
+    "w": "câu",
+    "start": 1.72,
+    "end": 1.98
+   },
+   {
+    "w": "chuyện",
+    "start": 1.98,
+    "end": 2.18
+   },
+   {
+    "w": "chiếc",
+    "start": 2.18,
+    "end": 2.44
+   },
+   {
+    "w": "phách",
+    "start": 2.44,
+    "end": 2.6
+   },
+   {
+    "w": "cứu",
+    "start": 2.6,
+    "end": 2.88
+   },
+   {
+    "w": "ngành.",
+    "start": 2.88,
+    "end": 3.06
+   }
+  ]
+ },
+ "s_022.mp3": {
+  "text": "Mình chỉ có một hãng và một nguồn, lại không tách được hai việc này, nên đây mới là cách đọc, chưa phải bằng chứng, có lãi cùng năm chưa chắc vì cách.",
+  "words": [
+   {
+    "w": "Mình",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "w": "chỉ",
+    "start": 0.2,
+    "end": 0.36
+   },
+   {
+    "w": "có",
+    "start": 0.36,
+    "end": 0.58
+   },
+   {
+    "w": "một",
+    "start": 0.58,
+    "end": 0.78
+   },
+   {
+    "w": "hãng",
+    "start": 0.78,
+    "end": 1.02
+   },
+   {
+    "w": "và",
+    "start": 1.02,
+    "end": 1.18
+   },
+   {
+    "w": "một",
+    "start": 1.18,
+    "end": 1.38
+   },
+   {
+    "w": "nguồn,",
+    "start": 1.38,
+    "end": 1.74
+   },
+   {
+    "w": "lại",
+    "start": 1.88,
+    "end": 2.2
+   },
+   {
+    "w": "không",
+    "start": 2.2,
+    "end": 2.42
+   },
+   {
+    "w": "tách",
+    "start": 2.42,
+    "end": 2.62
+   },
+   {
+    "w": "được",
+    "start": 2.62,
+    "end": 2.78
+   },
+   {
+    "w": "hai",
+    "start": 2.78,
+    "end": 2.98
+   },
+   {
+    "w": "việc",
+    "start": 2.98,
+    "end": 3.18
+   },
+   {
+    "w": "này,",
+    "start": 3.18,
+    "end": 3.42
+   },
+   {
+    "w": "nên",
+    "start": 3.64,
+    "end": 3.92
+   },
+   {
+    "w": "đây",
+    "start": 3.92,
+    "end": 4.1
+   },
+   {
+    "w": "mới",
+    "start": 4.1,
+    "end": 4.32
+   },
+   {
+    "w": "là",
+    "start": 4.32,
+    "end": 4.52
+   },
+   {
+    "w": "cách",
+    "start": 4.52,
+    "end": 4.74
+   },
+   {
+    "w": "đọc,",
+    "start": 4.74,
+    "end": 5.02
+   },
+   {
+    "w": "chưa",
+    "start": 5.16,
+    "end": 5.36
+   },
+   {
+    "w": "phải",
+    "start": 5.36,
+    "end": 5.56
+   },
+   {
+    "w": "bằng",
+    "start": 5.56,
+    "end": 5.78
+   },
+   {
+    "w": "chứng,",
+    "start": 5.78,
+    "end": 6.02
+   },
+   {
+    "w": "có",
+    "start": 6.26,
+    "end": 6.46
+   },
+   {
+    "w": "lãi",
+    "start": 6.46,
+    "end": 6.74
+   },
+   {
+    "w": "cùng",
+    "start": 6.74,
+    "end": 6.88
+   },
+   {
+    "w": "năm",
+    "start": 6.88,
+    "end": 7.08
+   },
+   {
+    "w": "chưa",
+    "start": 7.08,
+    "end": 7.3
+   },
+   {
+    "w": "chắc",
+    "start": 7.3,
+    "end": 7.54
+   },
+   {
+    "w": "vì",
+    "start": 7.54,
+    "end": 7.72
+   },
+   {
+    "w": "cách.",
+    "start": 7.72,
+    "end": 7.92
+   }
+  ]
+ },
+ "s_023.mp3": {
+  "text": "Với các hãng khác như Tissot hay Longin, mình không tìm được số các mẫu hay lãi lỗ.",
+  "words": [
+   {
+    "w": "Với",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "w": "các",
+    "start": 0.18,
+    "end": 0.34
+   },
+   {
+    "w": "hãng",
+    "start": 0.34,
+    "end": 0.6
+   },
+   {
+    "w": "khác",
+    "start": 0.6,
+    "end": 0.76
+   },
+   {
+    "w": "như",
+    "start": 0.76,
+    "end": 1.0
+   },
+   {
+    "w": "Tissot",
+    "start": 1.0,
+    "end": 1.42
+   },
+   {
+    "w": "hay",
+    "start": 1.42,
+    "end": 1.62
+   },
+   {
+    "w": "Longin,",
+    "start": 1.62,
+    "end": 2.0
+   },
+   {
+    "w": "mình",
+    "start": 2.28,
+    "end": 2.58
+   },
+   {
+    "w": "không",
+    "start": 2.58,
+    "end": 2.8
+   },
+   {
+    "w": "tìm",
+    "start": 2.8,
+    "end": 3.0
+   },
+   {
+    "w": "được",
+    "start": 3.0,
+    "end": 3.12
+   },
+   {
+    "w": "số",
+    "start": 3.12,
+    "end": 3.36
+   },
+   {
+    "w": "các",
+    "start": 3.36,
+    "end": 3.52
+   },
+   {
+    "w": "mẫu",
+    "start": 3.52,
+    "end": 3.88
+   },
+   {
+    "w": "hay",
+    "start": 3.88,
+    "end": 4.1
+   },
+   {
+    "w": "lãi",
+    "start": 4.1,
+    "end": 4.36
+   },
+   {
+    "w": "lỗ.",
+    "start": 4.36,
+    "end": 4.58
+   }
+  ]
+ },
+ "s_024.mp3": {
+  "text": "Nhưng theo mình, trường hợp Omega cho thấy các bớt có thể quan trọng hơn người ta tưởng.",
+  "words": [
+   {
+    "w": "Nhưng",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "w": "theo",
+    "start": 0.24,
+    "end": 0.42
+   },
+   {
+    "w": "mình,",
+    "start": 0.42,
+    "end": 0.66
+   },
+   {
+    "w": "trường",
+    "start": 1.02,
+    "end": 1.22
+   },
+   {
+    "w": "hợp",
+    "start": 1.22,
+    "end": 1.42
+   },
+   {
+    "w": "Omega",
+    "start": 1.42,
+    "end": 1.78
+   },
+   {
+    "w": "cho",
+    "start": 1.78,
+    "end": 2.16
+   },
+   {
+    "w": "thấy",
+    "start": 2.16,
+    "end": 2.38
+   },
+   {
+    "w": "các",
+    "start": 2.38,
+    "end": 2.54
+   },
+   {
+    "w": "bớt",
+    "start": 2.54,
+    "end": 2.84
+   },
+   {
+    "w": "có",
+    "start": 2.84,
+    "end": 3.0
+   },
+   {
+    "w": "thể",
+    "start": 3.0,
+    "end": 3.16
+   },
+   {
+    "w": "quan",
+    "start": 3.16,
+    "end": 3.38
+   },
+   {
+    "w": "trọng",
+    "start": 3.38,
+    "end": 3.66
+   },
+   {
+    "w": "hơn",
+    "start": 3.66,
+    "end": 3.82
+   },
+   {
+    "w": "người",
+    "start": 3.82,
+    "end": 4.06
+   },
+   {
+    "w": "ta",
+    "start": 4.06,
+    "end": 4.28
+   },
+   {
+    "w": "tưởng.",
+    "start": 4.28,
+    "end": 4.54
+   }
+  ]
+ },
+ "s_025.mp3": {
+  "text": "Theo mình, nếu chị rút một điều, trước khi nghĩ đến món mới, thử hỏi món của nào nên bỏ?",
+  "words": [
+   {
+    "w": "Theo",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "w": "mình,",
+    "start": 0.14,
+    "end": 0.38
+   },
+   {
+    "w": "nếu",
+    "start": 0.64,
+    "end": 0.94
+   },
+   {
+    "w": "chị",
+    "start": 0.94,
+    "end": 1.12
+   },
+   {
+    "w": "rút",
+    "start": 1.12,
+    "end": 1.32
+   },
+   {
+    "w": "một",
+    "start": 1.32,
+    "end": 1.48
+   },
+   {
+    "w": "điều,",
+    "start": 1.48,
+    "end": 1.74
+   },
+   {
+    "w": "trước",
+    "start": 1.94,
+    "end": 2.18
+   },
+   {
+    "w": "khi",
+    "start": 2.18,
+    "end": 2.38
+   },
+   {
+    "w": "nghĩ",
+    "start": 2.38,
+    "end": 2.56
+   },
+   {
+    "w": "đến",
+    "start": 2.56,
+    "end": 2.8
+   },
+   {
+    "w": "món",
+    "start": 2.8,
+    "end": 3.0
+   },
+   {
+    "w": "mới,",
+    "start": 3.0,
+    "end": 3.3
+   },
+   {
+    "w": "thử",
+    "start": 3.54,
+    "end": 3.76
+   },
+   {
+    "w": "hỏi",
+    "start": 3.76,
+    "end": 3.96
+   },
+   {
+    "w": "món",
+    "start": 3.96,
+    "end": 4.2
+   },
+   {
+    "w": "của",
+    "start": 4.2,
+    "end": 4.38
+   },
+   {
+    "w": "nào",
+    "start": 4.38,
+    "end": 4.64
+   },
+   {
+    "w": "nên",
+    "start": 4.64,
+    "end": 4.84
+   },
+   {
+    "w": "bỏ?",
+    "start": 4.84,
+    "end": 5.12
+   }
+  ]
+ },
+ "s_026.mp3": {
+  "text": "Còn bạn thì sao?",
+  "words": [
+   {
+    "w": "Còn",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "w": "bạn",
+    "start": 0.22,
+    "end": 0.46
+   },
+   {
+    "w": "thì",
+    "start": 0.46,
+    "end": 0.66
+   },
+   {
+    "w": "sao?",
+    "start": 0.66,
+    "end": 0.92
+   }
+  ]
+ },
+ "s_027.mp3": {
+  "text": "Trong chỗ bạn làm, món nào đang được giữ chỉ vì đã quen?",
+  "words": [
+   {
+    "w": "Trong",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "w": "chỗ",
+    "start": 0.18,
+    "end": 0.42
+   },
+   {
+    "w": "bạn",
+    "start": 0.42,
+    "end": 0.66
+   },
+   {
+    "w": "làm,",
+    "start": 0.66,
+    "end": 0.94
+   },
+   {
+    "w": "món",
+    "start": 1.2,
+    "end": 1.46
+   },
+   {
+    "w": "nào",
+    "start": 1.46,
+    "end": 1.72
+   },
+   {
+    "w": "đang",
+    "start": 1.72,
+    "end": 1.9
+   },
+   {
+    "w": "được",
+    "start": 1.9,
+    "end": 2.08
+   },
+   {
+    "w": "giữ",
+    "start": 2.08,
+    "end": 2.32
+   },
+   {
+    "w": "chỉ",
+    "start": 2.32,
+    "end": 2.52
+   },
+   {
+    "w": "vì",
+    "start": 2.52,
+    "end": 2.78
+   },
+   {
+    "w": "đã",
+    "start": 2.78,
+    "end": 2.96
+   },
+   {
+    "w": "quen?",
+    "start": 2.96,
+    "end": 3.26
+   }
+  ]
+ }
+}

@@ -11,24 +11,24 @@
      "from": "05-1",
      "to": "05-11",
      "start": 0.0,
-     "dur": 41.37
+     "dur": 43.79
     },
     {
      "from": "05-12",
      "to": "05-18",
-     "start": 41.89,
-     "dur": 35.72
+     "start": 44.31,
+     "dur": 35.05
     },
     {
      "from": "05-19",
      "to": "05-27",
-     "start": 78.14,
+     "start": 79.88,
      "dur": 40.49
     }
    ],
    "total_seconds": 118.63,
-   "est_seconds": 118.63,
-   "timing_note": "Chưa có voice-parts/ và voice.mp3: thời điểm câu là ƯỚC LƯỢNG theo độ dài chữ (17.7 ký tự/s, trung vị chương 01–03) + gap 0.522 s; tổng ước 118.63 s. Thời điểm nét mực là ước lượng theo vị trí từ khoá trong câu, nét bắt đầu tối đa 0,6 s trước từ khoá (và ≤ từ khoá − 0,15 s). Phải đo lại bằng ffprobe sau khi render voice, rồi căn từ bằng tools/align (words.json). Chữ 05-15 đã đổi (\"nhà tư vấn cho các ngân hàng\"): audio.stale ở 05-15, cần render lại s_015.mp3; mọi start sau đó là ước lượng cho tới khi render. Nét mực ở sâu trong câu (05-9 ETA, 05-13, 05-15 đa số vốn) bắt đầu từ khoá − 1,0 s vì sai số ước lượng theo ký tự. Chữ 05-14 cũng đổi (\"dồn việc làm máy về một chỗ cũng tạo ra một nguồn doanh thu thật\"): audio.stale ở 05-14, câu dài hơn bản ước (~+1,3 s), cần render lại s_014.mp3.",
+   "est_seconds": 120.37,
+   "timing_note": "Thời điểm câu tính từ độ dài thật của voice-parts (ffprobe) + gap 0,522 s. Thời điểm nét mực căn bằng mlx-whisper (word timestamps, từng câu), nét bắt đầu 0.3 s trước từ khoá; 'aligned-approx' = whisper nghe từ khoá khác chữ (số, tên riêng) nên lấy theo từ whisper ở cùng vị trí.",
    "schema_note": "Một chương, khoá `lines` như chương 01–03. `ink_plan` chỉ quyết định VẼ GÌ trên giấy; toạ độ nét (`ink`) do bước render ghi bằng doodles.py. SFX pen chỉ cho nét trên ảnh; tiếng bút của nét giấy do render thêm.",
    "trace_note": "script-trace.md đã căn lại theo 27 câu (2026-12-16, chủ kênh đồng ý); `trace_row` là số dòng.câu, `trace_match` = exact.",
    "lines": [
@@ -47,7 +47,7 @@
      "audio": {
       "file": "voice-parts/s_001.mp3",
       "start": 0.0,
-      "dur": 5.59,
+      "dur": 6.13,
       "estimated": true,
       "status": "missing"
      },
@@ -73,9 +73,17 @@
        "keyword": "một nghìn sáu trăm",
        "gloss": "gần 1.600 mẫu",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 2.54,
-       "start": 1.94
+       "timing": "aligned-approx",
+       "keyword_est": 2.84,
+       "start": 2.54,
+       "box": [
+        [
+         0.266,
+         0.202,
+         0.396,
+         0.354
+        ]
+       ]
       }
      ],
      "density": "thưa",
@@ -91,13 +99,14 @@
       },
       {
        "sound": "pen",
-       "at": 1.94,
+       "at": 2.54,
        "dur": 0.5
       }
      ],
      "flags": [
       "e53 là ảnh minh hoạ một chiếc Omega quartz (Constellation, \"đầu thập niên 1980\" chỉ có trong tên file Commons, ảnh chụp 2025): nhãn tay \"minh hoạ\" hiện cùng lúc ảnh rơi (0,7 s sau e38), lời không nói nhãn (R12.7); không chứng minh số mẫu, ảnh nhỏ 624×1051 có bàn tay người cầm, đừng zoom sát, rủi ro trung bình",
-      "e53: chủ kênh chọn giữ (2026-12-16); e53 rời bàn ở 05-2 khi e68 rơi; không để e53 làm ảnh sắc nét lúc nói \"cắt\""
+      "e53: chủ kênh chọn giữ (2026-12-16); e53 rời bàn ở 05-2 khi e68 rơi; không để e53 làm ảnh sắc nét lúc nói \"cắt\"",
+      "căn từ ASR (mlx-whisper)"
      ],
      "lands": [
       {
@@ -118,7 +127,10 @@
      "ink_plan": [],
      "labels": {
       "e53": "minh hoạ"
-     }
+     },
+     "label_for": [
+      "e53"
+     ]
     },
     {
      "id": "05-2",
@@ -134,8 +146,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_002.mp3",
-      "start": 6.11,
-      "dur": 0.73,
+      "start": 6.65,
+      "dur": 0.74,
       "estimated": true,
       "status": "missing"
      },
@@ -159,9 +171,23 @@
        "keyword": "cắt",
        "gloss": "giảm mạnh số mẫu",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 6.56,
-       "start": 6.25
+       "timing": "aligned-approx",
+       "keyword_est": 7.13,
+       "start": 6.83,
+       "box": [
+        [
+         0.947,
+         0.278,
+         0.979,
+         0.486
+        ],
+        [
+         0.019,
+         0.528,
+         0.456,
+         0.736
+        ]
+       ]
       }
      ],
      "density": "thưa",
@@ -169,28 +195,29 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 6.11
+       "at": 6.65
       },
       {
        "sound": "pen",
-       "at": 6.25,
+       "at": 6.83,
        "dur": 0.5
       }
      ],
      "flags": [
-      "e68 mới thu (Donzé tr. 42, mục 4.3 về Omega): \"réduction drastique du nombre de modèles\" là chữ của Donzé cho \"cắt mạnh\"; trang còn nói \"cessation de la production de ses propres mouvements (1985)\" và \"vers 1986\" (e38 nói \"en 1986\"): người xem đọc được trước 05-9 và 05-20; nét chỉ gạch vế giảm mẫu; nét bắt đầu 0,31 s trước từ khoá ước lượng (câu ngắn 0,73 s), cần căn lại bằng words.json"
+      "e68 mới thu (Donzé tr. 42, mục 4.3 về Omega): \"réduction drastique du nombre de modèles\" là chữ của Donzé cho \"cắt mạnh\"; trang còn nói \"cessation de la production de ses propres mouvements (1985)\" và \"vers 1986\" (e38 nói \"en 1986\"): người xem đọc được trước 05-9 và 05-20; nét chỉ gạch vế giảm mẫu; nét bắt đầu 0,31 s trước từ khoá ước lượng (câu ngắn 0,73 s), cần căn lại bằng words.json",
+      "căn từ ASR (mlx-whisper)"
      ],
      "lands": [
       {
        "evidence": "e68",
-       "at": 6.11
+       "at": 6.65
       }
      ],
      "clear": [
       {
        "evidence": "e53",
        "how": "fade",
-       "at": 6.11
+       "at": 6.65
       }
      ],
      "desk": [
@@ -213,8 +240,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_003.mp3",
-      "start": 7.36,
-      "dur": 0.51,
+      "start": 7.91,
+      "dur": 0.52,
       "estimated": true,
       "status": "missing"
      },
@@ -228,8 +255,23 @@
      "marks": [],
      "density": "thưa",
      "camera": "in",
-     "sfx": [],
-     "flags": [],
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 7.91,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 8.21,
+       "dur": 0.4,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "nét vẽ: nhóm gCut (mực độc lập trên giấy)"
+     ],
      "lands": [],
      "clear": [],
      "desk": [
@@ -245,7 +287,107 @@
        "until": "05-6"
       }
      ],
-     "labels": {}
+     "labels": {},
+     "ink": [
+      {
+       "id": "gCut",
+       "start": 7.91,
+       "w": 960,
+       "h": 420,
+       "items": [
+        {
+         "k": "text",
+         "text": "CẮT",
+         "x": 0,
+         "y": -110,
+         "s": 130,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 7.91,
+         "t1": 8.41
+        },
+        {
+         "k": "wave",
+         "c": "black",
+         "from": [
+          -190,
+          -30
+         ],
+         "to": [
+          190,
+          -30
+         ],
+         "t0": 8.21,
+         "t1": 8.61
+        },
+        {
+         "k": "wave",
+         "c": "black",
+         "from": [
+          -170,
+          -5
+         ],
+         "to": [
+          170,
+          -10
+         ],
+         "t0": 8.95,
+         "t1": 9.3
+        },
+        {
+         "k": "text",
+         "text": "1.600",
+         "x": -260,
+         "y": 100,
+         "s": 80,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 12.18,
+         "t1": 12.78
+        },
+        {
+         "k": "arrow",
+         "c": "black",
+         "from": [
+          -120,
+          100
+         ],
+         "to": [
+          30,
+          100
+         ],
+         "t0": 13.08,
+         "t1": 13.53
+        },
+        {
+         "k": "text",
+         "text": "284",
+         "x": 190,
+         "y": 100,
+         "s": 80,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 13.7,
+         "t1": 14.3
+        },
+        {
+         "k": "text",
+         "text": "< 1/5",
+         "x": 0,
+         "y": 195,
+         "s": 74,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 16.37,
+         "t1": 16.97
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "05-4",
@@ -260,8 +402,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_004.mp3",
-      "start": 8.4,
-      "dur": 2.49,
+      "start": 8.95,
+      "dur": 2.61,
       "estimated": true,
       "status": "missing"
      },
@@ -287,9 +429,17 @@
        "keyword": "tám trăm năm mươi",
        "gloss": "850 mẫu năm 1985",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 9.87,
-       "start": 9.27
+       "timing": "aligned-approx",
+       "keyword_est": 10.55,
+       "start": 10.25,
+       "box": [
+        [
+         0.775,
+         0.202,
+         0.885,
+         0.354
+        ]
+       ]
       }
      ],
      "density": "thưa",
@@ -297,28 +447,35 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 8.4
+       "at": 8.95
       },
       {
        "sound": "pen",
-       "at": 9.27,
+       "at": 8.95,
+       "dur": 0.35,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 10.25,
        "dur": 0.5
       }
      ],
      "flags": [
-      "e49 ảnh minh hoạ giai đoạn \"850 mẫu\": nhãn tay \"minh hoạ\" hiện cùng lúc ảnh rơi, lời không nói nhãn (R12.7); Seamaster 600 PloProf thập niên 1970 (chỉ có trong tên file), không phải mẫu bị giữ hay cắt; ảnh trông như chụp lại từ trang in, rủi ro bản quyền ảnh gốc chưa xác minh (evidence.md); chủ kênh chọn thêm ảnh minh hoạ theo giai đoạn (2026-12-16)"
+      "e49 ảnh minh hoạ giai đoạn \"850 mẫu\": nhãn tay \"minh hoạ\" hiện cùng lúc ảnh rơi, lời không nói nhãn (R12.7); Seamaster 600 PloProf thập niên 1970 (chỉ có trong tên file), không phải mẫu bị giữ hay cắt; ảnh trông như chụp lại từ trang in, rủi ro bản quyền ảnh gốc chưa xác minh (evidence.md); chủ kênh chọn thêm ảnh minh hoạ theo giai đoạn (2026-12-16)",
+      "căn từ ASR (mlx-whisper)"
      ],
      "lands": [
       {
        "evidence": "e49",
-       "at": 8.4
+       "at": 8.95
       }
      ],
      "clear": [
       {
        "evidence": "e68",
        "how": "fade",
-       "at": 8.4
+       "at": 8.95
       }
      ],
      "desk": [
@@ -329,7 +486,10 @@
      "ink_plan": [],
      "labels": {
       "e49": "minh hoạ"
-     }
+     },
+     "label_for": [
+      "e49"
+     ]
     },
     {
      "id": "05-5",
@@ -344,8 +504,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_005.mp3",
-      "start": 11.41,
-      "dur": 2.71,
+      "start": 12.08,
+      "dur": 2.82,
       "estimated": true,
       "status": "missing"
      },
@@ -371,9 +531,23 @@
        "keyword": "hai trăm tám mươi bốn",
        "gloss": "284 mẫu năm 1986",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 12.88,
-       "start": 12.28
+       "timing": "aligned-approx",
+       "keyword_est": 13.7,
+       "start": 13.4,
+       "box": [
+        [
+         0.944,
+         0.202,
+         0.974,
+         0.354
+        ],
+        [
+         0.017,
+         0.39,
+         0.087,
+         0.543
+        ]
+       ]
       }
      ],
      "density": "thưa",
@@ -381,28 +555,47 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 11.41
+       "at": 12.08
       },
       {
        "sound": "pen",
-       "at": 12.28,
+       "at": 12.18,
+       "dur": 0.6,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 13.08,
+       "dur": 0.45,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 13.4,
        "dur": 0.5
+      },
+      {
+       "sound": "pen",
+       "at": 13.7,
+       "dur": 0.6,
+       "ink": true
       }
      ],
      "flags": [
-      "e50 ảnh minh hoạ giai đoạn \"284 mẫu\": nhãn \"minh hoạ\"; Flightmaster thập niên 1970 (tên file), không phải mẫu còn lại sau cắt; ảnh trông như chụp lại từ trang in, rủi ro bản quyền ảnh gốc chưa xác minh"
+      "e50 ảnh minh hoạ giai đoạn \"284 mẫu\": nhãn \"minh hoạ\"; Flightmaster thập niên 1970 (tên file), không phải mẫu còn lại sau cắt; ảnh trông như chụp lại từ trang in, rủi ro bản quyền ảnh gốc chưa xác minh",
+      "căn từ ASR (mlx-whisper)"
      ],
      "lands": [
       {
        "evidence": "e50",
-       "at": 11.41
+       "at": 12.08
       }
      ],
      "clear": [
       {
        "evidence": "e49",
        "how": "fade",
-       "at": 11.41
+       "at": 12.08
       }
      ],
      "desk": [
@@ -420,7 +613,10 @@
      ],
      "labels": {
       "e50": "minh hoạ"
-     }
+     },
+     "label_for": [
+      "e50"
+     ]
     },
     {
      "id": "05-6",
@@ -435,8 +631,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_006.mp3",
-      "start": 14.64,
-      "dur": 1.69,
+      "start": 15.42,
+      "dur": 1.63,
       "estimated": true,
       "status": "missing"
      },
@@ -450,7 +646,14 @@
      "marks": [],
      "density": "thưa",
      "camera": "out",
-     "sfx": [],
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 16.37,
+       "dur": 0.6,
+       "ink": true
+      }
+     ],
      "flags": [],
      "lands": [],
      "clear": [],
@@ -482,8 +685,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_007.mp3",
-      "start": 16.85,
-      "dur": 2.26,
+      "start": 17.57,
+      "dur": 2.74,
       "estimated": true,
       "status": "missing"
      },
@@ -509,9 +712,23 @@
        "keyword": "có lãi",
        "gloss": "có lãi năm 1986",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 18.71,
-       "start": 18.11
+       "timing": "aligned",
+       "keyword_est": 19.55,
+       "start": 19.25,
+       "box": [
+        [
+         0.826,
+         0.574,
+         0.974,
+         0.726
+        ],
+        [
+         0.017,
+         0.758,
+         0.06,
+         0.91
+        ]
+       ]
       }
      ],
      "density": "thưa",
@@ -519,32 +736,39 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 16.85
-      },
-      {
-       "sound": "pen",
-       "at": 18.11,
-       "dur": 0.5
+       "at": 17.57
       },
       {
        "sound": "tick",
-       "at": 16.95
+       "at": 17.67
+      },
+      {
+       "sound": "pen",
+       "at": 19.25,
+       "dur": 0.5
       }
      ],
      "flags": [
-      "e52 ảnh minh hoạ giai đoạn \"có lãi\": nhãn \"minh hoạ\"; Speedmaster cơ, ghi \"circa 1978\" ở tên file và chú thích người đăng (ảnh của một cửa hàng đồ cổ, 900×900); chọn mẫu cơ, không dùng quartz để không đọc ngược ý \"quartz không phải nguyên nhân\""
+      "e52 ảnh minh hoạ giai đoạn \"có lãi\": nhãn \"minh hoạ\"; Speedmaster cơ, ghi \"circa 1978\" ở tên file và chú thích người đăng (ảnh của một cửa hàng đồ cổ, 900×900); chọn mẫu cơ, không dùng quartz để không đọc ngược ý \"quartz không phải nguyên nhân\"",
+      "căn từ ASR (mlx-whisper)"
      ],
      "lands": [
       {
        "evidence": "e52",
-       "at": 16.85
+       "at": 17.57
       }
      ],
      "clear": [
       {
        "evidence": "e50",
        "how": "fade",
-       "at": 16.85
+       "at": 17.57
+      },
+      {
+       "evidence": "gCut",
+       "at": 17.57,
+       "how": "fade",
+       "ink": true
       }
      ],
      "desk": [
@@ -555,7 +779,10 @@
      "ink_plan": [],
      "labels": {
       "e52": "minh hoạ"
-     }
+     },
+     "label_for": [
+      "e52"
+     ]
     },
     {
      "id": "05-8",
@@ -571,8 +798,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_008.mp3",
-      "start": 19.63,
-      "dur": 1.53,
+      "start": 20.83,
+      "dur": 1.62,
       "estimated": true,
       "status": "missing"
      },
@@ -596,9 +823,17 @@
        "keyword": "đầu tiên",
        "gloss": "lần đầu sau nhiều năm",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 19.86,
-       "start": 19.63
+       "timing": "aligned",
+       "keyword_est": 21.05,
+       "start": 20.83,
+       "box": [
+        [
+         0.07,
+         0.758,
+         0.591,
+         0.91
+        ]
+       ]
       }
      ],
      "density": "thưa",
@@ -606,11 +841,13 @@
      "sfx": [
       {
        "sound": "pen",
-       "at": 19.63,
+       "at": 20.83,
        "dur": 0.5
       }
      ],
-     "flags": [],
+     "flags": [
+      "căn từ ASR (mlx-whisper)"
+     ],
      "lands": [],
      "clear": [],
      "desk": [
@@ -635,8 +872,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_009.mp3",
-      "start": 21.69,
-      "dur": 7.4,
+      "start": 22.97,
+      "dur": 8.26,
       "estimated": true,
       "status": "missing"
      },
@@ -648,7 +885,7 @@
       "e09",
       "e65"
      ],
-     "label": "e09: ảnh 2022, không phải xưởng thập niên 1980",
+     "label": "ảnh 2022, không phải xưởng thập niên 1980",
      "refs": {
       "e09": "ref: 2022, CC BY-SA 4.0 (Wikimedia Commons)",
       "e65": "ref: Donzé, Neuchâtel 2011 (PDF tiếng Pháp)"
@@ -662,9 +899,17 @@
        "keyword": "Omega",
        "gloss": "Omega (nhà máy Biel)",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 22.25,
-       "start": 21.79
+       "timing": "aligned",
+       "keyword_est": 23.69,
+       "start": 23.39,
+       "box": [
+        [
+         0.465,
+         0.355,
+         0.71,
+         0.41
+        ]
+       ]
       },
       {
        "evidence": "e65",
@@ -674,9 +919,17 @@
        "keyword": "ETA",
        "gloss": "Omega và Longines từ nay phải mua máy của Eta SA",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 26.1,
-       "start": 25.1
+       "timing": "aligned",
+       "keyword_est": 27.65,
+       "start": 27.35,
+       "box": [
+        [
+         0.189,
+         0.417,
+         0.769,
+         0.583
+        ]
+       ]
       }
      ],
      "density": "thưa",
@@ -684,48 +937,49 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 21.69
-      },
-      {
-       "sound": "paper",
-       "at": 22.39
+       "at": 22.97
       },
       {
        "sound": "pen",
-       "at": 21.79,
+       "at": 23.39,
        "dur": 0.5
       },
       {
+       "sound": "paper",
+       "at": 23.67
+      },
+      {
        "sound": "pen",
-       "at": 25.1,
+       "at": 27.35,
        "dur": 0.5
       }
      ],
      "flags": [
       "e09 ảnh 2022 (cánh kính là công trình sau): nhãn tay \"không phải xưởng thập niên 1980\" hiện cùng lúc ảnh rơi",
       "e65 (Donzé tr. 14) chứng minh Omega và Longines là hai hãng \"du groupe\", thôi làm máy tại chỗ, phải mua của Eta SA (c41); không có câu nào trên trang nói thẳng \"ETA cùng tập đoàn với Omega\": phần \"cùng tập đoàn\" của ETA đi theo c41/c13 và \"entre les sociétés du groupe\" ở dòng 4",
-      "e07 (ETA, ảnh 2009) chuyển sang 05-12"
+      "e07 (ETA, ảnh 2009) chuyển sang 05-12",
+      "căn từ ASR (mlx-whisper)"
      ],
      "lands": [
       {
        "evidence": "e09",
-       "at": 21.69
+       "at": 22.97
       },
       {
        "evidence": "e65",
-       "at": 22.39
+       "at": 23.67
       }
      ],
      "clear": [
       {
        "evidence": "e38",
        "how": "fade",
-       "at": 21.69
+       "at": 22.97
       },
       {
        "evidence": "e52",
        "how": "fade",
-       "at": 21.69
+       "at": 22.97
       }
      ],
      "desk": [
@@ -736,7 +990,10 @@
      "ink_plan": [],
      "labels": {
       "e09": "ảnh 2022, không phải xưởng thập niên 1980"
-     }
+     },
+     "label_for": [
+      "e09"
+     ]
     },
     {
      "id": "05-10",
@@ -751,8 +1008,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_010.mp3",
-      "start": 29.61,
-      "dur": 5.31,
+      "start": 31.75,
+      "dur": 5.24,
       "estimated": true,
       "status": "missing"
      },
@@ -778,9 +1035,17 @@
        "keyword": "một chín tám lăm",
        "gloss": "Omega ngừng làm ébauche, quyết định năm 1985",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 31.27,
-       "start": 30.67
+       "timing": "aligned-approx",
+       "keyword_est": 33.45,
+       "start": 33.15,
+       "box": [
+        [
+         0.088,
+         0.817,
+         0.672,
+         0.983
+        ]
+       ]
       },
       {
        "evidence": "e66",
@@ -790,9 +1055,17 @@
        "keyword": "năm sau",
        "gloss": "190 trên 545 nhân viên sang Eta SA năm sau",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 32.38,
-       "start": 31.78
+       "timing": "aligned",
+       "keyword_est": 34.79,
+       "start": 34.49,
+       "box": [
+        [
+         0.019,
+         0.033,
+         0.624,
+         0.233
+        ]
+       ]
       }
      ],
      "density": "thưa",
@@ -800,34 +1073,35 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 29.61
+       "at": 31.75
       },
       {
        "sound": "pen",
-       "at": 30.67,
+       "at": 33.15,
        "dur": 0.5
       },
       {
        "sound": "pen",
-       "at": 31.78,
+       "at": 34.49,
        "dur": 0.5
       }
      ],
      "flags": [
       "e66 hiện 190/545 (34,9%) mà lời chỉ nói \"một phần nhân viên\": ảnh nói nhiều hơn lời, không nét nào đọc số; \"transfert de 190 de\" dở dang ở e65, nối sang e66",
-      "nguồn gốc của Donzé là Journal de Genève 12.11.1985 (chú thích 34), chưa mở; kênh dẫn \"theo Donzé\" (đã nói trong câu)"
+      "nguồn gốc của Donzé là Journal de Genève 12.11.1985 (chú thích 34), chưa mở; kênh dẫn \"theo Donzé\" (đã nói trong câu)",
+      "căn từ ASR (mlx-whisper)"
      ],
      "lands": [
       {
        "evidence": "e66",
-       "at": 29.61
+       "at": 31.75
       }
      ],
      "clear": [
       {
        "evidence": "e09",
        "how": "fade",
-       "at": 29.61
+       "at": 31.75
       }
      ],
      "desk": [
@@ -850,8 +1124,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_011.mp3",
-      "start": 35.44,
-      "dur": 5.93,
+      "start": 37.51,
+      "dur": 6.28,
       "estimated": true,
       "status": "missing"
      },
@@ -877,9 +1151,23 @@
        "keyword": "cùng tập đoàn",
        "gloss": "Omega và Longines cùng nhóm (du groupe)",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 36.3,
-       "start": 35.64
+       "timing": "aligned",
+       "keyword_est": 38.37,
+       "start": 38.07,
+       "box": [
+        [
+         0.907,
+         0.017,
+         0.979,
+         0.183
+        ],
+        [
+         0.019,
+         0.217,
+         0.102,
+         0.383
+        ]
+       ]
       },
       {
        "evidence": "e66",
@@ -889,9 +1177,17 @@
        "keyword": "dần quản",
        "gloss": "Longines: ETA giám sát 1984, làm ébauche 1986",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 38.45,
-       "start": 37.45
+       "timing": "aligned",
+       "keyword_est": 41.55,
+       "start": 41.25,
+       "box": [
+        [
+         0.019,
+         0.267,
+         0.675,
+         0.467
+        ]
+       ]
       }
      ],
      "density": "thưa",
@@ -899,24 +1195,27 @@
      "sfx": [
       {
        "sound": "pen",
-       "at": 35.64,
+       "at": 38.07,
        "dur": 0.5
       },
       {
        "sound": "pen",
-       "at": 37.45,
+       "at": 41.25,
        "dur": 0.5
       }
      ],
      "flags": [
       "e66 nêu thêm 1984/1986/1988 (và 1988 sau mốc có lãi của Omega) mà lời không nói: ảnh nói nhiều hơn lời, nét gạch dừng ở 1986, không chạm 1988",
-      "e18 (ảnh bay 1925) bỏ khỏi chương theo chủ kênh (2026-12-16)"
+      "e18 (ảnh bay 1925) bỏ khỏi chương theo chủ kênh (2026-12-16)",
+      "căn từ ASR (mlx-whisper)"
      ],
      "desk": [
       "e65",
       "e66"
      ],
-     "focus": "e66"
+     "focus": "e66",
+     "clear": [],
+     "lands": []
     },
     {
      "id": "05-12",
@@ -931,8 +1230,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_012.mp3",
-      "start": 41.89,
-      "dur": 1.86,
+      "start": 44.31,
+      "dur": 2.03,
       "estimated": true,
       "status": "missing"
      },
@@ -943,7 +1242,7 @@
      "evidence": [
       "e07"
      ],
-     "label": "e07: ảnh 2009, không phải xưởng thập niên 1980",
+     "label": "ảnh 2009, không phải xưởng thập niên 1980",
      "refs": {
       "e07": "ref: landrit.jan.kenan, 2009, CC BY-SA 3.0 (Wikimedia Commons)"
      },
@@ -956,9 +1255,17 @@
        "keyword": "bán bộ máy",
        "gloss": "chữ ETA (nhà máy)",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 42.12,
-       "start": 41.95
+       "timing": "aligned",
+       "keyword_est": 44.65,
+       "start": 44.35,
+       "box": [
+        [
+         0.895,
+         0.155,
+         1.0,
+         0.64
+        ]
+       ]
       }
      ],
      "density": "thưa",
@@ -966,34 +1273,60 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 41.89
+       "at": 44.31
       },
       {
        "sound": "pen",
-       "at": 41.95,
+       "at": 44.31,
+       "dur": 0.4,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 44.35,
        "dur": 0.5
+      },
+      {
+       "sound": "pen",
+       "at": 44.65,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 44.81,
+       "dur": 0.8,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 45.81,
+       "dur": 0.5,
+       "ink": true
       }
      ],
      "flags": [
       "nét ETA bắt đầu 0,06 s sau khi ảnh rơi và 0,17 s trước từ khoá ước lượng \"bán\" (từ \"ETA\" là từ đầu câu, không kịp trước): chấp nhận vì ảnh chỉ nêu tên; căn lại bằng words.json",
-      "ảnh e07 chỉ nêu tên ETA, nhãn tay \"không phải xưởng thập niên 1980\"; \"hãng khác\" chỉ có trên giấy (c43): e67 (câu sau) nói \"vente de mouvements … pour le SG\", không nêu ETA, không nêu hãng nhận"
+      "ảnh e07 chỉ nêu tên ETA, nhãn tay \"không phải xưởng thập niên 1980\"; \"hãng khác\" chỉ có trên giấy (c43): e67 (câu sau) nói \"vente de mouvements … pour le SG\", không nêu ETA, không nêu hãng nhận",
+      "căn từ ASR (mlx-whisper)",
+      "nét vẽ: nhóm gHub (mực độc lập trên giấy)"
      ],
      "lands": [
       {
        "evidence": "e07",
-       "at": 41.89
+       "at": 44.31
       }
      ],
      "clear": [
       {
        "evidence": "e65",
        "how": "fade",
-       "at": 41.89
+       "at": 44.31
       },
       {
        "evidence": "e66",
        "how": "fade",
-       "at": 41.89
+       "at": 44.31
       }
      ],
      "desk": [
@@ -1010,7 +1343,122 @@
      ],
      "labels": {
       "e07": "ảnh 2009, không phải xưởng thập niên 1980"
-     }
+     },
+     "label_for": [
+      "e07"
+     ],
+     "ink": [
+      {
+       "id": "gHub",
+       "start": 44.31,
+       "w": 960,
+       "h": 560,
+       "items": [
+        {
+         "k": "text",
+         "text": "ETA",
+         "x": -300,
+         "y": -150,
+         "s": 84,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 44.31,
+         "t1": 44.71
+        },
+        {
+         "k": "text",
+         "text": "bán máy",
+         "x": -50,
+         "y": -225,
+         "s": 44,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 44.65,
+         "t1": 45.15
+        },
+        {
+         "k": "arrow",
+         "c": "black",
+         "from": [
+          -170,
+          -150
+         ],
+         "to": [
+          100,
+          -150
+         ],
+         "t0": 44.81,
+         "t1": 45.61
+        },
+        {
+         "k": "text",
+         "text": "hãng khác",
+         "x": 290,
+         "y": -150,
+         "s": 56,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 45.81,
+         "t1": 46.31
+        },
+        {
+         "k": "text",
+         "text": "dồn làm máy về một chỗ",
+         "x": 0,
+         "y": -10,
+         "s": 50,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 55.83,
+         "t1": 57.13
+        },
+        {
+         "k": "arrow",
+         "c": "red",
+         "from": [
+          0,
+          30
+         ],
+         "to": [
+          0,
+          100
+         ],
+         "t0": 57.13,
+         "t1": 57.53
+        },
+        {
+         "k": "text",
+         "text": "doanh thu thật",
+         "x": 0,
+         "y": 175,
+         "s": 64,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 57.73,
+         "t1": 58.63
+        },
+        {
+         "k": "wave",
+         "c": "red",
+         "from": [
+          -230,
+          215
+         ],
+         "to": [
+          230,
+          215
+         ],
+         "t0": 58.58,
+         "t1": 58.98
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "05-13",
@@ -1025,8 +1473,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_013.mp3",
-      "start": 44.27,
-      "dur": 8.93,
+      "start": 46.87,
+      "dur": 7.34,
       "estimated": true,
       "status": "missing"
      },
@@ -1050,9 +1498,17 @@
        "keyword": "gần mười tám phần trăm",
        "gloss": "326 triệu franc, 17,9% doanh thu hợp nhất",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 46.92,
-       "start": 46.3
+       "timing": "aligned",
+       "keyword_est": 48.73,
+       "start": 48.43,
+       "box": [
+        [
+         0.149,
+         0.529,
+         0.489,
+         0.743
+        ]
+       ]
       },
       {
        "evidence": "e67",
@@ -1062,9 +1518,17 @@
        "keyword": "phi kim loại",
        "gloss": "tương đương xuất khẩu đồng hồ phi kim loại cùng năm",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 50.84,
-       "start": 49.84
+       "timing": "aligned",
+       "keyword_est": 52.45,
+       "start": 52.15,
+       "box": [
+        [
+         0.019,
+         0.779,
+         0.979,
+         0.993
+        ]
+       ]
       }
      ],
      "density": "thưa",
@@ -1072,33 +1536,34 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 44.27
+       "at": 46.87
       },
       {
        "sound": "pen",
-       "at": 46.3,
+       "at": 48.43,
        "dur": 0.5
       },
       {
        "sound": "pen",
-       "at": 49.84,
+       "at": 52.15,
        "dur": 0.5
       }
      ],
      "flags": [
-      "e67 nói \"326 millions\" (lời chỉ nói \"gần mười tám phần trăm\"); \"doanh thu tập đoàn\" khớp \"chiffre d'affaires consolidé\"; chủ ngữ của trang là \"la vente de mouvements … pour le SG\", không nêu riêng ETA; ảnh ghi \"(Swatch)\" mà lời nói \"phi kim loại\" (đúng như c43; hạn chế e62/e63 áp dụng cho số xuất khẩu này)"
+      "e67 nói \"326 millions\" (lời chỉ nói \"gần mười tám phần trăm\"); \"doanh thu tập đoàn\" khớp \"chiffre d'affaires consolidé\"; chủ ngữ của trang là \"la vente de mouvements … pour le SG\", không nêu riêng ETA; ảnh ghi \"(Swatch)\" mà lời nói \"phi kim loại\" (đúng như c43; hạn chế e62/e63 áp dụng cho số xuất khẩu này)",
+      "căn từ ASR (mlx-whisper)"
      ],
      "lands": [
       {
        "evidence": "e67",
-       "at": 44.27
+       "at": 46.87
       }
      ],
      "clear": [
       {
        "evidence": "e07",
        "how": "fade",
-       "at": 44.27
+       "at": 46.87
       }
      ],
      "desk": [
@@ -1120,11 +1585,10 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_014.mp3",
-      "start": 53.73,
-      "dur": 3.45,
+      "start": 54.73,
+      "dur": 4.3,
       "estimated": true,
-      "status": "missing",
-      "stale": true
+      "status": "missing"
      },
      "est": {
       "start": 53.73,
@@ -1136,7 +1600,32 @@
      "marks": [],
      "density": "thưa",
      "camera": "ink",
-     "sfx": [],
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 55.83,
+       "dur": 1.3,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 57.13,
+       "dur": 0.4,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 57.73,
+       "dur": 0.9,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 58.58,
+       "dur": 0.4,
+       "ink": true
+      }
+     ],
      "flags": [
       "chữ đã đổi (chủ kênh yêu cầu, 2026-12-16): ý là dồn việc làm máy về ETA cũng tạo ra nguồn doanh thu; Donzé nói \"la vente de mouvements est … une source importante de revenus pour le SG\" (e67) và việc dồn sản xuất về Eta SA (e65); nối \"dồn → doanh thu\" là nhận định của người kể (\"theo mình\"), không phải câu của Donzé; render lại s_014.mp3"
      ],
@@ -1170,11 +1659,10 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_015.mp3",
-      "start": 57.7,
-      "dur": 6.55,
+      "start": 59.55,
+      "dur": 6.86,
       "estimated": true,
-      "status": "missing",
-      "stale": true
+      "status": "missing"
      },
      "est": {
       "start": 57.7,
@@ -1196,9 +1684,17 @@
        "keyword": "nhà tư vấn",
        "gloss": "chỉ là cố vấn cho các ngân hàng",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 60.13,
-       "start": 59.53
+       "timing": "aligned",
+       "keyword_est": 62.45,
+       "start": 62.15,
+       "box": [
+        [
+         0.074,
+         0.457,
+         0.541,
+         0.724
+        ]
+       ]
       },
       {
        "evidence": "e46",
@@ -1208,9 +1704,23 @@
        "keyword": "đa số vốn",
        "gloss": "1985 cùng nhà đầu tư nắm đa số vốn tập đoàn đã hợp nhất",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 62.95,
-       "start": 61.95
+       "timing": "aligned",
+       "keyword_est": 65.07,
+       "start": 64.77,
+       "box": [
+        [
+         0.592,
+         0.457,
+         0.908,
+         0.724
+        ],
+        [
+         0.036,
+         0.771,
+         0.93,
+         1.038
+        ]
+       ]
       }
      ],
      "density": "thưa",
@@ -1218,34 +1728,41 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 57.7
+       "at": 59.55
       },
       {
        "sound": "pen",
-       "at": 59.53,
+       "at": 62.15,
        "dur": 0.5
       },
       {
        "sound": "pen",
-       "at": 61.95,
+       "at": 64.77,
        "dur": 0.5
       }
      ],
      "flags": [
       "e46 tiếng Đức, 672×105 px (nhỏ, phóng ~1,6× lên 1080): nét kèm gloss; chữ có thể mềm ở 9:16, nên kiểm trên điện thoại",
-      "chữ đã đổi (chủ kênh chọn, 2026-12-16): \"nhà tư vấn cho các ngân hàng\" khớp e46 \"Berater für die Banken\"; render lại s_015.mp3"
+      "chữ đã đổi (chủ kênh chọn, 2026-12-16): \"nhà tư vấn cho các ngân hàng\" khớp e46 \"Berater für die Banken\"; render lại s_015.mp3",
+      "căn từ ASR (mlx-whisper)"
      ],
      "lands": [
       {
        "evidence": "e46",
-       "at": 57.7
+       "at": 59.55
       }
      ],
      "clear": [
       {
        "evidence": "e67",
        "how": "fade",
-       "at": 57.7
+       "at": 59.55
+      },
+      {
+       "evidence": "gHub",
+       "at": 59.55,
+       "how": "fade",
+       "ink": true
       }
      ],
      "desk": [
@@ -1269,8 +1786,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_016.mp3",
-      "start": 64.77,
-      "dur": 6.27,
+      "start": 66.93,
+      "dur": 5.93,
       "estimated": true,
       "status": "missing"
      },
@@ -1294,9 +1811,23 @@
        "keyword": "lãnh đạo",
        "gloss": "laudatio 1996: 1986 được bổ nhiệm chủ tịch",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 65.45,
-       "start": 64.87
+       "timing": "aligned",
+       "keyword_est": 67.51,
+       "start": 67.21,
+       "box": [
+        [
+         0.605,
+         0.66,
+         0.928,
+         0.744
+        ],
+        [
+         0.064,
+         0.745,
+         0.554,
+         0.83
+        ]
+       ]
       }
      ],
      "density": "thưa",
@@ -1304,22 +1835,54 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 64.77
+       "at": 66.93
       },
       {
        "sound": "pen",
-       "at": 64.87,
+       "at": 67.21,
        "dur": 0.5
+      },
+      {
+       "sound": "pen",
+       "at": 69.83,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 70.91,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 71.48,
+       "dur": 0.3,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 71.53,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 71.95,
+       "dur": 0.5,
+       "ink": true
       }
      ],
      "flags": [
       "thiếu ảnh: phía \"một chín tám lăm\" là trang lịch sử của hãng (c19). Đã thử tìm (2026-12-16) và không tìm được ảnh dùng được: trang swatchgroup.com/en/founder mở được nhưng chỉ ghi Chairman and Delegate từ 1986; mục 1985 ở trang lịch sử không mở được bằng URL thử và không chụp được. e39 chỉ chứng minh phía 1986 và cho thấy 1985 là năm mua đa số vốn, hai mốc khớp nhau, nên \"lệch\" chỉ nằm ở giấy mực (từ c19): chủ kênh chọn giữ e39 với gloss \"laudatio 1996: 1986\"",
-      "e39 là tiếng Pháp, nét kèm gloss; câu \"dépouille de leurs archaïsmes\" là lời khen, không pick"
+      "e39 là tiếng Pháp, nét kèm gloss; câu \"dépouille de leurs archaïsmes\" là lời khen, không pick",
+      "căn từ ASR (mlx-whisper)",
+      "nét vẽ: nhóm gYear (mực độc lập trên giấy)"
      ],
      "lands": [
       {
        "evidence": "e39",
-       "at": 64.77
+       "at": 66.93
       }
      ],
      "clear": [],
@@ -1336,7 +1899,77 @@
        "until": "05-16"
       }
      ],
-     "labels": {}
+     "labels": {},
+     "ink": [
+      {
+       "id": "gYear",
+       "start": 66.93,
+       "w": 960,
+       "h": 300,
+       "items": [
+        {
+         "k": "text",
+         "text": "trang hãng",
+         "x": -250,
+         "y": -110,
+         "s": 40,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 69.83,
+         "t1": 70.33
+        },
+        {
+         "k": "text",
+         "text": "1985",
+         "x": -250,
+         "y": -20,
+         "s": 90,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 70.91,
+         "t1": 71.41
+        },
+        {
+         "k": "text",
+         "text": "≠",
+         "x": 0,
+         "y": -20,
+         "s": 90,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 71.48,
+         "t1": 71.78
+        },
+        {
+         "k": "text",
+         "text": "laudatio 1996",
+         "x": 210,
+         "y": -110,
+         "s": 40,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 71.53,
+         "t1": 72.03
+        },
+        {
+         "k": "text",
+         "text": "1986",
+         "x": 210,
+         "y": -20,
+         "s": 90,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 71.95,
+         "t1": 72.45
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "05-17",
@@ -1349,8 +1982,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_017.mp3",
-      "start": 71.56,
-      "dur": 2.2,
+      "start": 73.38,
+      "dur": 2.13,
       "estimated": true,
       "status": "missing"
      },
@@ -1364,10 +1997,26 @@
      "marks": [],
      "density": "thưa",
      "camera": "ink",
-     "sfx": [],
-     "flags": [],
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 73.68,
+       "dur": 1.5,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "nét vẽ: nhóm gHayek (mực độc lập trên giấy)"
+     ],
      "lands": [],
-     "clear": [],
+     "clear": [
+      {
+       "evidence": "gYear",
+       "at": 73.38,
+       "how": "fade",
+       "ink": true
+      }
+     ],
      "desk": [
       "e46",
       "e39"
@@ -1381,7 +2030,55 @@
        "until": "05-18"
       }
      ],
-     "labels": {}
+     "labels": {},
+     "ink": [
+      {
+       "id": "gHayek",
+       "start": 73.38,
+       "w": 960,
+       "h": 420,
+       "items": [
+        {
+         "k": "text",
+         "text": "Hayek ký cắt mẫu?",
+         "x": 0,
+         "y": -70,
+         "s": 66,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 73.68,
+         "t1": 75.18
+        },
+        {
+         "k": "text",
+         "text": "chưa có nguồn nào nói vậy",
+         "x": 0,
+         "y": 90,
+         "s": 50,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 76.48,
+         "t1": 77.88
+        },
+        {
+         "k": "wave",
+         "c": "red",
+         "from": [
+          -330,
+          128
+         ],
+         "to": [
+          330,
+          128
+         ],
+         "t0": 77.93,
+         "t1": 78.43
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "05-18",
@@ -1394,7 +2091,7 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_018.mp3",
-      "start": 74.28,
+      "start": 76.03,
       "dur": 3.33,
       "estimated": true,
       "status": "missing"
@@ -1409,7 +2106,20 @@
      "marks": [],
      "density": "thưa",
      "camera": "ink",
-     "sfx": [],
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 76.48,
+       "dur": 1.4,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 77.93,
+       "dur": 0.5,
+       "ink": true
+      }
+     ],
      "flags": [
       "câu giới hạn nguồn (không claim): thiếu \"theo mình\" không áp dụng vì là kind fact; nếu chủ kênh muốn coi là ý kiến, đổi kind và mực"
      ],
@@ -1441,8 +2151,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_019.mp3",
-      "start": 78.14,
-      "dur": 1.75,
+      "start": 79.88,
+      "dur": 2.38,
       "estimated": true,
       "status": "missing"
      },
@@ -1453,7 +2163,7 @@
      "evidence": [],
      "label": null,
      "refs": {
-      "e38": "ref: Donzé, Neuchâtel 2011 (PDF tiếng Pháp)"
+      "e38@2": "ref: Donzé, Neuchâtel 2011 (PDF tiếng Pháp)"
      },
      "marks": [],
      "density": "thưa",
@@ -1461,34 +2171,47 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 78.14
+       "at": 79.88
+      },
+      {
+       "sound": "pen",
+       "at": 80.78,
+       "dur": 1.1,
+       "ink": true
       }
      ],
      "flags": [
-      "e38 rơi lại một câu trước câu dùng nó (05-20), được phép (sớm tối đa một câu)"
+      "e38 rơi lại một câu trước câu dùng nó (05-20), được phép (sớm tối đa một câu)",
+      "nét vẽ: nhóm gWhy (mực độc lập trên giấy)"
      ],
      "lands": [
       {
-       "evidence": "e38",
-       "at": 78.14
+       "evidence": "e38@2",
+       "at": 79.88
       }
      ],
      "clear": [
       {
        "evidence": "e46",
        "how": "fade",
-       "at": 78.14
+       "at": 79.88
       },
       {
        "evidence": "e39",
        "how": "fade",
-       "at": 78.14
+       "at": 79.88
+      },
+      {
+       "evidence": "gHayek",
+       "at": 79.88,
+       "how": "fade",
+       "ink": true
       }
      ],
      "desk": [
-      "e38"
+      "e38@2"
      ],
-     "focus": "e38",
+     "focus": "e38@2",
      "ink_plan": [
       {
        "id": "gWhy",
@@ -1497,7 +2220,117 @@
        "until": "05-19"
       }
      ],
-     "labels": {}
+     "labels": {},
+     "ink": [
+      {
+       "id": "gWhy",
+       "start": 79.88,
+       "w": 960,
+       "h": 560,
+       "items": [
+        {
+         "k": "text",
+         "text": "vì sao có lãi?",
+         "x": 0,
+         "y": -225,
+         "s": 60,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 80.78,
+         "t1": 81.88
+        },
+        {
+         "k": "text",
+         "text": "giảm số mẫu",
+         "x": -250,
+         "y": -125,
+         "s": 54,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 83.88,
+         "t1": 84.68
+        },
+        {
+         "k": "text",
+         "text": "+ hợp lý hoá",
+         "x": -250,
+         "y": -50,
+         "s": 50,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 85.38,
+         "t1": 86.18
+        },
+        {
+         "k": "arrow",
+         "c": "black",
+         "from": [
+          -30,
+          -85
+         ],
+         "to": [
+          110,
+          -85
+         ],
+         "t0": 85.98,
+         "t1": 86.38
+        },
+        {
+         "k": "text",
+         "text": "có lãi",
+         "x": 260,
+         "y": -85,
+         "s": 64,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 86.28,
+         "t1": 86.73
+        },
+        {
+         "k": "text",
+         "text": "nghiêng về: cắt mẫu",
+         "x": 0,
+         "y": 75,
+         "s": 54,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 87.45,
+         "t1": 88.65
+        },
+        {
+         "k": "wave",
+         "c": "red",
+         "from": [
+          -290,
+          105
+         ],
+         "to": [
+          290,
+          105
+         ],
+         "t0": 88.75,
+         "t1": 89.15
+        },
+        {
+         "k": "text",
+         "text": "Swatch cứu ngành?",
+         "x": 0,
+         "y": 195,
+         "s": 54,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 89.35,
+         "t1": 90.35
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "05-20",
@@ -1513,8 +2346,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_020.mp3",
-      "start": 80.41,
-      "dur": 3.5,
+      "start": 82.78,
+      "dur": 3.95,
       "estimated": true,
       "status": "missing"
      },
@@ -1523,73 +2356,126 @@
       "dur": 3.5
      },
      "evidence": [
-      "e38",
-      "e68"
+      "e38@2",
+      "e68@2"
      ],
      "label": null,
      "refs": {
-      "e38": "ref: Donzé, Neuchâtel 2011 (PDF tiếng Pháp)",
-      "e68": "ref: Donzé, Neuchâtel 2011 (PDF tiếng Pháp)"
+      "e38@2": "ref: Donzé, Neuchâtel 2011 (PDF tiếng Pháp)",
+      "e68@2": "ref: Donzé, Neuchâtel 2011 (PDF tiếng Pháp)"
      },
      "marks": [
       {
-       "evidence": "e38",
+       "evidence": "e38@2",
        "type": "underline",
        "target": "\"Cette réorganisation de l'offre permet à Omega de devenir bénéficiaire en 1986\" (dòng 4–5 của đoạn, ngay sau câu \"…à une centaine de modèles différents pour la fin de l'année\")",
        "ink": "black",
        "keyword": "giảm số mẫu",
        "gloss": "việc tổ chức lại danh mục sản phẩm cho Omega có lãi năm 1986",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 81.54,
-       "start": 80.94
+       "timing": "aligned",
+       "keyword_est": 84.16,
+       "start": 83.86,
+       "box": [
+        [
+         0.254,
+         0.574,
+         0.974,
+         0.726
+        ],
+        [
+         0.017,
+         0.758,
+         0.06,
+         0.91
+        ]
+       ]
       },
       {
-       "evidence": "e68",
+       "evidence": "e68@2",
        "type": "underline",
        "target": "\"une réduction drastique du nombre de modèles, une rationalisation qui permet à l'entreprise de redevenir rentable vers 1986\" (cuối dòng 2 đến dòng 4 của ảnh, một nét ba dòng)",
        "ink": "black",
        "keyword": "hợp lý hoá",
        "gloss": "giảm mạnh số mẫu + rationalisation giúp Omega có lãi khoảng 1986",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 82.8,
-       "start": 82.2
+       "timing": "aligned",
+       "keyword_est": 85.62,
+       "start": 85.32,
+       "box": [
+        [
+         0.467,
+         0.528,
+         0.979,
+         0.736
+        ],
+        [
+         0.019,
+         0.778,
+         0.301,
+         0.986
+        ]
+       ]
       }
      ],
      "density": "thưa",
      "camera": "in",
      "sfx": [
       {
-       "sound": "pen",
-       "at": 80.94,
-       "dur": 0.5
-      },
-      {
        "sound": "paper",
-       "at": 81.11
+       "at": 83.48
       },
       {
        "sound": "pen",
-       "at": 82.2,
+       "at": 83.86,
        "dur": 0.5
+      },
+      {
+       "sound": "pen",
+       "at": 83.88,
+       "dur": 0.8,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 85.32,
+       "dur": 0.5
+      },
+      {
+       "sound": "pen",
+       "at": 85.38,
+       "dur": 0.8,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 85.98,
+       "dur": 0.4,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 86.28,
+       "dur": 0.45,
+       "ink": true
       }
      ],
      "flags": [
-      "e38 chứng minh vế \"giảm số mẫu\" (\"réorganisation de l'offre … bénéficiaire en 1986\"); e68 chứng minh vế \"hợp lý hoá\" (\"une rationalisation qui permet à l'entreprise de redevenir rentable vers 1986\"): hai trang của cùng Donzé, một nguồn; e68 nói \"vers 1986\", e38 nói \"en 1986\"; e38 còn hiện \"En octobre 1987 … une centaine de modèles\" cạnh vùng pick, câu không nói, nét không chạm vào dòng ấy"
+      "e38 chứng minh vế \"giảm số mẫu\" (\"réorganisation de l'offre … bénéficiaire en 1986\"); e68 chứng minh vế \"hợp lý hoá\" (\"une rationalisation qui permet à l'entreprise de redevenir rentable vers 1986\"): hai trang của cùng Donzé, một nguồn; e68 nói \"vers 1986\", e38 nói \"en 1986\"; e38 còn hiện \"En octobre 1987 … une centaine de modèles\" cạnh vùng pick, câu không nói, nét không chạm vào dòng ấy",
+      "căn từ ASR (mlx-whisper)"
      ],
      "lands": [
       {
-       "evidence": "e68",
-       "at": 81.11
+       "evidence": "e68@2",
+       "at": 83.48
       }
      ],
      "clear": [],
      "desk": [
-      "e38",
-      "e68"
+      "e38@2",
+      "e68@2"
      ],
-     "focus": "e68",
+     "focus": "e68@2",
      "ink_plan": [
       {
        "id": "gWhy",
@@ -1613,8 +2499,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_021.mp3",
-      "start": 84.43,
-      "dur": 3.9,
+      "start": 87.25,
+      "dur": 3.15,
       "estimated": true,
       "status": "missing"
      },
@@ -1628,17 +2514,36 @@
      "marks": [],
      "density": "thưa",
      "camera": "ink",
-     "sfx": [],
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 87.45,
+       "dur": 1.2,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 88.75,
+       "dur": 0.4,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 89.35,
+       "dur": 1.0,
+       "ink": true
+      }
+     ],
      "flags": [
       "ý kiến thiếu \"theo mình\": câu nói \"Mình nghiêng về cách đọc đó\", ngôi thứ nhất; chủ kênh quyết giữ nguyên (2026-12-16, review kế hoạch); 05-14, 05-24, 05-25 đã có \"theo mình\""
      ],
      "lands": [],
      "clear": [],
      "desk": [
-      "e38",
-      "e68"
+      "e38@2",
+      "e68@2"
      ],
-     "focus": "e68",
+     "focus": "e68@2",
      "ink_plan": [
       {
        "id": "gWhy",
@@ -1663,8 +2568,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_022.mp3",
-      "start": 88.85,
-      "dur": 8.42,
+      "start": 90.93,
+      "dur": 7.95,
       "estimated": true,
       "status": "missing"
      },
@@ -1678,19 +2583,46 @@
      "marks": [],
      "density": "thưa",
      "camera": "ink",
-     "sfx": [],
-     "flags": [],
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 91.43,
+       "dur": 1.2,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 96.03,
+       "dur": 1.2,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 97.23,
+       "dur": 1.2,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "nét vẽ: nhóm gLimit (mực độc lập trên giấy)"
+     ],
      "lands": [],
      "clear": [
       {
-       "evidence": "e38",
+       "evidence": "e38@2",
        "how": "fade",
-       "at": 88.85
+       "at": 90.93
       },
       {
-       "evidence": "e68",
+       "evidence": "e68@2",
        "how": "fade",
-       "at": 88.85
+       "at": 90.93
+      },
+      {
+       "evidence": "gWhy",
+       "at": 90.93,
+       "how": "fade",
+       "ink": true
       }
      ],
      "desk": [],
@@ -1703,7 +2635,53 @@
        "until": "05-23"
       }
      ],
-     "labels": {}
+     "labels": {},
+     "ink": [
+      {
+       "id": "gLimit",
+       "start": 90.93,
+       "w": 960,
+       "h": 420,
+       "items": [
+        {
+         "k": "text",
+         "text": "1 hãng · 1 nguồn",
+         "x": 0,
+         "y": -140,
+         "s": 62,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 91.43,
+         "t1": 92.63
+        },
+        {
+         "k": "text",
+         "text": "chưa phải bằng chứng",
+         "x": 0,
+         "y": -30,
+         "s": 52,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 96.03,
+         "t1": 97.23
+        },
+        {
+         "k": "text",
+         "text": "cùng năm ≠ vì cắt",
+         "x": 0,
+         "y": 80,
+         "s": 56,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 97.23,
+         "t1": 98.43
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "05-23",
@@ -1719,8 +2697,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_023.mp3",
-      "start": 97.79,
-      "dur": 4.8,
+      "start": 99.39,
+      "dur": 4.7,
       "estimated": true,
       "status": "missing"
      },
@@ -1744,34 +2722,63 @@
        "keyword": "Tissot",
        "gloss": "Tissot (nhà máy Le Locle)",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 99.03,
-       "start": 98.43
+       "timing": "aligned",
+       "keyword_est": 100.39,
+       "start": 100.09,
+       "box": [
+        [
+         0.14,
+         0.14,
+         0.325,
+         0.215
+        ]
+       ]
       }
      ],
      "density": "thưa",
-     "camera": "in",
+     "camera": "out",
      "sfx": [
       {
        "sound": "paper",
-       "at": 97.83
+       "at": 99.39
       },
       {
        "sound": "pen",
-       "at": 98.43,
+       "at": 100.09,
        "dur": 0.5
+      },
+      {
+       "sound": "pen",
+       "at": 100.29,
+       "dur": 1.0,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 102.19,
+       "dur": 0.7,
+       "ink": true
       }
      ],
      "flags": [
-      "e10 ảnh 2011 (nhãn tay \"không phải xưởng thập niên 1980\"), chỉ nêu tên Tissot; câu nói về cái không tìm được, ảnh không chứng minh gì; Longines không rơi ảnh mới (e18 đã dùng ở 05-11)"
+      "e10 ảnh 2011 (nhãn tay \"không phải xưởng thập niên 1980\"), chỉ nêu tên Tissot; câu nói về cái không tìm được, ảnh không chứng minh gì; Longines không rơi ảnh mới (e18 đã dùng ở 05-11)",
+      "căn từ ASR (mlx-whisper)",
+      "nét vẽ: nhóm gLimit2 (mực độc lập trên giấy)"
      ],
      "lands": [
       {
        "evidence": "e10",
-       "at": 97.83
+       "at": 99.39
       }
      ],
-     "clear": [],
+     "clear": [
+      {
+       "evidence": "gLimit",
+       "at": 99.39,
+       "how": "fade",
+       "ink": true
+      }
+     ],
      "desk": [
       "e10"
      ],
@@ -1786,7 +2793,44 @@
      ],
      "labels": {
       "e10": "ảnh 2011, không phải xưởng thập niên 1980"
-     }
+     },
+     "label_for": [
+      "e10"
+     ],
+     "ink": [
+      {
+       "id": "gLimit2",
+       "start": 99.39,
+       "w": 960,
+       "h": 240,
+       "items": [
+        {
+         "k": "text",
+         "text": "Tissot · Longines:",
+         "x": 0,
+         "y": -40,
+         "s": 54,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 100.29,
+         "t1": 101.29
+        },
+        {
+         "k": "text",
+         "text": "chưa có số",
+         "x": 0,
+         "y": 55,
+         "s": 62,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 102.19,
+         "t1": 102.89
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "05-24",
@@ -1802,8 +2846,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_024.mp3",
-      "start": 103.12,
-      "dur": 4.97,
+      "start": 104.61,
+      "dur": 4.65,
       "estimated": true,
       "status": "missing"
      },
@@ -1817,14 +2861,35 @@
      "marks": [],
      "density": "thưa",
      "camera": "out",
-     "sfx": [],
-     "flags": [],
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 106.91,
+       "dur": 0.6,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 107.51,
+       "dur": 1.4,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "nét vẽ: nhóm gLesson (mực độc lập trên giấy)"
+     ],
      "lands": [],
      "clear": [
       {
        "evidence": "e10",
        "how": "fade",
-       "at": 103.12
+       "at": 104.61
+      },
+      {
+       "evidence": "gLimit2",
+       "at": 104.61,
+       "how": "fade",
+       "ink": true
       }
      ],
      "desk": [],
@@ -1837,7 +2902,91 @@
        "until": "05-25"
       }
      ],
-     "labels": {}
+     "labels": {},
+     "ink": [
+      {
+       "id": "gLesson",
+       "start": 104.61,
+       "w": 960,
+       "h": 520,
+       "items": [
+        {
+         "k": "text",
+         "text": "cắt bớt",
+         "x": 0,
+         "y": -150,
+         "s": 84,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 106.91,
+         "t1": 107.51
+        },
+        {
+         "k": "text",
+         "text": "có thể quan trọng hơn tưởng",
+         "x": 0,
+         "y": -60,
+         "s": 46,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 107.51,
+         "t1": 108.91
+        },
+        {
+         "k": "text",
+         "text": "trước món mới",
+         "x": -250,
+         "y": 100,
+         "s": 56,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 111.69,
+         "t1": 112.59
+        },
+        {
+         "k": "arrow",
+         "c": "red",
+         "from": [
+          -70,
+          100
+         ],
+         "to": [
+          60,
+          100
+         ],
+         "t0": 112.89,
+         "t1": 113.29
+        },
+        {
+         "k": "text",
+         "text": "bỏ món cũ nào?",
+         "x": 240,
+         "y": 100,
+         "s": 56,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 113.39,
+         "t1": 114.29
+        },
+        {
+         "k": "rect",
+         "c": "red",
+         "r": [
+          -460,
+          20,
+          460,
+          185
+         ],
+         "t0": 114.19,
+         "t1": 114.89
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "05-25",
@@ -1852,8 +3001,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_025.mp3",
-      "start": 108.61,
-      "dur": 4.92,
+      "start": 109.79,
+      "dur": 5.24,
       "estimated": true,
       "status": "missing"
      },
@@ -1870,7 +3019,31 @@
      "sfx": [
       {
        "sound": "tick",
-       "at": 108.71
+       "at": 109.89
+      },
+      {
+       "sound": "pen",
+       "at": 111.69,
+       "dur": 0.9,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 112.89,
+       "dur": 0.4,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 113.39,
+       "dur": 0.9,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 114.19,
+       "dur": 0.7,
+       "ink": true
       }
      ],
      "flags": [],
@@ -1899,8 +3072,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_026.mp3",
-      "start": 114.05,
-      "dur": 0.9,
+      "start": 115.55,
+      "dur": 1.01,
       "estimated": true,
       "status": "missing"
      },
@@ -1913,15 +3086,91 @@
      "refs": {},
      "marks": [],
      "density": "thưa",
-     "camera": "hold",
-     "sfx": [],
-     "flags": [],
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 116.1,
+       "dur": 0.4,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "nét vẽ: nhóm gYou (mực độc lập trên giấy)"
+     ],
      "lands": [],
-     "clear": [],
+     "clear": [
+      {
+       "evidence": "gLesson",
+       "at": 115.55,
+       "how": "fade",
+       "ink": true
+      }
+     ],
      "desk": [],
      "focus": null,
      "ink_plan": [],
-     "labels": {}
+     "labels": {},
+     "ink": [
+      {
+       "id": "gYou",
+       "start": 115.55,
+       "w": 960,
+       "h": 480,
+       "items": [
+        {
+         "k": "text",
+         "text": "?",
+         "x": 0,
+         "y": -110,
+         "s": 150,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 116.1,
+         "t1": 116.5
+        },
+        {
+         "k": "text",
+         "text": "món nào giữ",
+         "x": 0,
+         "y": 50,
+         "s": 66,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 118.18,
+         "t1": 119.08
+        },
+        {
+         "k": "text",
+         "text": "chỉ vì đã quen?",
+         "x": 0,
+         "y": 150,
+         "s": 66,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 119.38,
+         "t1": 120.18
+        },
+        {
+         "k": "wave",
+         "c": "red",
+         "from": [
+          -260,
+          190
+         ],
+         "to": [
+          260,
+          190
+         ],
+         "t0": 119.98,
+         "t1": 120.33
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "05-27",
@@ -1936,8 +3185,8 @@
      "trace_match": "exact",
      "audio": {
       "file": "voice-parts/s_027.mp3",
-      "start": 115.47,
-      "dur": 3.16,
+      "start": 117.08,
+      "dur": 3.29,
       "estimated": true,
       "status": "missing"
      },
@@ -1951,7 +3200,26 @@
      "marks": [],
      "density": "thưa",
      "camera": "ink",
-     "sfx": [],
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 118.18,
+       "dur": 0.9,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 119.38,
+       "dur": 0.8,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 119.98,
+       "dur": 0.35,
+       "ink": true
+      }
+     ],
      "flags": [
       "ý kiến thiếu \"theo mình\": câu hỏi gửi người xem (R5 loại 5), không phải nhận định; bỏ qua nếu chủ kênh đồng ý"
      ],

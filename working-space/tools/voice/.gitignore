@@ -1,3 +1,4 @@
 .env
 voices.json
 out/
+temp.txt
