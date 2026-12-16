@@ -1,0 +1,12 @@
+[
+  {"query": "review kịch bản PS-01", "should_trigger": true},
+  {"query": "đọc như người xem giúp mình working-space/episodes/scenario/PS-02/script/section_01/script.vi.txt", "should_trigger": true},
+  {"query": "chấm kịch bản PS-03, chỗ nào chán hoặc khó hiểu?", "should_trigger": true},
+  {"query": "kịch bản PS-01 thiếu ảnh đồng hồ hoặc ảnh minh hoạ chỗ nào không?", "should_trigger": true},
+  {"query": "review chương 3 PS-01, xem phần nhìn đã đủ minh hoạ chưa", "should_trigger": true},
+  {"query": "check nguồn kịch bản PS-01 có bịa không", "should_trigger": false},
+  {"query": "thu thập ảnh evidence cho PS-04", "should_trigger": false},
+  {"query": "ảnh trong folder evidence PS-01 đã đủ so với research chưa", "should_trigger": false},
+  {"query": "áp review vào kịch bản PS-01", "should_trigger": false},
+  {"query": "review kế hoạch dựng plan.md của chương 2", "should_trigger": false}
+]

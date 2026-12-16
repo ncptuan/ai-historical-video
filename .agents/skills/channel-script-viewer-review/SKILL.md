@@ -1,6 +1,6 @@
 ---
 name: channel-script-viewer-review
-description: Judges one episode script as a first-time viewer who only hears it. Use when the user sends an episode folder or script.vi.txt and says 'review kịch bản', 'nhận xét kịch bản', 'đọc như người xem', 'chấm kịch bản', 'chỗ nào chán hoặc khó hiểu'. Not for checking sources (use channel-script-honesty-check) and not for research files (use channel-slate-review).
+description: Judges one episode script as a first-time viewer who hears it, then checks that the pictures on hand cover what is said. Use when the user sends an episode folder or script.vi.txt and says 'review kịch bản', 'nhận xét kịch bản', 'đọc như người xem', 'chấm kịch bản', 'chỗ nào chán hoặc khó hiểu', 'thiếu ảnh nào', 'chỗ nào chưa có minh hoạ'. Not for checking sources (use channel-script-honesty-check) and not for research files (use channel-slate-review).
 ---
 
 # Script review from the viewer's seat
@@ -11,7 +11,7 @@ Input: `working-space/episodes/scenario/{ID}/script/section_NN/script.vi.txt` (`
 
 ## What not to read
 
-Do not open the research (`working-space/channel_planning/deep-research/{ID}.md`), `factcheck.md`, `evidence.md`, `outline.md`, `script/section_NN/script-trace.md`, `working-space/rules/`, or `working-space/docs/` before or during the judgment. Facts are not your job here; an impression is. If the user attaches one of them, leave it unread and say so in one line of the review. The claim-by-claim check belongs to `channel-script-honesty-check`.
+Do not open the research (`working-space/channel_planning/deep-research/{ID}.md`), `factcheck.md`, `outline.md`, `working-space/rules/`, or `working-space/docs/` before or during the judgment. `evidence.md` and `script-trace.md` stay closed during the listening pass too; they open only for "Phần nhìn" below, and only for the picture columns. Facts are not your job here; an impression is. If the user attaches one of the closed ones, leave it unread and say so in one line of the review. The claim-by-claim check belongs to `channel-script-honesty-check`.
 
 Two files you do read, because they change what counts as a fault: the previous `evaluation/review.md` of the same chapter, and that chapter's `evaluation/script-check.md` when it exists. From it take only the hedges and spoken labels it requires ("theo Donzé", "mình chưa rõ", "chỉ một nguồn"); do not judge its facts.
 
@@ -44,9 +44,20 @@ Read once, in order, as a listener who cannot go back.
 
 Do not invent faults in lines a person would already say. Do not flag a fact as wrong from memory; if a number looks off, write "cần honesty-check" and move on.
 
+## Phần nhìn (after the listening pass)
+
+Only now open two files, for the picture columns alone, never for facts: `working-space/episodes/evidences/{ID}/evidence.md` (which pictures exist: `loại`, `mục đích`, `đúng vật?`) and the chapter's `script/section_NN/script-trace.md` (column `ảnh đồng hồ`, per sentence). When a chapter has no `script-trace.md`, skip its picture check and say so in one line; do not guess. Judge each sentence as the viewer who now also sees the screen:
+
+- **Vật được nhắc.** A sentence names a specific watch (Swatch 1983, a prototype, an Omega or Tissot model) and no picture is attached, or the only one is `minh hoạ` while the line talks as if it showed the real object.
+- **Người, nơi, giấy tờ.** A sentence names a person, factory or document (a Fedlex page, say) and `evidence.md` has no picture for it.
+- **Khung đứng yên.** A stretch of several sentences with no picture at all, so the viewer stares at one frame too long.
+- **Câu "Ears only".** For each line flagged under "Ears only", say whether a picture on hand could carry it.
+
+Do not judge picture quality, licence or whether the picture is the right object beyond the `đúng vật?` label; that belongs to `channel-evidence-review`.
+
 ## The file
 
-Open with a three-line summary of the story as you heard it, so the owner can see whether it matches what they meant. Then scores 0–10: overall, hook, clarity, pace, lesson and debate, voice, each by the scale below. Then the list of faults a writer can fix in the script, most damaging first. Each: the quoted line, what breaks, and the replacement in the narrator's voice (the turn, not a second script). Mark which faults break understanding (**[Hỏng hiểu]**) and which only stiffen a line (**[Cứng]**). From the second round, mark each fault's state (mới, còn nguyên, sửa xong lại hỏng) and list the closed ones in one line. Then the section "Cần nguyên liệu" (below). Close with what is working, only where a later cut might remove it, and why.
+Open with a three-line summary of the story as you heard it, so the owner can see whether it matches what they meant. Then scores 0–10: overall, hook, clarity, pace, lesson and debate, voice, each by the scale below. Then the list of faults a writer can fix in the script, most damaging first. Each: the quoted line, what breaks, and the replacement in the narrator's voice (the turn, not a second script). Mark which faults break understanding (**[Hỏng hiểu]**) and which only stiffen a line (**[Cứng]**). From the second round, mark each fault's state (mới, còn nguyên, sửa xong lại hỏng) and list the closed ones in one line. Then the section "Cần nguyên liệu" (below), then "Cần ảnh / minh hoạ" (below), with one more score, **phần nhìn** (0–10), kept out of the overall. Close with what is working, only where a later cut might remove it, and why.
 
 ### Scale
 
@@ -63,4 +74,8 @@ The overall is a judgment anchored to these: **8 or more when no [Hỏng hiểu]
 
 Some faults cannot be fixed by rewording, because they need material you cannot see: a chapter under the word floor, no person to hold on to, no low point, a figure or story the script does not have. Do not hand these to the writer as "Thay:" lines, and do not guess whether the research has the material. List each separately: the chapter, what is missing in listener terms ("chương này không có người nào để bám"), and that it goes back to `channel-script-planning`, not to the apply step. They do not count against the [Hỏng hiểu] tally, but say for each which score line it caps (for example "caps pace at 6 until a chapter has a person"). A chapter that is short but whole is not a fault.
 
-In the chat, give each path, the overall score, how many [Hỏng hiểu] and [Cứng] faults are open, how many items need material, and whether the script has reached the bar.
+### Cần ảnh / minh hoạ
+
+One line per gap found under "Phần nhìn": the quoted sentence, what is missing in viewer terms ("câu nói về chiếc Swatch 1983 nhưng màn hình không có chiếc nào"), and that it goes to `channel-evidence-review` to collect or confirm a picture, not to the apply step. They do not count against the [Hỏng hiểu] tally; say for each how it caps the phần nhìn score. Score phần nhìn by the scale above: 5 when named objects or long stretches lack any picture, 7 when only a few sentences do, 8 or more when every named object has a picture or an honest `minh hoạ` the line does not overclaim.
+
+In the chat, give each path, the overall score, how many [Hỏng hiểu] and [Cứng] faults are open, how many items need material, how many need pictures with the phần nhìn score, and whether the script has reached the bar.
