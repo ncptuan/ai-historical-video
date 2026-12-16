@@ -52,7 +52,7 @@ for l in ch['lines']:
     s = l['audio']['start']   # giữ cả chương trong data: trạng thái bàn tính từ đầu chương
     for ev in l['evidence']:
         if ev not in items:
-            src = glob.glob(os.path.join(evdir, ev + '-*'))[0]; dst = f'assets/{os.path.basename(src)}'
+            src = glob.glob(os.path.join(evdir, ev.split('@')[0] + '-*'))[0]; dst = f'assets/{os.path.basename(src)}'   # 'e46@2' = lần rơi thứ hai của e46
             shutil.copy(src, os.path.join(d, dst)); w, h = map(int, probe(src, 'stream=width,height').split(','))
             items[ev] = {'file': dst, 'w': w, 'h': h}
     marks = []

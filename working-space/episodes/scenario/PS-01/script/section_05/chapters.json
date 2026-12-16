@@ -1,0 +1,1693 @@
+{
+ "episode": "PS-01",
+ "lang_voice": "vi",
+ "lang_subtitle": "",
+ "chapters": [
+  {
+   "id": "05",
+   "title": "Từ 1.600 xuống 284",
+   "segments": [
+    {
+     "from": "05-1",
+     "to": "05-11",
+     "start": 0.0,
+     "dur": 41.37
+    },
+    {
+     "from": "05-12",
+     "to": "05-18",
+     "start": 41.89,
+     "dur": 35.72
+    },
+    {
+     "from": "05-19",
+     "to": "05-27",
+     "start": 78.14,
+     "dur": 40.49
+    }
+   ],
+   "total_seconds": 118.63,
+   "est_seconds": 118.63,
+   "timing_note": "Chưa có voice-parts/ và voice.mp3: thời điểm câu là ƯỚC LƯỢNG theo độ dài chữ (17.7 ký tự/s, trung vị chương 01–03) + gap 0.522 s; tổng ước 118.63 s. Thời điểm nét mực là ước lượng theo vị trí từ khoá trong câu, nét bắt đầu tối đa 0,6 s trước từ khoá (và ≤ từ khoá − 0,15 s). Phải đo lại bằng ffprobe sau khi render voice, rồi căn từ bằng tools/align (words.json).",
+   "schema_note": "Một chương, khoá `lines` như chương 01–03. `ink_plan` chỉ quyết định VẼ GÌ trên giấy; toạ độ nét (`ink`) do bước render ghi bằng doodles.py. SFX pen chỉ cho nét trên ảnh; tiếng bút của nét giấy do render thêm.",
+   "trace_note": "script-trace.md lỗi thời: 34 hàng (17 dòng, bản cũ 489 chữ) so với 27 câu / 14 dòng của kịch bản; `trace_row` để null, `trace_match` = stale; claims và ảnh lấy theo văn bản câu, evidence.md, research, outline.",
+   "lines": [
+    {
+     "id": "05-1",
+     "vi": "Omega, hãng đồng hồ Thụy Sĩ, từng làm khoảng một nghìn sáu trăm mẫu, theo sử gia Pierre-Yves Donzé.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c25",
+      "c36"
+     ],
+     "kind": "fact",
+     "trace_row": null,
+     "trace_match": "stale",
+     "audio": {
+      "file": "voice-parts/s_001.mp3",
+      "start": 0.0,
+      "dur": 5.59,
+      "estimated": true,
+      "status": "missing"
+     },
+     "est": {
+      "start": 0.0,
+      "dur": 5.59
+     },
+     "evidence": [
+      "e38",
+      "e53"
+     ],
+     "label": "minh hoạ",
+     "refs": {
+      "e38": "ref: Donzé, Neuchâtel 2011 (PDF tiếng Pháp)",
+      "e53": "ref: EMore98, 5.9.2025, CC BY-SA 4.0 (Wikimedia Commons)"
+     },
+     "marks": [
+      {
+       "evidence": "e38",
+       "type": "circle",
+       "target": "chữ \"près de 1'600\" ở dòng 2 của đoạn (\"…qui s'élevait à près de 1'600 au début des années 1980\")",
+       "ink": "black",
+       "keyword": "một nghìn sáu trăm",
+       "gloss": "gần 1.600 mẫu",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 2.54,
+       "start": 1.94
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 0.0
+      },
+      {
+       "sound": "paper",
+       "at": 0.0
+      },
+      {
+       "sound": "pen",
+       "at": 1.94,
+       "dur": 0.5
+      }
+     ],
+     "flags": [
+      "e53 là ảnh minh hoạ một chiếc Omega quartz (Constellation, \"đầu thập niên 1980\" chỉ có trong tên file Commons, ảnh chụp 2025): nhãn tay \"minh hoạ\" hiện cùng lúc ảnh rơi, lời không nói nhãn (R12.7); không chứng minh số mẫu, ảnh nhỏ 624×1051 có bàn tay người cầm, đừng zoom sát, rủi ro trung bình",
+      "ảnh đồng hồ e53 không nằm trong trace (trace lỗi thời); lấy từ evidence.md (e49–e53 thu cho cảnh \"khoảng 1.600 mẫu\"): chủ kênh xác nhận chọn e53 hay e49/e50/e51"
+     ],
+     "lands": [
+      {
+       "evidence": "e38",
+       "at": 0.0
+      },
+      {
+       "evidence": "e53",
+       "at": 0.0
+      }
+     ],
+     "clear": [],
+     "desk": [
+      "e38",
+      "e53"
+     ],
+     "focus": "e38",
+     "ink_plan": [],
+     "labels": {
+      "e53": "minh hoạ"
+     }
+    },
+    {
+     "id": "05-2",
+     "vi": "Rồi hãng cắt.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c25"
+     ],
+     "kind": "fact",
+     "trace_row": null,
+     "trace_match": "stale",
+     "audio": {
+      "file": "voice-parts/s_002.mp3",
+      "start": 6.11,
+      "dur": 0.73,
+      "estimated": true,
+      "status": "missing"
+     },
+     "est": {
+      "start": 6.11,
+      "dur": 0.73
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [],
+     "flags": [],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e38",
+      "e53"
+     ],
+     "focus": "e53",
+     "ink_plan": [
+      {
+       "id": "gCut",
+       "draws": "chữ \"CẮT\" (đen, nét đậm, run nhẹ) trên giấy",
+       "from": "05-2",
+       "until": "05-6"
+      }
+     ],
+     "labels": {}
+    },
+    {
+     "id": "05-3",
+     "vi": "Cắt mạnh.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c25"
+     ],
+     "kind": "fact",
+     "trace_row": null,
+     "trace_match": "stale",
+     "audio": {
+      "file": "voice-parts/s_003.mp3",
+      "start": 7.36,
+      "dur": 0.51,
+      "estimated": true,
+      "status": "missing"
+     },
+     "est": {
+      "start": 7.36,
+      "dur": 0.51
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [],
+     "flags": [],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e38",
+      "e53"
+     ],
+     "focus": "e53",
+     "ink_plan": [
+      {
+       "id": "gCut",
+       "draws": "\"CẮT\" đậm hơn, gạch hai nét (đen)",
+       "from": "05-2",
+       "until": "05-6"
+      }
+     ],
+     "labels": {}
+    },
+    {
+     "id": "05-4",
+     "vi": "Năm một chín tám lăm, còn tám trăm năm mươi.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c25"
+     ],
+     "kind": "fact",
+     "trace_row": null,
+     "trace_match": "stale",
+     "audio": {
+      "file": "voice-parts/s_004.mp3",
+      "start": 8.4,
+      "dur": 2.49,
+      "estimated": true,
+      "status": "missing"
+     },
+     "est": {
+      "start": 8.4,
+      "dur": 2.49
+     },
+     "evidence": [
+      "e38"
+     ],
+     "label": null,
+     "refs": {
+      "e38": "ref: Donzé, Neuchâtel 2011 (PDF tiếng Pháp)"
+     },
+     "marks": [
+      {
+       "evidence": "e38",
+       "type": "circle",
+       "target": "\"850 en 1985\" ở dòng 2 của đoạn (\"…chute à 850 en 1985 et à 284\")",
+       "ink": "black",
+       "keyword": "tám trăm năm mươi",
+       "gloss": "850 mẫu năm 1985",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 9.87,
+       "start": 9.27
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 9.27,
+       "dur": 0.5
+      }
+     ],
+     "flags": [],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e38",
+      "e53"
+     ],
+     "focus": "e38",
+     "ink_plan": [],
+     "labels": {}
+    },
+    {
+     "id": "05-5",
+     "vi": "Năm một chín tám sáu, còn hai trăm tám mươi bốn.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c25"
+     ],
+     "kind": "fact",
+     "trace_row": null,
+     "trace_match": "stale",
+     "audio": {
+      "file": "voice-parts/s_005.mp3",
+      "start": 11.41,
+      "dur": 2.71,
+      "estimated": true,
+      "status": "missing"
+     },
+     "est": {
+      "start": 11.41,
+      "dur": 2.71
+     },
+     "evidence": [
+      "e38"
+     ],
+     "label": null,
+     "refs": {
+      "e38": "ref: Donzé, Neuchâtel 2011 (PDF tiếng Pháp)"
+     },
+     "marks": [
+      {
+       "evidence": "e38",
+       "type": "circle",
+       "target": "\"284\" cuối dòng 2 và \"en 1986\" đầu dòng 3 (một vòng ôm hai dòng)",
+       "ink": "black",
+       "keyword": "hai trăm tám mươi bốn",
+       "gloss": "284 mẫu năm 1986",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 12.88,
+       "start": 12.28
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 12.28,
+       "dur": 0.5
+      }
+     ],
+     "flags": [],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e38",
+      "e53"
+     ],
+     "focus": "e38",
+     "ink_plan": [
+      {
+       "id": "gCut",
+       "draws": "\"1.600 → 284\" (đen; hai số có trong c25)",
+       "from": "05-2",
+       "until": "05-6"
+      }
+     ],
+     "labels": {}
+    },
+    {
+     "id": "05-6",
+     "vi": "Chỉ còn chưa đầy một phần năm.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c25"
+     ],
+     "kind": "fact",
+     "trace_row": null,
+     "trace_match": "stale",
+     "audio": {
+      "file": "voice-parts/s_006.mp3",
+      "start": 14.64,
+      "dur": 1.69,
+      "estimated": true,
+      "status": "missing"
+     },
+     "est": {
+      "start": 14.64,
+      "dur": 1.69
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "out",
+     "sfx": [],
+     "flags": [],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e38",
+      "e53"
+     ],
+     "focus": "e53",
+     "ink_plan": [
+      {
+       "id": "gCut",
+       "draws": "\"< 1/5\" cạnh cặp \"1.600 → 284\" (đen; tỉ số suy ra từ hai số của c25, ≈ 17,8%)",
+       "from": "05-2",
+       "until": "05-6"
+      }
+     ],
+     "labels": {}
+    },
+    {
+     "id": "05-7",
+     "vi": "Cũng năm một chín tám sáu, Omega có lãi.",
+     "en": "",
+     "tag": "serious",
+     "claims": [
+      "c25"
+     ],
+     "kind": "fact",
+     "trace_row": null,
+     "trace_match": "stale",
+     "audio": {
+      "file": "voice-parts/s_007.mp3",
+      "start": 16.85,
+      "dur": 2.26,
+      "estimated": true,
+      "status": "missing"
+     },
+     "est": {
+      "start": 16.85,
+      "dur": 2.26
+     },
+     "evidence": [
+      "e38"
+     ],
+     "label": null,
+     "refs": {
+      "e38": "ref: Donzé, Neuchâtel 2011 (PDF tiếng Pháp)"
+     },
+     "marks": [
+      {
+       "evidence": "e38",
+       "type": "circle",
+       "target": "\"bénéficiaire en / 1986\" (cuối dòng 4, đầu dòng 5)",
+       "ink": "black",
+       "keyword": "có lãi",
+       "gloss": "có lãi năm 1986",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 18.71,
+       "start": 18.11
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 18.11,
+       "dur": 0.5
+      },
+      {
+       "sound": "tick",
+       "at": 16.95
+      }
+     ],
+     "flags": [],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e38",
+      "e53"
+     ],
+     "focus": "e38",
+     "ink_plan": [],
+     "labels": {}
+    },
+    {
+     "id": "05-8",
+     "vi": "Lần đầu tiên sau nhiều năm.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c46",
+      "c25"
+     ],
+     "kind": "fact",
+     "trace_row": null,
+     "trace_match": "stale",
+     "audio": {
+      "file": "voice-parts/s_008.mp3",
+      "start": 19.63,
+      "dur": 1.53,
+      "estimated": true,
+      "status": "missing"
+     },
+     "est": {
+      "start": 19.63,
+      "dur": 1.53
+     },
+     "evidence": [
+      "e38"
+     ],
+     "label": null,
+     "refs": {
+      "e38": "ref: Donzé, Neuchâtel 2011 (PDF tiếng Pháp)"
+     },
+     "marks": [
+      {
+       "evidence": "e38",
+       "type": "underline",
+       "target": "\"pour la première fois depuis de nombreuses années\" (dòng 5, đoạn cuối)",
+       "ink": "black",
+       "keyword": "đầu tiên",
+       "gloss": "lần đầu sau nhiều năm",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 19.86,
+       "start": 19.63
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 19.63,
+       "dur": 0.5
+      }
+     ],
+     "flags": [],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e38",
+      "e53"
+     ],
+     "focus": "e38",
+     "ink_plan": [],
+     "labels": {}
+    },
+    {
+     "id": "05-9",
+     "vi": "Cùng lúc, Omega thôi tự làm cái ruột đồng hồ, tức bộ máy; phần đó chuyển sang ETA, hãng chuyên làm bộ máy, cùng tập đoàn với Omega.",
+     "en": "",
+     "tag": "clear",
+     "claims": [
+      "c45",
+      "c41"
+     ],
+     "kind": "fact",
+     "trace_row": null,
+     "trace_match": "stale",
+     "audio": {
+      "file": "voice-parts/s_009.mp3",
+      "start": 21.69,
+      "dur": 7.4,
+      "estimated": true,
+      "status": "missing"
+     },
+     "est": {
+      "start": 21.69,
+      "dur": 7.4
+     },
+     "evidence": [
+      "e09",
+      "e07"
+     ],
+     "label": "e09: ảnh 2022, không phải xưởng thập niên 1980; e07: ảnh 2009, không phải xưởng thập niên 1980",
+     "refs": {
+      "e09": "ref: 2022, CC BY-SA 4.0 (Wikimedia Commons)",
+      "e07": "ref: landrit.jan.kenan, 2009, CC BY-SA 3.0 (Wikimedia Commons)"
+     },
+     "marks": [
+      {
+       "evidence": "e09",
+       "type": "circle",
+       "target": "chữ OMEGA to ở mặt tiền toà nhà (…NTRES OMEGA, cột đèn che một phần chữ MONTRES), không phải logo nhỏ ở cửa",
+       "ink": "black",
+       "keyword": "Omega",
+       "gloss": "Omega (nhà máy Biel)",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 22.25,
+       "start": 21.79
+      },
+      {
+       "evidence": "e07",
+       "type": "circle",
+       "target": "ba vòng tròn cam xếp dọc ở mép phải ảnh: chữ E (trên), T (giữa), A (dưới)",
+       "ink": "black",
+       "keyword": "ETA",
+       "gloss": "chữ ETA (nhà máy)",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 26.1,
+       "start": 25.5
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 21.69
+      },
+      {
+       "sound": "paper",
+       "at": 24.9
+      },
+      {
+       "sound": "pen",
+       "at": 21.79,
+       "dur": 0.5
+      },
+      {
+       "sound": "pen",
+       "at": 25.5,
+       "dur": 0.5
+      }
+     ],
+     "flags": [
+      "e09 ảnh 2022 (cánh kính là công trình sau), e07 ảnh 2009: nhãn tay \"không phải xưởng thập niên 1980\" hiện cùng lúc ảnh rơi",
+      "ảnh chỉ nêu tên Omega và ETA, không chứng minh việc chuyển bộ máy (c45) hay \"cùng tập đoàn\" (c41); chưa có trang Donzé cho hai ý này"
+     ],
+     "lands": [
+      {
+       "evidence": "e09",
+       "at": 21.69
+      },
+      {
+       "evidence": "e07",
+       "at": 24.9
+      }
+     ],
+     "clear": [
+      {
+       "evidence": "e38",
+       "how": "fade",
+       "at": 21.69
+      },
+      {
+       "evidence": "e53",
+       "how": "fade",
+       "at": 21.69
+      }
+     ],
+     "desk": [
+      "e09",
+      "e07"
+     ],
+     "focus": "e07",
+     "ink_plan": [],
+     "labels": {
+      "e09": "ảnh 2022, không phải xưởng thập niên 1980",
+      "e07": "ảnh 2009, không phải xưởng thập niên 1980"
+     }
+    },
+    {
+     "id": "05-10",
+     "vi": "Theo Donzé, quyết định ấy năm một chín tám lăm, và năm sau một phần nhân viên chuyển sang ETA.",
+     "en": "",
+     "tag": "clear",
+     "claims": [
+      "c45"
+     ],
+     "kind": "fact",
+     "trace_row": null,
+     "trace_match": "stale",
+     "audio": {
+      "file": "voice-parts/s_010.mp3",
+      "start": 29.61,
+      "dur": 5.31,
+      "estimated": true,
+      "status": "missing"
+     },
+     "est": {
+      "start": 29.61,
+      "dur": 5.31
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [],
+     "flags": [
+      "thiếu ảnh: c45 (ngừng làm bộ máy 1985, 190/545 nhân viên sang ETA 1986) không có trang nào trong evidence.md, nguồn gốc là Journal de Genève 12.11.1985 chưa mở được; câu giữ e09, e07 trên bàn, giấy mực thay chỗ; lời nói \"một phần\", không nói 190/545. Đóng bằng: thu trang Donzé 2011 chứa c45"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e09",
+      "e07"
+     ],
+     "focus": "e07",
+     "ink_plan": [
+      {
+       "id": "gHub",
+       "draws": "mốc \"1985: thôi làm bộ máy\" → \"1986: một phần nhân viên → ETA\" (đen, thang thời gian ngắn; hai năm có trong c45)",
+       "from": "05-10",
+       "until": "05-14"
+      }
+     ],
+     "labels": {}
+    },
+    {
+     "id": "05-11",
+     "vi": "Longines, cũng cùng tập đoàn, đi đường ấy: cũng theo ông, ETA dần quản cả khâu sản xuất rồi làm luôn máy.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c41"
+     ],
+     "kind": "fact",
+     "trace_row": null,
+     "trace_match": "stale",
+     "audio": {
+      "file": "voice-parts/s_011.mp3",
+      "start": 35.44,
+      "dur": 5.93,
+      "estimated": true,
+      "status": "missing"
+     },
+     "est": {
+      "start": 35.44,
+      "dur": 5.93
+     },
+     "evidence": [
+      "e18"
+     ],
+     "label": "ảnh 1925",
+     "refs": {
+      "e18": "ref: Walter Mittelholzer, 5.6.1925, public domain, ETH-BIB"
+     },
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 35.44
+      }
+     ],
+     "flags": [
+      "e18 là ảnh 1925 (public domain), nhãn tay \"ảnh 1925\"; chỉ nêu tên Longines, không chứng minh c41 (ETA quản sản xuất Longines từ 1984, làm máy từ 1986): thiếu trang Donzé cho c41 (lời không nói mốc năm; ảnh purpose \"ảnh\", không có chữ để pick, không nét trên ảnh)",
+      "câu nói \"cùng tập đoàn\" (Omega, ETA, Longines): không có trang nào trong evidence.md nói ba hãng cùng nhóm; e30 (ba khối) không nêu tên hãng. Nên honesty-check chốt c41/c13 trước khi dựng"
+     ],
+     "lands": [
+      {
+       "evidence": "e18",
+       "at": 35.44
+      }
+     ],
+     "clear": [
+      {
+       "evidence": "e09",
+       "how": "fade",
+       "at": 35.44
+      }
+     ],
+     "desk": [
+      "e07",
+      "e18"
+     ],
+     "focus": "e18",
+     "ink_plan": [
+      {
+       "id": "gHub",
+       "draws": "\"Longines → ETA\" (đen) cạnh \"Omega → ETA\"; dưới: \"quản sản xuất → làm máy\" (đen)",
+       "from": "05-10",
+       "until": "05-14"
+      }
+     ],
+     "labels": {
+      "e18": "ảnh 1925"
+     }
+    },
+    {
+     "id": "05-12",
+     "vi": "ETA bán bộ máy cho các hãng khác.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c43"
+     ],
+     "kind": "fact",
+     "trace_row": null,
+     "trace_match": "stale",
+     "audio": {
+      "file": "voice-parts/s_012.mp3",
+      "start": 41.89,
+      "dur": 1.86,
+      "estimated": true,
+      "status": "missing"
+     },
+     "est": {
+      "start": 41.89,
+      "dur": 1.86
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [],
+     "flags": [
+      "thiếu ảnh: c43 (ETA bán bộ máy cho hãng khác) không có trang trong evidence.md; ảnh e07 vẫn trên bàn; giấy mực thay chỗ"
+     ],
+     "lands": [],
+     "clear": [
+      {
+       "evidence": "e18",
+       "how": "fade",
+       "at": 41.89
+      }
+     ],
+     "desk": [
+      "e07"
+     ],
+     "focus": "e07",
+     "ink_plan": [
+      {
+       "id": "gHub",
+       "draws": "\"ETA → bán máy → hãng khác\" (đen, mũi tên ra khỏi ETA)",
+       "from": "05-10",
+       "until": "05-14"
+      }
+     ],
+     "labels": {}
+    },
+    {
+     "id": "05-13",
+     "vi": "Riêng năm một chín tám sáu khoản này mang về gần mười tám phần trăm doanh thu tập đoàn, ngang tầm giá trị xuất khẩu đồng hồ phi kim loại của Thụy Sĩ cùng năm.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c43"
+     ],
+     "kind": "fact",
+     "trace_row": null,
+     "trace_match": "stale",
+     "audio": {
+      "file": "voice-parts/s_013.mp3",
+      "start": 44.27,
+      "dur": 8.93,
+      "estimated": true,
+      "status": "missing"
+     },
+     "est": {
+      "start": 44.27,
+      "dur": 8.93
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "out",
+     "sfx": [],
+     "flags": [
+      "thiếu ảnh: không trang nào trong evidence.md chứng minh 326 triệu / 17,9% (c43). e36 (trace cũ gán cho câu này) chỉ có 13,4 triệu (1980), 225,9 triệu (1985), 798,7 triệu (1993) của mục phi kim loại, không có 1986 và không có 17,9%; kế hoạch không rơi e36 ở đây. Đóng bằng: thu trang Donzé 2011 chứa \"326 millions\"/\"17,9%\" (review viewer cũng đã đòi)"
+     ],
+     "lands": [],
+     "clear": [
+      {
+       "evidence": "e07",
+       "how": "fade",
+       "at": 44.27
+      }
+     ],
+     "desk": [],
+     "focus": null,
+     "ink_plan": [
+      {
+       "id": "gHub",
+       "draws": "\"1986: ≈ 18% doanh thu tập đoàn\" và \"≈ xuất khẩu đồng hồ phi kim loại\" (đen; 17,9% và 326 triệu có trong c43; chỉ viết \"≈ 18%\" như lời nói)",
+       "from": "05-10",
+       "until": "05-14"
+      }
+     ],
+     "labels": {}
+    },
+    {
+     "id": "05-14",
+     "vi": "Theo mình, nghĩa là gom máy cũng là một nguồn doanh thu thật.",
+     "en": "",
+     "tag": "clear",
+     "claims": [
+      "c43"
+     ],
+     "kind": "opinion",
+     "trace_row": null,
+     "trace_match": "stale",
+     "audio": {
+      "file": "voice-parts/s_014.mp3",
+      "start": 53.73,
+      "dur": 3.45,
+      "estimated": true,
+      "status": "missing"
+     },
+     "est": {
+      "start": 53.73,
+      "dur": 3.45
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [],
+     "flags": [],
+     "lands": [],
+     "clear": [],
+     "desk": [],
+     "focus": null,
+     "ink_plan": [
+      {
+       "id": "gHub",
+       "draws": "\"gom máy = doanh thu thật\" (đỏ, ý của mình)",
+       "from": "05-10",
+       "until": "05-14"
+      }
+     ],
+     "labels": {}
+    },
+    {
+     "id": "05-15",
+     "vi": "Cũng lúc này, năm một chín tám lăm, Hayek, nhà tư vấn do ngân hàng thuê, cùng nhà đầu tư mua đa số vốn của tập đoàn.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c17",
+      "c07"
+     ],
+     "kind": "fact",
+     "trace_row": null,
+     "trace_match": "stale",
+     "audio": {
+      "file": "voice-parts/s_015.mp3",
+      "start": 57.7,
+      "dur": 6.55,
+      "estimated": true,
+      "status": "missing"
+     },
+     "est": {
+      "start": 57.7,
+      "dur": 6.55
+     },
+     "evidence": [
+      "e46"
+     ],
+     "label": null,
+     "refs": {
+      "e46": "ref: Hansjürg Zumstein, SRF DOK, 7.3.2019 (trang web)"
+     },
+     "marks": [
+      {
+       "evidence": "e46",
+       "type": "underline",
+       "target": "\"nur als Berater für die Banken tätig\" (dòng 2 của ảnh)",
+       "ink": "black",
+       "keyword": "nhà tư vấn",
+       "gloss": "chỉ là cố vấn cho các ngân hàng",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 60.13,
+       "start": 59.53
+      },
+      {
+       "evidence": "e46",
+       "type": "underline",
+       "target": "\"die Mehrheit am fusionierten Konzern\" (cuối dòng 3, kèm \"Im Jahr 1985\" đầu dòng 3)",
+       "ink": "black",
+       "keyword": "đa số vốn",
+       "gloss": "1985 nắm đa số vốn tập đoàn đã hợp nhất",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 62.95,
+       "start": 62.35
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 57.7
+      },
+      {
+       "sound": "pen",
+       "at": 59.53,
+       "dur": 0.5
+      },
+      {
+       "sound": "pen",
+       "at": 62.35,
+       "dur": 0.5
+      }
+     ],
+     "flags": [
+      "e46 tiếng Đức, 672×105 px (nhỏ, phóng ~1,6× lên 1080): nét kèm gloss; chữ có thể mềm ở 9:16, nên kiểm trên điện thoại",
+      "\"do ngân hàng thuê\": e46 chỉ chứng minh \"cố vấn cho ngân hàng\"; \"ngân hàng thuê\" chỉ có ở SRF (c07/c32 ghi nên dẫn \"theo SRF\" khi nói lên lời) mà câu không dẫn SRF: honesty-check xem có cần thêm",
+      "claim c17 không có trong script-trace.md (trace lỗi thời)"
+     ],
+     "lands": [
+      {
+       "evidence": "e46",
+       "at": 57.7
+      }
+     ],
+     "clear": [],
+     "desk": [
+      "e46"
+     ],
+     "focus": "e46",
+     "ink_plan": [],
+     "labels": {}
+    },
+    {
+     "id": "05-16",
+     "vi": "Rồi ông lên lãnh đạo tập đoàn, nhưng năm nào thì các nguồn kể lệch nhau: một chín tám lăm hay một chín tám sáu.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c18",
+      "c19"
+     ],
+     "kind": "fact",
+     "trace_row": null,
+     "trace_match": "stale",
+     "audio": {
+      "file": "voice-parts/s_016.mp3",
+      "start": 64.77,
+      "dur": 6.27,
+      "estimated": true,
+      "status": "missing"
+     },
+     "est": {
+      "start": 64.77,
+      "dur": 6.27
+     },
+     "evidence": [
+      "e39"
+     ],
+     "label": null,
+     "refs": {
+      "e39": "ref: Laudatio, Đại học Neuchâtel 1996 (PDF)"
+     },
+     "marks": [
+      {
+       "evidence": "e39",
+       "type": "underline",
+       "target": "\"en 1986, il est nommé Président et / Administrateur-délégué du Conseil d'administration\" (dòng 5–6 của ảnh)",
+       "ink": "black",
+       "keyword": "lãnh đạo",
+       "gloss": "1986 được bổ nhiệm chủ tịch",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 65.45,
+       "start": 64.87
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 64.77
+      },
+      {
+       "sound": "pen",
+       "at": 64.87,
+       "dur": 0.5
+      }
+     ],
+     "flags": [
+      "thiếu ảnh: phía \"một chín tám lăm\" là trang lịch sử của hãng (c19), không có trong evidence.md; ảnh e39 chỉ chứng minh phía 1986; giấy mực kéo hai năm lại thành A ≠ B",
+      "claims c18, c19 không có trong script-trace.md (trace lỗi thời)",
+      "e39 là tiếng Pháp, nét kèm gloss; câu \"dépouille de leurs archaïsmes\" là lời khen, không pick"
+     ],
+     "lands": [
+      {
+       "evidence": "e39",
+       "at": 64.77
+      }
+     ],
+     "clear": [],
+     "desk": [
+      "e46",
+      "e39"
+     ],
+     "focus": "e39",
+     "ink_plan": [
+      {
+       "id": "gYear",
+       "draws": "\"nguồn A: 1985\" ≠ \"nguồn B: 1986\" (đen, quan hệ A ≠ B; hai năm có trong c19)",
+       "from": "05-16",
+       "until": "05-16"
+      }
+     ],
+     "labels": {}
+    },
+    {
+     "id": "05-17",
+     "vi": "Vậy ông có ký quyết định cắt mẫu không?",
+     "en": "",
+     "tag": "steady",
+     "claims": [],
+     "kind": "transition",
+     "trace_row": null,
+     "trace_match": "stale",
+     "audio": {
+      "file": "voice-parts/s_017.mp3",
+      "start": 71.56,
+      "dur": 2.2,
+      "estimated": true,
+      "status": "missing"
+     },
+     "est": {
+      "start": 71.56,
+      "dur": 2.2
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [],
+     "flags": [],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e46",
+      "e39"
+     ],
+     "focus": "e39",
+     "ink_plan": [
+      {
+       "id": "gHayek",
+       "draws": "\"Hayek ký cắt mẫu?\" (đỏ, câu hỏi gửi người xem)",
+       "from": "05-17",
+       "until": "05-18"
+      }
+     ],
+     "labels": {}
+    },
+    {
+     "id": "05-18",
+     "vi": "Mình không có nguồn nào nói vậy, nên không dám gán cho ông.",
+     "en": "",
+     "tag": "steady",
+     "claims": [],
+     "kind": "fact",
+     "trace_row": null,
+     "trace_match": "stale",
+     "audio": {
+      "file": "voice-parts/s_018.mp3",
+      "start": 74.28,
+      "dur": 3.33,
+      "estimated": true,
+      "status": "missing"
+     },
+     "est": {
+      "start": 74.28,
+      "dur": 3.33
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [],
+     "flags": [
+      "câu giới hạn nguồn (không claim): thiếu \"theo mình\" không áp dụng vì là kind fact; nếu chủ kênh muốn coi là ý kiến, đổi kind và mực"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e46",
+      "e39"
+     ],
+     "focus": "e39",
+     "ink_plan": [
+      {
+       "id": "gHayek",
+       "draws": "\"chưa có nguồn nào nói vậy\" (đỏ, lời rào đón) bên cạnh dấu hỏi",
+       "from": "05-17",
+       "until": "05-18"
+      }
+     ],
+     "labels": {}
+    },
+    {
+     "id": "05-19",
+     "vi": "Vậy cái gì kéo Omega về có lãi?",
+     "en": "",
+     "tag": "serious",
+     "claims": [],
+     "kind": "transition",
+     "trace_row": null,
+     "trace_match": "stale",
+     "audio": {
+      "file": "voice-parts/s_019.mp3",
+      "start": 78.14,
+      "dur": 1.75,
+      "estimated": true,
+      "status": "missing"
+     },
+     "est": {
+      "start": 78.14,
+      "dur": 1.75
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {
+      "e38": "ref: Donzé, Neuchâtel 2011 (PDF tiếng Pháp)"
+     },
+     "marks": [],
+     "density": "thưa",
+     "camera": "hold",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 78.14
+      }
+     ],
+     "flags": [
+      "e38 rơi lại một câu trước câu dùng nó (05-20), được phép (sớm tối đa một câu)"
+     ],
+     "lands": [
+      {
+       "evidence": "e38",
+       "at": 78.14
+      }
+     ],
+     "clear": [
+      {
+       "evidence": "e46",
+       "how": "fade",
+       "at": 78.14
+      },
+      {
+       "evidence": "e39",
+       "how": "fade",
+       "at": 78.14
+      }
+     ],
+     "desk": [
+      "e38"
+     ],
+     "focus": "e38",
+     "ink_plan": [
+      {
+       "id": "gWhy",
+       "draws": "\"vì sao có lãi?\" (đỏ, câu hỏi gửi người xem)",
+       "from": "05-19",
+       "until": "05-19"
+      }
+     ],
+     "labels": {}
+    },
+    {
+     "id": "05-20",
+     "vi": "Theo Donzé, là việc giảm số mẫu, cùng đợt hợp lý hoá sản xuất.",
+     "en": "",
+     "tag": "serious",
+     "claims": [
+      "c46",
+      "c25"
+     ],
+     "kind": "fact",
+     "trace_row": null,
+     "trace_match": "stale",
+     "audio": {
+      "file": "voice-parts/s_020.mp3",
+      "start": 80.41,
+      "dur": 3.5,
+      "estimated": true,
+      "status": "missing"
+     },
+     "est": {
+      "start": 80.41,
+      "dur": 3.5
+     },
+     "evidence": [
+      "e38"
+     ],
+     "label": null,
+     "refs": {
+      "e38": "ref: Donzé, Neuchâtel 2011 (PDF tiếng Pháp)"
+     },
+     "marks": [
+      {
+       "evidence": "e38",
+       "type": "underline",
+       "target": "\"Cette réorganisation de l'offre permet à Omega de devenir bénéficiaire en 1986\" (dòng 4–5 của đoạn, ngay sau câu \"…à une centaine de modèles différents pour la fin de l'année\")",
+       "ink": "black",
+       "keyword": "giảm số mẫu",
+       "gloss": "việc tổ chức lại danh mục sản phẩm cho Omega có lãi năm 1986",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 81.54,
+       "start": 80.94
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 80.94,
+       "dur": 0.5
+      }
+     ],
+     "flags": [
+      "e38 chỉ chứng minh vế \"giảm số mẫu\" (\"réorganisation de l'offre\", đứng ngay sau câu nói giảm mẫu); vế \"hợp lý hoá sản xuất\" (c46 trích Journal de Genève 24.10.1987) không có trên ảnh nào trong evidence.md: thiếu trang cho vế này, giấy mực viết cả hai vế như lời nói",
+      "e38 còn hiện \"En octobre 1987… une centaine de modèles\" (khoảng 100 mẫu) ngay cạnh vùng pick; câu không nói, nét không chạm vào dòng ấy"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e38"
+     ],
+     "focus": "e38",
+     "ink_plan": [
+      {
+       "id": "gWhy",
+       "draws": "\"giảm số mẫu + hợp lý hoá sản xuất → có lãi\" (đen, A → B; theo Donzé)",
+       "from": "05-19",
+       "until": "05-21"
+      }
+     ],
+     "labels": {}
+    },
+    {
+     "id": "05-21",
+     "vi": "Mình nghiêng về cách đọc đó hơn là câu chuyện chiếc Swatch cứu ngành.",
+     "en": "",
+     "tag": "serious",
+     "claims": [
+      "c46"
+     ],
+     "kind": "opinion",
+     "trace_row": null,
+     "trace_match": "stale",
+     "audio": {
+      "file": "voice-parts/s_021.mp3",
+      "start": 84.43,
+      "dur": 3.9,
+      "estimated": true,
+      "status": "missing"
+     },
+     "est": {
+      "start": 84.43,
+      "dur": 3.9
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [],
+     "flags": [
+      "ý kiến thiếu \"theo mình\": câu nói \"Mình nghiêng về cách đọc đó\", ngôi thứ nhất nhưng không đúng cụm \"theo mình\"; chủ kênh quyết giữ hay thêm \"theo mình\" (đóng bằng sửa kịch bản)"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e38"
+     ],
+     "focus": "e38",
+     "ink_plan": [
+      {
+       "id": "gWhy",
+       "draws": "\"nghiêng về: cắt mẫu\" (đỏ) đặt cạnh \"Swatch cứu ngành?\" (đỏ, dấu hỏi)",
+       "from": "05-19",
+       "until": "05-21"
+      }
+     ],
+     "labels": {}
+    },
+    {
+     "id": "05-22",
+     "vi": "Mình chỉ có một hãng và một nguồn, lại không tách được hai việc này, nên đây mới là cách đọc, chưa phải bằng chứng; có lãi cùng năm chưa chắc vì cắt.",
+     "en": "",
+     "tag": "unsure",
+     "claims": [
+      "c25",
+      "c46"
+     ],
+     "kind": "fact",
+     "trace_row": null,
+     "trace_match": "stale",
+     "audio": {
+      "file": "voice-parts/s_022.mp3",
+      "start": 88.85,
+      "dur": 8.42,
+      "estimated": true,
+      "status": "missing"
+     },
+     "est": {
+      "start": 88.85,
+      "dur": 8.42
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [],
+     "flags": [],
+     "lands": [],
+     "clear": [
+      {
+       "evidence": "e38",
+       "how": "fade",
+       "at": 88.85
+      }
+     ],
+     "desk": [],
+     "focus": null,
+     "ink_plan": [
+      {
+       "id": "gLimit",
+       "draws": "\"1 hãng · 1 nguồn\" + \"cùng năm ≠ vì cắt\" (đỏ, lời rào đón; chưa phải bằng chứng)",
+       "from": "05-22",
+       "until": "05-23"
+      }
+     ],
+     "labels": {}
+    },
+    {
+     "id": "05-23",
+     "vi": "Với các hãng khác như Tissot hay Longines, mình không tìm được số cắt mẫu hay lãi lỗ.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c25",
+      "c41"
+     ],
+     "kind": "fact",
+     "trace_row": null,
+     "trace_match": "stale",
+     "audio": {
+      "file": "voice-parts/s_023.mp3",
+      "start": 97.79,
+      "dur": 4.8,
+      "estimated": true,
+      "status": "missing"
+     },
+     "est": {
+      "start": 97.79,
+      "dur": 4.8
+     },
+     "evidence": [
+      "e10"
+     ],
+     "label": "ảnh 2011, không phải xưởng thập niên 1980",
+     "refs": {
+      "e10": "ref: Elleka, 2011, CC BY-SA 3.0 (Wikimedia Commons)"
+     },
+     "marks": [
+      {
+       "evidence": "e10",
+       "type": "circle",
+       "target": "biển \"TISSOT\" (có logo chữ thập đỏ) trên nóc toà nhà, góc trên bên trái",
+       "ink": "black",
+       "keyword": "Tissot",
+       "gloss": "Tissot (nhà máy Le Locle)",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 99.03,
+       "start": 98.43
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 97.83
+      },
+      {
+       "sound": "pen",
+       "at": 98.43,
+       "dur": 0.5
+      }
+     ],
+     "flags": [
+      "e10 ảnh 2011 (nhãn tay \"không phải xưởng thập niên 1980\"), chỉ nêu tên Tissot; câu nói về cái không tìm được, ảnh không chứng minh gì; Longines không rơi ảnh mới (e18 đã dùng ở 05-11)"
+     ],
+     "lands": [
+      {
+       "evidence": "e10",
+       "at": 97.83
+      }
+     ],
+     "clear": [],
+     "desk": [
+      "e10"
+     ],
+     "focus": "e10",
+     "ink_plan": [
+      {
+       "id": "gLimit",
+       "draws": "\"Tissot · Longines: chưa có số\" (đỏ, lời rào đón)",
+       "from": "05-22",
+       "until": "05-23"
+      }
+     ],
+     "labels": {
+      "e10": "ảnh 2011, không phải xưởng thập niên 1980"
+     }
+    },
+    {
+     "id": "05-24",
+     "vi": "Nhưng theo mình, trường hợp Omega cho thấy cắt bớt có thể quan trọng hơn người ta tưởng.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c25",
+      "c46"
+     ],
+     "kind": "opinion",
+     "trace_row": null,
+     "trace_match": "stale",
+     "audio": {
+      "file": "voice-parts/s_024.mp3",
+      "start": 103.12,
+      "dur": 4.97,
+      "estimated": true,
+      "status": "missing"
+     },
+     "est": {
+      "start": 103.12,
+      "dur": 4.97
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "out",
+     "sfx": [],
+     "flags": [],
+     "lands": [],
+     "clear": [
+      {
+       "evidence": "e10",
+       "how": "fade",
+       "at": 103.12
+      }
+     ],
+     "desk": [],
+     "focus": null,
+     "ink_plan": [
+      {
+       "id": "gLesson",
+       "draws": "\"cắt bớt: có thể quan trọng hơn tưởng\" (đỏ, ý của mình)",
+       "from": "05-24",
+       "until": "05-25"
+      }
+     ],
+     "labels": {}
+    },
+    {
+     "id": "05-25",
+     "vi": "Theo mình, nếu chỉ rút một điều: trước khi nghĩ đến món mới, thử hỏi món cũ nào nên bỏ.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c25"
+     ],
+     "kind": "opinion",
+     "trace_row": null,
+     "trace_match": "stale",
+     "audio": {
+      "file": "voice-parts/s_025.mp3",
+      "start": 108.61,
+      "dur": 4.92,
+      "estimated": true,
+      "status": "missing"
+     },
+     "est": {
+      "start": 108.61,
+      "dur": 4.92
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "tick",
+       "at": 108.71
+      }
+     ],
+     "flags": [],
+     "lands": [],
+     "clear": [],
+     "desk": [],
+     "focus": null,
+     "ink_plan": [
+      {
+       "id": "gLesson",
+       "draws": "\"trước món mới → bỏ món cũ nào?\" (đỏ, khung bài học, nét mượt)",
+       "from": "05-24",
+       "until": "05-25"
+      }
+     ],
+     "labels": {}
+    },
+    {
+     "id": "05-26",
+     "vi": "Còn bạn thì sao?",
+     "en": "",
+     "tag": "curious",
+     "claims": [],
+     "kind": "transition",
+     "trace_row": null,
+     "trace_match": "stale",
+     "audio": {
+      "file": "voice-parts/s_026.mp3",
+      "start": 114.05,
+      "dur": 0.9,
+      "estimated": true,
+      "status": "missing"
+     },
+     "est": {
+      "start": 114.05,
+      "dur": 0.9
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "hold",
+     "sfx": [],
+     "flags": [],
+     "lands": [],
+     "clear": [],
+     "desk": [],
+     "focus": null,
+     "ink_plan": [],
+     "labels": {}
+    },
+    {
+     "id": "05-27",
+     "vi": "Trong chỗ bạn làm, món nào đang được giữ chỉ vì đã quen?",
+     "en": "",
+     "tag": "curious",
+     "claims": [
+      "c25"
+     ],
+     "kind": "opinion",
+     "trace_row": null,
+     "trace_match": "stale",
+     "audio": {
+      "file": "voice-parts/s_027.mp3",
+      "start": 115.47,
+      "dur": 3.16,
+      "estimated": true,
+      "status": "missing"
+     },
+     "est": {
+      "start": 115.47,
+      "dur": 3.16
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [],
+     "flags": [
+      "ý kiến thiếu \"theo mình\": câu hỏi gửi người xem (R5 loại 5), không phải nhận định; bỏ qua nếu chủ kênh đồng ý"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [],
+     "focus": null,
+     "ink_plan": [
+      {
+       "id": "gYou",
+       "draws": "\"món nào giữ chỉ vì quen?\" (đỏ, câu hỏi gửi người xem)",
+       "from": "05-27",
+       "until": "05-27"
+      }
+     ],
+     "labels": {}
+    }
+   ]
+  }
+ ]
+}

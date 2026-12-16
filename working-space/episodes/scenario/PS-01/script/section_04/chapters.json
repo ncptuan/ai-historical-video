@@ -1,0 +1,1776 @@
+{
+ "episode": "PS-01",
+ "lang_voice": "vi",
+ "lang_subtitle": "en",
+ "chapters": [
+  {
+   "id": "04",
+   "title": "16%",
+   "segments": [
+    {
+     "from": "04-1",
+     "to": "04-10",
+     "start": 0.0,
+     "dur": 42.31
+    },
+    {
+     "from": "04-11",
+     "to": "04-18",
+     "start": 42.83,
+     "dur": 35.41
+    },
+    {
+     "from": "04-19",
+     "to": "04-28",
+     "start": 78.77,
+     "dur": 43.88
+    }
+   ],
+   "timing_note": "CHƯA CÓ voice-parts/: mọi thời điểm là ước lượng theo độ dài chữ (~17,66 chữ/giây, hiệu chỉnh từ chương 03) + gap 0,522 s; thời điểm từ khoá theo tỉ lệ vị trí chữ trong câu, nét bắt đầu 0,6 s trước từ khoá. Câu 04-15 đổi lời ngày 2026-12-16 (thêm \"dù Donzé ước phần này rất nhỏ\", +1.76 s): mọi thời điểm từ 04-16 đã dời theo ước lượng. Render giọng cả chương từ bản script mới (s_001…s_028), rồi đo lại bằng ffprobe và căn từ bằng tools/align.",
+   "lines": [
+    {
+     "id": "04-1",
+     "vi": "Bạn nghĩ hàng đồng hồ nhựa kiểu Swatch chiếm bao nhiêu phần doanh thu của cả Swatch Group?",
+     "en": "",
+     "tag": "curious",
+     "claims": [
+      "c24"
+     ],
+     "kind": "transition",
+     "trace_row": "1.1",
+     "trace_match": "exact",
+     "audio": {
+      "file": "voice-parts/s_001.mp3",
+      "start": 0.0,
+      "dur": 5.1,
+      "estimated": true,
+      "status": "none"
+     },
+     "est": {
+      "start": 0.0,
+      "dur": 5.1
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [],
+     "flags": [
+      "câu hỏi mở đầu ~5 s, trace ghi transition: giấy vẽ chữ đỏ để không để trống; bỏ được nếu chủ kênh muốn bàn trống ở câu đầu",
+      "ước lượng thời điểm: chưa có voice-parts/, thời điểm câu theo độ dài chữ (~17,7 chữ/giây, gap 0,522 s), thời điểm từ khoá theo tỉ lệ vị trí chữ; nét bắt đầu 0,6 s trước từ khoá ước lượng"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [],
+     "focus": null,
+     "ink_plan": [
+      {
+       "id": "gQ",
+       "draws": "giấy gQ: \"hàng nhựa → ?% doanh thu\" (đỏ, câu hỏi gửi người xem, không số)",
+       "from": "04-1",
+       "until": "04-1"
+      }
+     ],
+     "labels": {}
+    },
+    {
+     "id": "04-2",
+     "vi": "Chính tập đoàn này gọi Swatch là tia lửa của cả ngành.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c21"
+     ],
+     "kind": "fact",
+     "trace_row": "2.1",
+     "trace_match": "exact",
+     "audio": {
+      "file": "voice-parts/s_002.mp3",
+      "start": 5.62,
+      "dur": 3.06,
+      "estimated": true,
+      "status": "none"
+     },
+     "est": {
+      "start": 5.62,
+      "dur": 3.06
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [],
+     "flags": [
+      "thiếu ảnh: lời hãng (c21), trace không có ảnh; evidence.md không có trang nào của hãng. Review vòng 3 gợi ý e05 (cùng mẫu) hoặc e06 (minh hoạ, ảnh 2020): chỉ dùng nếu chủ kênh thêm vào trace, kèm nhãn tay trên hình"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [],
+     "focus": null,
+     "ink_plan": [
+      {
+       "id": "gSpark",
+       "draws": "giấy gSpark: \"tia lửa của ngành\" (đen) + \"theo hãng\" (đỏ, lời rào đón)",
+       "from": "04-2",
+       "until": "04-2"
+      }
+     ],
+     "labels": {}
+    },
+    {
+     "id": "04-3",
+     "vi": "Một sử gia Thụy Sĩ, Pierre-Yves Donzé, đem số liệu ra đo.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c24"
+     ],
+     "kind": "fact",
+     "trace_row": "2.2",
+     "trace_match": "exact",
+     "audio": {
+      "file": "voice-parts/s_003.mp3",
+      "start": 9.2,
+      "dur": 3.23,
+      "estimated": true,
+      "status": "none"
+     },
+     "est": {
+      "start": 9.2,
+      "dur": 3.23
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [],
+     "flags": [
+      "thiếu ảnh: không có ảnh Donzé trong evidence.md (e36, e37 chỉ là trang của ông, đặt ở câu sau); giấy mực thay chỗ"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [],
+     "focus": null,
+     "ink_plan": [
+      {
+       "id": "gDonze",
+       "draws": "giấy gDonze: \"Donzé · sử gia Thụy Sĩ\" (đen)",
+       "from": "04-3",
+       "until": "04-3"
+      }
+     ],
+     "labels": {}
+    },
+    {
+     "id": "04-4",
+     "vi": "Ông lấy toàn bộ đồng hồ xuất khẩu có vỏ phi kim loại, phần lớn là Swatch.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c24"
+     ],
+     "kind": "fact",
+     "trace_row": "3.1",
+     "trace_match": "exact",
+     "audio": {
+      "file": "voice-parts/s_004.mp3",
+      "start": 12.96,
+      "dur": 4.13,
+      "estimated": true,
+      "status": "none"
+     },
+     "est": {
+      "start": 12.96,
+      "dur": 4.13
+     },
+     "evidence": [
+      "e37"
+     ],
+     "label": null,
+     "refs": {
+      "e37": "ref: Donzé, Neuchâtel 2011, PDF tiếng Pháp (unine.ch)"
+     },
+     "marks": [
+      {
+       "evidence": "e37",
+       "type": "underline",
+       "target": "chữ \"montres non-\" (cuối dòng 3 của ảnh) + \"métalliques\" (đầu dòng 4)",
+       "ink": "black",
+       "keyword": "phi kim loại",
+       "gloss": "đồng hồ phi kim loại (montres non-métalliques)",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 15.22,
+       "start": 14.62
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 12.96
+      },
+      {
+       "sound": "pen",
+       "at": 14.62
+      }
+     ],
+     "flags": [
+      "e37 tiếng Pháp: nét kèm gloss. Chủ kênh chọn 2026-12-16: e37 rơi ở 04-4 (thay e36, vốn không có chữ \"non-métalliques\"); dòng 1 của crop bị cắt nửa trên, nét đặt ở dòng 3-4 cho dễ đọc",
+      "\"phần lớn là Swatch\": e37 không nói điều này; chỉ e62 (hãng khác \"sans doute très faible\") và e36 (\"place de choix\") gần ý đó, và chúng đến sau. Lời có hedge \"phần lớn\"; ảnh không chứng minh ở câu này"
+     ],
+     "lands": [
+      {
+       "evidence": "e37",
+       "at": 12.96
+      }
+     ],
+     "clear": [],
+     "desk": [
+      "e37"
+     ],
+     "focus": "e37",
+     "ink_plan": [],
+     "labels": {},
+     "camera_target": {
+      "evidence": "e37",
+      "region": "chữ \"montres non-\" (cuối dòng 3 của ảnh) + \"métalliques\" (đầu dòng 4)"
+     }
+    },
+    {
+     "id": "04-5",
+     "vi": "Mình gọi tắt nó là hàng đồng hồ nhựa.",
+     "en": "",
+     "tag": "steady",
+     "claims": [],
+     "kind": "transition",
+     "trace_row": "3.2",
+     "trace_match": "exact",
+     "audio": {
+      "file": "voice-parts/s_005.mp3",
+      "start": 17.61,
+      "dur": 2.1,
+      "estimated": true,
+      "status": "none"
+     },
+     "est": {
+      "start": 17.61,
+      "dur": 2.1
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [],
+     "flags": [
+      "câu chuyển ngắn (~3 s); chữ giấy gDef là tên gọi tắt, không nét trên ảnh (transition)"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e37"
+     ],
+     "focus": "e37",
+     "ink_plan": [
+      {
+       "id": "gDef",
+       "draws": "giấy gDef: \"= hàng đồng hồ nhựa\" (đen, gọi tắt)",
+       "from": "04-5",
+       "until": "04-5"
+      }
+     ],
+     "labels": {}
+    },
+    {
+     "id": "04-6",
+     "vi": "So với doanh thu của cả tập đoàn, con số là mười sáu phần trăm.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c24"
+     ],
+     "kind": "fact",
+     "trace_row": "4.1",
+     "trace_match": "exact",
+     "audio": {
+      "file": "voice-parts/s_006.mp3",
+      "start": 20.23,
+      "dur": 3.57,
+      "estimated": true,
+      "status": "none"
+     },
+     "est": {
+      "start": 20.23,
+      "dur": 3.57
+     },
+     "evidence": [
+      "e37"
+     ],
+     "label": null,
+     "refs": {
+      "e37": "ref: Donzé, Neuchâtel 2011, PDF tiếng Pháp (unine.ch)"
+     },
+     "marks": [
+      {
+       "evidence": "e37",
+       "type": "circle",
+       "target": "chữ \"16.0%\" ở cuối dòng 4 của ảnh (…ne s'élève en moyenne qu'à 16.0%.)",
+       "ink": "black",
+       "keyword": "mười sáu phần trăm",
+       "gloss": "16,0% (trung bình 1985–1990, trên doanh thu tập đoàn)",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 22.72,
+       "start": 22.12
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 22.12
+      },
+      {
+       "sound": "tick",
+       "at": 22.12
+      }
+     ],
+     "flags": [
+      "e37 tiếng Pháp: nét kèm gloss. e40 (biểu đồ) bỏ khỏi chương theo chủ kênh 2026-12-16: không in số 16.0 và đường đỏ đỉnh ~29% (1993) dễ nhầm với \"khoảng hai mươi ba\""
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e37"
+     ],
+     "focus": "e37",
+     "ink_plan": [],
+     "labels": {},
+     "camera_target": {
+      "evidence": "e37",
+      "region": "chữ \"16.0%\" ở cuối dòng 4 của ảnh (…ne s'élève en moyenne qu'à 16.0%.)"
+     }
+    },
+    {
+     "id": "04-7",
+     "vi": "Đó là trung bình các năm từ một chín tám lăm đến năm chín mươi.",
+     "en": "",
+     "tag": "clear",
+     "claims": [
+      "c24"
+     ],
+     "kind": "fact",
+     "trace_row": "5.1",
+     "trace_match": "exact",
+     "audio": {
+      "file": "voice-parts/s_007.mp3",
+      "start": 24.32,
+      "dur": 3.57,
+      "estimated": true,
+      "status": "none"
+     },
+     "est": {
+      "start": 24.32,
+      "dur": 3.57
+     },
+     "evidence": [
+      "e37"
+     ],
+     "label": null,
+     "refs": {
+      "e37": "ref: Donzé, Neuchâtel 2011, PDF tiếng Pháp (unine.ch)"
+     },
+     "marks": [
+      {
+       "evidence": "e37",
+       "type": "underline",
+       "target": "chữ \"Dans les années 1985-1990\" (đầu dòng 4 của ảnh)",
+       "ink": "black",
+       "keyword": "một chín tám lăm",
+       "gloss": "các năm 1985–1990",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 25.91,
+       "start": 25.31
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 25.31
+      }
+     ],
+     "flags": [
+      "e37 tiếng Pháp: nét kèm gloss; trace hàng 5.1 đã ghi e37 (2026-12-16)"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e37"
+     ],
+     "focus": "e37",
+     "ink_plan": [],
+     "labels": {},
+     "camera_target": {
+      "evidence": "e37",
+      "region": "chữ \"Dans les années 1985-1990\" (đầu dòng 4 của ảnh)"
+     }
+    },
+    {
+     "id": "04-8",
+     "vi": "Và là tỷ lệ của cả hàng đồng hồ nhựa, không phải doanh thu riêng của Swatch.",
+     "en": "",
+     "tag": "clear",
+     "claims": [
+      "c24"
+     ],
+     "kind": "fact",
+     "trace_row": "5.2",
+     "trace_match": "exact",
+     "audio": {
+      "file": "voice-parts/s_008.mp3",
+      "start": 28.41,
+      "dur": 4.3,
+      "estimated": true,
+      "status": "none"
+     },
+     "est": {
+      "start": 28.41,
+      "dur": 4.3
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [],
+     "flags": [
+      "giới hạn bắt buộc (R2): không có ảnh nói điều này; e37 chìm mờ, nét trên giấy"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e37"
+     ],
+     "focus": null,
+     "ink_plan": [
+      {
+       "id": "gCaveat",
+       "draws": "giấy gCaveat: \"cả hàng nhựa\" (đen) ≠ \"riêng Swatch\" (đỏ, lời rào đón)",
+       "from": "04-8",
+       "until": "04-8"
+      }
+     ],
+     "labels": {}
+    },
+    {
+     "id": "04-9",
+     "vi": "Hàng đồng hồ nhựa ấy lớn lên rất nhanh.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c24"
+     ],
+     "kind": "fact",
+     "trace_row": "6.1",
+     "trace_match": "exact",
+     "audio": {
+      "file": "voice-parts/s_009.mp3",
+      "start": 33.24,
+      "dur": 2.21,
+      "estimated": true,
+      "status": "none"
+     },
+     "est": {
+      "start": 33.24,
+      "dur": 2.21
+     },
+     "evidence": [
+      "e36"
+     ],
+     "label": null,
+     "refs": {
+      "e36": "ref: Donzé, Neuchâtel 2011, PDF tiếng Pháp (unine.ch)"
+     },
+     "marks": [],
+     "density": "thưa",
+     "camera": "hold",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 33.24
+      }
+     ],
+     "flags": [
+      "e36 rơi theo trace 6.1; câu \"lớn lên rất nhanh\" chưa có nét (nét ở 04-10); e37 chìm mờ"
+     ],
+     "lands": [
+      {
+       "evidence": "e36",
+       "at": 33.24
+      }
+     ],
+     "clear": [],
+     "desk": [
+      "e37",
+      "e36"
+     ],
+     "focus": "e36",
+     "ink_plan": [],
+     "labels": {}
+    },
+    {
+     "id": "04-10",
+     "vi": "Từ năm một chín tám mươi đến năm một chín tám lăm, nó tăng từ khoảng mười ba triệu lên hơn hai trăm triệu franc.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c24"
+     ],
+     "kind": "fact",
+     "trace_row": "6.2",
+     "trace_match": "exact",
+     "audio": {
+      "file": "voice-parts/s_010.mp3",
+      "start": 35.97,
+      "dur": 6.34,
+      "estimated": true,
+      "status": "none"
+     },
+     "est": {
+      "start": 35.97,
+      "dur": 6.34
+     },
+     "evidence": [
+      "e36"
+     ],
+     "label": null,
+     "refs": {
+      "e36": "ref: Donzé, Neuchâtel 2011, PDF tiếng Pháp (unine.ch)"
+     },
+     "marks": [
+      {
+       "evidence": "e36",
+       "type": "circle",
+       "target": "chữ \"13.4 millions de francs en 1980\" (cuối dòng 3 của ảnh)",
+       "ink": "black",
+       "keyword": "mười ba triệu",
+       "gloss": "13,4 triệu franc năm 1980",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 39.88,
+       "start": 39.28
+      },
+      {
+       "evidence": "e36",
+       "type": "circle",
+       "target": "chữ \"225.9 millions en 1985\" (đầu dòng 4 của ảnh)",
+       "ink": "black",
+       "keyword": "hai trăm triệu",
+       "gloss": "225,9 triệu franc năm 1985",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 41.12,
+       "start": 40.52
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 39.28
+      },
+      {
+       "sound": "pen",
+       "at": 40.52
+      }
+     ],
+     "flags": [
+      "lời làm tròn (\"khoảng mười ba triệu\", \"hơn hai trăm triệu\"): số đúng 13,4 và 225,9 nằm trên hình (trace); giữ hai nét, mỗi nét một con số",
+      "e36 tiếng Pháp: hai nét kèm gloss"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e37",
+      "e36"
+     ],
+     "focus": "e36",
+     "ink_plan": [],
+     "labels": {},
+     "camera_target": {
+      "evidence": "e36",
+      "region": "chữ \"13.4 millions de francs en 1980\" (cuối dòng 3 của ảnh)"
+     }
+    },
+    {
+     "id": "04-11",
+     "vi": "Swatch lớn thật.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c24"
+     ],
+     "kind": "fact",
+     "trace_row": "6.3",
+     "trace_match": "exact",
+     "audio": {
+      "file": "voice-parts/s_011.mp3",
+      "start": 42.83,
+      "dur": 0.91,
+      "estimated": true,
+      "status": "none"
+     },
+     "est": {
+      "start": 42.83,
+      "dur": 0.91
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "hold",
+     "sfx": [],
+     "flags": [
+      "câu ngắn (~1 s), chưa nét; e36 còn sắc nét"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e37",
+      "e36"
+     ],
+     "focus": "e36",
+     "ink_plan": [],
+     "labels": {}
+    },
+    {
+     "id": "04-12",
+     "vi": "Donzé gọi Swatch là một nguồn lợi lớn.",
+     "en": "",
+     "tag": "clear",
+     "claims": [
+      "c24",
+      "c46"
+     ],
+     "kind": "fact",
+     "trace_row": "7.1",
+     "trace_match": "exact",
+     "audio": {
+      "file": "voice-parts/s_012.mp3",
+      "start": 44.26,
+      "dur": 2.15,
+      "estimated": true,
+      "status": "none"
+     },
+     "est": {
+      "start": 44.26,
+      "dur": 2.15
+     },
+     "evidence": [
+      "e61"
+     ],
+     "label": null,
+     "refs": {
+      "e61": "ref: Donzé, Neuchâtel 2011, PDF tiếng Pháp (unine.ch)"
+     },
+     "marks": [
+      {
+       "evidence": "e61",
+       "type": "circle",
+       "target": "chữ \"marge bénéficiaire importante\" (cuối dòng 1 của ảnh)",
+       "ink": "black",
+       "keyword": "nguồn lợi lớn",
+       "gloss": "biên lợi nhuận đáng kể (Donzé, bản Pháp)",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 45.62,
+       "start": 45.02
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 44.26
+      },
+      {
+       "sound": "pen",
+       "at": 45.02
+      }
+     ],
+     "flags": [
+      "e61 tiếng Pháp: nét kèm gloss. Trang nói \"marge bénéficiaire importante\" (biên lợi nhuận đáng kể), không có chữ \"nguồn lợi lớn\" (cách nói của research c46, bản tiếng Anh chưa mở lại): ảnh đỡ ý, không trùng chữ",
+      "ảnh mới e61 (thu 2026-12-16) chưa có trong trace bản cũ; trace hàng 7.1 đã cập nhật"
+     ],
+     "lands": [
+      {
+       "evidence": "e61",
+       "at": 44.26
+      }
+     ],
+     "clear": [
+      {
+       "evidence": "e36",
+       "at": 44.26,
+       "how": "fade"
+      }
+     ],
+     "desk": [
+      "e37",
+      "e61"
+     ],
+     "focus": "e61",
+     "ink_plan": [],
+     "labels": {},
+     "camera_target": {
+      "evidence": "e61",
+      "region": "chữ \"marge bénéficiaire importante\" (cuối dòng 1 của ảnh)"
+     }
+    },
+    {
+     "id": "04-13",
+     "vi": "Nhưng theo ông, nó không đóng vai trò áp đảo như người ta thường nghĩ.",
+     "en": "",
+     "tag": "clear",
+     "claims": [
+      "c24"
+     ],
+     "kind": "fact",
+     "trace_row": "7.2",
+     "trace_match": "exact",
+     "audio": {
+      "file": "voice-parts/s_013.mp3",
+      "start": 46.93,
+      "dur": 3.96,
+      "estimated": true,
+      "status": "none"
+     },
+     "est": {
+      "start": 46.93,
+      "dur": 3.96
+     },
+     "evidence": [
+      "e61"
+     ],
+     "label": null,
+     "refs": {
+      "e61": "ref: Donzé, Neuchâtel 2011, PDF tiếng Pháp (unine.ch)"
+     },
+     "marks": [
+      {
+       "evidence": "e61",
+       "type": "underline",
+       "target": "chữ \"ce n'est pas par\" (cuối dòng 2) + \"son impact financier\" (đầu dòng 3)",
+       "ink": "black",
+       "keyword": "áp đảo",
+       "gloss": "không phải nhờ tác động tài chính mà Swatch quan trọng (mà là vai trò marketing)",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 49.08,
+       "start": 48.48
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 48.48
+      }
+     ],
+     "flags": [
+      "e61 nói thêm \"mais plutôt en tant qu'objet de marketing\": ảnh dài hơn lời, người đọc tiếng Pháp thấy vế marketing mà lời chương này không nói (chương 05 hoặc câu 04-27 có thể gánh); nét chỉ pick vế \"không phải tác động tài chính\""
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e37",
+      "e61"
+     ],
+     "focus": "e61",
+     "ink_plan": [],
+     "labels": {},
+     "camera_target": {
+      "evidence": "e61",
+      "region": "chữ \"ce n'est pas par\" (cuối dòng 2) + \"son impact financier\" (đầu dòng 3)"
+     }
+    },
+    {
+     "id": "04-14",
+     "vi": "Con số này chỉ là ước tính, và nó có thể lệch cả hai phía.",
+     "en": "",
+     "tag": "unsure",
+     "claims": [
+      "c47"
+     ],
+     "kind": "fact",
+     "trace_row": "8.1",
+     "trace_match": "exact",
+     "audio": {
+      "file": "voice-parts/s_014.mp3",
+      "start": 51.42,
+      "dur": 3.28,
+      "estimated": true,
+      "status": "none"
+     },
+     "est": {
+      "start": 51.42,
+      "dur": 3.28
+     },
+     "evidence": [
+      "e62"
+     ],
+     "label": null,
+     "refs": {
+      "e62": "ref: Donzé, Neuchâtel 2011, PDF tiếng Pháp (unine.ch)"
+     },
+     "marks": [
+      {
+       "evidence": "e62",
+       "type": "circle",
+       "target": "chữ \"très imparfaitement\" (dòng 1 của ảnh)",
+       "ink": "black",
+       "keyword": "ước tính",
+       "gloss": "chỉ gần đúng (très imparfaitement)",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 52.44,
+       "start": 51.84
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 51.42
+      },
+      {
+       "sound": "pen",
+       "at": 51.84
+      }
+     ],
+     "flags": [
+      "e62 tiếng Pháp: nét kèm gloss"
+     ],
+     "lands": [
+      {
+       "evidence": "e62",
+       "at": 51.42
+      }
+     ],
+     "clear": [
+      {
+       "evidence": "e61",
+       "at": 51.42,
+       "how": "fade"
+      }
+     ],
+     "desk": [
+      "e37",
+      "e62"
+     ],
+     "focus": "e62",
+     "ink_plan": [],
+     "labels": {},
+     "camera_target": {
+      "evidence": "e62",
+      "region": "chữ \"très imparfaitement\" (dòng 1 của ảnh)"
+     }
+    },
+    {
+     "id": "04-15",
+     "vi": "Trong con số có cả hàng của hãng khác, nên có thể cao, dù Donzé ước phần này rất nhỏ.",
+     "en": "",
+     "tag": "unsure",
+     "claims": [
+      "c47"
+     ],
+     "kind": "fact",
+     "trace_row": "8.2",
+     "trace_match": "exact",
+     "audio": {
+      "file": "voice-parts/s_015.mp3",
+      "start": 55.22,
+      "dur": 4.82,
+      "estimated": true,
+      "status": "none"
+     },
+     "est": {
+      "start": 55.22,
+      "dur": 4.82
+     },
+     "evidence": [
+      "e62"
+     ],
+     "label": null,
+     "refs": {
+      "e62": "ref: Donzé, Neuchâtel 2011, PDF tiếng Pháp (unine.ch)"
+     },
+     "marks": [
+      {
+       "evidence": "e62",
+       "type": "underline",
+       "target": "chữ \"produits d'autres marques\" (dòng 2 của ảnh)",
+       "ink": "black",
+       "keyword": "hãng khác",
+       "gloss": "sản phẩm của hãng khác",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 56.81,
+       "start": 56.21
+      },
+      {
+       "evidence": "e62",
+       "type": "circle",
+       "target": "chữ \"très faible\" (cuối dòng 2 của ảnh)",
+       "ink": "black",
+       "keyword": "rất nhỏ",
+       "gloss": "rất nhỏ (très faible)",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 59.59,
+       "start": 58.99
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 56.21
+      },
+      {
+       "sound": "pen",
+       "at": 58.99
+      }
+     ],
+     "flags": [
+      "lời mới 2026-12-16 (chủ kênh chọn): thêm \"dù Donzé ước phần này rất nhỏ\"; chưa có voice-parts nên thời điểm là ước lượng, khi render giọng dùng bản script này"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e37",
+      "e62"
+     ],
+     "focus": "e62",
+     "ink_plan": [],
+     "labels": {},
+     "camera_target": {
+      "evidence": "e62",
+      "region": "chữ \"produits d'autres marques\" (dòng 2 của ảnh)"
+     }
+    },
+    {
+     "id": "04-16",
+     "vi": "Nhưng thiếu Swatch bán ngay trong Thụy Sĩ, nên cũng có thể thấp.",
+     "en": "",
+     "tag": "unsure",
+     "claims": [
+      "c47"
+     ],
+     "kind": "fact",
+     "trace_row": "8.3",
+     "trace_match": "exact",
+     "audio": {
+      "file": "voice-parts/s_016.mp3",
+      "start": 60.56,
+      "dur": 3.62,
+      "estimated": true,
+      "status": "none"
+     },
+     "est": {
+      "start": 60.56,
+      "dur": 3.62
+     },
+     "evidence": [
+      "e63"
+     ],
+     "label": null,
+     "refs": {
+      "e63": "ref: Donzé, Neuchâtel 2011, PDF tiếng Pháp (unine.ch)"
+     },
+     "marks": [
+      {
+       "evidence": "e63",
+       "type": "underline",
+       "target": "chữ \"le marché suisse\" (dòng 2 của ảnh)",
+       "ink": "black",
+       "keyword": "Thụy Sĩ",
+       "gloss": "thị trường Thụy Sĩ (marché suisse)",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 62.48,
+       "start": 61.88
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 60.56
+      },
+      {
+       "sound": "pen",
+       "at": 61.88
+      }
+     ],
+     "flags": [
+      "e63 tiếng Pháp: nét kèm gloss; ảnh có thêm \"Swatch kim loại (ligne Ivory)\" mà lời cố ý không nêu (research c47)"
+     ],
+     "lands": [
+      {
+       "evidence": "e63",
+       "at": 60.56
+      }
+     ],
+     "clear": [
+      {
+       "evidence": "e62",
+       "at": 60.56,
+       "how": "fade"
+      }
+     ],
+     "desk": [
+      "e37",
+      "e63"
+     ],
+     "focus": "e63",
+     "ink_plan": [],
+     "labels": {},
+     "camera_target": {
+      "evidence": "e63",
+      "region": "chữ \"le marché suisse\" (dòng 2 của ảnh)"
+     }
+    },
+    {
+     "id": "04-17",
+     "vi": "Nói cho dễ hình dung: cứ một trăm đồng tập đoàn thu về, trung bình khoảng mười sáu đồng ứng với giá trị xuất khẩu của hàng đồng hồ nhựa ấy.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c24"
+     ],
+     "kind": "fact",
+     "trace_row": "9.1",
+     "trace_match": "exact",
+     "audio": {
+      "file": "voice-parts/s_017.mp3",
+      "start": 64.7,
+      "dur": 7.87,
+      "estimated": true,
+      "status": "none"
+     },
+     "est": {
+      "start": 64.7,
+      "dur": 7.87
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [],
+     "flags": [
+      "\"100 đồng\" không phải số liệu (trace 9.1): chữ vẽ ghi \"ví dụ\" bằng mực đỏ (R6.1.4); chỉ 16 có trong claim c24",
+      "thiếu ảnh: câu diễn đạt lại 16,0% bằng ví dụ; e37 vẫn nằm mờ trên bàn"
+     ],
+     "lands": [],
+     "clear": [
+      {
+       "evidence": "e63",
+       "at": 64.7,
+       "how": "fade"
+      }
+     ],
+     "desk": [
+      "e37"
+     ],
+     "focus": null,
+     "ink_plan": [
+      {
+       "id": "gHundred",
+       "draws": "giấy gHundred: \"cứ 100 đồng\" + \"≈ 16 đồng\" (đen) và \"ví dụ cho dễ hình dung\" (đỏ)",
+       "from": "04-17",
+       "until": "04-17"
+      }
+     ],
+     "labels": {}
+    },
+    {
+     "id": "04-18",
+     "vi": "Hồi đỉnh, giai đoạn một chín chín mươi đến chín lăm, con số ấy lên khoảng hai mươi ba đồng.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c47"
+     ],
+     "kind": "fact",
+     "trace_row": "9.2",
+     "trace_match": "exact",
+     "audio": {
+      "file": "voice-parts/s_018.mp3",
+      "start": 73.09,
+      "dur": 5.15,
+      "estimated": true,
+      "status": "none"
+     },
+     "est": {
+      "start": 73.09,
+      "dur": 5.15
+     },
+     "evidence": [
+      "e37"
+     ],
+     "label": null,
+     "refs": {
+      "e37": "ref: Donzé, Neuchâtel 2011, PDF tiếng Pháp (unine.ch)"
+     },
+     "marks": [
+      {
+       "evidence": "e37",
+       "type": "circle",
+       "target": "chữ \"22.8%\" ở dòng 5 của ảnh (…en 1990-1995, la valeur … s'élève à 22.8% du chiffre d'affaires du SG)",
+       "ink": "black",
+       "keyword": "hai mươi ba",
+       "gloss": "22,8% (đỉnh, trung bình 1990–1995)",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 77.28,
+       "start": 76.68
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 76.68
+      }
+     ],
+     "flags": [
+      "lời làm tròn 22,8% thành \"khoảng hai mươi ba\"; số đúng trên hình; e37 tiếng Pháp: nét kèm gloss"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e37"
+     ],
+     "focus": "e37",
+     "ink_plan": [],
+     "labels": {},
+     "camera_target": {
+      "evidence": "e37",
+      "region": "chữ \"22.8%\" ở dòng 5 của ảnh (…en 1990-1995, la valeur … s'élève à 22.8% du chiffre d'affaires du SG)"
+     }
+    },
+    {
+     "id": "04-19",
+     "vi": "Còn theo Donzé, suốt thập niên tám mươi và chín mươi, khoảng ba phần tư đến bốn phần năm doanh thu của cả tập đoàn đến từ những hoạt động khác, không phải từ chiếc đồng hồ nhựa nổi tiếng.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c47"
+     ],
+     "kind": "fact",
+     "trace_row": "10.1",
+     "trace_match": "exact",
+     "audio": {
+      "file": "voice-parts/s_019.mp3",
+      "start": 78.77,
+      "dur": 10.59,
+      "estimated": true,
+      "status": "none"
+     },
+     "est": {
+      "start": 78.77,
+      "dur": 10.59
+     },
+     "evidence": [
+      "e37"
+     ],
+     "label": null,
+     "refs": {
+      "e37": "ref: Donzé, Neuchâtel 2011, PDF tiếng Pháp (unine.ch)"
+     },
+     "marks": [
+      {
+       "evidence": "e37",
+       "type": "underline",
+       "target": "chữ \"environ 75-80%\" ở đầu dòng 7 của ảnh (Cela signifie qu'environ 75-80% du chiffre d'affaires du SG…)",
+       "ink": "black",
+       "keyword": "ba phần tư",
+       "gloss": "khoảng 75–80% doanh thu 1980–1990 đến từ hoạt động khác",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 82.22,
+       "start": 81.62
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 81.62
+      }
+     ],
+     "flags": [
+      "câu dài (~10 s) chỉ có một nét: chọn \"75-80%\" cho tai nghe theo; kịch bản có hai lần \"khoảng\" và hai mốc thập niên; e37 tiếng Pháp: nét kèm gloss"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e37"
+     ],
+     "focus": "e37",
+     "ink_plan": [],
+     "labels": {},
+     "camera_target": {
+      "evidence": "e37",
+      "region": "chữ \"environ 75-80%\" ở đầu dòng 7 của ảnh (Cela signifie qu'environ 75-80% du chiffre d'affaires du SG…)"
+     }
+    },
+    {
+     "id": "04-20",
+     "vi": "Theo mình, vậy là hàng đồng hồ nhựa không nhỏ, nhưng cũng không phải phần lớn.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c24",
+      "c47"
+     ],
+     "kind": "opinion",
+     "trace_row": "10.2",
+     "trace_match": "exact",
+     "audio": {
+      "file": "voice-parts/s_020.mp3",
+      "start": 89.88,
+      "dur": 4.42,
+      "estimated": true,
+      "status": "none"
+     },
+     "est": {
+      "start": 89.88,
+      "dur": 4.42
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [],
+     "flags": [
+      "ý kiến có \"theo mình\" (có trong lời); không nét đỏ trên ảnh: ảnh e37 chỉ chứng minh số, không chứng minh nhận định"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e37"
+     ],
+     "focus": null,
+     "ink_plan": [
+      {
+       "id": "gOpinion",
+       "draws": "giấy gOpinion: \"không nhỏ\" + \"không phải phần lớn\" (đỏ, ý kiến theo mình)",
+       "from": "04-20",
+       "until": "04-20"
+      }
+     ],
+     "labels": {}
+    },
+    {
+     "id": "04-21",
+     "vi": "Vậy Swatch có cứu ngành không?",
+     "en": "",
+     "tag": "curious",
+     "claims": [
+      "c24"
+     ],
+     "kind": "transition",
+     "trace_row": "11.1",
+     "trace_match": "exact",
+     "audio": {
+      "file": "voice-parts/s_021.mp3",
+      "start": 94.82,
+      "dur": 1.7,
+      "estimated": true,
+      "status": "none"
+     },
+     "est": {
+      "start": 94.82,
+      "dur": 1.7
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [],
+     "flags": [
+      "dọn bàn đầu câu để vẽ hai cột; câu chuyển, ngắn (~2 s)"
+     ],
+     "lands": [],
+     "clear": [
+      {
+       "evidence": "e37",
+       "at": 94.82,
+       "how": "fade"
+      }
+     ],
+     "desk": [],
+     "focus": null,
+     "ink_plan": [
+      {
+       "id": "gSplit",
+       "draws": "giấy gSplit: \"Swatch cứu ngành?\" (đỏ, câu hỏi gửi người xem)",
+       "from": "04-21",
+       "until": "04-21"
+      }
+     ],
+     "labels": {}
+    },
+    {
+     "id": "04-22",
+     "vi": "Phần số liệu là của Donzé.",
+     "en": "",
+     "tag": "curious",
+     "claims": [
+      "c24",
+      "c47"
+     ],
+     "kind": "transition",
+     "trace_row": "11.2",
+     "trace_match": "exact",
+     "audio": {
+      "file": "voice-parts/s_022.mp3",
+      "start": 97.04,
+      "dur": 1.47,
+      "estimated": true,
+      "status": "none"
+     },
+     "est": {
+      "start": 97.04,
+      "dur": 1.47
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [],
+     "flags": [
+      "câu chuyển ngắn (~2 s); nét giấy là quan hệ, không chép lời"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [],
+     "focus": null,
+     "ink_plan": [
+      {
+       "id": "gSplit",
+       "draws": "giấy gSplit: cột \"số liệu → Donzé\" (đen)",
+       "from": "04-22",
+       "until": "04-22"
+      }
+     ],
+     "labels": {}
+    },
+    {
+     "id": "04-23",
+     "vi": "Phần kết luận là của mình.",
+     "en": "",
+     "tag": "curious",
+     "claims": [
+      "c24",
+      "c47"
+     ],
+     "kind": "transition",
+     "trace_row": "11.3",
+     "trace_match": "exact",
+     "audio": {
+      "file": "voice-parts/s_023.mp3",
+      "start": 99.03,
+      "dur": 1.47,
+      "estimated": true,
+      "status": "none"
+     },
+     "est": {
+      "start": 99.03,
+      "dur": 1.47
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [],
+     "flags": [
+      "câu chuyển ngắn (~2 s)"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [],
+     "focus": null,
+     "ink_plan": [
+      {
+       "id": "gSplit",
+       "draws": "giấy gSplit: cột \"kết luận → mình\" (đỏ, ý của người kể)",
+       "from": "04-23",
+       "until": "04-23"
+      }
+     ],
+     "labels": {}
+    },
+    {
+     "id": "04-24",
+     "vi": "Theo mình, con số này đủ để nghi ngờ câu Swatch cứu cả ngành.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c24",
+      "c47"
+     ],
+     "kind": "opinion",
+     "trace_row": "12.1",
+     "trace_match": "exact",
+     "audio": {
+      "file": "voice-parts/s_024.mp3",
+      "start": 101.03,
+      "dur": 3.45,
+      "estimated": true,
+      "status": "none"
+     },
+     "est": {
+      "start": 101.03,
+      "dur": 3.45
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [],
+     "flags": [
+      "ý kiến có \"theo mình\" (có trong lời)"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [],
+     "focus": null,
+     "ink_plan": [
+      {
+       "id": "gConc",
+       "draws": "giấy gConc: \"nghi ngờ: Swatch cứu ngành\" (đỏ, ý kiến theo mình)",
+       "from": "04-24",
+       "until": "04-24"
+      }
+     ],
+     "labels": {}
+    },
+    {
+     "id": "04-25",
+     "vi": "Nhưng chưa đủ để nói Swatch vô nghĩa.",
+     "en": "",
+     "tag": "steady",
+     "claims": [
+      "c24",
+      "c47"
+     ],
+     "kind": "opinion",
+     "trace_row": "12.2",
+     "trace_match": "exact",
+     "audio": {
+      "file": "voice-parts/s_025.mp3",
+      "start": 105.0,
+      "dur": 2.1,
+      "estimated": true,
+      "status": "none"
+     },
+     "est": {
+      "start": 105.0,
+      "dur": 2.1
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [],
+     "flags": [
+      "ý kiến thiếu \"theo mình\": câu nối liền sau câu 04-24 có \"theo mình\" (\"Nhưng chưa đủ…\"); chấp nhận nếu reviewer cho là còn trong cùng nhận định, hoặc thêm \"theo mình\" (đổi kịch bản, ngoài quyền plan)"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [],
+     "focus": null,
+     "ink_plan": [
+      {
+       "id": "gConc",
+       "draws": "giấy gConc: \"≠ vô nghĩa\" (đỏ, ý kiến)",
+       "from": "04-25",
+       "until": "04-25"
+      }
+     ],
+     "labels": {}
+    },
+    {
+     "id": "04-26",
+     "vi": "Vậy nếu Swatch chỉ là một phần, thì phần còn lại là việc gì?",
+     "en": "",
+     "tag": "quiet",
+     "claims": [],
+     "kind": "transition",
+     "trace_row": "13.1",
+     "trace_match": "exact",
+     "audio": {
+      "file": "voice-parts/s_026.mp3",
+      "start": 107.62,
+      "dur": 3.4,
+      "estimated": true,
+      "status": "none"
+     },
+     "est": {
+      "start": 107.62,
+      "dur": 3.4
+     },
+     "evidence": [],
+     "label": null,
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [],
+     "flags": [
+      "câu chuyển ~4 s, giấy vẽ để khỏi trống"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [],
+     "focus": null,
+     "ink_plan": [
+      {
+       "id": "gRest",
+       "draws": "giấy gRest: \"phần còn lại = ?\" (đỏ, câu hỏi gửi người xem)",
+       "from": "04-26",
+       "until": "04-26"
+      }
+     ],
+     "labels": {}
+    },
+    {
+     "id": "04-27",
+     "vi": "Donzé nói then chốt gồm hai việc: chiến lược thương hiệu mới, và dọn gọn khâu sản xuất.",
+     "en": "",
+     "tag": "quiet",
+     "claims": [
+      "c46"
+     ],
+     "kind": "fact",
+     "trace_row": "13.2",
+     "trace_match": "exact",
+     "audio": {
+      "file": "voice-parts/s_027.mp3",
+      "start": 111.54,
+      "dur": 4.93,
+      "estimated": true,
+      "status": "none"
+     },
+     "est": {
+      "start": 111.54,
+      "dur": 4.93
+     },
+     "evidence": [
+      "e64"
+     ],
+     "label": null,
+     "refs": {
+      "e64": "ref: Donzé, Neuchâtel 2011, PDF tiếng Pháp (unine.ch)"
+     },
+     "marks": [
+      {
+       "evidence": "e64",
+       "type": "circle",
+       "target": "chữ \"nouvelle stratégie marketing\" (dòng 4 của ảnh)",
+       "ink": "black",
+       "keyword": "thương hiệu mới",
+       "gloss": "chiến lược marketing mới (nouvelle stratégie marketing)",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 114.09,
+       "start": 113.49
+      },
+      {
+       "evidence": "e64",
+       "type": "circle",
+       "target": "chữ \"restructuration / globalisation du système de production\" (dòng 5-6 của ảnh)",
+       "ink": "black",
+       "keyword": "sản xuất",
+       "gloss": "tái cấu trúc / toàn cầu hoá hệ thống sản xuất",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 115.96,
+       "start": 115.36
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 111.54
+      },
+      {
+       "sound": "pen",
+       "at": 113.49
+      },
+      {
+       "sound": "pen",
+       "at": 115.36
+      }
+     ],
+     "flags": [
+      "e64 tiếng Pháp (phần Résumé, tóm tắt bài): nét kèm gloss. Ảnh nói \"marketing\" (New Luxury, Omega), lời nói \"thương hiệu\"; ảnh nói \"source de compétitivité\", không có chữ \"then chốt\": đỡ ý, không trùng chữ",
+      "ảnh mới e64 (thu 2026-12-16); trace hàng 13.2 đã cập nhật"
+     ],
+     "lands": [
+      {
+       "evidence": "e64",
+       "at": 111.54
+      }
+     ],
+     "clear": [],
+     "desk": [
+      "e64"
+     ],
+     "focus": "e64",
+     "ink_plan": [],
+     "labels": {},
+     "camera_target": {
+      "evidence": "e64",
+      "region": "chữ \"nouvelle stratégie marketing\" (dòng 4 của ảnh)"
+     }
+    },
+    {
+     "id": "04-28",
+     "vi": "Việc thứ hai là cắt bớt số mẫu đồng hồ, và dồn việc làm bộ máy bên trong về cùng một nhà máy là ETA.",
+     "en": "",
+     "tag": "quiet",
+     "claims": [
+      "c46",
+      "c41"
+     ],
+     "kind": "fact",
+     "trace_row": "13.3",
+     "trace_match": "exact",
+     "audio": {
+      "file": "voice-parts/s_028.mp3",
+      "start": 116.99,
+      "dur": 5.66,
+      "estimated": true,
+      "status": "none"
+     },
+     "est": {
+      "start": 116.99,
+      "dur": 5.66
+     },
+     "evidence": [
+      "e38"
+     ],
+     "label": null,
+     "refs": {
+      "e38": "ref: Donzé, Neuchâtel 2011, PDF tiếng Pháp (unine.ch)"
+     },
+     "marks": [
+      {
+       "evidence": "e38",
+       "type": "underline",
+       "target": "chữ \"réduction drastique du nombre de modèles\" (đầu dòng 1 của ảnh)",
+       "ink": "black",
+       "keyword": "cắt bớt số mẫu",
+       "gloss": "giảm mạnh số mẫu (réduction drastique du nombre de modèles)",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 117.9,
+       "start": 117.3
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 116.99
+      },
+      {
+       "sound": "pen",
+       "at": 117.3
+      }
+     ],
+     "flags": [
+      "e38 là ví dụ Omega (1'600 → 850 → 284 mẫu): ảnh có số mà lời không đọc; chỉ chứng minh Omega, không chứng minh \"dồn máy về ETA\" (c41), phần này không có ảnh, nét giấy gRest \"→ ETA\"",
+      "e38 tiếng Pháp: nét kèm gloss"
+     ],
+     "lands": [
+      {
+       "evidence": "e38",
+       "at": 116.99
+      }
+     ],
+     "clear": [
+      {
+       "evidence": "e64",
+       "at": 116.99,
+       "how": "fade"
+      }
+     ],
+     "desk": [
+      "e38"
+     ],
+     "focus": "e38",
+     "ink_plan": [
+      {
+       "id": "gRest",
+       "draws": "giấy gRest: \"dồn máy → ETA\" (đen, mũi tên)",
+       "from": "04-28",
+       "until": "04-28"
+      }
+     ],
+     "labels": {},
+     "camera_target": {
+      "evidence": "e38",
+      "region": "chữ \"réduction drastique du nombre de modèles\" (đầu dòng 1 của ảnh)"
+     }
+    }
+   ],
+   "total_seconds": 122.65,
+   "est_seconds": 122.65
+  }
+ ]
+}

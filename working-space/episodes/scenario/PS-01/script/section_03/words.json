@@ -1,0 +1,2497 @@
+{
+ "s_001.mp3": {
+  "text": "Hãng xoách gọi chiếc đồng hồ nhựa của họ là ti lửa cho đà đi lên của cả ngành đồng hồ Thụy Sĩ.",
+  "words": [
+   {
+    "w": "Hãng",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "w": "xoách",
+    "start": 0.22,
+    "end": 0.4
+   },
+   {
+    "w": "gọi",
+    "start": 0.4,
+    "end": 0.6
+   },
+   {
+    "w": "chiếc",
+    "start": 0.6,
+    "end": 0.86
+   },
+   {
+    "w": "đồng",
+    "start": 0.86,
+    "end": 1.02
+   },
+   {
+    "w": "hồ",
+    "start": 1.02,
+    "end": 1.2
+   },
+   {
+    "w": "nhựa",
+    "start": 1.2,
+    "end": 1.52
+   },
+   {
+    "w": "của",
+    "start": 1.52,
+    "end": 1.62
+   },
+   {
+    "w": "họ",
+    "start": 1.62,
+    "end": 1.88
+   },
+   {
+    "w": "là",
+    "start": 1.88,
+    "end": 2.1
+   },
+   {
+    "w": "ti",
+    "start": 2.1,
+    "end": 2.28
+   },
+   {
+    "w": "lửa",
+    "start": 2.28,
+    "end": 2.62
+   },
+   {
+    "w": "cho",
+    "start": 2.62,
+    "end": 2.76
+   },
+   {
+    "w": "đà",
+    "start": 2.76,
+    "end": 2.96
+   },
+   {
+    "w": "đi",
+    "start": 2.96,
+    "end": 3.1
+   },
+   {
+    "w": "lên",
+    "start": 3.1,
+    "end": 3.32
+   },
+   {
+    "w": "của",
+    "start": 3.32,
+    "end": 3.52
+   },
+   {
+    "w": "cả",
+    "start": 3.52,
+    "end": 3.7
+   },
+   {
+    "w": "ngành",
+    "start": 3.7,
+    "end": 3.9
+   },
+   {
+    "w": "đồng",
+    "start": 3.9,
+    "end": 4.14
+   },
+   {
+    "w": "hồ",
+    "start": 4.14,
+    "end": 4.32
+   },
+   {
+    "w": "Thụy",
+    "start": 4.32,
+    "end": 4.54
+   },
+   {
+    "w": "Sĩ.",
+    "start": 4.54,
+    "end": 4.78
+   }
+  ]
+ },
+ "s_002.mp3": {
+  "text": "Họ gắn nó với chiến lược của ông 2S.",
+  "words": [
+   {
+    "w": "Họ",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "w": "gắn",
+    "start": 0.22,
+    "end": 0.44
+   },
+   {
+    "w": "nó",
+    "start": 0.44,
+    "end": 0.68
+   },
+   {
+    "w": "với",
+    "start": 0.68,
+    "end": 0.94
+   },
+   {
+    "w": "chiến",
+    "start": 0.94,
+    "end": 1.22
+   },
+   {
+    "w": "lược",
+    "start": 1.22,
+    "end": 1.42
+   },
+   {
+    "w": "của",
+    "start": 1.42,
+    "end": 1.66
+   },
+   {
+    "w": "ông",
+    "start": 1.66,
+    "end": 1.9
+   },
+   {
+    "w": "2S.",
+    "start": 1.9,
+    "end": 2.32
+   }
+  ]
+ },
+ "s_003.mp3": {
+  "text": "Nhưng theo đài SREP, tên người phát minh nằm ở chỗ khác, hai kỹ sư ở ETA, sửng làm bộ máy đồng hồ của tập đoàn, Enma Mok và Jack Miller.",
+  "words": [
+   {
+    "w": "Nhưng",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "w": "theo",
+    "start": 0.22,
+    "end": 0.44
+   },
+   {
+    "w": "đài",
+    "start": 0.44,
+    "end": 0.68
+   },
+   {
+    "w": "SREP,",
+    "start": 0.68,
+    "end": 1.2
+   },
+   {
+    "w": "tên",
+    "start": 1.42,
+    "end": 1.56
+   },
+   {
+    "w": "người",
+    "start": 1.56,
+    "end": 1.7
+   },
+   {
+    "w": "phát",
+    "start": 1.7,
+    "end": 1.9
+   },
+   {
+    "w": "minh",
+    "start": 1.9,
+    "end": 2.12
+   },
+   {
+    "w": "nằm",
+    "start": 2.12,
+    "end": 2.36
+   },
+   {
+    "w": "ở",
+    "start": 2.36,
+    "end": 2.48
+   },
+   {
+    "w": "chỗ",
+    "start": 2.48,
+    "end": 2.7
+   },
+   {
+    "w": "khác,",
+    "start": 2.7,
+    "end": 2.92
+   },
+   {
+    "w": "hai",
+    "start": 3.22,
+    "end": 3.4
+   },
+   {
+    "w": "kỹ",
+    "start": 3.4,
+    "end": 3.6
+   },
+   {
+    "w": "sư",
+    "start": 3.6,
+    "end": 3.84
+   },
+   {
+    "w": "ở",
+    "start": 3.84,
+    "end": 4.02
+   },
+   {
+    "w": "ETA,",
+    "start": 4.02,
+    "end": 4.4
+   },
+   {
+    "w": "sửng",
+    "start": 4.8,
+    "end": 5.0
+   },
+   {
+    "w": "làm",
+    "start": 5.0,
+    "end": 5.12
+   },
+   {
+    "w": "bộ",
+    "start": 5.12,
+    "end": 5.34
+   },
+   {
+    "w": "máy",
+    "start": 5.34,
+    "end": 5.58
+   },
+   {
+    "w": "đồng",
+    "start": 5.58,
+    "end": 5.74
+   },
+   {
+    "w": "hồ",
+    "start": 5.74,
+    "end": 5.92
+   },
+   {
+    "w": "của",
+    "start": 5.92,
+    "end": 6.1
+   },
+   {
+    "w": "tập",
+    "start": 6.1,
+    "end": 6.34
+   },
+   {
+    "w": "đoàn,",
+    "start": 6.34,
+    "end": 6.6
+   },
+   {
+    "w": "Enma",
+    "start": 6.78,
+    "end": 7.26
+   },
+   {
+    "w": "Mok",
+    "start": 7.26,
+    "end": 7.42
+   },
+   {
+    "w": "và",
+    "start": 7.42,
+    "end": 7.68
+   },
+   {
+    "w": "Jack",
+    "start": 7.68,
+    "end": 7.88
+   },
+   {
+    "w": "Miller.",
+    "start": 7.88,
+    "end": 8.18
+   }
+  ]
+ },
+ "s_004.mp3": {
+  "text": "Còn người tung nó ra năm 1983, cũng theo SRF, là 2S cùng 1 ông sếp của 2 kỹ sư ấy, tên ơn Tôn Kê.",
+  "words": [
+   {
+    "w": "Còn",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "w": "người",
+    "start": 0.18,
+    "end": 0.34
+   },
+   {
+    "w": "tung",
+    "start": 0.34,
+    "end": 0.48
+   },
+   {
+    "w": "nó",
+    "start": 0.48,
+    "end": 0.74
+   },
+   {
+    "w": "ra",
+    "start": 0.74,
+    "end": 0.94
+   },
+   {
+    "w": "năm",
+    "start": 0.94,
+    "end": 1.14
+   },
+   {
+    "w": "1983,",
+    "start": 1.14,
+    "end": 1.64
+   },
+   {
+    "w": "cũng",
+    "start": 2.2,
+    "end": 2.4
+   },
+   {
+    "w": "theo",
+    "start": 2.4,
+    "end": 2.66
+   },
+   {
+    "w": "SRF,",
+    "start": 2.66,
+    "end": 3.3
+   },
+   {
+    "w": "là",
+    "start": 3.48,
+    "end": 3.72
+   },
+   {
+    "w": "2S",
+    "start": 3.72,
+    "end": 4.12
+   },
+   {
+    "w": "cùng",
+    "start": 4.12,
+    "end": 4.28
+   },
+   {
+    "w": "1",
+    "start": 4.28,
+    "end": 4.46
+   },
+   {
+    "w": "ông",
+    "start": 4.46,
+    "end": 4.62
+   },
+   {
+    "w": "sếp",
+    "start": 4.62,
+    "end": 4.88
+   },
+   {
+    "w": "của",
+    "start": 4.88,
+    "end": 5.04
+   },
+   {
+    "w": "2",
+    "start": 5.04,
+    "end": 5.24
+   },
+   {
+    "w": "kỹ",
+    "start": 5.24,
+    "end": 5.46
+   },
+   {
+    "w": "sư",
+    "start": 5.46,
+    "end": 5.66
+   },
+   {
+    "w": "ấy,",
+    "start": 5.66,
+    "end": 5.9
+   },
+   {
+    "w": "tên",
+    "start": 6.12,
+    "end": 6.4
+   },
+   {
+    "w": "ơn",
+    "start": 6.4,
+    "end": 6.62
+   },
+   {
+    "w": "Tôn",
+    "start": 6.62,
+    "end": 6.88
+   },
+   {
+    "w": "Kê.",
+    "start": 6.88,
+    "end": 7.08
+   }
+  ]
+ },
+ "s_005.mp3": {
+  "text": "Vậy ai làm ra chiếc phách?",
+  "words": [
+   {
+    "w": "Vậy",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "w": "ai",
+    "start": 0.24,
+    "end": 0.5
+   },
+   {
+    "w": "làm",
+    "start": 0.5,
+    "end": 0.76
+   },
+   {
+    "w": "ra",
+    "start": 0.76,
+    "end": 1.0
+   },
+   {
+    "w": "chiếc",
+    "start": 1.0,
+    "end": 1.32
+   },
+   {
+    "w": "phách?",
+    "start": 1.32,
+    "end": 1.46
+   }
+  ]
+ },
+ "s_006.mp3": {
+  "text": "Mình quay lại lúc ấy.",
+  "words": [
+   {
+    "w": "Mình",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "w": "quay",
+    "start": 0.22,
+    "end": 0.54
+   },
+   {
+    "w": "lại",
+    "start": 0.54,
+    "end": 0.78
+   },
+   {
+    "w": "lúc",
+    "start": 0.78,
+    "end": 1.0
+   },
+   {
+    "w": "ấy.",
+    "start": 1.0,
+    "end": 1.2
+   }
+  ]
+ },
+ "s_007.mp3": {
+  "text": "Hai tập đoàn đồng hồ lớn của Thụy Sĩ sụp nặng, rồi hợp nhất là 1 và 2S khi đó, theo SRF, mới chỉ là cố vấn của các ngân hàng.",
+  "words": [
+   {
+    "w": "Hai",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "w": "tập",
+    "start": 0.14,
+    "end": 0.36
+   },
+   {
+    "w": "đoàn",
+    "start": 0.36,
+    "end": 0.54
+   },
+   {
+    "w": "đồng",
+    "start": 0.54,
+    "end": 0.72
+   },
+   {
+    "w": "hồ",
+    "start": 0.72,
+    "end": 0.88
+   },
+   {
+    "w": "lớn",
+    "start": 0.88,
+    "end": 1.14
+   },
+   {
+    "w": "của",
+    "start": 1.14,
+    "end": 1.3
+   },
+   {
+    "w": "Thụy",
+    "start": 1.3,
+    "end": 1.52
+   },
+   {
+    "w": "Sĩ",
+    "start": 1.52,
+    "end": 1.74
+   },
+   {
+    "w": "sụp",
+    "start": 1.74,
+    "end": 1.98
+   },
+   {
+    "w": "nặng,",
+    "start": 1.98,
+    "end": 2.26
+   },
+   {
+    "w": "rồi",
+    "start": 2.42,
+    "end": 2.72
+   },
+   {
+    "w": "hợp",
+    "start": 2.72,
+    "end": 2.94
+   },
+   {
+    "w": "nhất",
+    "start": 2.94,
+    "end": 3.08
+   },
+   {
+    "w": "là",
+    "start": 3.08,
+    "end": 3.28
+   },
+   {
+    "w": "1",
+    "start": 3.28,
+    "end": 3.5
+   },
+   {
+    "w": "và",
+    "start": 3.5,
+    "end": 3.96
+   },
+   {
+    "w": "2S",
+    "start": 3.96,
+    "end": 4.4
+   },
+   {
+    "w": "khi",
+    "start": 4.4,
+    "end": 4.52
+   },
+   {
+    "w": "đó,",
+    "start": 4.52,
+    "end": 4.8
+   },
+   {
+    "w": "theo",
+    "start": 5.06,
+    "end": 5.3
+   },
+   {
+    "w": "SRF,",
+    "start": 5.3,
+    "end": 5.88
+   },
+   {
+    "w": "mới",
+    "start": 5.98,
+    "end": 6.26
+   },
+   {
+    "w": "chỉ",
+    "start": 6.26,
+    "end": 6.42
+   },
+   {
+    "w": "là",
+    "start": 6.42,
+    "end": 6.62
+   },
+   {
+    "w": "cố",
+    "start": 6.62,
+    "end": 6.84
+   },
+   {
+    "w": "vấn",
+    "start": 6.84,
+    "end": 7.06
+   },
+   {
+    "w": "của",
+    "start": 7.06,
+    "end": 7.26
+   },
+   {
+    "w": "các",
+    "start": 7.26,
+    "end": 7.46
+   },
+   {
+    "w": "ngân",
+    "start": 7.46,
+    "end": 7.66
+   },
+   {
+    "w": "hàng.",
+    "start": 7.66,
+    "end": 7.86
+   }
+  ]
+ },
+ "s_008.mp3": {
+  "text": "Theo Đông Dê, chiếc xoách được tung ra năm 1983.",
+  "words": [
+   {
+    "w": "Theo",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "w": "Đông",
+    "start": 0.16,
+    "end": 0.38
+   },
+   {
+    "w": "Dê,",
+    "start": 0.38,
+    "end": 0.66
+   },
+   {
+    "w": "chiếc",
+    "start": 0.96,
+    "end": 1.14
+   },
+   {
+    "w": "xoách",
+    "start": 1.14,
+    "end": 1.28
+   },
+   {
+    "w": "được",
+    "start": 1.28,
+    "end": 1.44
+   },
+   {
+    "w": "tung",
+    "start": 1.44,
+    "end": 1.64
+   },
+   {
+    "w": "ra",
+    "start": 1.64,
+    "end": 1.88
+   },
+   {
+    "w": "năm",
+    "start": 1.88,
+    "end": 2.1
+   },
+   {
+    "w": "1983.",
+    "start": 2.1,
+    "end": 2.4
+   }
+  ]
+ },
+ "s_009.mp3": {
+  "text": "Chuyên từ Điển lịch sử Thụy Sĩ ghi 1982.",
+  "words": [
+   {
+    "w": "Chuyên",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "w": "từ",
+    "start": 0.22,
+    "end": 0.4
+   },
+   {
+    "w": "Điển",
+    "start": 0.4,
+    "end": 0.6
+   },
+   {
+    "w": "lịch",
+    "start": 0.6,
+    "end": 0.78
+   },
+   {
+    "w": "sử",
+    "start": 0.78,
+    "end": 0.98
+   },
+   {
+    "w": "Thụy",
+    "start": 0.98,
+    "end": 1.24
+   },
+   {
+    "w": "Sĩ",
+    "start": 1.24,
+    "end": 1.48
+   },
+   {
+    "w": "ghi",
+    "start": 1.48,
+    "end": 1.78
+   },
+   {
+    "w": "1982.",
+    "start": 1.78,
+    "end": 2.32
+   }
+  ]
+ },
+ "s_010.mp3": {
+  "text": "Nó là một chiếc đồng hồ quắc vỏ nhựa, chỉ có 51 linh kiện, và được làm ở ETA, tại Genshen.",
+  "words": [
+   {
+    "w": "Nó",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "w": "là",
+    "start": 0.18,
+    "end": 0.34
+   },
+   {
+    "w": "một",
+    "start": 0.34,
+    "end": 0.52
+   },
+   {
+    "w": "chiếc",
+    "start": 0.52,
+    "end": 0.74
+   },
+   {
+    "w": "đồng",
+    "start": 0.74,
+    "end": 0.9
+   },
+   {
+    "w": "hồ",
+    "start": 0.9,
+    "end": 1.1
+   },
+   {
+    "w": "quắc",
+    "start": 1.1,
+    "end": 1.3
+   },
+   {
+    "w": "vỏ",
+    "start": 1.3,
+    "end": 1.52
+   },
+   {
+    "w": "nhựa,",
+    "start": 1.52,
+    "end": 1.9
+   },
+   {
+    "w": "chỉ",
+    "start": 1.98,
+    "end": 2.24
+   },
+   {
+    "w": "có",
+    "start": 2.24,
+    "end": 2.46
+   },
+   {
+    "w": "51",
+    "start": 2.46,
+    "end": 2.84
+   },
+   {
+    "w": "linh",
+    "start": 2.84,
+    "end": 3.18
+   },
+   {
+    "w": "kiện,",
+    "start": 3.18,
+    "end": 3.44
+   },
+   {
+    "w": "và",
+    "start": 3.64,
+    "end": 3.94
+   },
+   {
+    "w": "được",
+    "start": 3.94,
+    "end": 4.12
+   },
+   {
+    "w": "làm",
+    "start": 4.12,
+    "end": 4.36
+   },
+   {
+    "w": "ở",
+    "start": 4.36,
+    "end": 4.56
+   },
+   {
+    "w": "ETA,",
+    "start": 4.56,
+    "end": 4.98
+   },
+   {
+    "w": "tại",
+    "start": 5.28,
+    "end": 5.5
+   },
+   {
+    "w": "Genshen.",
+    "start": 5.5,
+    "end": 6.0
+   }
+  ]
+ },
+ "s_011.mp3": {
+  "text": "Ý tưởng, theo một cuốn sách viết về vụ hợp nhất hai tập đoàn, là của hai kỹ sư Mốc và Miller.",
+  "words": [
+   {
+    "w": "Ý",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "w": "tưởng,",
+    "start": 0.18,
+    "end": 0.42
+   },
+   {
+    "w": "theo",
+    "start": 0.66,
+    "end": 0.9
+   },
+   {
+    "w": "một",
+    "start": 0.9,
+    "end": 1.06
+   },
+   {
+    "w": "cuốn",
+    "start": 1.06,
+    "end": 1.26
+   },
+   {
+    "w": "sách",
+    "start": 1.26,
+    "end": 1.46
+   },
+   {
+    "w": "viết",
+    "start": 1.46,
+    "end": 1.68
+   },
+   {
+    "w": "về",
+    "start": 1.68,
+    "end": 1.88
+   },
+   {
+    "w": "vụ",
+    "start": 1.88,
+    "end": 2.1
+   },
+   {
+    "w": "hợp",
+    "start": 2.1,
+    "end": 2.3
+   },
+   {
+    "w": "nhất",
+    "start": 2.3,
+    "end": 2.46
+   },
+   {
+    "w": "hai",
+    "start": 2.46,
+    "end": 2.68
+   },
+   {
+    "w": "tập",
+    "start": 2.68,
+    "end": 2.9
+   },
+   {
+    "w": "đoàn,",
+    "start": 2.9,
+    "end": 3.18
+   },
+   {
+    "w": "là",
+    "start": 3.4,
+    "end": 3.68
+   },
+   {
+    "w": "của",
+    "start": 3.68,
+    "end": 3.88
+   },
+   {
+    "w": "hai",
+    "start": 3.88,
+    "end": 4.1
+   },
+   {
+    "w": "kỹ",
+    "start": 4.1,
+    "end": 4.32
+   },
+   {
+    "w": "sư",
+    "start": 4.32,
+    "end": 4.54
+   },
+   {
+    "w": "Mốc",
+    "start": 4.54,
+    "end": 4.72
+   },
+   {
+    "w": "và",
+    "start": 4.72,
+    "end": 4.98
+   },
+   {
+    "w": "Miller.",
+    "start": 4.98,
+    "end": 5.26
+   }
+  ]
+ },
+ "s_012.mp3": {
+  "text": "Ông Tôn Kê, sếp của hai người, nhận ý tưởng ấy.",
+  "words": [
+   {
+    "w": "Ông",
+    "start": 0.0,
+    "end": 0.26
+   },
+   {
+    "w": "Tôn",
+    "start": 0.26,
+    "end": 0.44
+   },
+   {
+    "w": "Kê,",
+    "start": 0.44,
+    "end": 0.76
+   },
+   {
+    "w": "sếp",
+    "start": 0.94,
+    "end": 1.28
+   },
+   {
+    "w": "của",
+    "start": 1.28,
+    "end": 1.42
+   },
+   {
+    "w": "hai",
+    "start": 1.42,
+    "end": 1.62
+   },
+   {
+    "w": "người,",
+    "start": 1.62,
+    "end": 1.92
+   },
+   {
+    "w": "nhận",
+    "start": 2.12,
+    "end": 2.46
+   },
+   {
+    "w": "ý",
+    "start": 2.46,
+    "end": 2.66
+   },
+   {
+    "w": "tưởng",
+    "start": 2.66,
+    "end": 2.92
+   },
+   {
+    "w": "ấy.",
+    "start": 2.92,
+    "end": 3.14
+   }
+  ]
+ },
+ "s_013.mp3": {
+  "text": "Từ năm 1983, ông phụ trách sản xuất đồng hồ của tập đoàn Hợp nhất.",
+  "words": [
+   {
+    "w": "Từ",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "w": "năm",
+    "start": 0.16,
+    "end": 0.34
+   },
+   {
+    "w": "1983,",
+    "start": 0.34,
+    "end": 0.94
+   },
+   {
+    "w": "ông",
+    "start": 1.52,
+    "end": 1.7
+   },
+   {
+    "w": "phụ",
+    "start": 1.7,
+    "end": 1.92
+   },
+   {
+    "w": "trách",
+    "start": 1.92,
+    "end": 2.1
+   },
+   {
+    "w": "sản",
+    "start": 2.1,
+    "end": 2.3
+   },
+   {
+    "w": "xuất",
+    "start": 2.3,
+    "end": 2.52
+   },
+   {
+    "w": "đồng",
+    "start": 2.52,
+    "end": 2.7
+   },
+   {
+    "w": "hồ",
+    "start": 2.7,
+    "end": 2.9
+   },
+   {
+    "w": "của",
+    "start": 2.9,
+    "end": 3.1
+   },
+   {
+    "w": "tập",
+    "start": 3.1,
+    "end": 3.3
+   },
+   {
+    "w": "đoàn",
+    "start": 3.3,
+    "end": 3.54
+   },
+   {
+    "w": "Hợp",
+    "start": 3.54,
+    "end": 3.8
+   },
+   {
+    "w": "nhất.",
+    "start": 3.8,
+    "end": 3.88
+   }
+  ]
+ },
+ "s_014.mp3": {
+  "text": "Hai năm sau, năm 1985, 2S cùng một nhóm nhà đầu tư mua đa số vốn.",
+  "words": [
+   {
+    "w": "Hai",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "w": "năm",
+    "start": 0.16,
+    "end": 0.34
+   },
+   {
+    "w": "sau,",
+    "start": 0.34,
+    "end": 0.64
+   },
+   {
+    "w": "năm",
+    "start": 0.92,
+    "end": 1.1
+   },
+   {
+    "w": "1985,",
+    "start": 1.1,
+    "end": 1.6
+   },
+   {
+    "w": "2S",
+    "start": 2.34,
+    "end": 2.62
+   },
+   {
+    "w": "cùng",
+    "start": 2.62,
+    "end": 2.8
+   },
+   {
+    "w": "một",
+    "start": 2.8,
+    "end": 2.98
+   },
+   {
+    "w": "nhóm",
+    "start": 2.98,
+    "end": 3.2
+   },
+   {
+    "w": "nhà",
+    "start": 3.2,
+    "end": 3.4
+   },
+   {
+    "w": "đầu",
+    "start": 3.4,
+    "end": 3.6
+   },
+   {
+    "w": "tư",
+    "start": 3.6,
+    "end": 3.82
+   },
+   {
+    "w": "mua",
+    "start": 3.82,
+    "end": 4.08
+   },
+   {
+    "w": "đa",
+    "start": 4.08,
+    "end": 4.24
+   },
+   {
+    "w": "số",
+    "start": 4.24,
+    "end": 4.44
+   },
+   {
+    "w": "vốn.",
+    "start": 4.44,
+    "end": 4.7
+   }
+  ]
+ },
+ "s_015.mp3": {
+  "text": "Đa số nguồn ghi ông lên làm chủ tịch năm 1986.",
+  "words": [
+   {
+    "w": "Đa",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "w": "số",
+    "start": 0.16,
+    "end": 0.36
+   },
+   {
+    "w": "nguồn",
+    "start": 0.36,
+    "end": 0.64
+   },
+   {
+    "w": "ghi",
+    "start": 0.64,
+    "end": 0.84
+   },
+   {
+    "w": "ông",
+    "start": 0.84,
+    "end": 1.04
+   },
+   {
+    "w": "lên",
+    "start": 1.04,
+    "end": 1.24
+   },
+   {
+    "w": "làm",
+    "start": 1.24,
+    "end": 1.46
+   },
+   {
+    "w": "chủ",
+    "start": 1.46,
+    "end": 1.68
+   },
+   {
+    "w": "tịch",
+    "start": 1.68,
+    "end": 1.84
+   },
+   {
+    "w": "năm",
+    "start": 1.84,
+    "end": 2.08
+   },
+   {
+    "w": "1986.",
+    "start": 2.08,
+    "end": 2.58
+   }
+  ]
+ },
+ "s_016.mp3": {
+  "text": "Truyền trang lịch sử của hãng ghi ông lên điều hành từ 1985.",
+  "words": [
+   {
+    "w": "Truyền",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "w": "trang",
+    "start": 0.2,
+    "end": 0.4
+   },
+   {
+    "w": "lịch",
+    "start": 0.4,
+    "end": 0.56
+   },
+   {
+    "w": "sử",
+    "start": 0.56,
+    "end": 0.76
+   },
+   {
+    "w": "của",
+    "start": 0.76,
+    "end": 0.94
+   },
+   {
+    "w": "hãng",
+    "start": 0.94,
+    "end": 1.26
+   },
+   {
+    "w": "ghi",
+    "start": 1.26,
+    "end": 1.44
+   },
+   {
+    "w": "ông",
+    "start": 1.44,
+    "end": 1.62
+   },
+   {
+    "w": "lên",
+    "start": 1.62,
+    "end": 1.8
+   },
+   {
+    "w": "điều",
+    "start": 1.8,
+    "end": 1.98
+   },
+   {
+    "w": "hành",
+    "start": 1.98,
+    "end": 2.24
+   },
+   {
+    "w": "từ",
+    "start": 2.24,
+    "end": 2.44
+   },
+   {
+    "w": "1985.",
+    "start": 2.44,
+    "end": 2.76
+   }
+  ]
+ },
+ "s_017.mp3": {
+  "text": "Sử gia Pierre Ivers-Donier có hẳn một cái tên cho câu chuyện này, huyền thoại soát.",
+  "words": [
+   {
+    "w": "Sử",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "w": "gia",
+    "start": 0.2,
+    "end": 0.42
+   },
+   {
+    "w": "Pierre",
+    "start": 0.42,
+    "end": 0.78
+   },
+   {
+    "w": "Ivers",
+    "start": 0.78,
+    "end": 1.24
+   },
+   {
+    "w": "-Donier",
+    "start": 1.24,
+    "end": 1.62
+   },
+   {
+    "w": "có",
+    "start": 1.62,
+    "end": 1.88
+   },
+   {
+    "w": "hẳn",
+    "start": 1.88,
+    "end": 2.06
+   },
+   {
+    "w": "một",
+    "start": 2.06,
+    "end": 2.22
+   },
+   {
+    "w": "cái",
+    "start": 2.22,
+    "end": 2.44
+   },
+   {
+    "w": "tên",
+    "start": 2.44,
+    "end": 2.64
+   },
+   {
+    "w": "cho",
+    "start": 2.64,
+    "end": 2.82
+   },
+   {
+    "w": "câu",
+    "start": 2.82,
+    "end": 3.04
+   },
+   {
+    "w": "chuyện",
+    "start": 3.04,
+    "end": 3.24
+   },
+   {
+    "w": "này,",
+    "start": 3.24,
+    "end": 3.46
+   },
+   {
+    "w": "huyền",
+    "start": 3.76,
+    "end": 3.98
+   },
+   {
+    "w": "thoại",
+    "start": 3.98,
+    "end": 4.18
+   },
+   {
+    "w": "soát.",
+    "start": 4.18,
+    "end": 4.38
+   }
+  ]
+ },
+ "s_018.mp3": {
+  "text": "Nghĩa là chuyện được kể đi kể lại, hai ad tung ra một chiếc đồng hồ rẻ, thứ các chủ hãng cũ không tin, rồi nhờ đó cứu nành.",
+  "words": [
+   {
+    "w": "Nghĩa",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "w": "là",
+    "start": 0.24,
+    "end": 0.34
+   },
+   {
+    "w": "chuyện",
+    "start": 0.34,
+    "end": 0.6
+   },
+   {
+    "w": "được",
+    "start": 0.6,
+    "end": 0.74
+   },
+   {
+    "w": "kể",
+    "start": 0.74,
+    "end": 0.94
+   },
+   {
+    "w": "đi",
+    "start": 0.94,
+    "end": 1.1
+   },
+   {
+    "w": "kể",
+    "start": 1.1,
+    "end": 1.36
+   },
+   {
+    "w": "lại,",
+    "start": 1.36,
+    "end": 1.6
+   },
+   {
+    "w": "hai",
+    "start": 1.98,
+    "end": 2.16
+   },
+   {
+    "w": "ad",
+    "start": 2.16,
+    "end": 2.3
+   },
+   {
+    "w": "tung",
+    "start": 2.3,
+    "end": 2.5
+   },
+   {
+    "w": "ra",
+    "start": 2.5,
+    "end": 2.72
+   },
+   {
+    "w": "một",
+    "start": 2.72,
+    "end": 2.92
+   },
+   {
+    "w": "chiếc",
+    "start": 2.92,
+    "end": 3.14
+   },
+   {
+    "w": "đồng",
+    "start": 3.14,
+    "end": 3.28
+   },
+   {
+    "w": "hồ",
+    "start": 3.28,
+    "end": 3.48
+   },
+   {
+    "w": "rẻ,",
+    "start": 3.48,
+    "end": 3.78
+   },
+   {
+    "w": "thứ",
+    "start": 4.0,
+    "end": 4.24
+   },
+   {
+    "w": "các",
+    "start": 4.24,
+    "end": 4.4
+   },
+   {
+    "w": "chủ",
+    "start": 4.4,
+    "end": 4.6
+   },
+   {
+    "w": "hãng",
+    "start": 4.6,
+    "end": 4.82
+   },
+   {
+    "w": "cũ",
+    "start": 4.82,
+    "end": 5.0
+   },
+   {
+    "w": "không",
+    "start": 5.0,
+    "end": 5.22
+   },
+   {
+    "w": "tin,",
+    "start": 5.22,
+    "end": 5.4
+   },
+   {
+    "w": "rồi",
+    "start": 5.7,
+    "end": 5.9
+   },
+   {
+    "w": "nhờ",
+    "start": 5.9,
+    "end": 6.12
+   },
+   {
+    "w": "đó",
+    "start": 6.12,
+    "end": 6.3
+   },
+   {
+    "w": "cứu",
+    "start": 6.3,
+    "end": 6.6
+   },
+   {
+    "w": "nành.",
+    "start": 6.6,
+    "end": 6.78
+   }
+  ]
+ },
+ "s_019.mp3": {
+  "text": "Đến đây mình muốn hỏi bạn một chuyện.",
+  "words": [
+   {
+    "w": "Đến",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "w": "đây",
+    "start": 0.2,
+    "end": 0.38
+   },
+   {
+    "w": "mình",
+    "start": 0.38,
+    "end": 0.58
+   },
+   {
+    "w": "muốn",
+    "start": 0.58,
+    "end": 0.84
+   },
+   {
+    "w": "hỏi",
+    "start": 0.84,
+    "end": 1.08
+   },
+   {
+    "w": "bạn",
+    "start": 1.08,
+    "end": 1.32
+   },
+   {
+    "w": "một",
+    "start": 1.32,
+    "end": 1.54
+   },
+   {
+    "w": "chuyện.",
+    "start": 1.54,
+    "end": 1.82
+   }
+  ]
+ },
+ "s_020.mp3": {
+  "text": "Công của chiếc phách thuộc về ai?",
+  "words": [
+   {
+    "w": "Công",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "w": "của",
+    "start": 0.18,
+    "end": 0.42
+   },
+   {
+    "w": "chiếc",
+    "start": 0.42,
+    "end": 0.68
+   },
+   {
+    "w": "phách",
+    "start": 0.68,
+    "end": 0.86
+   },
+   {
+    "w": "thuộc",
+    "start": 0.86,
+    "end": 1.1
+   },
+   {
+    "w": "về",
+    "start": 1.1,
+    "end": 1.34
+   },
+   {
+    "w": "ai?",
+    "start": 1.34,
+    "end": 1.56
+   }
+  ]
+ },
+ "s_021.mp3": {
+  "text": "Về Mốc và Miller dưới quyền tôn kê, hay về chiến lược 2S như hãng kể.",
+  "words": [
+   {
+    "w": "Về",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "w": "Mốc",
+    "start": 0.18,
+    "end": 0.38
+   },
+   {
+    "w": "và",
+    "start": 0.38,
+    "end": 0.62
+   },
+   {
+    "w": "Miller",
+    "start": 0.62,
+    "end": 0.92
+   },
+   {
+    "w": "dưới",
+    "start": 0.92,
+    "end": 1.28
+   },
+   {
+    "w": "quyền",
+    "start": 1.28,
+    "end": 1.5
+   },
+   {
+    "w": "tôn",
+    "start": 1.5,
+    "end": 1.7
+   },
+   {
+    "w": "kê,",
+    "start": 1.7,
+    "end": 2.0
+   },
+   {
+    "w": "hay",
+    "start": 2.2,
+    "end": 2.48
+   },
+   {
+    "w": "về",
+    "start": 2.48,
+    "end": 2.7
+   },
+   {
+    "w": "chiến",
+    "start": 2.7,
+    "end": 2.92
+   },
+   {
+    "w": "lược",
+    "start": 2.92,
+    "end": 3.12
+   },
+   {
+    "w": "2S",
+    "start": 3.12,
+    "end": 3.5
+   },
+   {
+    "w": "như",
+    "start": 3.5,
+    "end": 3.7
+   },
+   {
+    "w": "hãng",
+    "start": 3.7,
+    "end": 3.96
+   },
+   {
+    "w": "kể.",
+    "start": 3.96,
+    "end": 4.18
+   }
+  ]
+ },
+ "s_022.mp3": {
+  "text": "Theo mình, người làm ra chiếc đồng hồ nên được ghi tên trước.",
+  "words": [
+   {
+    "w": "Theo",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "w": "mình,",
+    "start": 0.14,
+    "end": 0.38
+   },
+   {
+    "w": "người",
+    "start": 0.66,
+    "end": 0.9
+   },
+   {
+    "w": "làm",
+    "start": 0.9,
+    "end": 1.12
+   },
+   {
+    "w": "ra",
+    "start": 1.12,
+    "end": 1.32
+   },
+   {
+    "w": "chiếc",
+    "start": 1.32,
+    "end": 1.6
+   },
+   {
+    "w": "đồng",
+    "start": 1.6,
+    "end": 1.74
+   },
+   {
+    "w": "hồ",
+    "start": 1.74,
+    "end": 1.98
+   },
+   {
+    "w": "nên",
+    "start": 1.98,
+    "end": 2.18
+   },
+   {
+    "w": "được",
+    "start": 2.18,
+    "end": 2.4
+   },
+   {
+    "w": "ghi",
+    "start": 2.4,
+    "end": 2.64
+   },
+   {
+    "w": "tên",
+    "start": 2.64,
+    "end": 2.86
+   },
+   {
+    "w": "trước.",
+    "start": 2.86,
+    "end": 3.04
+   }
+  ]
+ },
+ "s_023.mp3": {
+  "text": "Khi nghe một chiến lược thành công, nên hỏi thêm, ai thật sự làm ra sản phẩm, và ai cho nó chỗ để ra đời?",
+  "words": [
+   {
+    "w": "Khi",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "w": "nghe",
+    "start": 0.12,
+    "end": 0.32
+   },
+   {
+    "w": "một",
+    "start": 0.32,
+    "end": 0.52
+   },
+   {
+    "w": "chiến",
+    "start": 0.52,
+    "end": 0.72
+   },
+   {
+    "w": "lược",
+    "start": 0.72,
+    "end": 0.9
+   },
+   {
+    "w": "thành",
+    "start": 0.9,
+    "end": 1.1
+   },
+   {
+    "w": "công,",
+    "start": 1.1,
+    "end": 1.32
+   },
+   {
+    "w": "nên",
+    "start": 1.54,
+    "end": 1.84
+   },
+   {
+    "w": "hỏi",
+    "start": 1.84,
+    "end": 2.08
+   },
+   {
+    "w": "thêm,",
+    "start": 2.08,
+    "end": 2.38
+   },
+   {
+    "w": "ai",
+    "start": 2.56,
+    "end": 2.84
+   },
+   {
+    "w": "thật",
+    "start": 2.84,
+    "end": 3.02
+   },
+   {
+    "w": "sự",
+    "start": 3.02,
+    "end": 3.22
+   },
+   {
+    "w": "làm",
+    "start": 3.22,
+    "end": 3.44
+   },
+   {
+    "w": "ra",
+    "start": 3.44,
+    "end": 3.64
+   },
+   {
+    "w": "sản",
+    "start": 3.64,
+    "end": 3.88
+   },
+   {
+    "w": "phẩm,",
+    "start": 3.88,
+    "end": 4.2
+   },
+   {
+    "w": "và",
+    "start": 4.34,
+    "end": 4.62
+   },
+   {
+    "w": "ai",
+    "start": 4.62,
+    "end": 4.84
+   },
+   {
+    "w": "cho",
+    "start": 4.84,
+    "end": 5.0
+   },
+   {
+    "w": "nó",
+    "start": 5.0,
+    "end": 5.16
+   },
+   {
+    "w": "chỗ",
+    "start": 5.16,
+    "end": 5.46
+   },
+   {
+    "w": "để",
+    "start": 5.46,
+    "end": 5.64
+   },
+   {
+    "w": "ra",
+    "start": 5.64,
+    "end": 5.86
+   },
+   {
+    "w": "đời?",
+    "start": 5.86,
+    "end": 6.1
+   }
+  ]
+ },
+ "s_024.mp3": {
+  "text": "Còn 2S góp gì cho chính chiếc đồng hồ ấy? Mình chưa thấy tài liệu độc lập nào nói rõ.",
+  "words": [
+   {
+    "w": "Còn",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "w": "2S",
+    "start": 0.2,
+    "end": 0.62
+   },
+   {
+    "w": "góp",
+    "start": 0.62,
+    "end": 0.8
+   },
+   {
+    "w": "gì",
+    "start": 0.8,
+    "end": 0.98
+   },
+   {
+    "w": "cho",
+    "start": 0.98,
+    "end": 1.22
+   },
+   {
+    "w": "chính",
+    "start": 1.22,
+    "end": 1.36
+   },
+   {
+    "w": "chiếc",
+    "start": 1.36,
+    "end": 1.64
+   },
+   {
+    "w": "đồng",
+    "start": 1.64,
+    "end": 1.78
+   },
+   {
+    "w": "hồ",
+    "start": 1.78,
+    "end": 2.0
+   },
+   {
+    "w": "ấy?",
+    "start": 2.0,
+    "end": 2.22
+   },
+   {
+    "w": "Mình",
+    "start": 2.46,
+    "end": 2.78
+   },
+   {
+    "w": "chưa",
+    "start": 2.78,
+    "end": 2.94
+   },
+   {
+    "w": "thấy",
+    "start": 2.94,
+    "end": 3.18
+   },
+   {
+    "w": "tài",
+    "start": 3.18,
+    "end": 3.42
+   },
+   {
+    "w": "liệu",
+    "start": 3.42,
+    "end": 3.6
+   },
+   {
+    "w": "độc",
+    "start": 3.6,
+    "end": 3.82
+   },
+   {
+    "w": "lập",
+    "start": 3.82,
+    "end": 3.98
+   },
+   {
+    "w": "nào",
+    "start": 3.98,
+    "end": 4.18
+   },
+   {
+    "w": "nói",
+    "start": 4.18,
+    "end": 4.42
+   },
+   {
+    "w": "rõ.",
+    "start": 4.42,
+    "end": 4.68
+   }
+  ]
+ },
+ "s_025.mp3": {
+  "text": "Hãng nhận công về cho ông, còn SRF chỉ ghi ông cùng Tôn Kê tung nó ra.",
+  "words": [
+   {
+    "w": "Hãng",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "w": "nhận",
+    "start": 0.24,
+    "end": 0.42
+   },
+   {
+    "w": "công",
+    "start": 0.42,
+    "end": 0.6
+   },
+   {
+    "w": "về",
+    "start": 0.6,
+    "end": 0.82
+   },
+   {
+    "w": "cho",
+    "start": 0.82,
+    "end": 1.02
+   },
+   {
+    "w": "ông,",
+    "start": 1.02,
+    "end": 1.24
+   },
+   {
+    "w": "còn",
+    "start": 1.56,
+    "end": 1.82
+   },
+   {
+    "w": "SRF",
+    "start": 1.82,
+    "end": 2.4
+   },
+   {
+    "w": "chỉ",
+    "start": 2.4,
+    "end": 2.6
+   },
+   {
+    "w": "ghi",
+    "start": 2.6,
+    "end": 2.8
+   },
+   {
+    "w": "ông",
+    "start": 2.8,
+    "end": 3.0
+   },
+   {
+    "w": "cùng",
+    "start": 3.0,
+    "end": 3.26
+   },
+   {
+    "w": "Tôn",
+    "start": 3.26,
+    "end": 3.48
+   },
+   {
+    "w": "Kê",
+    "start": 3.48,
+    "end": 3.74
+   },
+   {
+    "w": "tung",
+    "start": 3.74,
+    "end": 3.86
+   },
+   {
+    "w": "nó",
+    "start": 3.86,
+    "end": 4.1
+   },
+   {
+    "w": "ra.",
+    "start": 4.1,
+    "end": 4.3
+   }
+  ]
+ },
+ "s_026.mp3": {
+  "text": "Một câu hỏi giả định, nếu ngân hàng không hợp nhất nhóm Omega và nhóm Longin, mà Eta lúc đó thuộc nhóm Longin, hai kỹ sư này có còn xưởng để làm soát không?",
+  "words": [
+   {
+    "w": "Một",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "w": "câu",
+    "start": 0.18,
+    "end": 0.38
+   },
+   {
+    "w": "hỏi",
+    "start": 0.38,
+    "end": 0.54
+   },
+   {
+    "w": "giả",
+    "start": 0.54,
+    "end": 0.74
+   },
+   {
+    "w": "định,",
+    "start": 0.74,
+    "end": 0.98
+   },
+   {
+    "w": "nếu",
+    "start": 1.18,
+    "end": 1.52
+   },
+   {
+    "w": "ngân",
+    "start": 1.52,
+    "end": 1.72
+   },
+   {
+    "w": "hàng",
+    "start": 1.72,
+    "end": 1.92
+   },
+   {
+    "w": "không",
+    "start": 1.92,
+    "end": 2.14
+   },
+   {
+    "w": "hợp",
+    "start": 2.14,
+    "end": 2.36
+   },
+   {
+    "w": "nhất",
+    "start": 2.36,
+    "end": 2.52
+   },
+   {
+    "w": "nhóm",
+    "start": 2.52,
+    "end": 2.76
+   },
+   {
+    "w": "Omega",
+    "start": 2.76,
+    "end": 3.2
+   },
+   {
+    "w": "và",
+    "start": 3.2,
+    "end": 3.6
+   },
+   {
+    "w": "nhóm",
+    "start": 3.6,
+    "end": 3.88
+   },
+   {
+    "w": "Longin,",
+    "start": 3.88,
+    "end": 4.24
+   },
+   {
+    "w": "mà",
+    "start": 4.6,
+    "end": 4.82
+   },
+   {
+    "w": "Eta",
+    "start": 4.82,
+    "end": 5.12
+   },
+   {
+    "w": "lúc",
+    "start": 5.12,
+    "end": 5.34
+   },
+   {
+    "w": "đó",
+    "start": 5.34,
+    "end": 5.54
+   },
+   {
+    "w": "thuộc",
+    "start": 5.54,
+    "end": 5.8
+   },
+   {
+    "w": "nhóm",
+    "start": 5.8,
+    "end": 6.0
+   },
+   {
+    "w": "Longin,",
+    "start": 6.0,
+    "end": 6.4
+   },
+   {
+    "w": "hai",
+    "start": 6.74,
+    "end": 6.9
+   },
+   {
+    "w": "kỹ",
+    "start": 6.9,
+    "end": 7.1
+   },
+   {
+    "w": "sư",
+    "start": 7.1,
+    "end": 7.28
+   },
+   {
+    "w": "này",
+    "start": 7.28,
+    "end": 7.44
+   },
+   {
+    "w": "có",
+    "start": 7.44,
+    "end": 7.66
+   },
+   {
+    "w": "còn",
+    "start": 7.66,
+    "end": 7.86
+   },
+   {
+    "w": "xưởng",
+    "start": 7.86,
+    "end": 8.06
+   },
+   {
+    "w": "để",
+    "start": 8.06,
+    "end": 8.24
+   },
+   {
+    "w": "làm",
+    "start": 8.24,
+    "end": 8.44
+   },
+   {
+    "w": "soát",
+    "start": 8.44,
+    "end": 8.66
+   },
+   {
+    "w": "không?",
+    "start": 8.66,
+    "end": 8.84
+   }
+  ]
+ },
+ "s_027.mp3": {
+  "text": "Bạn thì sao?",
+  "words": [
+   {
+    "w": "Bạn",
+    "start": 0.0,
+    "end": 0.26
+   },
+   {
+    "w": "thì",
+    "start": 0.26,
+    "end": 0.46
+   },
+   {
+    "w": "sao?",
+    "start": 0.46,
+    "end": 0.74
+   }
+  ]
+ },
+ "s_028.mp3": {
+  "text": "Vậy xoách thật sự chiếm bao nhiêu trong doanh thu của cả tập đoàn?",
+  "words": [
+   {
+    "w": "Vậy",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "w": "xoách",
+    "start": 0.22,
+    "end": 0.48
+   },
+   {
+    "w": "thật",
+    "start": 0.48,
+    "end": 0.68
+   },
+   {
+    "w": "sự",
+    "start": 0.68,
+    "end": 0.88
+   },
+   {
+    "w": "chiếm",
+    "start": 0.88,
+    "end": 1.18
+   },
+   {
+    "w": "bao",
+    "start": 1.18,
+    "end": 1.32
+   },
+   {
+    "w": "nhiêu",
+    "start": 1.32,
+    "end": 1.58
+   },
+   {
+    "w": "trong",
+    "start": 1.58,
+    "end": 1.76
+   },
+   {
+    "w": "doanh",
+    "start": 1.76,
+    "end": 1.96
+   },
+   {
+    "w": "thu",
+    "start": 1.96,
+    "end": 2.14
+   },
+   {
+    "w": "của",
+    "start": 2.14,
+    "end": 2.38
+   },
+   {
+    "w": "cả",
+    "start": 2.38,
+    "end": 2.58
+   },
+   {
+    "w": "tập",
+    "start": 2.58,
+    "end": 2.8
+   },
+   {
+    "w": "đoàn?",
+    "start": 2.8,
+    "end": 3.04
+   }
+  ]
+ },
+ "s_029.mp3": {
+  "text": "Có con số, và nó là mình bất ngờ.",
+  "words": [
+   {
+    "w": "Có",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "w": "con",
+    "start": 0.16,
+    "end": 0.42
+   },
+   {
+    "w": "số,",
+    "start": 0.42,
+    "end": 0.72
+   },
+   {
+    "w": "và",
+    "start": 0.96,
+    "end": 1.22
+   },
+   {
+    "w": "nó",
+    "start": 1.22,
+    "end": 1.4
+   },
+   {
+    "w": "là",
+    "start": 1.4,
+    "end": 1.58
+   },
+   {
+    "w": "mình",
+    "start": 1.58,
+    "end": 1.82
+   },
+   {
+    "w": "bất",
+    "start": 1.82,
+    "end": 2.1
+   },
+   {
+    "w": "ngờ.",
+    "start": 2.1,
+    "end": 2.34
+   }
+  ]
+ }
+}
