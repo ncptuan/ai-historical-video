@@ -11,6 +11,7 @@ Input: an episode folder `working-space/episodes/scenario/{ID}/` (`{ID}` is the 
 
 ## Apply
 
+- Never leave or add a double quote `"` inside the spoken text; it makes the voice mispronounce the next words. Rewrite a quotation as plain speech.
 - Find each target by the text the review quotes, not by a sentence number; numbers drift after the first edit.
 - Use the replacement as written. Reword it only when it would break something the same review needs (a lesson sentence, a debate point, a spoken label), and say so in the reply.
 - Where the two files disagree, honesty wins: a viewer fix never reintroduces a claim `script-check.md` cut, drops a spoken label, or turns opinion into fact. Say which fix lost.

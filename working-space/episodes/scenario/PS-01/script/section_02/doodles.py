@@ -9,13 +9,20 @@ from ink import Ink
 ink = Ink(HERE); L = ink.L
 G = ink.group; cam = ink.cam
 
-# =============== 02-5: "Chi tiết hơn thì mình không có." (1,66 s; đỏ = lời của người kể) ===============
-g = G('gMount', '02-5', h=300)
-g.text('02-5', 0.0, 'Eiger ?', -230, -40, 56, dur=0.5)
-g.text('02-5', 0.25, 'Jungfrau ?', 200, -40, 56, dur=0.6)
-g.text('02-5', 0.8, 'chi tiết: mình không có', 0, 70, 50, 'red', dur=0.85)
-g.clear_at('02-7')
-cam(['02-5'])
+# =============== 02-5..02-9: một tờ giấy viết song song tiếng Việt (ảnh e54 là tiếng Đức, không khoanh nữa) ===============
+g = G('gMount', '02-5', h=560)
+g.text('02-5', 0.0, 'Eiger ?', -230, -215, 56, dur=0.5)
+g.text('02-5', 0.25, 'Jungfrau ?', 200, -215, 56, dur=0.6)
+g.text('02-5', 0.8, 'chi tiết: mình không có', 0, -135, 46, 'red', dur=0.85)
+g.text('02-6', 0.0, 'Mönch = thầy tu', 0, -40, 60, dur=1.3)
+g.text('02-7', 0.0, 'khẩu hiệu: tất cả dưới', 0, 45, 50, dur=1.4)
+g.text('02-7', 1.4, 'một chiếc áo thầy tu', 0, 105, 50, dur=1.3)
+g.text('02-8', 0.0, 'Mönch = hợp nhất', 0, 190, 54, dur=1.2)
+g.text('02-8', 1.3, 'Omega + Longines → một', 0, 250, 50, dur=1.7)
+g.shape('02-9', 0.2, 'rect', 0.9, r=[-330, 285, 330, 375])
+g.text('02-9', 0.2, 'ngân hàng chọn Mönch', 0, 330, 56, dur=1.5)
+g.clear_at('02-10')
+cam(['02-5', '02-6', '02-7', '02-8', '02-9'])
 
 # =============== 02-11: "Ý ấy có trước hay sau cuộc họp thì chưa rõ." (2,43 s) ===============
 g = G('gHayek', '02-11', h=360)
