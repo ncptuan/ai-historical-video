@@ -68,7 +68,9 @@ python3 working-space/tools/voice/render_voice.py \
   --out working-space/episodes/scenario/PS-01/script/section_01/voice.mp3
 ```
 
-Tùy chọn hay dùng: `--model eleven_v3` (giữ tag cảm xúc), `--stability`, `--similarity`, `--style`, `--lang vi`.
+Mặc định là `--model eleven_v3` (giữ tag cảm xúc, stability 0.5, có phiên âm từ `pronounce.json`). Đây là cấu hình được chọn sau khi nghe thử (xem `test/04_eleven_v3_tag_respell.mp3`). Muốn dùng model cũ thì thêm `--model eleven_multilingual_v2`.
+
+Tùy chọn khác: `--stability`, `--similarity`, `--style`, `--lang vi`.
 
 ## Định dạng kịch bản
 

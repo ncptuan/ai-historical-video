@@ -289,7 +289,7 @@ def main() -> None:
     ap.add_argument("--voices", type=Path, default=HERE / "voices.json")
     ap.add_argument("--voice", default="narrator", help="key in voices.json")
     ap.add_argument("--out", type=Path, default=None, help="default: out/<script name>.mp3 beside this script")
-    ap.add_argument("--model", default="eleven_multilingual_v2")
+    ap.add_argument("--model", default="eleven_v3", help="default eleven_v3: keeps [tags], best Vietnamese (chosen in test/04)")
     ap.add_argument("--lang", default="vi", help="ISO language code forced on the model (not used by eleven_multilingual_v2)")
     ap.add_argument("--pronounce", type=Path, default=HERE / "pronounce.json", help="name respelling table")
     ap.add_argument("--stability", type=float, default=None, help="default 0.75 (v3: 0.5)")
