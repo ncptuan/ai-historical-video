@@ -1,17 +1,17 @@
 # PS-01 — chương 04 — 16% — kế hoạch dựng (video plan)
 
 > Trạng thái: **đã review (R11.1, `evaluation/plan_review.md`), chờ chủ kênh duyệt (G-gate)**. Agent lập: Claude (Sonnet 5.5); review do lượt khác làm. Chủ kênh đã trả lời các mục A ngày 2026-12-16.
-> **Chưa có `voice-parts/` và `voice.mp3`** cho chương này: mọi thời điểm là **ước lượng** (~17,66 chữ/giây, hệ số lấy từ chương 03, gap 0,522 s; tổng ~122.65 s). Thời điểm từ khoá theo tỉ lệ vị trí chữ trong câu; nét bắt đầu 0,6 s trước từ khoá ước lượng. Phải đo lại bằng `ffprobe` sau khi render giọng (toàn chương, vì câu 04-15 đã đổi lời) và căn từ bằng `tools/align`.
+> **Chưa có `voice-parts/` và `voice.mp3`** cho chương này: mọi thời điểm là **ước lượng** (~17,66 chữ/giây, hệ số lấy từ chương 03, gap 0,522 s; tổng ~126.04 s). Thời điểm từ khoá theo tỉ lệ vị trí chữ trong câu; nét bắt đầu 0,6 s trước từ khoá ước lượng. Phải đo lại bằng `ffprobe` sau khi render giọng (toàn chương, vì câu 04-15 đã đổi lời) và căn từ bằng `tools/align`.
 > `script-trace.md` có 28 hàng, kịch bản 28 câu: khớp từng hàng (dòng.câu), không lệch.
 
 ## Chương 04 — 16%
 
 **Nhịp:** câu đố đoán số (hàng đồng hồ nhựa chiếm bao nhiêu doanh thu tập đoàn) → Donzé đo 16,0% (1985–1990) và nói ngay giới hạn → hàng nhựa lớn nhanh (13,4 → 225,9 triệu franc) nhưng "không áp đảo" → sai số hai chiều, ví dụ 100 đồng, đỉnh 22,8%, 75–80% từ nơi khác → tách số liệu (Donzé) khỏi kết luận (người kể) → ý kiến "đủ để nghi ngờ, chưa đủ để nói vô nghĩa" → câu treo: phần còn lại là việc gì (Donzé: marketing mới, dọn gọn sản xuất).
-**Cảm xúc:** curious → steady → clear (hai lần) → unsure (sai số) → steady (diễn giải, ý kiến) → curious (hỏi) → steady (kết luận) → quiet (treo). Bàn thưa suốt chương (tối đa 3 ảnh trên bàn lúc đầu, nay tối đa 2): mở bằng mực giấy, e37 là trang nền từ 04-4 đến 04-20, các trang Donzé khác rơi rồi rời theo từng ý; bàn sạch từ 04-21 để vẽ hai cột "số liệu / kết luận", rồi e64 và e38 cho câu treo. Không có cảnh khủng hoảng ở chương này.
+**Cảm xúc:** curious → steady → clear (hai lần) → unsure (sai số) → steady (diễn giải, ý kiến) → curious (hỏi) → steady (kết luận) → quiet (treo). Bàn thưa suốt chương (tối đa 3 ảnh trên bàn lúc đầu, nay tối đa 2): mở bằng mực giấy, e37 là trang nền từ 04-4 đến 04-20, các trang Donzé khác rơi rồi rời theo từng ý; bàn sạch từ 04-21 để vẽ hai cột "số liệu / kết luận", rồi e70, e38 và e65 cho câu treo. Không có cảnh khủng hoảng ở chương này.
 
-28 câu (tách như `render_voice.py`, bỏ tiền tố `Narrator: [tag]`). Tổng ước lượng **122.65 s**. Ba đoạn dựng (30–60 s, cắt ở ranh giới câu): 04-1…04-10 (0.0–42.31 s); 04-11…04-18 (42.83–78.24 s); 04-19…04-28 (78.77–122.65 s). Đoạn 2 ~35.41 s ước lượng: nếu giọng thật ngắn hơn khoảng 15% thì xuống dưới 30 s, cần cắt lại khi có `voice-parts/`.
+28 câu (tách như `render_voice.py`, bỏ tiền tố `Narrator: [tag]`). Tổng ước lượng **126.04 s**. Ba đoạn dựng (30–60 s, cắt ở ranh giới câu): 04-1…04-10 (0.0–42.31 s); 04-11…04-18 (42.83–81.63 s); 04-19…04-28 (82.16–126.04 s). Đoạn 2 ~38.8 s ước lượng: nếu giọng thật ngắn hơn khoảng 15% thì xuống dưới 30 s, cần cắt lại khi có `voice-parts/`.
 
-**Quy ước bàn:** như chương 01–03. Mỗi câu trong JSON có `lands`, `clear` (`how: fade`; nhóm mực giấy không ghi ở `clear`, do bước render thêm), `desk`, `focus`, `sfx` `{sound, at}` (`paper` khi ảnh rơi, `pen` cho nét trên ảnh, một `tick` ở khoảnh khắc 16,0%; tiếng bút cho nét giấy do bước render thêm), `labels`. Mọi ảnh dùng (e36, e37, e38, e61, e62, e63, e64) là trang tài liệu `không áp dụng` về "đúng vật": **không có nhãn tay**, nhưng mọi ảnh đều hiện dòng `ref:` (Donzé, Neuchâtel 2011). Mọi nét có `target` là chữ đã mở và đọc được trên ảnh, `gloss` bằng tiếng Việt vì ảnh tiếng Pháp. Toạ độ khung (`box`) và thời điểm nét giấy do bước render (`doodles.py`) viết. Không có ảnh đồng hồ trong chương này, nên không có nhãn `cùng mẫu`/`minh hoạ`.
+**Quy ước bàn:** như chương 01–03. Mỗi câu trong JSON có `lands`, `clear` (`how: fade`; nhóm mực giấy không ghi ở `clear`, do bước render thêm), `desk`, `focus`, `sfx` `{sound, at}` (`paper` khi ảnh rơi, `pen` cho nét trên ảnh, một `tick` ở khoảnh khắc 16,0%; tiếng bút cho nét giấy do bước render thêm), `labels`. Mọi ảnh dùng (e36, e37, e38, e61, e62, e63, e65, e70) là trang tài liệu `không áp dụng` về "đúng vật": **không có nhãn tay**, nhưng mọi ảnh đều hiện dòng `ref:` (Donzé, Neuchâtel 2011). Mọi nét có `target` là chữ đã mở và đọc được trên ảnh, `gloss` bằng tiếng Việt vì ảnh tiếng Pháp. Toạ độ khung (`box`) và thời điểm nét giấy do bước render (`doodles.py`) viết. Không có ảnh đồng hồ trong chương này, nên không có nhãn `cùng mẫu`/`minh hoạ`.
 
 | câu | thời điểm (s, ước) | lời (rút gọn) | ảnh rơi | nét mực (đen/đỏ, chỗ pick) | bàn / camera | cờ (đầu tiên; đủ ở mục Cờ) |
 |---|---|---|---|---|---|---|
@@ -28,21 +28,21 @@
 | 04-11 | 42.83 | Swatch lớn thật. | — | — | thưa · 2 / hold | câu ngắn (~1 s), chưa nét; e36 còn sắc nét |
 | 04-12 | 44.26 | Donzé gọi Swatch là một nguồn lợi lớn. | e61 @44.26s | black: circle chữ "marge bénéficiaire importante" (cuối dòng 1 của ảnh) @45.02s | thưa · 2 / in | e61 tiếng Pháp: nét kèm gloss. Trang nói "marge bénéficiaire importante" (biên lợi nhuận đáng kể), không có c… |
 | 04-13 | 46.93 | Nhưng theo ông, nó không đóng vai trò áp đảo như người ta t… | — | black: underline chữ "ce n'est pas par" (cuối dòng 2) + "son impact financier" (đầu dòng 3) @48.48s | thưa · 2 / in | e61 nói thêm "mais plutôt en tant qu'objet de marketing": ảnh dài hơn lời, người đọc tiếng Pháp thấy vế marke… |
-| 04-14 | 51.42 | Con số này chỉ là ước tính, và nó có thể lệch cả hai phía. | e62 @51.42s | black: circle chữ "très imparfaitement" (dòng 1 của ảnh) @51.84s | thưa · 2 / in | e62 tiếng Pháp: nét kèm gloss |
-| 04-15 | 55.22 | Trong con số có cả hàng của hãng khác, nên có thể cao, dù D… | — | black: underline chữ "produits d'autres marques" (dòng 2 của ảnh) @56.21s / black: circle chữ "très faible" (cuối dòng 2 của ảnh) @58.99s | thưa · 2 / in | lời mới 2026-12-16 (chủ kênh chọn): thêm "dù Donzé ước phần này rất nhỏ"; chưa có voice-parts nên thời điểm l… |
-| 04-16 | 60.56 | Nhưng thiếu Swatch bán ngay trong Thụy Sĩ, nên cũng có thể… | e63 @60.56s | black: underline chữ "le marché suisse" (dòng 2 của ảnh) @61.88s | thưa · 2 / in | e63 tiếng Pháp: nét kèm gloss; ảnh có thêm "Swatch kim loại (ligne Ivory)" mà lời cố ý không nêu (research c4… |
-| 04-17 | 64.7 | Nói cho dễ hình dung: cứ một trăm đồng tập đoàn thu về, tru… | — | giấy gHundred: "cứ 100 đồng" + "≈ 16 đồng" (đen) và "ví dụ cho dễ hình dung" (đỏ) | thưa · 1 / ink | "100 đồng" không phải số liệu (trace 9.1): chữ vẽ ghi "ví dụ" bằng mực đỏ (R6.1.4); chỉ 16 có trong claim c24 |
-| 04-18 | 73.09 | Hồi đỉnh, giai đoạn một chín chín mươi đến chín lăm, con số… | — | black: circle chữ "22.8%" ở dòng 5 của ảnh (…en 1990-1995, la valeur … s'élève à 22.8% du chiffre d'affaires du SG) @76.68s | thưa · 1 / in | lời làm tròn 22,8% thành "khoảng hai mươi ba"; số đúng trên hình; e37 tiếng Pháp: nét kèm gloss |
-| 04-19 | 78.77 | Còn theo Donzé, suốt thập niên tám mươi và chín mươi, khoản… | — | black: underline chữ "environ 75-80%" ở đầu dòng 7 của ảnh (Cela signifie qu'environ 75-80% du chiffre d'affaires du SG…) @81.62s | thưa · 1 / in | câu dài (~10 s) chỉ có một nét: chọn "75-80%" cho tai nghe theo; kịch bản có hai lần "khoảng" và hai mốc thập… |
-| 04-20 | 89.88 | Theo mình, vậy là hàng đồng hồ nhựa không nhỏ, nhưng cũng k… | — | giấy gOpinion: "không nhỏ" + "không phải phần lớn" (đỏ, ý kiến theo mình) | thưa · 1 / ink | ý kiến có "theo mình" (có trong lời); không nét đỏ trên ảnh: ảnh e37 chỉ chứng minh số, không chứng minh nhận… |
-| 04-21 | 94.82 | Vậy Swatch có cứu ngành không? | — | giấy gSplit: "Swatch cứu ngành?" (đỏ, câu hỏi gửi người xem) | thưa · 0 / ink | dọn bàn đầu câu để vẽ hai cột; câu chuyển, ngắn (~2 s) |
-| 04-22 | 97.04 | Phần số liệu là của Donzé. | — | giấy gSplit: cột "số liệu → Donzé" (đen) | thưa · 0 / ink | câu chuyển ngắn (~2 s); nét giấy là quan hệ, không chép lời |
-| 04-23 | 99.03 | Phần kết luận là của mình. | — | giấy gSplit: cột "kết luận → mình" (đỏ, ý của người kể) | thưa · 0 / ink | câu chuyển ngắn (~2 s) |
-| 04-24 | 101.03 | Theo mình, con số này đủ để nghi ngờ câu Swatch cứu cả ngàn… | — | giấy gConc: "nghi ngờ: Swatch cứu ngành" (đỏ, ý kiến theo mình) | thưa · 0 / ink | ý kiến có "theo mình" (có trong lời) |
-| 04-25 | 105.0 | Nhưng chưa đủ để nói Swatch vô nghĩa. | — | giấy gConc: "≠ vô nghĩa" (đỏ, ý kiến) | thưa · 0 / ink | ý kiến thiếu "theo mình": câu nối liền sau câu 04-24 có "theo mình" ("Nhưng chưa đủ…"); chấp nhận nếu reviewe… |
-| 04-26 | 107.62 | Vậy nếu Swatch chỉ là một phần, thì phần còn lại là việc gì? | — | giấy gRest: "phần còn lại = ?" (đỏ, câu hỏi gửi người xem) | thưa · 0 / ink | câu chuyển ~4 s, giấy vẽ để khỏi trống |
-| 04-27 | 111.54 | Donzé nói then chốt gồm hai việc: chiến lược thương hiệu mớ… | e64 @111.54s | black: circle chữ "nouvelle stratégie marketing" (dòng 4 của ảnh) @113.49s / black: circle chữ "restructuration / globalisation du système de production" (dòng 5-6 của ảnh) @115.36s | thưa · 1 / in | e64 tiếng Pháp (phần Résumé, tóm tắt bài): nét kèm gloss. Ảnh nói "marketing" (New Luxury, Omega), lời nói "t… |
-| 04-28 | 116.99 | Việc thứ hai là cắt bớt số mẫu đồng hồ, và dồn việc làm bộ… | e38 @116.99s | black: underline chữ "réduction drastique du nombre de modèles" (đầu dòng 1 của ảnh) @117.3s / giấy gRest: "dồn máy → ETA" (đen, mũi tên) | thưa · 1 / in | e38 là ví dụ Omega (1'600 → 850 → 284 mẫu): ảnh có số mà lời không đọc; chỉ chứng minh Omega, không chứng min… |
+| 04-14 | 51.42 | Con số này chỉ là ước tính, và nếu dùng nó để đo riêng Swat… | e62 @51.42s | black: circle chữ "très imparfaitement" (dòng 1 của ảnh) @51.84s | thưa · 2 / in | e62 tiếng Pháp: nét kèm gloss |
+| 04-15 | 57.03 | Trong con số có cả hàng của hãng khác, nên có thể cao, dù D… | — | black: underline chữ "produits d'autres marques" (dòng 2 của ảnh) @58.02s / black: circle chữ "très faible" (cuối dòng 2 của ảnh) @60.8s | thưa · 2 / in | lời mới 2026-12-16 (chủ kênh chọn): thêm "dù Donzé ước phần này rất nhỏ"; chưa có voice-parts nên thời điểm l… |
+| 04-16 | 62.37 | Nhưng thiếu Swatch bán ngay trong Thụy Sĩ, nên so với riêng… | e63 @62.37s | black: underline chữ "le marché suisse" (dòng 2 của ảnh) @63.69s | thưa · 2 / in | e63 tiếng Pháp: nét kèm gloss; ảnh có thêm "Swatch kim loại (ligne Ivory)" mà lời cố ý không nêu (research c4… |
+| 04-17 | 68.09 | Nói cho dễ hình dung: cứ một trăm đồng tập đoàn thu về, tru… | — | giấy gHundred: "cứ 100 đồng" + "≈ 16 đồng" (đen) và "ví dụ cho dễ hình dung" (đỏ) | thưa · 1 / ink | "100 đồng" không phải số liệu (trace 9.1): chữ vẽ ghi "ví dụ" bằng mực đỏ (R6.1.4); chỉ 16 có trong claim c24 |
+| 04-18 | 76.48 | Hồi đỉnh, giai đoạn một chín chín mươi đến chín lăm, con số… | — | black: circle chữ "22.8%" ở dòng 5 của ảnh (…en 1990-1995, la valeur … s'élève à 22.8% du chiffre d'affaires du SG) @80.07s | thưa · 1 / in | lời làm tròn 22,8% thành "khoảng hai mươi ba"; số đúng trên hình; e37 tiếng Pháp: nét kèm gloss |
+| 04-19 | 82.16 | Còn theo Donzé, suốt thập niên tám mươi và chín mươi, khoản… | — | black: underline chữ "environ 75-80%" ở đầu dòng 7 của ảnh (Cela signifie qu'environ 75-80% du chiffre d'affaires du SG…) @85.01s | thưa · 1 / in | câu dài (~10 s) chỉ có một nét: chọn "75-80%" cho tai nghe theo; kịch bản có hai lần "khoảng" và hai mốc thập… |
+| 04-20 | 93.27 | Theo mình, vậy là hàng đồng hồ nhựa không nhỏ, nhưng cũng k… | — | giấy gOpinion: "không nhỏ" + "không phải phần lớn" (đỏ, ý kiến theo mình) | thưa · 1 / ink | ý kiến có "theo mình" (có trong lời); không nét đỏ trên ảnh: ảnh e37 chỉ chứng minh số, không chứng minh nhận… |
+| 04-21 | 98.21 | Vậy Swatch có cứu ngành không? | — | giấy gSplit: "Swatch cứu ngành?" (đỏ, câu hỏi gửi người xem) | thưa · 0 / ink | dọn bàn đầu câu để vẽ hai cột; câu chuyển, ngắn (~2 s) |
+| 04-22 | 100.43 | Phần số liệu là của Donzé. | — | giấy gSplit: cột "số liệu → Donzé" (đen) | thưa · 0 / ink | câu chuyển ngắn (~2 s); nét giấy là quan hệ, không chép lời |
+| 04-23 | 102.42 | Phần kết luận là của mình. | — | giấy gSplit: cột "kết luận → mình" (đỏ, ý của người kể) | thưa · 0 / ink | câu chuyển ngắn (~2 s) |
+| 04-24 | 104.42 | Theo mình, con số này đủ để nghi ngờ câu Swatch cứu cả ngàn… | — | giấy gConc: "nghi ngờ: Swatch cứu ngành" (đỏ, ý kiến theo mình) | thưa · 0 / ink | ý kiến có "theo mình" (có trong lời) |
+| 04-25 | 108.39 | Nhưng chưa đủ để nói Swatch vô nghĩa. | — | giấy gConc: "≠ vô nghĩa" (đỏ, ý kiến) | thưa · 0 / ink | ý kiến thiếu "theo mình": câu nối liền sau câu 04-24 có "theo mình" ("Nhưng chưa đủ…"); chấp nhận nếu reviewe… |
+| 04-26 | 111.01 | Vậy nếu Swatch chỉ là một phần, thì phần còn lại là việc gì? | — | giấy gRest: "phần còn lại = ?" (đỏ, câu hỏi gửi người xem) | thưa · 0 / ink | câu chuyển ~4 s, giấy vẽ để khỏi trống |
+| 04-27 | 114.93 | Donzé nói then chốt gồm hai việc: chiến lược thương hiệu mớ… | e70 @114.93s | black: circle chữ "stratégie marketing" (cuối dòng 1 của ảnh) @116.88s / black: circle chữ "transformation du système de production" (dòng 4-5 của ảnh) @118.75s | thưa · 1 / in | e70 tiếng Pháp (kết luận của Donzé ở mục 2.2): nét kèm gloss. Ảnh nói "stratégie marketing", lời nói "thương… |
+| 04-28 | 120.38 | Việc thứ hai là cắt bớt số mẫu đồng hồ, và dồn việc làm bộ… | e38 @120.38s, e65 @122.51s | black: underline chữ "réduction drastique du nombre de modèles" (đầu dòng 1 của ảnh) @120.69s / black: underline chữ "s'approvisionner auprès d'Eta SA" (dòng 3 của ảnh) @125.21s | thưa · 2 / in | e38 là ví dụ Omega (1'600 → 850 → 284 mẫu): ảnh có số mà lời không đọc; chỉ chứng minh Omega, không chứng min… |
 
 ### Nhóm mực trên giấy (R6.1)
 
@@ -61,14 +61,13 @@
 | 04-24 | gConc | "nghi ngờ: Swatch cứu ngành" (đỏ, ý kiến theo mình) | đỏ |
 | 04-25 | gConc | "≠ vô nghĩa" (đỏ, ý kiến) | đỏ |
 | 04-26 | gRest | "phần còn lại = ?" (đỏ, câu hỏi gửi người xem) | đỏ |
-| 04-28 | gRest | "dồn máy → ETA" (đen, mũi tên) | đen |
 
 Quy tắc đã theo: chữ giấy chỉ là từ khoá và quan hệ; số vẽ lên giấy chỉ có 16 (c24); "100 đồng" ghi "ví dụ" (đỏ); đỏ chỉ ở câu hỏi gửi người xem, lời rào đón ("theo hãng", "≠ riêng Swatch") và ý kiến "theo mình". Câu nào đã có ảnh để pick thì không vẽ lại lên giấy.
 
 ## Phủ ảnh
 
-- Câu có ảnh mới rơi xuống: **7/28** (04-4, 04-9, 04-12, 04-14, 04-16, 04-27, 04-28). Câu có ảnh trên bàn: 19/28. Câu có nét trên ảnh: 13 (tổng 16 nét, 0 đỏ).
-- Nét mực: 16 (đen 16, đỏ 0).
+- Câu có ảnh mới rơi xuống: **7/28** (04-4, 04-9, 04-12, 04-14, 04-16, 04-27, 04-28). Câu có ảnh trên bàn: 19/28. Câu có nét trên ảnh: 13 (tổng 17 nét, 0 đỏ).
+- Nét mực: 17 (đen 17, đỏ 0).
 - Chuỗi dài nhất không có ảnh mới rơi: **10 câu (04-17…04-26, ~46.3 s)**: trong đó e37 nằm sẵn trên bàn tới 04-20 (04-17…04-20 có nét 22,8% và 75-80%); từ 04-21 đến 04-26 bàn trống (~16.2 s, mực đỏ trên giấy: hỏi, tách số liệu / kết luận, ý kiến), như chương 03. Mở chương: 04-1…04-3 (~12.96 s) chỉ có mực giấy, chủ kênh chọn giữ (2026-12-16).
 - Câu fact không có ảnh riêng: 04-2, 04-3 (mở chương), 04-8, 04-11, 04-17.
 
@@ -92,8 +91,10 @@ Quy tắc đã theo: chữ giấy chỉ là từ khoá và quan hệ; số vẽ 
 - **04-12**: ảnh mới e61 (thu 2026-12-16) chưa có trong trace bản cũ; trace hàng 7.1 đã cập nhật
 - **04-13**: e61 nói thêm "mais plutôt en tant qu'objet de marketing": ảnh dài hơn lời, người đọc tiếng Pháp thấy vế marketing mà lời chương này không nói (chương 05 hoặc câu 04-27 có thể gánh); nét chỉ pick vế "không phải tác động tài chính"
 - **04-14**: e62 tiếng Pháp: nét kèm gloss
+- **04-14**: lời mới 2026-12-16 (chủ kênh chọn): nêu mốc so sánh "nếu dùng nó để đo riêng Swatch"; chưa có voice-parts nên thời điểm là ước lượng, render giọng từ script mới
 - **04-15**: lời mới 2026-12-16 (chủ kênh chọn): thêm "dù Donzé ước phần này rất nhỏ"; chưa có voice-parts nên thời điểm là ước lượng, khi render giọng dùng bản script này
 - **04-16**: e63 tiếng Pháp: nét kèm gloss; ảnh có thêm "Swatch kim loại (ligne Ivory)" mà lời cố ý không nêu (research c47)
+- **04-16**: lời mới 2026-12-16 (chủ kênh chọn): thêm "so với riêng Swatch" để nói rõ mốc so sánh; render giọng từ script mới
 - **04-17**: "100 đồng" không phải số liệu (trace 9.1): chữ vẽ ghi "ví dụ" bằng mực đỏ (R6.1.4); chỉ 16 có trong claim c24
 - **04-17**: thiếu ảnh: câu diễn đạt lại 16,0% bằng ví dụ; e37 vẫn nằm mờ trên bàn
 - **04-18**: lời làm tròn 22,8% thành "khoảng hai mươi ba"; số đúng trên hình; e37 tiếng Pháp: nét kèm gloss
@@ -105,20 +106,20 @@ Quy tắc đã theo: chữ giấy chỉ là từ khoá và quan hệ; số vẽ 
 - **04-24**: ý kiến có "theo mình" (có trong lời)
 - **04-25**: ý kiến thiếu "theo mình": câu nối liền sau câu 04-24 có "theo mình" ("Nhưng chưa đủ…"); chấp nhận nếu reviewer cho là còn trong cùng nhận định, hoặc thêm "theo mình" (đổi kịch bản, ngoài quyền plan)
 - **04-26**: câu chuyển ~4 s, giấy vẽ để khỏi trống
-- **04-27**: e64 tiếng Pháp (phần Résumé, tóm tắt bài): nét kèm gloss. Ảnh nói "marketing" (New Luxury, Omega), lời nói "thương hiệu"; ảnh nói "source de compétitivité", không có chữ "then chốt": đỡ ý, không trùng chữ
-- **04-27**: ảnh mới e64 (thu 2026-12-16); trace hàng 13.2 đã cập nhật
-- **04-28**: e38 là ví dụ Omega (1'600 → 850 → 284 mẫu): ảnh có số mà lời không đọc; chỉ chứng minh Omega, không chứng minh "dồn máy về ETA" (c41), phần này không có ảnh, nét giấy gRest "→ ETA"
-- **04-28**: e38 tiếng Pháp: nét kèm gloss
+- **04-27**: e70 tiếng Pháp (kết luận của Donzé ở mục 2.2): nét kèm gloss. Ảnh nói "stratégie marketing", lời nói "thương hiệu"; ảnh nói "d'abord … production", không có chữ "then chốt": đỡ ý, không trùng chữ. Thay e64 (tóm tắt bài) theo chủ kênh 2026-12-16
+- **04-27**: ảnh mới e70 (thu 2026-12-16); trace hàng 13.2 đã cập nhật
+- **04-28**: e38 là ví dụ Omega (1'600 → 850 → 284 mẫu): ảnh có số mà lời không đọc; chỉ chứng minh Omega, không chứng minh cắt mẫu toàn ngành
+- **04-28**: e65 nói riêng Omega và Longines phải mua máy của Eta SA; không nói ETA là nơi duy nhất. e38, e65 tiếng Pháp: nét kèm gloss; ảnh mới e65 do lượt review chương 05 thu
 
 ## Cần người xem
 
 1. **Mở chương ~13 s không ảnh** (04-1…04-3): chủ kênh đã chọn giữ mực giấy vì không có ảnh chứng minh lời hãng ("tia lửa", c21); trang swatchgroup.com không mở được từ máy làm review.
 2. **04-12 / 04-13 và e61:** ảnh nói "biên lợi nhuận đáng kể" và "quan trọng vì marketing, không phải vì tác động tài chính". Lời nói "nguồn lợi lớn" và "không áp đảo" (theo research, từ bản tiếng Anh của Donzé chưa mở lại). Cần bản tiếng Anh nếu muốn khẳng định chữ "nguồn lợi lớn" là lời Donzé.
 3. **04-25** ý kiến không có "theo mình" riêng (nối liền câu 04-24, có "theo mình"). Chấp nhận hay thêm chữ (đổi kịch bản).
-4. **04-27 / e64** là phần tóm tắt bài, không phải câu kết luận; "chiến lược thương hiệu" trong lời đang gần "stratégie marketing" trên ảnh. Chủ kênh có thể đổi lời thành "chiến lược marketing mới".
-5. **04-28**: nửa sau "dồn về ETA" (c41) không có ảnh, nét giấy "→ ETA".
+4. **04-27 / e70** là kết luận của Donzé ở mục 2.2 (Swatch lớn về marketing, phục hồi trước hết nhờ sản xuất), cứng hơn e64. "Thương hiệu" trong lời vẫn gần "stratégie marketing" trên ảnh; chủ kênh có thể đổi lời thành "chiến lược marketing mới".
+5. **04-28**: e65 chỉ nói Omega và Longines phải mua máy của Eta SA, không nói ETA là nơi duy nhất; lời "dồn về cùng một nhà máy là ETA" mạnh hơn trang.
 6. **Đoạn dựng 2** sát sàn 30 s khi có giọng thật; đo lại.
-7. Rủi ro bản quyền: bảy trang PDF Donzé (Neuchâtel 2011), mức "trung bình" theo evidence.md; ref hiển thị trên hình. Mọi ảnh đã ghi "đọc được ở 9:16: có" nhưng chưa kiểm khung 9:16 thật ở bước render.
+7. Rủi ro bản quyền: tám trang PDF Donzé (Neuchâtel 2011), mức "trung bình" theo evidence.md; ref hiển thị trên hình. Mọi ảnh đã ghi "đọc được ở 9:16: có" nhưng chưa kiểm khung 9:16 thật ở bước render.
 
 ## Còn mở
 

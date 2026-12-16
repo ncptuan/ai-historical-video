@@ -62,4 +62,29 @@ Plan sạch ở chỗ khó nhất: 27 câu khớp từng chữ với `script.vi.
 
 | Mục | Tình trạng |
 |---|---|
-| (điền sau câu trả lời của chủ kênh) | |
+| A1 desk | **Đã sửa** (chủ kênh: dùng e65–e67, giữ e53). 05-9 e09+e65 (bỏ e07 khỏi câu này), 05-10 e66, 05-11 giữ e65/e66 (bỏ e18), 05-12 e07, 05-13 e67 (hai nét), 05-14 giữ e67. Thu thêm **e68** (Donzé tr. 42, Omega: ngừng làm máy 1985 + giảm mẫu = rationalisation → có lãi "vers 1986") cho vế "hợp lý hoá" của 05-20. Ảnh mới rơi 7 → 10 câu; dải dài nhất 21 s (hook, mực giấy làm hình) và 20,8 s (cuối chương, chủ ý). |
+| A2 05-16 | **Đã sửa** (giữ e39): gloss "laudatio 1996: 1986 được bổ nhiệm chủ tịch"; giấy "trang hãng: 1985 ≠ laudatio 1996: 1986"; cờ `thiếu ảnh` giữ cho nguồn 1985 (mở). |
+| A3 chữ | **05-15 đã đổi** thành "nhà tư vấn cho các ngân hàng" (`script.vi.txt`, `chapters.json`, trace); `audio.stale` ở 05-15, ghi trong `timing_note`: **render lại `s_015.mp3`**. 05-21 chủ kênh giữ nguyên, cờ giữ. |
+| A4 trace | **Đã căn lại** 27 hàng (claim, kind giữ; ảnh theo desk mới; ghi chú theo câu). |
+| B1 | Đã sửa số dải dài nhất và dựng lại `Phủ ảnh` từ JSON (10/27 rơi mới, 22/27 có ảnh, 5 bàn trống, 14 câu nét trên ảnh, 17 câu nét giấy, 20 nét). |
+| B2 | Đã sửa `target` e46 05-15 (nét một mạch từ "Im Jahr 1985" đến "Konzern", hai dòng). |
+| B3 | Đã sửa: e53 rơi 0,7 s sau e38. |
+| B4 | Đã nới: nét sâu trong câu (05-9 ETA, 05-13 phi kim loại, 05-15 đa số vốn) bắt đầu từ khoá − 1,0 s. |
+| B5 | Đã sửa `focus` e38 ở 05-2, 05-3, 05-6. |
+| B6–B8 | Cờ cũ đóng/thu hẹp theo desk mới; `Cần người xem` viết lại; trace_note cập nhật. |
+| C1–C3 | Còn mở, báo builder: nét giấy chưa có thời điểm; chưa voice/`words.json`. |
+| Mở | Render giọng (27 file, `s_015` đã đổi chữ); căn từ; ảnh trang Swatch Group ghi 1985 (c19); Journal de Genève gốc; e46 ở 9:16. |
+
+`check_plan.py`: exit 0 (27 câu, 20 nét, 10 câu có ảnh rơi). `check_evidence.py`: exit 0 (62 ảnh, thêm e65–e68).
+
+### Vòng 2 (2026-12-16, sau phản hồi của chủ kênh)
+
+| Mục | Tình trạng |
+|---|---|
+| Giọng, căn từ | Chủ kênh thu sau khi kịch bản chốt; thời điểm chỉ xác định được sau khi có audio và căn từ, đến lúc đó là ước lượng. |
+| 05-16, nguồn 1985 | Ghi rõ "không tìm được ảnh" trong cờ 05-16 và `Cần người xem` 2. |
+| Dải mở đầu 21 s | Chủ kênh yêu cầu thêm ảnh. Dùng e68 ("réduction drastique du nombre de modèles") rơi ở 05-2 khi e53 rời bàn: dải đầu còn 15,6 s (6.11→21.69). Không có trang nào khác chứa 850, 284 hay mốc có lãi; ảnh đồng hồ 1980 không tìm được (Commons trả kết quả nghèo). Còn mở: dùng e49–e52 `minh hoạ` ở 05-4…05-6 (chủ kênh quyết). Dải dài nhất giờ là 20,8 s ở cuối chương (hỏi và rào đón, chủ ý). |
+
+`check_plan.py` exit 0: 27 câu, 21 nét, 11 câu có ảnh rơi.
+
+**Vòng 2b (chủ kênh chọn thêm ảnh đồng hồ `minh hoạ` theo giai đoạn):** 05-4 e49 (850 mẫu), 05-5 e50 (284 mẫu), 05-7 e52 (có lãi, mẫu cơ; không dùng quartz để không đọc ngược ý chương trước). Mỗi ảnh rời khi ảnh giai đoạn sau rơi, bàn luôn ≤ 2. Nhãn tay "minh hoạ", lời không nói nhãn. Ảnh có rủi ro cần chủ kênh biết: e49, e50 trông như chụp lại từ trang in (rủi ro bản quyền ảnh gốc chưa xác minh, theo evidence.md); e52 là ảnh cửa hàng đồ cổ 900×900. Dải đầu 15,6 s → còn 4,8 s (16.85→21.69). Ảnh mới rơi 11 → 14/27. `check_plan.py` exit 0.

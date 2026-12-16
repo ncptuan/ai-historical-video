@@ -86,3 +86,18 @@ Mở: render lại giọng **toàn chương** (28 file `s_001`…`s_028`) từ s
 - Không mở bản tiếng Anh MPRA của Donzé (research trích "overwhelming role", "nguồn lợi lớn" từ đó), nên chưa xác nhận chữ "nguồn lợi lớn". Không mở trang swatchgroup.com (không kết nối được). Không mở lại nguồn gốc của e38.
 - Không kiểm khung 9:16 thật trên bản dựng: các crop e61–e64 mở ở kích thước gốc (rộng 1301 px), chữ đọc được; e37 dòng 1 bị cắt nửa trên nên nét 04-4 đặt ở dòng 3–4.
 - Không so từng nét với toạ độ `box` (bước render viết).
+
+## Vòng 2 (2026-12-16, sau câu trả lời về ba mục còn lại)
+
+| Mục | Quyết định / việc | File |
+|---|---|---|
+| 04-25 thiếu "theo mình" riêng | chủ kênh chấp nhận | không đổi |
+| 04-27 | e64 (tóm tắt bài) yếu: đổi sang e70 (kết luận của Donzé mục 2.2: Swatch lớn về marketing, phục hồi "d'abord" nhờ chuyển đổi sản xuất). Hai nét: "stratégie marketing", "transformation du système de production". Lời giữ nguyên ("thương hiệu" gần "marketing"; chủ kênh có thể đổi) | `evidence.md` (e70), `chapters.json`, `script-trace.md` 13.2, `plan.md` |
+| 04-28 "dồn về ETA" | dùng e65 (do lượt review chương 05 thu): Omega, Longines "doivent s'approvisionner auprès d'Eta SA"; e65 hạ cánh giữa câu, nét ở "ETA"; bỏ nét giấy "→ ETA". Trang nói riêng Omega và Longines, không nói ETA là nơi duy nhất | `chapters.json`, `script-trace.md` 13.3, `plan.md` |
+| Id | e68 bị phiên khác dùng cho ảnh Omega nên ảnh của tôi đổi thành e70 | — |
+
+Câu hỏi của chủ kênh về 04-16 ("thiếu Swatch bán ngay trong Thụy Sĩ, nên cũng có thể thấp"): trả lời trong cuộc trò chuyện; lời câu 04-14…04-16 chưa đổi, chờ chủ kênh chọn.
+
+Vòng 3 (2026-12-16): chủ kênh chọn sửa 04-14 thành "Con số này chỉ là ước tính, và nếu dùng nó để đo riêng Swatch, nó có thể lệch cả hai phía." (vẫn một câu, 28 câu). Đã sửa `script.vi.txt`, `script-trace.md` 8.1, `chapters.json` (thời điểm từ 04-15 dời theo ước lượng), `plan.md`. Render lại `s_014.mp3` (cùng `s_015.mp3`) và đo lại thời điểm.
+
+Vòng 4 (2026-12-16): sửa 04-16 thành "Nhưng thiếu Swatch bán ngay trong Thụy Sĩ, nên so với riêng Swatch, con số cũng có thể thấp." Render lại `s_016.mp3`.
