@@ -24,7 +24,7 @@ Each of these has cost a chapter before:
 - **The spoken word disagrees with the picture.** Open the image and read what it says. "Hơn 1.600" over a page that reads "près de 1'600" sends the viewer two numbers. Compare with the research claim as well, and name which of the two sources the sentence follows.
 - **A picture says more or less than the sentence.** A page that shows Hayek as banks' adviser does not show the banks commissioned him; a "theo X" sentence with no page of X leaves the strongest claim on a facade photo. State what each picture proves and what it does not.
 - **A picture whose meaning cuts against the argument.** A quartz watch landing under "quartz was not the cause" reads as the opposite. Ask what the viewer concludes from the picture alone.
-- **A `minh hoạ` or `cùng mẫu` picture whose label is not in the spoken line** (R12.7). The label is on the picture and in the voice; if the sentence lacks it, the fix is the owner's call and an audio re-render.
+- **A `minh hoạ` or `cùng mẫu` picture under a sentence that talks as if it were the real object** (R12.7). The label is on the picture only; never propose a spoken "ảnh minh hoạ" / "cùng mẫu" clause (owner's rule, 2026-12-16). The fix is a different picture or none, the owner's call.
 - **A hook with nothing to look at.** Count seconds without a new picture at the start and the longest run overall, and say what is on the desk during each run. A gap is a finding, not something a lookalike picture patches (R2).
 - **A mark that cannot be checked.** The `target` must be words that are on the image; the mark starts at or before its keyword minus 0.15 s, and with estimated timing the real error is larger, so ask for a wider margin until word alignment exists. Read the arithmetic before you claim a margin is missing: a wrong review finding costs the owner a round.
 - **A sentence the viewer cannot read.** A page in French, German or English needs a Vietnamese gloss, or the owner decides it does not.
@@ -37,7 +37,7 @@ Each of these has cost a chapter before:
 
 `evaluation/plan_review.md`, in Vietnamese: a short verdict, then findings in three groups so the owner reads what is theirs first.
 
-- **A, blocking and the owner's.** Wording of the script, which pictures to use, whether to collect more evidence, what a risk level is worth. Each says where, what is wrong with evidence from the file, the options, and a recommendation.
+- **A, blocking and the owner's.** Wording of the script, which pictures to use, what a risk level is worth (collecting more evidence is not asked: do it, step 4, and report what you added and what no source allowed). Each says where, what is wrong with evidence from the file, the options, and a recommendation.
 - **B, the plan's own slips.** Missing flags, labels in the flag but not in the JSON, ids missing from a line, stale counts. You fix these without asking.
 - **C, what a builder lacks.** Fields missing from the schema.
 
@@ -50,7 +50,7 @@ Ask the owner every A item in one batch, each with its options and your recommen
 1. B items and the schema in `chapters.json`; rebuild `plan.md` from the JSON so the table, `Phủ ảnh`, `Cờ` and `Cần người xem` match it, and run `check_plan.py` until it exits 0.
 2. Script text only when the owner chose a wording; change the sentence in `script.vi.txt` and `script-trace.md`, set `audio.stale` on that sentence and write the chapter `timing_note`. You cannot render audio: tell the owner which `s_NNN.mp3` to re-render and that every later start time is stale until then.
 3. `script-trace.md` only with the owner's yes, because the script writer owns it: realign it to the script's sentences and keep the claim ids and kinds.
-4. New evidence, when the owner asks for it, through the rules of `channel-slate-evidence`: a crop of the page that proves the claim, a row in `evidence.md` with its risk and 9:16 reading, and `check_evidence.py` exiting 0. Leave the research file as it is.
+4. New evidence, collected without asking when a sentence has no picture that proves its claim and a public source exists (owner's standing permission, 2026-12-16), through the rules of `channel-slate-evidence`: a crop of the page that proves the claim, a row in `evidence.md` with its risk and 9:16 reading, and `check_evidence.py` exiting 0. Leave the research file as it is.
 
 Record each answer and each change in the review file's closing table (`Tình trạng sau khi sửa`), and add one dated line to the episode's `LOG.md`: step, agent, rounds, what stays open.
 

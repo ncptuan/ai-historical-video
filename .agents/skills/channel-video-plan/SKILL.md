@@ -35,7 +35,7 @@ Everything below follows the rules; where a rule and a taste clash, the rule win
 **Picture (R4, R9, R12.7)**
 - `evidence`: ids from the trace row for that sentence. Use only ids that exist in `evidence.md`. Never an image the trace does not give unless it is a watch photo from the trace's `ảnh đồng hồ` column.
 - `purpose` follows the evidence row: `chữ` images are picked on their `câu cần pick`; `ảnh` images are never used as reading material.
-- `đúng vật?` decides the label: `cùng mẫu` and `minh hoạ` get a hand label on the picture (`cùng mẫu, không phải chiếc trong vụ này` / `minh hoạ`) at the moment it lands, and the spoken sentence must already say so (R12.7). If the sentence does not, flag it; do not add the label silently.
+- `đúng vật?` decides the label: `cùng mẫu` and `minh hoạ` get a hand label on the picture (`cùng mẫu, không phải chiếc trong vụ này` / `minh hoạ`) at the moment it lands. R12.7: the label lives on the picture only; the spoken line does not say "ảnh minh hoạ" / "cùng mẫu" (it sounds like reading a caption). Flag only a sentence that talks as if the picture were the real object.
 - Every picture shows `ref: <source>` from the `ref` column. A row with a source that is unknown, or `đọc được ở 9:16 = chưa kiểm` for a picture used as text, is flagged `rủi ro`, not hidden.
 - A sentence with no evidence gets **no new picture**: it stays on the picture already on the desk, or on the empty desk. Do not fill silence with a picture that merely looks right (R2). Many consecutive sentences with nothing to show is a finding for the owner, not something to patch.
 
@@ -93,7 +93,7 @@ Touch no script, trace, evidence or planning file.
 
 ## Flags (never silent)
 
-`thiếu ảnh` (a fact sentence with no picture), `ảnh không có trong evidence.md`, `nhãn minh hoạ chưa có trong lời`, `ý kiến thiếu "theo mình"`, `chữ không tìm thấy trên ảnh`, `ảnh chưa kiểm 9:16`, `rủi ro bản quyền cao`, `lệch số câu`, `ước lượng thời điểm`, `bàn quá thưa / quá dày kéo dài`. A flag names the sentence and what would close it.
+`thiếu ảnh` (a fact sentence with no picture), `ảnh không có trong evidence.md`, `ý kiến thiếu "theo mình"`, `chữ không tìm thấy trên ảnh`, `ảnh chưa kiểm 9:16`, `rủi ro bản quyền cao`, `lệch số câu`, `ước lượng thời điểm`, `bàn quá thưa / quá dày kéo dài`. A flag names the sentence and what would close it.
 
 ## Checks you can run before you finish
 

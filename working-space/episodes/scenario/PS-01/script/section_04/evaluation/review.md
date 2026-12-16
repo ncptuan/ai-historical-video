@@ -1,97 +1,87 @@
-# PS-01 — chương 04 — review từ ghế người xem
+# PS-01 — chương 04 — review từ ghế người xem (vòng 3)
 
-Vòng 1 (chưa có review.md cũ). Đã đọc `evaluation/script-check.md` chỉ để biết hedge nào bắt buộc ("theo Donzé", "theo mình", "chỉ là ước tính"). Không mở research, factcheck, outline, rules. Không có `review.md` cũ nên không có sổ lỗi.
+## Lịch sử các vòng
+
+| Vòng | Ngày | Script | Tổng | Hook | Rõ | Nhịp | Bài học | Giọng | Phần nhìn | Hỏng hiểu mở | Cứng mở | Đã đóng | Cần nguyên liệu | Cần ảnh | Ghi chú |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 (trước khi có bảng) | 2026-12-16 | không rõ | 7 | 7 | 7 | 6 | 7 | 7 | 7 | 2 | 5 | 0 | 3 | 5 | Vòng đầu: dòng ba tỷ lệ chồng nhau và câu chuyển đảo ý là hai lỗi hỏng hiểu. |
+| 2 | 2026-12-16 | e1f0860c · 397 chữ | 7 | 7 | 7 | 6 | 7 | 8 | 7 | 1 | 0 | 6 | 3 | 4 | Đóng 6 lỗi (một hỏng hiểu, năm cứng); còn dòng số liệu dày nên tổng chưa lên 8. |
+| 3 | 2026-12-16 | 0425faa3 · 396 chữ | 7 | 7 | 7 | 6 | 7 | 8 | 7 | 1 | 0 | 1 | 3 | 4 | Dòng số liệu đã tách đúng như đề xuất (đóng 1), nhưng việc đổi thứ tự làm câu "theo mình" nay đứng sau số 75–80% và mất đối tượng (1 lỗi mới). |
+
+Đã đọc `evaluation/review.md` vòng 2 và `evaluation/script-check.md` (chỉ lấy hedge bắt buộc). Không mở research, factcheck, outline, rules, docs.
 
 ## Câu chuyện nghe được (3 dòng)
 
-1. Swatch được gọi là tia lửa cứu ngành, nhưng một sử gia (Donzé) đo ra: cả hàng đồng hồ nhựa chỉ bằng khoảng 16% doanh thu tập đoàn (cao nhất khoảng 23%).
-2. Con số này chỉ là ước tính, lệch được cả hai phía. Người kể kết luận: Swatch không nhỏ, nhưng chưa đủ để nói "Swatch cứu cả ngành".
-3. Vậy cái cứu ngành là gì: Donzé nói là chiến lược thương hiệu mới và gọn lại sản xuất. Chương treo ở đó.
+1. Swatch Group tự gọi Swatch là tia lửa của cả ngành; sử gia Donzé đo: cả hàng đồng hồ nhựa chỉ khoảng 16% doanh thu tập đoàn (đỉnh khoảng 23%).
+2. Con số là ước tính, lệch được cả hai phía. Người kể kết luận: đủ để nghi ngờ câu "Swatch cứu ngành", chưa đủ để nói Swatch vô nghĩa.
+3. Vậy phần còn lại là gì: theo Donzé là chiến lược thương hiệu mới và dọn gọn khâu sản xuất. Chương treo ở đó.
 
 ## Điểm (0–10)
 
 | Mục | Điểm | Lý do ngắn |
 |---|---|---|
-| **Tổng** | **7** | Còn **2 lỗi [Hỏng hiểu]**; hai lỗi này sửa bằng lời (xem dưới) thì lên 8 nếu hook và bài học ≥ 7 |
-| Hook | 7 | Câu hỏi đoán số có lực, nhưng chưa nói ai/cái gì đang bị đặt cược |
-| Rõ ràng | 7 | Nghe lại được; vướng ở "tập đoàn hợp nhất", "nó", và phép cộng 16% với 75–80% |
-| Nhịp | 6 | Dòng 10 dồn ba con số; cả chương dưới sàn chữ (xem "Cần nguyên liệu") |
-| Bài học + tranh luận | 7 | Có điểm tranh luận rõ, có "theo mình"; bài học chỉ mới được gợi ở câu cuối |
-| Giọng | 7 | Đoạn đoán số và chia "số liệu của Donzé / kết luận của mình" nghe như người kể. Vài chỗ còn như ghi chú nghiên cứu |
+| **Tổng** | **7** | Còn **1 lỗi [Hỏng hiểu]** (câu "theo mình" mất đối tượng). Sửa lỗi 1 thì lên 8, vì hook và bài học đã ≥ 7 |
+| Hook | 7 | Câu đố đoán số có lực; cái giá "tia lửa của cả ngành" đến ngay dòng sau |
+| Rõ ràng | 7 | Kể lại được; còn vướng ở "vậy là không nhỏ" nói về cái gì |
+| Nhịp | 6 | Dưới sàn chữ (396 < 420, xem "Cần nguyên liệu"); đoạn số liệu nay đã chia hai dòng, đỡ dày |
+| Bài học + tranh luận | 7 | Tranh luận rõ, nhãn "theo mình" đúng; bài học mới chỉ gợi ở câu cuối |
+| Giọng | 8 | Một người kể; "Phần số liệu là của Donzé. Phần kết luận là của mình." |
 
-Kết quả [Hỏng hiểu] còn lại: **2**. [Cứng]: **5**.
+[Hỏng hiểu] còn lại: **1**. [Cứng] còn lại: **0**.
 
-## Hook (15 giây đầu)
+## Sổ lỗi vòng 2
 
-Dòng mang hook: "Bạn nghĩ hàng đồng hồ nhựa kiểu Swatch chiếm bao nhiêu phần doanh thu của cả tập đoàn hợp nhất?" Có người (bạn), có câu đố. Chưa có cái giá: người nghe chưa biết vì sao con số này quan trọng. Dòng 2 ("tia lửa của cả ngành") trả giá đó, nhưng đứng sau câu hỏi một nhịp. Chấp nhận được.
+| # | Lỗi vòng 2 | Trạng thái |
+|---|---|---|
+| 1 | Bốn số và hai lần "theo" trong một hơi | **đã sửa**: tách thành hai dòng, có "giá trị xuất khẩu"; không nêu lại (bản thay được áp đúng) |
 
-## Lỗi, nặng trước
+Không có lỗi "sửa xong lại hỏng" ở dòng số liệu. Một lỗi mới do lần sửa gây ra, ghi dưới đây.
 
-**1. [Hỏng hiểu] Dòng 10: ba tỷ lệ chồng nhau, người nghe cộng không ra.**
-Trích: "cứ một trăm đồng tập đoàn thu về, trung bình ứng với mười sáu đồng... khoảng hai mươi ba phần trăm... Theo Donzé, khoảng ba phần tư đến bốn phần năm doanh thu đến từ hoạt động khác."
-Vỡ ở đâu: nghe 16 rồi 75–80 thì phép cộng mất 4–9 đồng; không có câu nào nói hai phép đo khác nhau. Người nghe tự thấy "nói dối" hoặc lạc. Đồng thời dòng này nhắc lại "16" lần thứ ba, và dòng dài nhất chương.
-Thay: tách hai ý. "Nói cho dễ hình dung: cứ một trăm đồng, khoảng mười sáu đồng ứng với hàng đồng hồ nhựa. Hồi đỉnh, khoảng hai mươi ba." Rồi câu riêng: "Phần còn lại, theo Donzé, đến từ những mảng khác, và hai con số này không phải cùng một cách đo, nên cộng lại không khớp tròn." (Câu cuối cần honesty-check trước khi dùng, vì tôi không biết cách đo của hai số.)
+## Lỗi còn lại
 
-**2. [Hỏng hiểu] Dòng 15: câu hỏi chuyển chương đảo lại ý vừa kết.**
-Trích: "Vậy nếu không phải chiếc Swatch, thì là việc gì?"
-Vỡ ở đâu: dòng 14 vừa nói "chưa đủ để nói Swatch vô nghĩa"; dòng 15 hỏi như thể Swatch bị loại. Người nghe lẫn: Swatch có cứu hay không?
-Thay: "Vậy nếu Swatch chỉ là một phần, thì phần còn lại là việc gì?"
+**1. [Hỏng hiểu] — mới (do bản sửa vòng 2 gây ra) — dòng 10: "vậy là không nhỏ" đứng sau số 75–80% nên nghe như nói về phần "mảng khác".**
+Trích: "Còn theo Donzé, suốt thập niên tám mươi và chín mươi, khoảng ba phần tư đến bốn phần năm doanh thu đến từ mảng khác. Theo mình, vậy là không nhỏ, nhưng cũng không phải phần lớn."
+Vỡ ở đâu: câu ý kiến nằm ngay sau "ba phần tư đến bốn phần năm". Người nghe một lần, không quay lại được, sẽ hiểu "không phải phần lớn" nói về ba phần tư đó, mà ba phần tư thì rõ ràng là phần lớn: nghe như mâu thuẫn. Ý đúng là về hàng đồng hồ nhựa (16%), nhưng chữ "hàng đồng hồ nhựa" không có trong câu.
+Thay (gọi tên đối tượng): "Theo mình, vậy là hàng đồng hồ nhựa không nhỏ, nhưng cũng không phải phần lớn."
 
-**3. [Cứng] Dòng 1: "tập đoàn hợp nhất".**
-Người nghe một lần nghe không biết "hợp nhất" là gì ở đây; chương đứng riêng cũng chưa nói tập đoàn nào (dòng 2 mới nói Swatch Group).
-Thay: "...chiếm bao nhiêu phần doanh thu của cả Swatch Group?" Hoặc giữ "cả tập đoàn" bỏ "hợp nhất".
-
-**4. [Cứng] Dòng 4: "Bạn cứ giữ con số bạn vừa nghĩ một nhịp."**
-Lệnh sân khấu, nhưng dòng 5 nói số ngay. Nhịp nghỉ chỉ có trong chữ, không có trong lời.
-Thay: bỏ dòng này, hoặc đổi thành "Con số bạn vừa nghĩ, giữ nó nhé." rồi nghỉ bằng tag giọng.
-
-**5. [Cứng] Dòng 6, 9, 10: hedge nói ba lần trong một đoạn.**
-Trích: "không phải doanh thu riêng của Swatch" (6); "Con số này chỉ là ước tính, và nó có thể lệch cả hai phía" (9); "ứng với mười sáu đồng là giá trị xuất khẩu" (10). Hedge nên giữ, nhưng nói một lần cho rõ.
-Thay: giữ dòng 6 (đính chính phạm vi, đã nằm sát con số) và dòng 9 (độ lệch); bỏ nửa sau của dòng 10 hoặc gộp vào dòng 9.
-
-**6. [Cứng] Dòng 9: hai chữ "nó".**
-Trích: "Nó có cả hàng của hãng khác, nên có thể cao. Nhưng nó thiếu Swatch bán ngay trong Thụy Sĩ, nên cũng có thể thấp." "Nó" lúc là con số, lúc là hàng.
-Thay: "Trong con số có cả hàng của hãng khác, nên có thể cao. Nhưng thiếu Swatch bán ngay trong Thụy Sĩ, nên cũng có thể thấp."
-
-**7. [Cứng] Dòng 15: "hợp lý hóa sản xuất", "gom sản xuất máy về một chỗ".**
-Giọng báo cáo; "máy" có thể nghe là máy móc.
-Thay: "...chiến lược thương hiệu mới, và dọn gọn việc làm đồng hồ. Theo mình, chuyện thứ hai nghe không ăn ảnh: bớt bớt mẫu mã, gom chỗ làm bộ máy bên trong đồng hồ về một nơi."
+Đã đóng từ vòng 2: 1 lỗi.
 
 ## Nghe theo từng mục
 
-- **Follow:** kể lại được: ai (Swatch, Donzé), chuyện gì (16%, Swatch có cứu không), kết (chưa đủ nói; việc khác). Chỗ chưa gắn: "tập đoàn" (dòng 1), "franc" ở dòng 7 không biết franc nào (Thụy Sĩ), "hãng khác" ở dòng 9 là hãng nào.
-- **Ears only:** không có câu "như bạn thấy", "nhìn vào". Sạch.
-- **Nhịp:** dòng 7 nhảy "một chín tám mươi đến một chín tám lăm... mười ba triệu lên hơn hai trăm triệu" ngay sau 16%; người nghe không thấy liên hệ 200 triệu với 16%. Một câu đệm ("tăng nhanh thật, nhưng cái bánh của cả tập đoàn lớn hơn nhiều") giúp. Dòng 10 là chỗ dễ lạc nhất. Có thể cắt tại câu: sau dòng 8 (số), sau dòng 12 (kết luận).
-- **Kịch tính:** chỗ "đảo" là con số 16% so với trí nhớ "Swatch cứu ngành". Có, nhưng ngắn. Chưa có đáy hay người nào để bám (xem "Cần nguyên liệu").
-- **Bài học (tôi tự viết từ kịch bản):** "Sản phẩm nổi nhất chưa chắc là thứ cứu công ty; việc nhàm chán như dọn mẫu mã, gom sản xuất mới là thứ giữ nó sống." Câu này mới hiện ở dòng cuối và còn là câu hỏi, chưa phải khẳng định. Chưa landing đủ, nhưng chương sau trả, nên chấp nhận được.
-- **Tranh luận:** rõ ("Theo mình, con số này đủ để nghi ngờ..."), nhãn ý kiến đúng. Tốt.
-- **Giọng:** đoạn đoán số và "phần số liệu là của Donzé, phần kết luận là của mình" là giọng người kể. Giữ.
+- **Hook:** "Bạn nghĩ hàng đồng hồ nhựa kiểu Swatch chiếm bao nhiêu phần doanh thu của cả Swatch Group?" Có người nghe, có câu đố; dòng 2 trả cái giá.
+- **Follow:** kể lại được ai (Swatch, Donzé), chuyện gì (16%), kết (chưa đủ để nói, còn việc khác). Chỉ lỗi 1 chưa gắn được. "hãng khác" ở dòng 8 không nói là hãng nào; chấp nhận.
+- **Ears only:** không có câu cần hình. Sạch.
+- **Nhịp:** dòng 6 nhảy từ 16% sang "mười ba triệu lên hơn hai trăm triệu franc"; "Swatch lớn thật" gánh được. Có thể cắt tại câu sau dòng 7 và sau dòng 11.
+- **Kịch tính:** cú đảo là 16% so với niềm tin "Swatch cứu ngành"; có nhưng ngắn, chưa có đáy.
+- **Bài học (tôi tự viết):** "Sản phẩm nổi nhất chưa chắc là thứ cứu công ty; việc nhàm như dọn mẫu mã, gom sản xuất mới giữ nó sống." Mới hiện ở câu cuối và còn là câu hỏi; chương sau trả, chấp nhận.
+- **Tranh luận:** "Theo mình, con số này đủ để nghi ngờ câu Swatch cứu cả ngành. Nhưng chưa đủ để nói Swatch vô nghĩa." Nhãn ý kiến đúng.
+- **Hedge:** "theo Donzé", "chỉ là ước tính", "không phải doanh thu riêng của Swatch", "theo mình" đều còn, không lặp thừa.
 
 ## Cần nguyên liệu (về `channel-script-planning`, không về bước apply)
 
-1. **Chương dưới sàn chữ:** 390 chữ thoại, sàn 420. Thiếu ít nhất 30 chữ so với sàn, và xa cỡ 3–5 phút (hiện khoảng 2,6 phút). Chưa sửa bằng lời được. Cần thêm một đoạn thực: một mốc cụ thể về việc cắt mẫu (đã có ở chương sau, c25) hoặc một câu chuyện nhỏ về lúc người ta tin "Swatch cứu ngành". Chặn **Nhịp ở mức 6**.
-2. **Không có người để bám:** chương chỉ có Donzé (sử gia) và con số. Hayek, Thomke, ai đó trong ngành tin Swatch cứu cả ngành đều vắng. Chặn **Giọng và Nhịp ở mức 7**.
-3. **Không có đáy:** không có khoảnh khắc người xem cảm thấy ngành sắp chết; chương nằm sau cú rơi nên chấp nhận nếu chương 3 đã giữ, nhưng chương xem riêng sẽ thiếu. Chặn **Bài học + tranh luận ở mức 7**.
+1. **Chương dưới sàn chữ:** 396 chữ thoại, sàn 420 (khoảng 2,6 phút). Cần thêm một đoạn thực, ví dụ một khoảnh khắc người ta tin "Swatch cứu ngành" hoặc một mốc cụ thể về việc cắt mẫu. Chặn **Nhịp ở 6**.
+2. **Không có người để bám:** chỉ có Donzé và con số. Chặn **Giọng và Nhịp ở 7–8**.
+3. **Không có đáy:** không có lúc người xem thấy ngành sắp chết; chấp nhận nếu chương 3 giữ, nhưng chương xem riêng sẽ thiếu. Chặn **Bài học + tranh luận ở 7**.
 
-## Phần nhìn
+## Cần ảnh / minh hoạ (về `channel-evidence-review`, không về bước apply)
 
-`script-trace.md` của chương **đã cũ**: ghi 15 dòng, 408 chữ, nhưng kịch bản hiện 13 dòng, 390 chữ (script-check cũng ghi vậy); cột "ảnh đồng hồ" để trống ở mọi dòng. Không dò từng câu theo trace. Dưới đây dựa vào `evidence.md` và nội dung câu.
+`script-trace.md` vẫn cũ: ghi 15 dòng, 408 chữ, kịch bản nay 13 dòng, 396 chữ; cột "ảnh đồng hồ" trống. Không dò theo trace; dựa vào `evidence.md` và nội dung câu.
+
+- Dòng 2 "Swatch… tia lửa của cả ngành": chỉ có e05 (cùng mẫu GB101) và e03/e04/e06 (minh hoạ). Dùng e05 hoặc e06 và đừng nói như chiếc thật. Chặn phần nhìn ở 7.
+- Dòng 2 "Pierre-Yves Donzé": không có ảnh người; trang e36/e37 làm nơi mắt nhìn, chấp nhận.
+- Dòng 9 "hai mươi ba phần trăm" và dòng 10 "ba phần tư đến bốn phần năm": không có ảnh trích. Chặn phần nhìn ở 7.
+- Dòng 12–13 "chiến lược thương hiệu / gom bộ máy": e38 (Omega 1.600 → 284) có thể gánh nhưng cần xác nhận gắn vào dòng.
+- Khung đứng yên: dòng 8–11 (sai số, phép tính, kết luận), khoảng 150 chữ, không đổi ảnh nếu chỉ có e37; cần e40 hoặc một khung số.
+- Ears only: không có câu bị gắn cờ.
+
+Câu có ảnh: dòng 3 và 6 (e36), dòng 4 (e37, e40).
 
 **Điểm phần nhìn: 7** (không tính vào tổng).
 
-Cần ảnh / minh hoạ (về `channel-evidence-review`, không về bước apply):
-
-- Dòng 2 "Swatch Group gọi Swatch là tia lửa": nói về Swatch, nhưng không có ảnh Swatch đời đầu đúng vật (e05 cùng mẫu GB101, e03/e04/e06 chỉ minh hoạ). Dùng e05 hoặc e06 với nhãn minh hoạ, và dòng không được nói như chiếc này là chiếc thật. Chặn phần nhìn ở 7.
-- Dòng 2 "Pierre-Yves Donzé": nêu người, evidence không có ảnh Donzé. Trang e36/e37 chỉ là chữ của ông. Chấp nhận trang tài liệu làm nơi mắt nhìn.
-- Dòng 3 "đồng hồ xuất khẩu vỏ phi kim loại" và dòng 7 "mười ba triệu lên hơn hai trăm triệu": e36 có. Dòng 5 "mười sáu phần trăm": e37 có; e40 biểu đồ có.
-- Dòng 10 "hai mươi ba phần trăm" và "ba phần tư đến bốn phần năm": **không có ảnh trích** (script-check cũng ghi 22,8% và 75–80% không có e-id). Cần một tấm trang Donzé có số này. Chặn phần nhìn ở 7.
-- Dòng 15 "Donzé nói then chốt gồm hai việc... cắt bớt mẫu": e38 (Omega 1.600 → 284) có thể gánh. Cần xác nhận tấm này được gắn vào dòng.
-- Khung đứng yên: dòng 9–12 (sai số, phép tính, kết luận) tổng khoảng 150 chữ không có đổi ảnh nếu chỉ dùng e37. Cần biểu đồ e40 hoặc một khung số.
-- Câu "Ears only": không có câu nào bị gắn cờ, nên không cần ảnh gánh.
-
 ## Phần đang làm tốt (đừng cắt)
 
-- Cặp "Phần số liệu là của Donzé. Phần kết luận là của mình." (dòng 11): tách sự thật với ý kiến bằng giọng nói, đúng nhãn.
-- Câu đố mở đầu rồi trả bằng số: giữ được người nghe tới dòng 5.
-- Hai hedge bắt buộc (dòng 6 phạm vi, dòng 9 độ lệch): giữ, chỉ bỏ lặp.
-- Câu cuối "nghe không ăn ảnh": là cầu sang chương sau, đừng cắt khi gọn dòng 15.
+- "Phần số liệu là của Donzé. Phần kết luận là của mình.": tách sự thật và ý kiến bằng lời nói.
+- Câu đố mở đầu rồi trả bằng số: giữ người nghe tới dòng 4.
+- "Con số này chỉ là ước tính… có thể lệch cả hai phía" cùng hai vế cao/thấp: hedge bắt buộc, nói gọn một lần.
+- "Nói cho dễ hình dung: cứ một trăm đồng…": biến phần trăm thành thứ nghe được.
+- Câu cuối "nghe không ăn ảnh": cầu sang chương sau, đừng cắt khi gọn dòng.
