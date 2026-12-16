@@ -1,4 +1,6 @@
 # Thành phẩm ghép của mỗi chương. Giữ voice-parts/ và video-parts/.
 working-space/episodes/scenario/*/script/section_*/voice.mp3
 working-space/episodes/scenario/*/script/section_*/video.mp4
+working-space/episodes/scenario/*/script/section_*/video-yt.mp4
+working-space/episodes/scenario/*/script/section_*/side.mp4
 working-space/publish/media/*/short/*/video.mp4
