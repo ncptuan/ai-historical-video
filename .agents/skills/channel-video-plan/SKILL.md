@@ -64,7 +64,7 @@ Each chapter's two files go **inside that chapter's own folder**, `working-space
 ```json
 {
   "id": "01-4",
-  "vi": "…", "en": "", "tag": "serious",
+  "vi": "…", "tag": "serious",
   "claims": ["c06"], "kind": "fact",
   "audio": { "file": "voice-parts/s_004.mp3", "start": 12.41, "dur": 5.2 },
   "evidence": ["e32b"],
@@ -107,4 +107,4 @@ Touch no script, trace, evidence or planning file.
 
 ## Reply
 
-For each chapter: sentences, duration, pictures used, sentences without a picture, mark count (black / red), flags by kind. Then the questions that need the owner (G-gate: the plan is **not** approved until the owner says so) and what is open: word timing, `script.en.txt`, the builder. Another agent reviews the plan (R11.1); say so. Do not paste the plan.
+For each chapter: sentences, duration, pictures used, sentences without a picture, mark count (black / red), flags by kind. Then the questions that need the owner (G-gate: the plan is **not** approved until the owner says so) and what is open: word timing (needed before the render step). There is no English script any more (owner, 2026-12-17). Another agent reviews the plan (R11.1); say so. Do not paste the plan.

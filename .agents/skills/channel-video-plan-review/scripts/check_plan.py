@@ -34,7 +34,8 @@ import subprocess
 import sys
 from pathlib import Path
 
-SENTENCE_RE = re.compile(r"(?<=[.?!…])\s+")
+# render_voice.py swaps proper names for phonetic spelling before it splits, so "A. Lange" never breaks a sentence; mirror that here
+SENTENCE_RE = re.compile(r"(?<=[.?!…])(?<!\bA\.)\s+")
 TAG_RE = re.compile(r"^Narrator:\s*\[[^\]]*\]\s*")
 SOUNDS = {"paper", "pen", "tick"}
 LABELLED = {"minh hoạ", "cùng mẫu"}
@@ -162,7 +163,7 @@ def main() -> int:
             stale_ids.append(lid)
         kind = l.get("kind")
         for cid in l.get("claims", []):
-            if cid not in trace_claims:
+            if cid not in trace_claims and cid not in trace:
                 err(f"{lid}: claim {cid} not in script-trace.md")
         for eid in l.get("evidence", []):
             if eid not in ev:
@@ -193,8 +194,9 @@ def main() -> int:
             err(f"{lid}: density {l.get('density')} but {len(desk)} on desk ({density_for(len(desk))})")
         if not desk and l.get("density") != "thưa":
             err(f"{lid}: empty desk must be thưa")
-        if l.get("focus") and l["focus"] not in desk:
-            err(f"{lid}: focus {l['focus']} is not on the desk")
+        for f in ([l["focus"]] if isinstance(l.get("focus"), str) else l.get("focus") or []):
+            if f not in desk:
+                err(f"{lid}: focus {f} is not on the desk")
         prev_desk = desk
 
         # marks

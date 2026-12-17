@@ -1,0 +1,2120 @@
+{
+  "episode": "PS-02",
+  "lang_voice": "vi",
+  "chapters": [
+    {
+      "id": "01",
+      "title": "Cái tên biến khỏi mặt số",
+      "est_seconds": 130.2,
+      "segments": [
+        {
+          "from": "01-1",
+          "to": "01-9",
+          "start": 0,
+          "dur": 41.85
+        },
+        {
+          "from": "01-10",
+          "to": "01-21",
+          "start": 42.37,
+          "dur": 49.18
+        },
+        {
+          "from": "01-22",
+          "to": "01-33",
+          "start": 92.07,
+          "dur": 49.98
+        }
+      ],
+      "lines": [
+        {
+          "id": "01-1",
+          "vi": "Có một hãng đồng hồ Đức lập từ năm một nghìn tám trăm bốn mươi lăm.",
+          "tag": "curious",
+          "claims": [
+            "mốc 1845"
+          ],
+          "kind": "fact",
+          "audio": {
+            "file": "voice-parts/s_001.mp3",
+            "start": 0,
+            "dur": 3.23
+          },
+          "evidence": [
+            "e04"
+          ],
+          "label": null,
+          "marks": [],
+          "density": "thưa",
+          "camera": "hold",
+          "sfx": [
+            {
+              "sound": "paper",
+              "at": 0.0
+            }
+          ],
+          "flags": [],
+          "ink": [
+            {
+              "id": "01-1-ink",
+              "start": 0,
+              "items": [
+                {
+                  "kind": "text",
+                  "t": "1845",
+                  "ink": "black",
+                  "keyword": "nghìn",
+                  "t0": 1.57,
+                  "t1": 2.87,
+                  "timing": "estimated"
+                }
+              ]
+            }
+          ],
+          "lands": [
+            {
+              "evidence": "e04",
+              "at": 0.0,
+              "w": null
+            }
+          ],
+          "desk": [
+            "e04"
+          ]
+        },
+        {
+          "id": "01-2",
+          "vi": "Hơn một trăm năm sau, tên hãng biến khỏi mặt số đồng hồ.",
+          "tag": "curious",
+          "claims": [
+            "c03"
+          ],
+          "kind": "fact",
+          "audio": {
+            "file": "voice-parts/s_002.mp3",
+            "start": 3.75,
+            "dur": 3.1
+          },
+          "evidence": [
+            "e30",
+            "e02"
+          ],
+          "label": "minh hoạ",
+          "marks": [],
+          "density": "vừa",
+          "camera": "out",
+          "sfx": [
+            {
+              "sound": "paper",
+              "at": 3.75
+            },
+            {
+              "sound": "paper",
+              "at": 4.45
+            }
+          ],
+          "flags": [],
+          "lands": [
+            {
+              "evidence": "e30",
+              "at": 3.75,
+              "w": 380
+            },
+            {
+              "evidence": "e02",
+              "at": 4.45,
+              "w": 380,
+              "same_row": true
+            }
+          ],
+          "desk": [
+            "e04",
+            "e30",
+            "e02"
+          ],
+          "labels": {
+            "e30": "minh hoạ",
+            "e02": "minh hoạ"
+          },
+          "focus": [
+            "e30",
+            "e02"
+          ]
+        },
+        {
+          "id": "01-3",
+          "vi": "Chuyện gì đã xảy ra?",
+          "tag": "curious",
+          "claims": [],
+          "kind": "transition",
+          "audio": {
+            "file": "voice-parts/s_003.mp3",
+            "start": 7.38,
+            "dur": 1.21
+          },
+          "evidence": [],
+          "label": null,
+          "marks": [],
+          "density": "vừa",
+          "camera": "out",
+          "sfx": [],
+          "flags": [],
+          "desk": [
+            "e04",
+            "e30",
+            "e02"
+          ]
+        },
+        {
+          "id": "01-4",
+          "vi": "Hãng ấy là A. Lange & Söhne, ở Glashütte, một thị trấn thuộc vùng Sachsen.",
+          "tag": "steady",
+          "claims": [
+            "mốc 1845"
+          ],
+          "kind": "fact",
+          "audio": {
+            "file": "voice-parts/s_004.mp3",
+            "start": 9.11,
+            "dur": 5.13
+          },
+          "evidence": [
+            "e03"
+          ],
+          "label": null,
+          "marks": [],
+          "density": "vừa",
+          "camera": "out",
+          "sfx": [
+            {
+              "sound": "paper",
+              "at": 9.11
+            }
+          ],
+          "flags": [
+            "lưu ý: e03 là cảnh chụp 2018; ref viết tay phải ghi năm"
+          ],
+          "ink": [
+            {
+              "id": "01-4-ink",
+              "start": 9.11,
+              "items": [
+                {
+                  "kind": "text",
+                  "t": "A. Lange & Söhne",
+                  "ink": "black",
+                  "keyword": "lang-ơ",
+                  "t0": 10.03,
+                  "t1": 11.33,
+                  "timing": "estimated"
+                },
+                {
+                  "kind": "text",
+                  "t": "Glashütte · Sachsen",
+                  "ink": "black",
+                  "keyword": "zắc-xen",
+                  "t0": 13.45,
+                  "t1": 14.75,
+                  "timing": "estimated"
+                }
+              ]
+            }
+          ],
+          "clear": [
+            {
+              "evidence": "e04",
+              "at": 9.11,
+              "how": "trượt ra mép bàn"
+            }
+          ],
+          "lands": [
+            {
+              "evidence": "e03",
+              "at": 9.11,
+              "w": null
+            }
+          ],
+          "desk": [
+            "e30",
+            "e02",
+            "e03"
+          ]
+        },
+        {
+          "id": "01-5",
+          "vi": "Năm một nghìn chín trăm bốn mươi lăm, những ngày cuối chiến tranh, bom rơi xuống Glashütte và phá nát gần hết toà nhà chính của hãng.",
+          "tag": "sad",
+          "claims": [
+            "c01"
+          ],
+          "kind": "fact",
+          "audio": {
+            "file": "voice-parts/s_005.mp3",
+            "start": 14.76,
+            "dur": 6.69
+          },
+          "evidence": [
+            "e28"
+          ],
+          "label": null,
+          "marks": [
+            {
+              "evidence": "e28",
+              "type": "underline",
+              "target": "main production building is destroyed in a bombing (dòng 1 của ảnh; không gạch \"last night\")",
+              "ink": "black",
+              "keyword": "phá",
+              "at": "keyword",
+              "timing": "estimated",
+              "keyword_est": 19.22,
+              "start": 18.77,
+              "gloss": "trang hãng: toà nhà chính bị bom phá"
+            }
+          ],
+          "density": "vừa",
+          "camera": "in",
+          "sfx": [
+            {
+              "sound": "paper",
+              "at": 14.76
+            },
+            {
+              "sound": "pen",
+              "at": 18.77
+            }
+          ],
+          "flags": [
+            "ước lượng thời điểm: nét bắt đầu = (từ khoá ước lượng theo tỉ lệ âm tiết) − 0,45 s (0,15 theo R6 + 0,3 dự phòng; kẹp ở đầu câu); cần căn từ (ASR) trước khi render",
+            "lưu ý: e28 nói \"last night of the war\" trong khi lời Lange (e32, câu 6–7) kể buổi sáng; nét chỉ gạch dòng 1, e28 rời bàn ở câu 6 để hai trang không nằm cạnh nhau"
+          ],
+          "ink": [
+            {
+              "id": "01-5-ink",
+              "start": 14.76,
+              "items": [
+                {
+                  "kind": "text",
+                  "t": "1945",
+                  "ink": "black",
+                  "keyword": "nghìn",
+                  "t0": 14.81,
+                  "t1": 16.11,
+                  "timing": "estimated"
+                }
+              ]
+            }
+          ],
+          "lands": [
+            {
+              "evidence": "e28",
+              "at": 14.76,
+              "w": null
+            }
+          ],
+          "desk": [
+            "e30",
+            "e02",
+            "e03",
+            "e28"
+          ],
+          "focus": [
+            "e28"
+          ]
+        },
+        {
+          "id": "01-6",
+          "vi": "Theo lời Walter Lange, khi ấy ông là một người lính bị thương, về nghỉ phép ở Glashütte.",
+          "tag": "quiet",
+          "claims": [
+            "c35"
+          ],
+          "kind": "fact",
+          "audio": {
+            "file": "voice-parts/s_006.mp3",
+            "start": 21.98,
+            "dur": 5.34
+          },
+          "evidence": [
+            "e32"
+          ],
+          "label": null,
+          "marks": [
+            {
+              "evidence": "e32",
+              "type": "underline",
+              "target": "leave of absence … from 7 to 15 May 1945",
+              "ink": "black",
+              "keyword": "nghỉ",
+              "at": "keyword",
+              "timing": "estimated",
+              "keyword_est": 26.13,
+              "start": 25.68,
+              "gloss": "Lange: nghỉ phép 7–15.5.1945"
+            }
+          ],
+          "density": "thưa",
+          "camera": "in",
+          "sfx": [
+            {
+              "sound": "paper",
+              "at": 21.98
+            },
+            {
+              "sound": "pen",
+              "at": 25.68
+            }
+          ],
+          "flags": [
+            "ước lượng thời điểm: nét bắt đầu = (từ khoá ước lượng theo tỉ lệ âm tiết) − 0,45 s (0,15 theo R6 + 0,3 dự phòng; kẹp ở đầu câu); cần căn từ (ASR) trước khi render",
+            "lưu ý: e32 chỉ chứng minh lời Lange (c35), không nói bên nào thả bom"
+          ],
+          "ink": [
+            {
+              "id": "01-6-ink",
+              "start": 21.98,
+              "items": [
+                {
+                  "kind": "text",
+                  "t": "Walter Lange: lính bị thương, nghỉ phép",
+                  "ink": "black",
+                  "keyword": "van-tơ",
+                  "t0": 22.12,
+                  "t1": 23.42,
+                  "timing": "estimated"
+                },
+                {
+                  "kind": "text",
+                  "t": "lời ông kể",
+                  "ink": "red",
+                  "keyword": "lời",
+                  "t0": 21.98,
+                  "t1": 23.28,
+                  "timing": "estimated"
+                }
+              ]
+            }
+          ],
+          "clear": [
+            {
+              "evidence": "e28",
+              "at": 21.98,
+              "how": "trượt ra mép bàn"
+            },
+            {
+              "evidence": "e30",
+              "at": 21.98,
+              "how": "trượt ra mép bàn"
+            },
+            {
+              "evidence": "e02",
+              "at": 21.98,
+              "how": "trượt ra mép bàn"
+            }
+          ],
+          "lands": [
+            {
+              "evidence": "e32",
+              "at": 21.98,
+              "w": null
+            }
+          ],
+          "desk": [
+            "e03",
+            "e32"
+          ],
+          "focus": [
+            "e32"
+          ]
+        },
+        {
+          "id": "01-7",
+          "vi": "Báo động vang lên, rồi toà nhà bị phá.",
+          "tag": "quiet",
+          "claims": [
+            "c35"
+          ],
+          "kind": "fact",
+          "audio": {
+            "file": "voice-parts/s_007.mp3",
+            "start": 27.84,
+            "dur": 2.54
+          },
+          "evidence": [
+            "e32"
+          ],
+          "label": null,
+          "marks": [
+            {
+              "evidence": "e32",
+              "type": "underline",
+              "target": "the bomb alarm went off and our main production building was destroyed in a bombing raid",
+              "ink": "black",
+              "keyword": "động",
+              "at": "keyword",
+              "timing": "estimated",
+              "keyword_est": 28.12,
+              "start": 27.84,
+              "gloss": "sáng 8.5: báo động, toà nhà chính bị phá"
+            }
+          ],
+          "density": "thưa",
+          "camera": "in",
+          "sfx": [
+            {
+              "sound": "pen",
+              "at": 27.84
+            }
+          ],
+          "flags": [
+            "ước lượng thời điểm: nét bắt đầu = (từ khoá ước lượng theo tỉ lệ âm tiết) − 0,45 s (0,15 theo R6 + 0,3 dự phòng; kẹp ở đầu câu); cần căn từ (ASR) trước khi render"
+          ],
+          "ink": [
+            {
+              "id": "01-7-ink",
+              "start": 27.84,
+              "items": [
+                {
+                  "kind": "text",
+                  "t": "báo động → toà nhà bị phá",
+                  "ink": "black",
+                  "keyword": "báo",
+                  "t0": 27.84,
+                  "t1": 29.14,
+                  "timing": "estimated"
+                }
+              ]
+            }
+          ],
+          "desk": [
+            "e03",
+            "e32"
+          ],
+          "focus": [
+            "e32"
+          ]
+        },
+        {
+          "id": "01-8",
+          "vi": "Còn một chuyện mình chưa kiểm chứng được, nhưng phải nói cho công bằng: có tài liệu ghi rằng thời chiến hãng cũng dùng lao động cưỡng bức cho sản xuất quân sự.",
+          "tag": "unsure",
+          "claims": [
+            "c29"
+          ],
+          "kind": "fact",
+          "audio": {
+            "file": "voice-parts/s_008.mp3",
+            "start": 30.9,
+            "dur": 7.22
+          },
+          "evidence": [],
+          "label": null,
+          "marks": [],
+          "density": "thưa",
+          "camera": "ink",
+          "sfx": [],
+          "flags": [
+            "thiếu ảnh: c29 (lao động cưỡng bức thời chiến) chỉ có trang sưu tầm không chính thức, nhãn chưa kiểm chứng, nên không có ảnh và không chụp; giữ giấy + nét mực"
+          ],
+          "ink": [
+            {
+              "id": "01-8-ink",
+              "start": 30.9,
+              "items": [
+                {
+                  "kind": "text",
+                  "t": "chưa kiểm chứng",
+                  "ink": "red",
+                  "keyword": "chưa",
+                  "t0": 31.33,
+                  "t1": 32.63,
+                  "timing": "estimated"
+                },
+                {
+                  "kind": "text",
+                  "t": "lao động cưỡng bức (thời chiến)",
+                  "ink": "black",
+                  "keyword": "cưỡng",
+                  "t0": 36.14,
+                  "t1": 37.44,
+                  "timing": "estimated"
+                }
+              ]
+            }
+          ],
+          "desk": [
+            "e03",
+            "e32"
+          ]
+        },
+        {
+          "id": "01-9",
+          "vi": "Mình chưa tự kiểm được, nên chỉ nhắc, không kết luận.",
+          "tag": "unsure",
+          "claims": [
+            "c29"
+          ],
+          "kind": "fact",
+          "audio": {
+            "file": "voice-parts/s_009.mp3",
+            "start": 38.65,
+            "dur": 3.2
+          },
+          "evidence": [
+            "e33"
+          ],
+          "label": null,
+          "marks": [],
+          "density": "vừa",
+          "camera": "ink",
+          "sfx": [
+            {
+              "sound": "paper",
+              "at": 40.85
+            }
+          ],
+          "flags": [
+            "thiếu ảnh: c29 (lao động cưỡng bức thời chiến) chỉ có trang sưu tầm không chính thức, nhãn chưa kiểm chứng, nên không có ảnh và không chụp; giữ giấy + nét mực"
+          ],
+          "ink": [
+            {
+              "id": "01-9-ink",
+              "start": 38.65,
+              "items": [
+                {
+                  "kind": "text",
+                  "t": "chỉ nhắc, không kết luận",
+                  "ink": "red",
+                  "keyword": "nhắc",
+                  "t0": 40.24,
+                  "t1": 41.54,
+                  "timing": "estimated"
+                }
+              ]
+            }
+          ],
+          "lands": [
+            {
+              "evidence": "e33",
+              "at": 40.85,
+              "w": null
+            }
+          ],
+          "desk": [
+            "e03",
+            "e32",
+            "e33"
+          ]
+        },
+        {
+          "id": "01-10",
+          "vi": "Tháng tư năm một nghìn chín trăm bốn mươi tám, Liên Xô đang chiếm đóng vùng này, và họ tịch thu hãng.",
+          "tag": "steady",
+          "claims": [
+            "c02",
+            "c22"
+          ],
+          "kind": "fact",
+          "audio": {
+            "file": "voice-parts/s_010.mp3",
+            "start": 42.37,
+            "dur": 5.11
+          },
+          "evidence": [
+            "e33"
+          ],
+          "label": null,
+          "marks": [
+            {
+              "evidence": "e33",
+              "type": "underline",
+              "target": "in April 1948",
+              "ink": "black",
+              "keyword": "tư",
+              "at": "keyword",
+              "timing": "estimated",
+              "keyword_est": 42.6,
+              "start": 42.37,
+              "gloss": "tháng 4.1948"
+            }
+          ],
+          "density": "vừa",
+          "camera": "in",
+          "sfx": [
+            {
+              "sound": "pen",
+              "at": 42.37
+            }
+          ],
+          "flags": [
+            "ước lượng thời điểm: nét bắt đầu = (từ khoá ước lượng theo tỉ lệ âm tiết) − 0,45 s (0,15 theo R6 + 0,3 dự phòng; kẹp ở đầu câu); cần căn từ (ASR) trước khi render"
+          ],
+          "ink": [
+            {
+              "id": "01-10-ink",
+              "start": 42.37,
+              "items": [
+                {
+                  "kind": "text",
+                  "t": "4.1948",
+                  "ink": "black",
+                  "keyword": "tháng",
+                  "t0": 42.37,
+                  "t1": 43.67,
+                  "timing": "estimated"
+                },
+                {
+                  "kind": "text",
+                  "t": "Liên Xô tịch thu",
+                  "ink": "black",
+                  "keyword": "tịch",
+                  "t0": 46.33,
+                  "t1": 47.63,
+                  "timing": "estimated"
+                }
+              ]
+            }
+          ],
+          "desk": [
+            "e03",
+            "e32",
+            "e33"
+          ],
+          "focus": [
+            "e33"
+          ]
+        },
+        {
+          "id": "01-11",
+          "vi": "Nhà Lange mất quyền sở hữu, hãng thành doanh nghiệp nhà nước.",
+          "tag": "steady",
+          "claims": [
+            "c22"
+          ],
+          "kind": "fact",
+          "audio": {
+            "file": "voice-parts/s_011.mp3",
+            "start": 48.0,
+            "dur": 3.16
+          },
+          "evidence": [
+            "e33"
+          ],
+          "label": null,
+          "marks": [
+            {
+              "evidence": "e33",
+              "type": "circle",
+              "target": "expropriated",
+              "ink": "black",
+              "keyword": "mất",
+              "at": "keyword",
+              "timing": "estimated",
+              "keyword_est": 48.53,
+              "start": 48.08,
+              "gloss": "bị tịch thu (tước sở hữu)"
+            }
+          ],
+          "density": "vừa",
+          "camera": "in",
+          "sfx": [
+            {
+              "sound": "pen",
+              "at": 48.08
+            }
+          ],
+          "flags": [
+            "ước lượng thời điểm: nét bắt đầu = (từ khoá ước lượng theo tỉ lệ âm tiết) − 0,45 s (0,15 theo R6 + 0,3 dự phòng; kẹp ở đầu câu); cần căn từ (ASR) trước khi render"
+          ],
+          "ink": [
+            {
+              "id": "01-11-ink",
+              "start": 48.0,
+              "items": [
+                {
+                  "kind": "text",
+                  "t": "Lange ✗ sở hữu",
+                  "ink": "black",
+                  "keyword": "mất",
+                  "t0": 48.08,
+                  "t1": 49.38,
+                  "timing": "estimated"
+                },
+                {
+                  "kind": "text",
+                  "t": "→ doanh nghiệp nhà nước",
+                  "ink": "black",
+                  "keyword": "doanh",
+                  "t0": 49.66,
+                  "t1": 50.96,
+                  "timing": "estimated"
+                }
+              ]
+            }
+          ],
+          "desk": [
+            "e03",
+            "e32",
+            "e33"
+          ],
+          "focus": [
+            "e33"
+          ]
+        },
+        {
+          "id": "01-12",
+          "vi": "Từ đây phần lớn là lời kể của chính Walter Lange, và mình sẽ nói rõ chỗ nào chỉ mình ông kể.",
+          "tag": "sad",
+          "claims": [
+            "c34"
+          ],
+          "kind": "fact",
+          "audio": {
+            "file": "voice-parts/s_012.mp3",
+            "start": 51.68,
+            "dur": 5.44
+          },
+          "evidence": [],
+          "label": null,
+          "marks": [],
+          "density": "vừa",
+          "camera": "in",
+          "sfx": [],
+          "flags": [
+            "thiếu ảnh: câu dẫn, chỉ có nét mực trên giấy"
+          ],
+          "ink": [
+            {
+              "id": "01-12-ink",
+              "start": 51.68,
+              "items": [
+                {
+                  "kind": "text",
+                  "t": "lời Lange (chỉ mình ông kể)",
+                  "ink": "red",
+                  "keyword": "lời",
+                  "t0": 52.47,
+                  "t1": 53.77,
+                  "timing": "estimated"
+                }
+              ]
+            }
+          ],
+          "desk": [
+            "e03",
+            "e32",
+            "e33"
+          ]
+        },
+        {
+          "id": "01-13",
+          "vi": "Cha ông và hai người chú không còn được bước vào nhà máy.",
+          "tag": "sad",
+          "claims": [
+            "c34"
+          ],
+          "kind": "fact",
+          "audio": {
+            "file": "voice-parts/s_013.mp3",
+            "start": 57.64,
+            "dur": 2.88
+          },
+          "evidence": [
+            "e33"
+          ],
+          "label": null,
+          "marks": [
+            {
+              "evidence": "e33",
+              "type": "underline",
+              "target": "My father and his brothers were no longer allowed to set foot in the manufactory",
+              "ink": "black",
+              "keyword": "không",
+              "at": "keyword",
+              "timing": "estimated",
+              "keyword_est": 58.97,
+              "start": 58.52,
+              "gloss": "cha và các chú không được vào nhà máy"
+            }
+          ],
+          "density": "vừa",
+          "camera": "in",
+          "sfx": [
+            {
+              "sound": "pen",
+              "at": 58.52
+            }
+          ],
+          "flags": [
+            "ước lượng thời điểm: nét bắt đầu = (từ khoá ước lượng theo tỉ lệ âm tiết) − 0,45 s (0,15 theo R6 + 0,3 dự phòng; kẹp ở đầu câu); cần căn từ (ASR) trước khi render"
+          ],
+          "ink": [
+            {
+              "id": "01-13-ink",
+              "start": 57.64,
+              "items": [
+                {
+                  "kind": "text",
+                  "t": "cha + 2 chú ✗ nhà máy",
+                  "ink": "black",
+                  "keyword": "cha",
+                  "t0": 57.64,
+                  "t1": 58.94,
+                  "timing": "estimated"
+                }
+              ]
+            }
+          ],
+          "desk": [
+            "e03",
+            "e32",
+            "e33"
+          ],
+          "focus": [
+            "e33"
+          ]
+        },
+        {
+          "id": "01-14",
+          "vi": "Người ta mời ông vào công đoàn.",
+          "tag": "sad",
+          "claims": [
+            "c34"
+          ],
+          "kind": "fact",
+          "audio": {
+            "file": "voice-parts/s_014.mp3",
+            "start": 61.04,
+            "dur": 1.79
+          },
+          "evidence": [
+            "e33"
+          ],
+          "label": null,
+          "marks": [
+            {
+              "evidence": "e33",
+              "type": "underline",
+              "target": "I was asked to join the union",
+              "ink": "black",
+              "keyword": "công",
+              "at": "keyword",
+              "timing": "estimated",
+              "keyword_est": 62.32,
+              "start": 61.87,
+              "gloss": "được mời vào công đoàn"
+            }
+          ],
+          "density": "vừa",
+          "camera": "in",
+          "sfx": [
+            {
+              "sound": "pen",
+              "at": 61.87
+            }
+          ],
+          "flags": [
+            "ước lượng thời điểm: nét bắt đầu = (từ khoá ước lượng theo tỉ lệ âm tiết) − 0,45 s (0,15 theo R6 + 0,3 dự phòng; kẹp ở đầu câu); cần căn từ (ASR) trước khi render"
+          ],
+          "ink": [
+            {
+              "id": "01-14-ink",
+              "start": 61.04,
+              "items": [
+                {
+                  "kind": "text",
+                  "t": "công đoàn",
+                  "ink": "black",
+                  "keyword": "công",
+                  "t0": 61.87,
+                  "t1": 63.17,
+                  "timing": "estimated"
+                }
+              ]
+            }
+          ],
+          "desk": [
+            "e03",
+            "e32",
+            "e33"
+          ],
+          "focus": [
+            "e33"
+          ]
+        },
+        {
+          "id": "01-15",
+          "vi": "Ông từ chối.",
+          "tag": "sad",
+          "claims": [
+            "c34"
+          ],
+          "kind": "fact",
+          "audio": {
+            "file": "voice-parts/s_015.mp3",
+            "start": 63.35,
+            "dur": 0.8
+          },
+          "evidence": [
+            "e33"
+          ],
+          "label": null,
+          "marks": [
+            {
+              "evidence": "e33",
+              "type": "underline",
+              "target": "but refused",
+              "ink": "black",
+              "keyword": "từ",
+              "at": "keyword",
+              "timing": "estimated",
+              "keyword_est": 63.62,
+              "start": 63.35,
+              "gloss": "từ chối"
+            }
+          ],
+          "density": "vừa",
+          "camera": "in",
+          "sfx": [
+            {
+              "sound": "pen",
+              "at": 63.35
+            }
+          ],
+          "flags": [
+            "ước lượng thời điểm: nét bắt đầu = (từ khoá ước lượng theo tỉ lệ âm tiết) − 0,45 s (0,15 theo R6 + 0,3 dự phòng; kẹp ở đầu câu); cần căn từ (ASR) trước khi render"
+          ],
+          "ink": [
+            {
+              "id": "01-15-ink",
+              "start": 63.35,
+              "items": [
+                {
+                  "kind": "text",
+                  "t": "✗ từ chối",
+                  "ink": "black",
+                  "keyword": "từ",
+                  "t0": 63.35,
+                  "t1": 64.65,
+                  "timing": "estimated"
+                }
+              ]
+            }
+          ],
+          "desk": [
+            "e03",
+            "e32",
+            "e33"
+          ],
+          "focus": [
+            "e33"
+          ]
+        },
+        {
+          "id": "01-16",
+          "vi": "Theo lời ông, ở lại thì ông có thể bị bắt đi lao động cưỡng bức ở mỏ uranium.",
+          "tag": "tense",
+          "claims": [
+            "c34"
+          ],
+          "kind": "fact",
+          "audio": {
+            "file": "voice-parts/s_016.mp3",
+            "start": 64.68,
+            "dur": 4.72
+          },
+          "evidence": [
+            "e33"
+          ],
+          "label": null,
+          "marks": [
+            {
+              "evidence": "e33",
+              "type": "underline",
+              "target": "avoided forced labour in a uranium mine",
+              "ink": "black",
+              "keyword": "lao",
+              "at": "keyword",
+              "timing": "estimated",
+              "keyword_est": 67.66,
+              "start": 67.21,
+              "gloss": "tránh lao động cưỡng bức ở mỏ uranium (lời ông)"
+            }
+          ],
+          "density": "vừa",
+          "camera": "in",
+          "sfx": [
+            {
+              "sound": "pen",
+              "at": 67.21
+            }
+          ],
+          "flags": [
+            "ước lượng thời điểm: nét bắt đầu = (từ khoá ước lượng theo tỉ lệ âm tiết) − 0,45 s (0,15 theo R6 + 0,3 dự phòng; kẹp ở đầu câu); cần căn từ (ASR) trước khi render"
+          ],
+          "ink": [
+            {
+              "id": "01-16-ink",
+              "start": 64.68,
+              "items": [
+                {
+                  "kind": "text",
+                  "t": "ở lại → mỏ uranium",
+                  "ink": "black",
+                  "keyword": "ở",
+                  "t0": 64.97,
+                  "t1": 66.27,
+                  "timing": "estimated"
+                },
+                {
+                  "kind": "text",
+                  "t": "lời ông, chỉ là nguy cơ",
+                  "ink": "red",
+                  "keyword": "lời",
+                  "t0": 64.68,
+                  "t1": 65.98,
+                  "timing": "estimated"
+                }
+              ]
+            }
+          ],
+          "desk": [
+            "e03",
+            "e32",
+            "e33"
+          ],
+          "focus": [
+            "e33"
+          ]
+        },
+        {
+          "id": "01-17",
+          "vi": "Áp phích tuyển thợ cho Wismut thì ghi chữ \"tự nguyện\".",
+          "tag": "tense",
+          "claims": [
+            "c42"
+          ],
+          "kind": "fact",
+          "audio": {
+            "file": "voice-parts/s_017.mp3",
+            "start": 69.92,
+            "dur": 3.0,
+            "stale": true
+          },
+          "evidence": [
+            "e16"
+          ],
+          "label": null,
+          "marks": [
+            {
+              "evidence": "e16",
+              "type": "underline",
+              "target": "freiwillig (chữ \"freiwillig\" trên áp phích)",
+              "ink": "black",
+              "keyword": "tự",
+              "at": "keyword",
+              "timing": "estimated",
+              "keyword_est": 72.37,
+              "start": 71.92,
+              "gloss": "freiwillig = tự nguyện"
+            }
+          ],
+          "camera": "in",
+          "labels": {},
+          "lands": [
+            {
+              "evidence": "e16",
+              "at": 69.92,
+              "w": null
+            }
+          ],
+          "focus": [
+            "e16"
+          ],
+          "sfx": [
+            {
+              "sound": "paper",
+              "at": 69.92
+            },
+            {
+              "sound": "pen",
+              "at": 71.92
+            }
+          ],
+          "flags": [
+            "ước lượng thời điểm: nét bắt đầu = (từ khoá ước lượng theo tỉ lệ âm tiết) − 0,45 s (0,15 theo R6 + 0,3 dự phòng; kẹp sau lúc ảnh rơi); cần căn từ (ASR) trước khi render",
+            "lưu ý: e16 không có năm. Câu 17–18 dùng chỗ lệch \"tự nguyện\" / ép buộc nhưng chỉ nói về Wismut nói chung; nguồn (bpb, Karlsch) nói đỉnh ép buộc là 1947, Lange chạy 11.1948, nên không được nói thành \"xác nhận lời Lange\". claim c42 chưa có trong research",
+            "ước lượng audio: câu mới chưa render, dur ước 3,0 s; mọi mốc sau đã dịch +11,84 s"
+          ],
+          "desk": [
+            "e03",
+            "e32",
+            "e33",
+            "e16"
+          ],
+          "density": "vừa"
+        },
+        {
+          "id": "01-18",
+          "vi": "Nhưng theo một nghiên cứu sử học, khi tuyển không đủ người, họ đã dùng cả ép buộc, nhiều nhất vào năm một nghìn chín trăm bốn mươi bảy.",
+          "tag": "tense",
+          "claims": [
+            "c42"
+          ],
+          "kind": "fact",
+          "audio": {
+            "file": "voice-parts/s_018.mp3",
+            "start": 73.44,
+            "dur": 7.8,
+            "stale": true
+          },
+          "evidence": [],
+          "label": null,
+          "marks": [],
+          "camera": "ink",
+          "sfx": [],
+          "flags": [
+            "ước lượng audio: câu mới chưa render, dur ước 7,8 s; mọi mốc sau đã dịch +11,84 s",
+            "lưu ý: c42 cần ghi vào research (bpb/APuZ, Karlsch: Zwangsverpflichtungen, Kontrollratsbefehl Nr. 3, đỉnh mùa hè 1947) trước khi G-gate"
+          ],
+          "ink": [
+            {
+              "id": "01-18-ink",
+              "start": 73.44,
+              "items": [
+                {
+                  "kind": "text",
+                  "t": "theo nghiên cứu sử học",
+                  "ink": "red",
+                  "keyword": "theo",
+                  "t0": 73.44,
+                  "t1": 74.74,
+                  "timing": "estimated"
+                },
+                {
+                  "kind": "text",
+                  "t": "Wismut: tuyển + ép buộc (đỉnh 1947)",
+                  "ink": "black",
+                  "keyword": "ép",
+                  "t0": 77.29,
+                  "t1": 78.59,
+                  "timing": "estimated"
+                }
+              ]
+            }
+          ],
+          "desk": [
+            "e03",
+            "e32",
+            "e33",
+            "e16"
+          ],
+          "density": "vừa"
+        },
+        {
+          "id": "01-19",
+          "vi": "Bây giờ bạn là Walter Lange.",
+          "tag": "tense",
+          "claims": [],
+          "kind": "transition",
+          "audio": {
+            "file": "voice-parts/s_019.mp3",
+            "start": 81.76,
+            "dur": 1.9
+          },
+          "evidence": [],
+          "label": null,
+          "marks": [],
+          "density": "thưa",
+          "camera": "ink",
+          "sfx": [],
+          "flags": [],
+          "clear": [
+            {
+              "evidence": "e03",
+              "at": 81.76,
+              "how": "trượt ra mép bàn"
+            },
+            {
+              "evidence": "e32",
+              "at": 81.76,
+              "how": "trượt ra mép bàn"
+            }
+          ],
+          "desk": [
+            "e33",
+            "e16"
+          ]
+        },
+        {
+          "id": "01-20",
+          "vi": "Hãng đã mất, bạn đã từ chối công đoàn, và mỏ uranium có thể là bước kế tiếp.",
+          "tag": "tense",
+          "claims": [
+            "c34"
+          ],
+          "kind": "opinion",
+          "audio": {
+            "file": "voice-parts/s_020.mp3",
+            "start": 84.18,
+            "dur": 4.99
+          },
+          "evidence": [],
+          "label": null,
+          "marks": [],
+          "density": "thưa",
+          "camera": "ink",
+          "sfx": [],
+          "flags": [
+            "ý kiến không có \"theo mình\": chủ kênh chọn không thêm (câu 19 đã khung \"Bây giờ bạn là Walter Lange\", đây là giả định gửi người xem, không phải nhận định của kênh)"
+          ],
+          "ink": [
+            {
+              "id": "01-20-ink",
+              "start": 84.18,
+              "items": [
+                {
+                  "kind": "text",
+                  "t": "mất hãng · từ chối công đoàn · mỏ uranium?",
+                  "ink": "red",
+                  "keyword": "mất",
+                  "t0": 84.29,
+                  "t1": 85.59,
+                  "timing": "estimated"
+                }
+              ]
+            }
+          ],
+          "desk": [
+            "e33",
+            "e16"
+          ]
+        },
+        {
+          "id": "01-21",
+          "vi": "Bạn ở lại, hay bạn chạy?",
+          "tag": "tense",
+          "claims": [],
+          "kind": "opinion",
+          "audio": {
+            "file": "voice-parts/s_021.mp3",
+            "start": 89.7,
+            "dur": 1.85
+          },
+          "evidence": [],
+          "label": null,
+          "marks": [],
+          "density": "thưa",
+          "camera": "ink",
+          "sfx": [
+            {
+              "sound": "tick",
+              "at": 90.9
+            }
+          ],
+          "flags": [
+            "ý kiến không có \"theo mình\": chủ kênh chọn không thêm (câu hỏi gửi người xem, không khẳng định gì)"
+          ],
+          "ink": [
+            {
+              "id": "01-21-ink",
+              "start": 89.7,
+              "items": [
+                {
+                  "kind": "text",
+                  "t": "ở lại ↔ chạy?",
+                  "ink": "red",
+                  "keyword": "ở",
+                  "t0": 89.7,
+                  "t1": 91.0,
+                  "timing": "estimated"
+                }
+              ]
+            }
+          ],
+          "desk": [
+            "e33",
+            "e16"
+          ]
+        },
+        {
+          "id": "01-22",
+          "vi": "Ông chọn chạy.",
+          "tag": "serious",
+          "claims": [
+            "c04",
+            "c34"
+          ],
+          "kind": "fact",
+          "audio": {
+            "file": "voice-parts/s_022.mp3",
+            "start": 92.07,
+            "dur": 0.89
+          },
+          "evidence": [],
+          "label": null,
+          "marks": [],
+          "density": "thưa",
+          "camera": "ink",
+          "sfx": [],
+          "flags": [],
+          "ink": [
+            {
+              "id": "01-22-ink",
+              "start": 92.07,
+              "items": [
+                {
+                  "kind": "text",
+                  "t": "khoanh: chạy",
+                  "ink": "black",
+                  "keyword": "chọn",
+                  "t0": 92.07,
+                  "t1": 93.37,
+                  "timing": "estimated"
+                }
+              ]
+            }
+          ],
+          "desk": [
+            "e33",
+            "e16"
+          ]
+        },
+        {
+          "id": "01-23",
+          "vi": "Một đêm tháng mười một năm ấy, ông rời quê, sang Tây Đức.",
+          "tag": "serious",
+          "claims": [
+            "c34",
+            "c04"
+          ],
+          "kind": "fact",
+          "audio": {
+            "file": "voice-parts/s_023.mp3",
+            "start": 93.48,
+            "dur": 3.44
+          },
+          "evidence": [
+            "e33"
+          ],
+          "label": null,
+          "marks": [
+            {
+              "evidence": "e33",
+              "type": "underline",
+              "target": "fleeing from my hometown one night in November 1948",
+              "ink": "black",
+              "keyword": "đêm",
+              "at": "keyword",
+              "timing": "estimated",
+              "keyword_est": 93.74,
+              "start": 93.48,
+              "gloss": "chạy đêm tháng 11.1948"
+            }
+          ],
+          "density": "thưa",
+          "camera": "ink",
+          "sfx": [
+            {
+              "sound": "pen",
+              "at": 93.48
+            }
+          ],
+          "flags": [
+            "ước lượng thời điểm: nét bắt đầu = (từ khoá ước lượng theo tỉ lệ âm tiết) − 0,45 s (0,15 theo R6 + 0,3 dự phòng; kẹp ở đầu câu); cần căn từ (ASR) trước khi render"
+          ],
+          "ink": [
+            {
+              "id": "01-23-ink",
+              "start": 93.48,
+              "items": [
+                {
+                  "kind": "text",
+                  "t": "11.1948: Glashütte → Tây Đức",
+                  "ink": "black",
+                  "keyword": "tháng",
+                  "t0": 93.56,
+                  "t1": 94.86,
+                  "timing": "estimated"
+                }
+              ]
+            }
+          ],
+          "desk": [
+            "e33",
+            "e16"
+          ],
+          "focus": [
+            "e33"
+          ]
+        },
+        {
+          "id": "01-24",
+          "vi": "Nhưng nỗi sợ mỏ uranium ấy chỉ là lời ông kể, và mình chưa thấy nguồn nào khác xác nhận.",
+          "tag": "serious",
+          "claims": [
+            "c04",
+            "c34"
+          ],
+          "kind": "fact",
+          "audio": {
+            "file": "voice-parts/s_024.mp3",
+            "start": 97.45,
+            "dur": 5.16
+          },
+          "evidence": [],
+          "label": null,
+          "marks": [],
+          "density": "thưa",
+          "camera": "ink",
+          "sfx": [],
+          "flags": [],
+          "ink": [
+            {
+              "id": "01-24-ink",
+              "start": 97.45,
+              "items": [
+                {
+                  "kind": "text",
+                  "t": "uranium: chỉ lời ông, chưa có nguồn thứ hai",
+                  "ink": "red",
+                  "keyword": "nỗi",
+                  "t0": 97.45,
+                  "t1": 98.75,
+                  "timing": "estimated"
+                }
+              ]
+            }
+          ],
+          "desk": [
+            "e33",
+            "e16"
+          ]
+        },
+        {
+          "id": "01-25",
+          "vi": "Theo mình, bỏ lại quê và hãng của gia đình trong một đêm là chuyện ít ai dám chắc mình sẽ làm khác.",
+          "tag": "soft",
+          "claims": [],
+          "kind": "opinion",
+          "audio": {
+            "file": "voice-parts/s_025.mp3",
+            "start": 103.13,
+            "dur": 4.96
+          },
+          "evidence": [],
+          "label": null,
+          "marks": [],
+          "density": "thưa",
+          "camera": "ink",
+          "sfx": [],
+          "flags": [],
+          "ink": [
+            {
+              "id": "01-25-ink",
+              "start": 103.13,
+              "items": [
+                {
+                  "kind": "text",
+                  "t": "bỏ lại tất cả trong một đêm",
+                  "ink": "red",
+                  "keyword": "bỏ",
+                  "t0": 103.13,
+                  "t1": 104.43,
+                  "timing": "estimated"
+                }
+              ]
+            }
+          ],
+          "desk": [
+            "e33",
+            "e16"
+          ]
+        },
+        {
+          "id": "01-26",
+          "vi": "Cha ông sang sống cùng ông ở Pforzheim.",
+          "tag": "sad",
+          "claims": [
+            "c34"
+          ],
+          "kind": "fact",
+          "audio": {
+            "file": "voice-parts/s_026.mp3",
+            "start": 108.61,
+            "dur": 2.54
+          },
+          "evidence": [
+            "e34"
+          ],
+          "label": null,
+          "marks": [
+            {
+              "evidence": "e34",
+              "type": "underline",
+              "target": "He came to live with us in Pforzheim",
+              "ink": "black",
+              "keyword": "Pforzheim",
+              "at": "keyword",
+              "timing": "estimated",
+              "keyword_est": 110.83,
+              "start": 110.38,
+              "gloss": "cha sang ở Pforzheim"
+            }
+          ],
+          "density": "vừa",
+          "camera": "in",
+          "sfx": [
+            {
+              "sound": "paper",
+              "at": 108.61
+            },
+            {
+              "sound": "pen",
+              "at": 110.38
+            }
+          ],
+          "flags": [
+            "ước lượng thời điểm: nét bắt đầu = (từ khoá ước lượng theo tỉ lệ âm tiết) − 0,45 s (0,15 theo R6 + 0,3 dự phòng; kẹp ở đầu câu); cần căn từ (ASR) trước khi render"
+          ],
+          "ink": [
+            {
+              "id": "01-26-ink",
+              "start": 108.61,
+              "items": [
+                {
+                  "kind": "text",
+                  "t": "Pforzheim",
+                  "ink": "black",
+                  "keyword": "phooc-xơ-hai-m",
+                  "t0": 110.38,
+                  "t1": 111.67,
+                  "timing": "estimated"
+                }
+              ]
+            }
+          ],
+          "lands": [
+            {
+              "evidence": "e34",
+              "at": 108.61,
+              "w": null
+            }
+          ],
+          "desk": [
+            "e33",
+            "e16",
+            "e34"
+          ],
+          "focus": [
+            "e34"
+          ]
+        },
+        {
+          "id": "01-27",
+          "vi": "Theo lời ông, cha không chịu nổi việc mất hãng và mất nhà, và qua đời chưa đầy một năm sau.",
+          "tag": "sad",
+          "claims": [
+            "c34"
+          ],
+          "kind": "fact",
+          "audio": {
+            "file": "voice-parts/s_027.mp3",
+            "start": 111.67,
+            "dur": 5.07
+          },
+          "evidence": [
+            "e34"
+          ],
+          "label": null,
+          "marks": [
+            {
+              "evidence": "e34",
+              "type": "underline",
+              "target": "he could not cope with the loss of the manufactory and his home. He passed away less than a year later.",
+              "ink": "black",
+              "keyword": "chịu",
+              "at": "keyword",
+              "timing": "estimated",
+              "keyword_est": 112.88,
+              "start": 112.43,
+              "gloss": "cha không chịu nổi, mất chưa đầy 1 năm sau (lời ông)"
+            }
+          ],
+          "density": "vừa",
+          "camera": "in",
+          "sfx": [
+            {
+              "sound": "pen",
+              "at": 112.43
+            }
+          ],
+          "flags": [
+            "ước lượng thời điểm: nét bắt đầu = (từ khoá ước lượng theo tỉ lệ âm tiết) − 0,45 s (0,15 theo R6 + 0,3 dự phòng; kẹp ở đầu câu); cần căn từ (ASR) trước khi render"
+          ],
+          "ink": [
+            {
+              "id": "01-27-ink",
+              "start": 111.67,
+              "items": [
+                {
+                  "kind": "text",
+                  "t": "cha mất chưa đầy 1 năm sau",
+                  "ink": "black",
+                  "keyword": "qua",
+                  "t0": 114.6,
+                  "t1": 115.9,
+                  "timing": "estimated"
+                },
+                {
+                  "kind": "text",
+                  "t": "lời ông",
+                  "ink": "red",
+                  "keyword": "lời",
+                  "t0": 111.67,
+                  "t1": 112.97,
+                  "timing": "estimated"
+                }
+              ]
+            }
+          ],
+          "desk": [
+            "e33",
+            "e16",
+            "e34"
+          ],
+          "focus": [
+            "e34"
+          ]
+        },
+        {
+          "id": "01-28",
+          "vi": "Năm một nghìn chín trăm năm mươi mốt, các hãng bị tịch thu ở Glashütte bị ép gộp lại thành một doanh nghiệp nhà nước, tên là GUB.",
+          "tag": "steady",
+          "claims": [
+            "c22",
+            "c03"
+          ],
+          "kind": "fact",
+          "audio": {
+            "file": "voice-parts/s_028.mp3",
+            "start": 117.26,
+            "dur": 6.82
+          },
+          "evidence": [
+            "e01"
+          ],
+          "label": null,
+          "marks": [],
+          "density": "vừa",
+          "camera": "out",
+          "sfx": [
+            {
+              "sound": "paper",
+              "at": 117.26
+            }
+          ],
+          "flags": [
+            "lưu ý: e01 chụp 9.1952, ref viết tay phải ghi năm"
+          ],
+          "ink": [
+            {
+              "id": "01-28-ink",
+              "start": 117.26,
+              "items": [
+                {
+                  "kind": "text",
+                  "t": "1951",
+                  "ink": "black",
+                  "keyword": "nghìn",
+                  "t0": 117.3,
+                  "t1": 118.6,
+                  "timing": "estimated"
+                },
+                {
+                  "kind": "text",
+                  "t": "GUB",
+                  "ink": "black",
+                  "keyword": "ghê-u-bê",
+                  "t0": 123.39,
+                  "t1": 124.61,
+                  "timing": "estimated"
+                },
+                {
+                  "kind": "text",
+                  "t": "bị ép gộp",
+                  "ink": "black",
+                  "keyword": "ép",
+                  "t0": 120.71,
+                  "t1": 122.01,
+                  "timing": "estimated"
+                }
+              ]
+            }
+          ],
+          "lands": [
+            {
+              "evidence": "e01",
+              "at": 117.26,
+              "w": null
+            }
+          ],
+          "desk": [
+            "e33",
+            "e16",
+            "e34",
+            "e01"
+          ]
+        },
+        {
+          "id": "01-29",
+          "vi": "Chính trang của hãng Lange sau này kể rằng GUB trở thành nơi làm việc lớn nhất vùng.",
+          "tag": "steady",
+          "claims": [
+            "c39"
+          ],
+          "kind": "fact",
+          "audio": {
+            "file": "voice-parts/s_029.mp3",
+            "start": 124.61,
+            "dur": 4.35
+          },
+          "evidence": [
+            "e02",
+            "e31"
+          ],
+          "label": "minh hoạ",
+          "marks": [],
+          "density": "đầy",
+          "camera": "out",
+          "sfx": [
+            {
+              "sound": "paper",
+              "at": 124.61
+            },
+            {
+              "sound": "paper",
+              "at": 125.31
+            }
+          ],
+          "flags": [],
+          "ink": [
+            {
+              "id": "01-29-ink",
+              "start": 124.61,
+              "items": [
+                {
+                  "kind": "text",
+                  "t": "theo trang hãng Lange",
+                  "ink": "red",
+                  "keyword": "chính",
+                  "t0": 124.61,
+                  "t1": 125.91,
+                  "timing": "estimated"
+                },
+                {
+                  "kind": "text",
+                  "t": "GUB: lớn nhất vùng",
+                  "ink": "black",
+                  "keyword": "lớn",
+                  "t0": 127.78,
+                  "t1": 129.08,
+                  "timing": "estimated"
+                }
+              ]
+            }
+          ],
+          "lands": [
+            {
+              "evidence": "e02",
+              "at": 124.61,
+              "w": 380
+            },
+            {
+              "evidence": "e31",
+              "at": 125.31,
+              "w": 380,
+              "same_row": true
+            }
+          ],
+          "desk": [
+            "e33",
+            "e16",
+            "e34",
+            "e01",
+            "e02",
+            "e31"
+          ],
+          "labels": {
+            "e02": "minh hoạ",
+            "e31": "minh hoạ"
+          },
+          "focus": [
+            "e02",
+            "e31"
+          ]
+        },
+        {
+          "id": "01-30",
+          "vi": "Còn tên Lange thì biến khỏi mặt số.",
+          "tag": "steady",
+          "claims": [
+            "c03"
+          ],
+          "kind": "fact",
+          "audio": {
+            "file": "voice-parts/s_030.mp3",
+            "start": 129.48,
+            "dur": 2.17
+          },
+          "evidence": [
+            "e30",
+            "e02"
+          ],
+          "label": "minh hoạ",
+          "marks": [
+            {
+              "evidence": "e30",
+              "type": "link",
+              "target": "chữ \"A. LANGE & SÖHNE / GLASHÜTTE B/DRESDEN\" ở mặt phụ dưới e30, nối sang \"GUB GLASHÜTTE/SA\" trên mặt số e02 (e02 là cửa sổ phụ, một phần bị kim che)",
+              "ink": "black",
+              "keyword": "biến",
+              "at": "keyword",
+              "timing": "estimated",
+              "keyword_est": 130.56,
+              "start": 130.11,
+              "gloss": "mặt số Lange → mặt số GUB",
+              "to": "e02"
+            }
+          ],
+          "density": "chồng",
+          "camera": "out",
+          "sfx": [
+            {
+              "sound": "paper",
+              "at": 129.48
+            },
+            {
+              "sound": "pen",
+              "at": 130.11
+            }
+          ],
+          "flags": [
+            "ước lượng thời điểm: nét bắt đầu = (từ khoá ước lượng theo tỉ lệ âm tiết) − 0,45 s (0,15 theo R6 + 0,3 dự phòng; kẹp ở đầu câu); cần căn từ (ASR) trước khi render"
+          ],
+          "ink": [
+            {
+              "id": "01-30-ink",
+              "start": 129.48,
+              "items": [
+                {
+                  "kind": "text",
+                  "t": "Lange ✗ (mặt số)",
+                  "ink": "black",
+                  "keyword": "biến",
+                  "t0": 130.11,
+                  "t1": 131.41,
+                  "timing": "estimated"
+                }
+              ]
+            }
+          ],
+          "lands": [
+            {
+              "evidence": "e30",
+              "at": 129.48,
+              "w": 380
+            }
+          ],
+          "desk": [
+            "e33",
+            "e16",
+            "e34",
+            "e01",
+            "e02",
+            "e31",
+            "e30"
+          ],
+          "labels": {
+            "e30": "minh hoạ"
+          },
+          "focus": [
+            "e30",
+            "e02"
+          ]
+        },
+        {
+          "id": "01-31",
+          "vi": "Chỉ trong sáu năm, hãng mất toà nhà chính, mất quyền sở hữu, rồi mất cả cái tên.",
+          "tag": "quiet",
+          "claims": [
+            "c01",
+            "c02",
+            "c03"
+          ],
+          "kind": "fact",
+          "audio": {
+            "file": "voice-parts/s_031.mp3",
+            "start": 132.17,
+            "dur": 4.88
+          },
+          "evidence": [],
+          "label": null,
+          "marks": [],
+          "density": "chồng",
+          "camera": "out",
+          "sfx": [],
+          "flags": [],
+          "ink": [
+            {
+              "id": "01-31-ink",
+              "start": 132.17,
+              "items": [
+                {
+                  "kind": "text",
+                  "t": "toà nhà ✗",
+                  "ink": "black",
+                  "keyword": "toà",
+                  "t0": 133.35,
+                  "t1": 134.65,
+                  "timing": "estimated"
+                },
+                {
+                  "kind": "text",
+                  "t": "sở hữu ✗",
+                  "ink": "black",
+                  "keyword": "quyền",
+                  "t0": 134.43,
+                  "t1": 135.73,
+                  "timing": "estimated"
+                },
+                {
+                  "kind": "text",
+                  "t": "cái tên ✗",
+                  "ink": "black",
+                  "keyword": "tên",
+                  "t0": 136.33,
+                  "t1": 137.57,
+                  "timing": "estimated"
+                }
+              ]
+            }
+          ],
+          "desk": [
+            "e33",
+            "e16",
+            "e34",
+            "e01",
+            "e02",
+            "e31",
+            "e30"
+          ]
+        },
+        {
+          "id": "01-32",
+          "vi": "Cái tên ấy sẽ nằm im gần bốn mươi năm.",
+          "tag": "curious",
+          "claims": [
+            "c03",
+            "c07"
+          ],
+          "kind": "fact",
+          "audio": {
+            "file": "voice-parts/s_032.mp3",
+            "start": 137.57,
+            "dur": 2.23
+          },
+          "evidence": [],
+          "label": null,
+          "marks": [],
+          "density": "thưa",
+          "camera": "hold",
+          "sfx": [
+            {
+              "sound": "tick",
+              "at": 138.69
+            }
+          ],
+          "flags": [
+            "thiếu ảnh: chỉ có nét mực (mũi tên sau 1951)"
+          ],
+          "ink": [
+            {
+              "id": "01-32-ink",
+              "start": 137.57,
+              "items": [
+                {
+                  "kind": "text",
+                  "t": "gần 40 năm (mũi tên sau 1951)",
+                  "ink": "black",
+                  "keyword": "bốn",
+                  "t0": 138.69,
+                  "t1": 139.99,
+                  "timing": "estimated"
+                }
+              ]
+            }
+          ],
+          "clear": [
+            {
+              "evidence": "e33",
+              "at": 137.57,
+              "how": "dọn bàn, giữ giấy trắng"
+            },
+            {
+              "evidence": "e16",
+              "at": 137.57,
+              "how": "dọn bàn, giữ giấy trắng"
+            },
+            {
+              "evidence": "e34",
+              "at": 137.57,
+              "how": "dọn bàn, giữ giấy trắng"
+            },
+            {
+              "evidence": "e01",
+              "at": 137.57,
+              "how": "dọn bàn, giữ giấy trắng"
+            },
+            {
+              "evidence": "e02",
+              "at": 137.57,
+              "how": "dọn bàn, giữ giấy trắng"
+            },
+            {
+              "evidence": "e31",
+              "at": 137.57,
+              "how": "dọn bàn, giữ giấy trắng"
+            },
+            {
+              "evidence": "e30",
+              "at": 137.57,
+              "how": "dọn bàn, giữ giấy trắng"
+            }
+          ],
+          "desk": []
+        },
+        {
+          "id": "01-33",
+          "vi": "Còn lại gì để nó sống dậy?",
+          "tag": "curious",
+          "claims": [],
+          "kind": "transition",
+          "audio": {
+            "file": "voice-parts/s_033.mp3",
+            "start": 140.33,
+            "dur": 1.72
+          },
+          "evidence": [],
+          "label": null,
+          "marks": [],
+          "density": "thưa",
+          "camera": "hold",
+          "sfx": [],
+          "flags": [],
+          "desk": []
+        }
+      ],
+      "timing_note": "Đã thêm 2 câu sau câu 16 (01-17, 01-18, chưa render audio, audio.stale). Cần render lại voice-parts/s_017.mp3 và s_018.mp3. Các file cũ s_017..s_031 đã đổi tên thành s_019..s_033 (nội dung giữ nguyên), nhưng mọi thời điểm từ câu 17 trở đi đang là ước lượng (dịch +11,84 s) cho tới khi render lại và nối lại voice.mp3 (hiện 130,23 s, cũ). Nét mực vẫn là ước lượng theo âm tiết, chưa có word timing."
+    }
+  ]
+}

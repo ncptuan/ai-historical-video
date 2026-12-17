@@ -111,6 +111,12 @@
 
 ---
 
+**PHẢI TRẢ từ chương 2 (chủ kênh dặn 2026-12-17, đừng quên khi viết/dựng chương 3):**
+1. Câu 33 chương 2: "Bạn cứ nhớ câu hỏi này, vì mình sẽ quay lại." Câu hỏi là "đa số là bao nhiêu?" Chương 3 trả: năm 2000 LMH (Mannesmann) nắm 90%, gia đình Lange giữ 10% (c32, c41); "mình sẽ quay lại" phải nghe thấy rõ là đang trả.
+2. Câu 37 chương 2: "Bao giờ hãng mới có chiếc đầu tiên?" Chương 3 trả: 24.10.1994, bốn mẫu đầu ra mắt ở Dresden (c16).
+
+---
+
 ## Cần kiểm lại / bổ sung (sau Bước 2)
 
 Chỉ còn các mục chưa đóng. Các mục đã đóng nằm ở mục "Bổ sung lúc viết kịch bản" của research.
