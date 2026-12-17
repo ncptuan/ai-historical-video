@@ -1,0 +1,2627 @@
+{
+ "s_001.mp3": {
+  "text": "Có một hãng đồng hồ Đức lập từ năm một nghìn tám trăm bốn mươi lăm.",
+  "words": [
+   {
+    "w": "Có",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "w": "một",
+    "start": 0.24,
+    "end": 0.4
+   },
+   {
+    "w": "hãng",
+    "start": 0.4,
+    "end": 0.7
+   },
+   {
+    "w": "đồng",
+    "start": 0.7,
+    "end": 0.92
+   },
+   {
+    "w": "hồ",
+    "start": 0.92,
+    "end": 1.1
+   },
+   {
+    "w": "Đức",
+    "start": 1.1,
+    "end": 1.34
+   },
+   {
+    "w": "lập",
+    "start": 1.34,
+    "end": 1.64
+   },
+   {
+    "w": "từ",
+    "start": 1.64,
+    "end": 1.78
+   },
+   {
+    "w": "năm",
+    "start": 1.78,
+    "end": 1.98
+   },
+   {
+    "w": "một",
+    "start": 1.98,
+    "end": 3.28
+   },
+   {
+    "w": "nghìn",
+    "start": 1.98,
+    "end": 3.28
+   },
+   {
+    "w": "tám",
+    "start": 1.98,
+    "end": 3.28
+   },
+   {
+    "w": "trăm",
+    "start": 1.98,
+    "end": 3.28
+   },
+   {
+    "w": "bốn",
+    "start": 1.98,
+    "end": 3.28
+   },
+   {
+    "w": "mươi",
+    "start": 1.98,
+    "end": 3.28
+   },
+   {
+    "w": "lăm.",
+    "start": 1.98,
+    "end": 3.28
+   }
+  ]
+ },
+ "s_002.mp3": {
+  "text": "Hơn một trăm năm sau, tên hãng biến khỏi mặt số đồng hồ.",
+  "words": [
+   {
+    "w": "Hơn",
+    "start": 0.15,
+    "end": 0.67
+   },
+   {
+    "w": "một",
+    "start": 0.67,
+    "end": 0.95
+   },
+   {
+    "w": "trăm",
+    "start": 0.67,
+    "end": 0.95
+   },
+   {
+    "w": "năm",
+    "start": 0.95,
+    "end": 1.17
+   },
+   {
+    "w": "sau,",
+    "start": 1.17,
+    "end": 1.49
+   },
+   {
+    "w": "tên",
+    "start": 1.83,
+    "end": 1.97
+   },
+   {
+    "w": "hãng",
+    "start": 1.97,
+    "end": 2.25
+   },
+   {
+    "w": "biến",
+    "start": 2.25,
+    "end": 2.51
+   },
+   {
+    "w": "khỏi",
+    "start": 2.51,
+    "end": 2.77
+   },
+   {
+    "w": "mặt",
+    "start": 2.77,
+    "end": 2.99
+   },
+   {
+    "w": "số",
+    "start": 2.99,
+    "end": 3.19
+   },
+   {
+    "w": "đồng",
+    "start": 3.19,
+    "end": 3.45
+   },
+   {
+    "w": "hồ.",
+    "start": 3.45,
+    "end": 3.67
+   }
+  ]
+ },
+ "s_003.mp3": {
+  "text": "Chuyện gì đã xảy ra?",
+  "words": [
+   {
+    "w": "Chuyện",
+    "start": 0.15,
+    "end": 0.53
+   },
+   {
+    "w": "gì",
+    "start": 0.53,
+    "end": 0.73
+   },
+   {
+    "w": "đã",
+    "start": 0.73,
+    "end": 1.07
+   },
+   {
+    "w": "xảy",
+    "start": 1.07,
+    "end": 1.37
+   },
+   {
+    "w": "ra?",
+    "start": 1.37,
+    "end": 1.61
+   }
+  ]
+ },
+ "s_004.mp3": {
+  "text": "Hãng ấy là A Lang-ơ un Sun-nờ, ở Glat-shu-tơ, một thị trấn thuộc vùng Zắc-xen.",
+  "words": [
+   {
+    "w": "Hãng",
+    "start": 0.15,
+    "end": 0.71
+   },
+   {
+    "w": "ấy",
+    "start": 0.71,
+    "end": 0.91
+   },
+   {
+    "w": "là",
+    "start": 0.91,
+    "end": 1.25
+   },
+   {
+    "w": "A",
+    "start": 1.25,
+    "end": 2.41
+   },
+   {
+    "w": "Lang-ơ",
+    "start": 1.25,
+    "end": 2.41
+   },
+   {
+    "w": "un",
+    "start": 2.41,
+    "end": 2.93
+   },
+   {
+    "w": "Sun-nờ,",
+    "start": 2.93,
+    "end": 3.51
+   },
+   {
+    "w": "ở",
+    "start": 3.51,
+    "end": 4.53
+   },
+   {
+    "w": "Glat-shu-tơ,",
+    "start": 4.53,
+    "end": 5.31
+   },
+   {
+    "w": "một",
+    "start": 5.83,
+    "end": 5.93
+   },
+   {
+    "w": "thị",
+    "start": 5.93,
+    "end": 6.15
+   },
+   {
+    "w": "trấn",
+    "start": 6.15,
+    "end": 6.41
+   },
+   {
+    "w": "thuộc",
+    "start": 6.41,
+    "end": 6.69
+   },
+   {
+    "w": "vùng",
+    "start": 6.69,
+    "end": 6.93
+   },
+   {
+    "w": "Zắc-xen.",
+    "start": 6.93,
+    "end": 7.25
+   }
+  ]
+ },
+ "s_005.mp3": {
+  "text": "Năm một nghìn chín trăm bốn mươi lăm, những ngày cuối chiến tranh, bom rơi xuống Glat-shu-tơ và phá nát gần hết toà nhà chính của hãng.",
+  "words": [
+   {
+    "w": "Năm",
+    "start": 0.15,
+    "end": 0.71
+   },
+   {
+    "w": "một",
+    "start": 0.71,
+    "end": 1.27
+   },
+   {
+    "w": "nghìn",
+    "start": 0.71,
+    "end": 1.27
+   },
+   {
+    "w": "chín",
+    "start": 0.71,
+    "end": 1.27
+   },
+   {
+    "w": "trăm",
+    "start": 0.71,
+    "end": 1.27
+   },
+   {
+    "w": "bốn",
+    "start": 0.71,
+    "end": 1.27
+   },
+   {
+    "w": "mươi",
+    "start": 0.71,
+    "end": 1.27
+   },
+   {
+    "w": "lăm,",
+    "start": 0.71,
+    "end": 1.27
+   },
+   {
+    "w": "những",
+    "start": 1.95,
+    "end": 2.15
+   },
+   {
+    "w": "ngày",
+    "start": 2.15,
+    "end": 2.43
+   },
+   {
+    "w": "cuối",
+    "start": 2.43,
+    "end": 2.71
+   },
+   {
+    "w": "chiến",
+    "start": 2.71,
+    "end": 2.91
+   },
+   {
+    "w": "tranh,",
+    "start": 2.91,
+    "end": 3.21
+   },
+   {
+    "w": "bom",
+    "start": 3.73,
+    "end": 3.91
+   },
+   {
+    "w": "rơi",
+    "start": 3.91,
+    "end": 4.15
+   },
+   {
+    "w": "xuống",
+    "start": 4.15,
+    "end": 4.43
+   },
+   {
+    "w": "Glat-shu-tơ",
+    "start": 4.43,
+    "end": 5.17
+   },
+   {
+    "w": "và",
+    "start": 5.17,
+    "end": 5.65
+   },
+   {
+    "w": "phá",
+    "start": 5.65,
+    "end": 5.89
+   },
+   {
+    "w": "nát",
+    "start": 5.89,
+    "end": 6.09
+   },
+   {
+    "w": "gần",
+    "start": 6.09,
+    "end": 6.35
+   },
+   {
+    "w": "hết",
+    "start": 6.35,
+    "end": 6.55
+   },
+   {
+    "w": "toà",
+    "start": 6.55,
+    "end": 6.81
+   },
+   {
+    "w": "nhà",
+    "start": 6.81,
+    "end": 6.93
+   },
+   {
+    "w": "chính",
+    "start": 6.93,
+    "end": 7.17
+   },
+   {
+    "w": "của",
+    "start": 7.17,
+    "end": 7.45
+   },
+   {
+    "w": "hãng.",
+    "start": 7.45,
+    "end": 7.79
+   }
+  ]
+ },
+ "s_006.mp3": {
+  "text": "Theo lời Van-tơ Lang-ê, khi ấy ông là một người lính bị thương, về nghỉ phép ở Glat-shu-tơ.",
+  "words": [
+   {
+    "w": "Theo",
+    "start": 0.15,
+    "end": 0.67
+   },
+   {
+    "w": "lời",
+    "start": 0.67,
+    "end": 1.01
+   },
+   {
+    "w": "Van-tơ",
+    "start": 1.01,
+    "end": 1.45
+   },
+   {
+    "w": "Lang-ê,",
+    "start": 1.45,
+    "end": 2.01
+   },
+   {
+    "w": "khi",
+    "start": 2.37,
+    "end": 2.65
+   },
+   {
+    "w": "ấy",
+    "start": 2.65,
+    "end": 2.91
+   },
+   {
+    "w": "ông",
+    "start": 2.91,
+    "end": 3.19
+   },
+   {
+    "w": "là",
+    "start": 3.19,
+    "end": 3.33
+   },
+   {
+    "w": "một",
+    "start": 3.33,
+    "end": 3.47
+   },
+   {
+    "w": "người",
+    "start": 3.47,
+    "end": 3.65
+   },
+   {
+    "w": "lính",
+    "start": 3.65,
+    "end": 3.87
+   },
+   {
+    "w": "bị",
+    "start": 3.87,
+    "end": 4.09
+   },
+   {
+    "w": "thương,",
+    "start": 4.09,
+    "end": 4.45
+   },
+   {
+    "w": "về",
+    "start": 4.45,
+    "end": 5.05
+   },
+   {
+    "w": "nghỉ",
+    "start": 5.05,
+    "end": 5.27
+   },
+   {
+    "w": "phép",
+    "start": 5.27,
+    "end": 5.53
+   },
+   {
+    "w": "ở",
+    "start": 5.53,
+    "end": 5.87
+   },
+   {
+    "w": "Glat-shu-tơ.",
+    "start": 5.87,
+    "end": 6.25
+   }
+  ]
+ },
+ "s_007.mp3": {
+  "text": "Báo động vang lên, rồi toà nhà bị phá.",
+  "words": [
+   {
+    "w": "Báo",
+    "start": 0.15,
+    "end": 1.07
+   },
+   {
+    "w": "động",
+    "start": 1.07,
+    "end": 1.25
+   },
+   {
+    "w": "vang",
+    "start": 1.25,
+    "end": 1.53
+   },
+   {
+    "w": "lên,",
+    "start": 1.53,
+    "end": 1.77
+   },
+   {
+    "w": "rồi",
+    "start": 1.77,
+    "end": 2.29
+   },
+   {
+    "w": "toà",
+    "start": 2.29,
+    "end": 2.63
+   },
+   {
+    "w": "nhà",
+    "start": 2.63,
+    "end": 2.81
+   },
+   {
+    "w": "bị",
+    "start": 2.81,
+    "end": 3.07
+   },
+   {
+    "w": "phá.",
+    "start": 3.07,
+    "end": 3.43
+   }
+  ]
+ },
+ "s_008.mp3": {
+  "text": "Còn một chuyện mình chưa kiểm chứng được, nhưng phải nói cho công bằng: có tài liệu ghi rằng thời chiến hãng cũng dùng lao động cưỡng bức cho sản xuất quân sự.",
+  "words": [
+   {
+    "w": "Còn",
+    "start": 0.0,
+    "end": 1.0
+   },
+   {
+    "w": "một",
+    "start": 1.0,
+    "end": 1.14
+   },
+   {
+    "w": "chuyện",
+    "start": 1.14,
+    "end": 1.44
+   },
+   {
+    "w": "mình",
+    "start": 1.44,
+    "end": 1.62
+   },
+   {
+    "w": "chưa",
+    "start": 1.62,
+    "end": 1.86
+   },
+   {
+    "w": "kiểm",
+    "start": 1.86,
+    "end": 2.1
+   },
+   {
+    "w": "chứng",
+    "start": 2.1,
+    "end": 2.32
+   },
+   {
+    "w": "được,",
+    "start": 2.32,
+    "end": 2.6
+   },
+   {
+    "w": "nhưng",
+    "start": 2.6,
+    "end": 3.06
+   },
+   {
+    "w": "phải",
+    "start": 3.06,
+    "end": 3.3
+   },
+   {
+    "w": "nói",
+    "start": 3.3,
+    "end": 3.58
+   },
+   {
+    "w": "cho",
+    "start": 3.58,
+    "end": 3.76
+   },
+   {
+    "w": "công",
+    "start": 3.76,
+    "end": 3.98
+   },
+   {
+    "w": "bằng:",
+    "start": 3.98,
+    "end": 4.24
+   },
+   {
+    "w": "có",
+    "start": 4.24,
+    "end": 4.72
+   },
+   {
+    "w": "tài",
+    "start": 4.72,
+    "end": 4.9
+   },
+   {
+    "w": "liệu",
+    "start": 4.9,
+    "end": 5.12
+   },
+   {
+    "w": "ghi",
+    "start": 5.12,
+    "end": 5.34
+   },
+   {
+    "w": "rằng",
+    "start": 5.34,
+    "end": 5.62
+   },
+   {
+    "w": "thời",
+    "start": 5.62,
+    "end": 6.1
+   },
+   {
+    "w": "chiến",
+    "start": 6.1,
+    "end": 6.46
+   },
+   {
+    "w": "hãng",
+    "start": 6.46,
+    "end": 6.82
+   },
+   {
+    "w": "cũng",
+    "start": 6.82,
+    "end": 7.0
+   },
+   {
+    "w": "dùng",
+    "start": 7.0,
+    "end": 7.22
+   },
+   {
+    "w": "lao",
+    "start": 7.22,
+    "end": 7.44
+   },
+   {
+    "w": "động",
+    "start": 7.44,
+    "end": 7.6
+   },
+   {
+    "w": "cưỡng",
+    "start": 7.6,
+    "end": 7.88
+   },
+   {
+    "w": "bức",
+    "start": 7.88,
+    "end": 8.06
+   },
+   {
+    "w": "cho",
+    "start": 8.06,
+    "end": 8.3
+   },
+   {
+    "w": "sản",
+    "start": 8.3,
+    "end": 8.56
+   },
+   {
+    "w": "xuất",
+    "start": 8.56,
+    "end": 8.78
+   },
+   {
+    "w": "quân",
+    "start": 8.78,
+    "end": 9.0
+   },
+   {
+    "w": "sự.",
+    "start": 9.0,
+    "end": 9.28
+   }
+  ]
+ },
+ "s_009.mp3": {
+  "text": "Mình chưa tự kiểm được, nên chỉ nhắc, không kết luận.",
+  "words": [
+   {
+    "w": "Mình",
+    "start": 0.0,
+    "end": 0.9
+   },
+   {
+    "w": "chưa",
+    "start": 0.9,
+    "end": 1.14
+   },
+   {
+    "w": "tự",
+    "start": 1.14,
+    "end": 1.34
+   },
+   {
+    "w": "kiểm",
+    "start": 1.34,
+    "end": 1.58
+   },
+   {
+    "w": "được,",
+    "start": 1.58,
+    "end": 1.86
+   },
+   {
+    "w": "nên",
+    "start": 1.86,
+    "end": 2.3
+   },
+   {
+    "w": "chỉ",
+    "start": 2.3,
+    "end": 2.56
+   },
+   {
+    "w": "nhắc,",
+    "start": 2.56,
+    "end": 2.86
+   },
+   {
+    "w": "không",
+    "start": 2.86,
+    "end": 3.3
+   },
+   {
+    "w": "kết",
+    "start": 3.3,
+    "end": 3.52
+   },
+   {
+    "w": "luận.",
+    "start": 3.52,
+    "end": 3.82
+   }
+  ]
+ },
+ "s_010.mp3": {
+  "text": "Tháng tư năm một nghìn chín trăm bốn mươi tám, Liên Xô đang chiếm đóng vùng này, và họ tịch thu hãng.",
+  "words": [
+   {
+    "w": "Tháng",
+    "start": 0.15,
+    "end": 0.63
+   },
+   {
+    "w": "tư",
+    "start": 0.63,
+    "end": 0.87
+   },
+   {
+    "w": "năm",
+    "start": 0.87,
+    "end": 1.11
+   },
+   {
+    "w": "một",
+    "start": 1.11,
+    "end": 2.11
+   },
+   {
+    "w": "nghìn",
+    "start": 1.11,
+    "end": 2.11
+   },
+   {
+    "w": "chín",
+    "start": 1.11,
+    "end": 2.11
+   },
+   {
+    "w": "trăm",
+    "start": 1.11,
+    "end": 2.11
+   },
+   {
+    "w": "bốn",
+    "start": 1.11,
+    "end": 2.11
+   },
+   {
+    "w": "mươi",
+    "start": 1.11,
+    "end": 2.11
+   },
+   {
+    "w": "tám,",
+    "start": 1.11,
+    "end": 2.11
+   },
+   {
+    "w": "Liên",
+    "start": 3.07,
+    "end": 3.23
+   },
+   {
+    "w": "Xô",
+    "start": 3.23,
+    "end": 3.45
+   },
+   {
+    "w": "đang",
+    "start": 3.45,
+    "end": 3.65
+   },
+   {
+    "w": "chiếm",
+    "start": 3.65,
+    "end": 3.89
+   },
+   {
+    "w": "đóng",
+    "start": 3.89,
+    "end": 4.13
+   },
+   {
+    "w": "vùng",
+    "start": 4.13,
+    "end": 4.35
+   },
+   {
+    "w": "này,",
+    "start": 4.35,
+    "end": 4.61
+   },
+   {
+    "w": "và",
+    "start": 4.61,
+    "end": 5.07
+   },
+   {
+    "w": "họ",
+    "start": 5.07,
+    "end": 5.33
+   },
+   {
+    "w": "tịch",
+    "start": 5.33,
+    "end": 5.59
+   },
+   {
+    "w": "thu",
+    "start": 5.59,
+    "end": 5.79
+   },
+   {
+    "w": "hãng.",
+    "start": 5.79,
+    "end": 6.15
+   }
+  ]
+ },
+ "s_011.mp3": {
+  "text": "Nhà Lang-ê mất quyền sở hữu, hãng thành doanh nghiệp nhà nước.",
+  "words": [
+   {
+    "w": "Nhà",
+    "start": 0.0,
+    "end": 0.94
+   },
+   {
+    "w": "Lang-ê",
+    "start": 0.94,
+    "end": 1.3
+   },
+   {
+    "w": "mất",
+    "start": 1.3,
+    "end": 1.58
+   },
+   {
+    "w": "quyền",
+    "start": 1.58,
+    "end": 1.82
+   },
+   {
+    "w": "sở",
+    "start": 1.82,
+    "end": 2.06
+   },
+   {
+    "w": "hữu,",
+    "start": 2.06,
+    "end": 2.38
+   },
+   {
+    "w": "hãng",
+    "start": 2.76,
+    "end": 3.0
+   },
+   {
+    "w": "thành",
+    "start": 3.0,
+    "end": 3.22
+   },
+   {
+    "w": "doanh",
+    "start": 3.22,
+    "end": 3.54
+   },
+   {
+    "w": "nghiệp",
+    "start": 3.54,
+    "end": 3.74
+   },
+   {
+    "w": "nhà",
+    "start": 3.74,
+    "end": 3.9
+   },
+   {
+    "w": "nước.",
+    "start": 3.9,
+    "end": 4.18
+   }
+  ]
+ },
+ "s_012.mp3": {
+  "text": "Từ đây phần lớn là lời kể của chính Van-tơ Lang-ê, và mình sẽ nói rõ chỗ nào chỉ mình ông kể.",
+  "words": [
+   {
+    "w": "Từ",
+    "start": 0.15,
+    "end": 0.63
+   },
+   {
+    "w": "đây",
+    "start": 0.63,
+    "end": 0.85
+   },
+   {
+    "w": "phần",
+    "start": 1.03,
+    "end": 1.31
+   },
+   {
+    "w": "lớn",
+    "start": 1.31,
+    "end": 1.59
+   },
+   {
+    "w": "là",
+    "start": 1.59,
+    "end": 1.75
+   },
+   {
+    "w": "lời",
+    "start": 1.75,
+    "end": 1.95
+   },
+   {
+    "w": "kể",
+    "start": 1.95,
+    "end": 2.25
+   },
+   {
+    "w": "của",
+    "start": 2.25,
+    "end": 2.47
+   },
+   {
+    "w": "chính",
+    "start": 2.47,
+    "end": 2.71
+   },
+   {
+    "w": "Van-tơ",
+    "start": 2.71,
+    "end": 3.19
+   },
+   {
+    "w": "Lang-ê,",
+    "start": 3.19,
+    "end": 3.69
+   },
+   {
+    "w": "và",
+    "start": 3.69,
+    "end": 4.21
+   },
+   {
+    "w": "mình",
+    "start": 4.21,
+    "end": 4.39
+   },
+   {
+    "w": "sẽ",
+    "start": 4.39,
+    "end": 4.59
+   },
+   {
+    "w": "nói",
+    "start": 4.59,
+    "end": 4.75
+   },
+   {
+    "w": "rõ",
+    "start": 4.75,
+    "end": 5.03
+   },
+   {
+    "w": "chỗ",
+    "start": 5.03,
+    "end": 5.27
+   },
+   {
+    "w": "nào",
+    "start": 5.27,
+    "end": 5.53
+   },
+   {
+    "w": "chỉ",
+    "start": 5.53,
+    "end": 5.77
+   },
+   {
+    "w": "mình",
+    "start": 5.77,
+    "end": 5.99
+   },
+   {
+    "w": "ông",
+    "start": 5.99,
+    "end": 6.19
+   },
+   {
+    "w": "kể.",
+    "start": 6.19,
+    "end": 6.55
+   }
+  ]
+ },
+ "s_013.mp3": {
+  "text": "Cha ông và hai người chú không còn được bước vào nhà máy.",
+  "words": [
+   {
+    "w": "Cha",
+    "start": 0.15,
+    "end": 0.63
+   },
+   {
+    "w": "ông",
+    "start": 0.63,
+    "end": 0.87
+   },
+   {
+    "w": "và",
+    "start": 0.87,
+    "end": 1.07
+   },
+   {
+    "w": "hai",
+    "start": 1.07,
+    "end": 1.27
+   },
+   {
+    "w": "người",
+    "start": 1.27,
+    "end": 1.43
+   },
+   {
+    "w": "chú",
+    "start": 1.43,
+    "end": 1.73
+   },
+   {
+    "w": "không",
+    "start": 1.73,
+    "end": 2.01
+   },
+   {
+    "w": "còn",
+    "start": 2.01,
+    "end": 2.21
+   },
+   {
+    "w": "được",
+    "start": 2.21,
+    "end": 2.37
+   },
+   {
+    "w": "bước",
+    "start": 2.37,
+    "end": 2.61
+   },
+   {
+    "w": "vào",
+    "start": 2.61,
+    "end": 2.81
+   },
+   {
+    "w": "nhà",
+    "start": 2.81,
+    "end": 2.97
+   },
+   {
+    "w": "máy.",
+    "start": 2.97,
+    "end": 3.63
+   }
+  ]
+ },
+ "s_014.mp3": {
+  "text": "Người ta mời ông vào công đoàn.",
+  "words": [
+   {
+    "w": "Người",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "w": "ta",
+    "start": 0.28,
+    "end": 0.44
+   },
+   {
+    "w": "mời",
+    "start": 0.44,
+    "end": 0.74
+   },
+   {
+    "w": "ông",
+    "start": 0.74,
+    "end": 0.96
+   },
+   {
+    "w": "vào",
+    "start": 0.96,
+    "end": 1.16
+   },
+   {
+    "w": "công",
+    "start": 1.16,
+    "end": 1.38
+   },
+   {
+    "w": "đoàn.",
+    "start": 1.38,
+    "end": 1.74
+   }
+  ]
+ },
+ "s_015.mp3": {
+  "text": "Ông từ chối.",
+  "words": [
+   {
+    "w": "Ông",
+    "start": 0.15,
+    "end": 0.43
+   },
+   {
+    "w": "từ",
+    "start": 0.43,
+    "end": 0.69
+   },
+   {
+    "w": "chối.",
+    "start": 0.69,
+    "end": 1.11
+   }
+  ]
+ },
+ "s_016.mp3": {
+  "text": "Theo lời ông, ở lại thì ông có thể bị bắt đi lao động cưỡng bức ở mỏ u-ra-ni-um.",
+  "words": [
+   {
+    "w": "Theo",
+    "start": 0.0,
+    "end": 0.9
+   },
+   {
+    "w": "lời",
+    "start": 0.9,
+    "end": 1.16
+   },
+   {
+    "w": "ông,",
+    "start": 1.16,
+    "end": 1.4
+   },
+   {
+    "w": "ở",
+    "start": 1.72,
+    "end": 1.9
+   },
+   {
+    "w": "lại",
+    "start": 1.9,
+    "end": 2.2
+   },
+   {
+    "w": "thì",
+    "start": 2.2,
+    "end": 2.42
+   },
+   {
+    "w": "ông",
+    "start": 2.42,
+    "end": 2.62
+   },
+   {
+    "w": "có",
+    "start": 2.62,
+    "end": 2.8
+   },
+   {
+    "w": "thể",
+    "start": 2.8,
+    "end": 2.94
+   },
+   {
+    "w": "bị",
+    "start": 2.94,
+    "end": 3.12
+   },
+   {
+    "w": "bắt",
+    "start": 3.12,
+    "end": 3.34
+   },
+   {
+    "w": "đi",
+    "start": 3.34,
+    "end": 3.48
+   },
+   {
+    "w": "lao",
+    "start": 3.48,
+    "end": 3.74
+   },
+   {
+    "w": "động",
+    "start": 3.74,
+    "end": 3.9
+   },
+   {
+    "w": "cưỡng",
+    "start": 3.9,
+    "end": 4.18
+   },
+   {
+    "w": "bức",
+    "start": 4.18,
+    "end": 4.38
+   },
+   {
+    "w": "ở",
+    "start": 4.38,
+    "end": 4.76
+   },
+   {
+    "w": "mỏ",
+    "start": 4.76,
+    "end": 5.08
+   },
+   {
+    "w": "u-ra-ni-um.",
+    "start": 5.08,
+    "end": 5.68
+   }
+  ]
+ },
+ "s_017.mp3": {
+  "text": "Áp phích tuyển thợ cho Wismut thì ghi chữ \"tự nguyện\".",
+  "words": [
+   {
+    "w": "Áp",
+    "start": 0.15,
+    "end": 0.67
+   },
+   {
+    "w": "phích",
+    "start": 0.67,
+    "end": 0.79
+   },
+   {
+    "w": "tuyển",
+    "start": 0.79,
+    "end": 1.09
+   },
+   {
+    "w": "thợ",
+    "start": 1.09,
+    "end": 1.41
+   },
+   {
+    "w": "cho",
+    "start": 1.41,
+    "end": 1.71
+   },
+   {
+    "w": "Wismut",
+    "start": 1.71,
+    "end": 2.35
+   },
+   {
+    "w": "thì",
+    "start": 2.35,
+    "end": 2.71
+   },
+   {
+    "w": "ghi",
+    "start": 2.71,
+    "end": 2.89
+   },
+   {
+    "w": "chữ",
+    "start": 2.89,
+    "end": 3.25
+   },
+   {
+    "w": "\"tự",
+    "start": 3.25,
+    "end": 3.57
+   },
+   {
+    "w": "nguyện\".",
+    "start": 3.57,
+    "end": 3.99
+   }
+  ]
+ },
+ "s_018.mp3": {
+  "text": "Nhưng theo một nghiên cứu sử học, khi tuyển không đủ người, họ đã dùng cả ép buộc, nhiều nhất vào năm một nghìn chín trăm bốn mươi bảy.",
+  "words": [
+   {
+    "w": "Nhưng",
+    "start": 0.0,
+    "end": 0.8
+   },
+   {
+    "w": "theo",
+    "start": 0.8,
+    "end": 0.96
+   },
+   {
+    "w": "một",
+    "start": 0.96,
+    "end": 1.14
+   },
+   {
+    "w": "nghiên",
+    "start": 1.14,
+    "end": 1.38
+   },
+   {
+    "w": "cứu",
+    "start": 1.38,
+    "end": 1.66
+   },
+   {
+    "w": "sử",
+    "start": 1.66,
+    "end": 1.92
+   },
+   {
+    "w": "học,",
+    "start": 1.92,
+    "end": 2.18
+   },
+   {
+    "w": "khi",
+    "start": 2.54,
+    "end": 2.64
+   },
+   {
+    "w": "tuyển",
+    "start": 2.64,
+    "end": 2.94
+   },
+   {
+    "w": "không",
+    "start": 2.94,
+    "end": 3.12
+   },
+   {
+    "w": "đủ",
+    "start": 3.12,
+    "end": 3.36
+   },
+   {
+    "w": "người,",
+    "start": 3.36,
+    "end": 3.66
+   },
+   {
+    "w": "họ",
+    "start": 3.96,
+    "end": 4.14
+   },
+   {
+    "w": "đã",
+    "start": 4.14,
+    "end": 4.3
+   },
+   {
+    "w": "dùng",
+    "start": 4.3,
+    "end": 4.54
+   },
+   {
+    "w": "cả",
+    "start": 4.54,
+    "end": 4.88
+   },
+   {
+    "w": "ép",
+    "start": 4.88,
+    "end": 5.14
+   },
+   {
+    "w": "buộc,",
+    "start": 5.14,
+    "end": 5.44
+   },
+   {
+    "w": "nhiều",
+    "start": 5.68,
+    "end": 5.96
+   },
+   {
+    "w": "nhất",
+    "start": 5.96,
+    "end": 6.16
+   },
+   {
+    "w": "vào",
+    "start": 6.16,
+    "end": 6.38
+   },
+   {
+    "w": "năm",
+    "start": 6.38,
+    "end": 6.54
+   },
+   {
+    "w": "một",
+    "start": 6.54,
+    "end": 7.54
+   },
+   {
+    "w": "nghìn",
+    "start": 6.54,
+    "end": 7.54
+   },
+   {
+    "w": "chín",
+    "start": 6.54,
+    "end": 7.54
+   },
+   {
+    "w": "trăm",
+    "start": 6.54,
+    "end": 7.54
+   },
+   {
+    "w": "bốn",
+    "start": 6.54,
+    "end": 7.54
+   },
+   {
+    "w": "mươi",
+    "start": 6.54,
+    "end": 7.54
+   },
+   {
+    "w": "bảy.",
+    "start": 6.54,
+    "end": 7.54
+   }
+  ]
+ },
+ "s_019.mp3": {
+  "text": "Bây giờ bạn là Van-tơ Lang-ê.",
+  "words": [
+   {
+    "w": "Bây",
+    "start": 0.15,
+    "end": 0.67
+   },
+   {
+    "w": "giờ",
+    "start": 0.67,
+    "end": 0.87
+   },
+   {
+    "w": "bạn",
+    "start": 1.27,
+    "end": 1.45
+   },
+   {
+    "w": "là",
+    "start": 1.45,
+    "end": 1.71
+   },
+   {
+    "w": "Van-tơ",
+    "start": 1.71,
+    "end": 2.17
+   },
+   {
+    "w": "Lang-ê.",
+    "start": 2.17,
+    "end": 2.71
+   }
+  ]
+ },
+ "s_020.mp3": {
+  "text": "Hãng đã mất, bạn đã từ chối công đoàn, và mỏ u-ra-ni-um có thể là bước kế tiếp.",
+  "words": [
+   {
+    "w": "Hãng",
+    "start": 0.15,
+    "end": 0.43
+   },
+   {
+    "w": "đã",
+    "start": 0.43,
+    "end": 0.59
+   },
+   {
+    "w": "mất,",
+    "start": 0.59,
+    "end": 0.83
+   },
+   {
+    "w": "bạn",
+    "start": 1.21,
+    "end": 1.41
+   },
+   {
+    "w": "đã",
+    "start": 1.41,
+    "end": 1.59
+   },
+   {
+    "w": "từ",
+    "start": 1.59,
+    "end": 1.75
+   },
+   {
+    "w": "chối",
+    "start": 1.75,
+    "end": 2.11
+   },
+   {
+    "w": "công",
+    "start": 2.11,
+    "end": 2.31
+   },
+   {
+    "w": "đoàn,",
+    "start": 2.31,
+    "end": 2.67
+   },
+   {
+    "w": "và",
+    "start": 2.67,
+    "end": 3.11
+   },
+   {
+    "w": "mỏ",
+    "start": 3.11,
+    "end": 3.45
+   },
+   {
+    "w": "u-ra-ni-um",
+    "start": 3.45,
+    "end": 4.05
+   },
+   {
+    "w": "có",
+    "start": 4.05,
+    "end": 4.69
+   },
+   {
+    "w": "thể",
+    "start": 4.69,
+    "end": 4.91
+   },
+   {
+    "w": "là",
+    "start": 4.91,
+    "end": 5.11
+   },
+   {
+    "w": "bước",
+    "start": 5.11,
+    "end": 5.33
+   },
+   {
+    "w": "kế",
+    "start": 5.33,
+    "end": 5.55
+   },
+   {
+    "w": "tiếp.",
+    "start": 5.55,
+    "end": 5.83
+   }
+  ]
+ },
+ "s_021.mp3": {
+  "text": "Bạn ở lại, hay bạn chạy?",
+  "words": [
+   {
+    "w": "Bạn",
+    "start": 0.0,
+    "end": 0.76
+   },
+   {
+    "w": "ở",
+    "start": 0.76,
+    "end": 0.94
+   },
+   {
+    "w": "lại,",
+    "start": 0.94,
+    "end": 1.28
+   },
+   {
+    "w": "hay",
+    "start": 1.28,
+    "end": 1.76
+   },
+   {
+    "w": "bạn",
+    "start": 1.76,
+    "end": 2.12
+   },
+   {
+    "w": "chạy?",
+    "start": 2.12,
+    "end": 2.54
+   }
+  ]
+ },
+ "s_022.mp3": {
+  "text": "Ông chọn chạy.",
+  "words": [
+   {
+    "w": "Ông",
+    "start": 0.15,
+    "end": 0.71
+   },
+   {
+    "w": "chọn",
+    "start": 0.71,
+    "end": 1.01
+   },
+   {
+    "w": "chạy.",
+    "start": 1.01,
+    "end": 1.41
+   }
+  ]
+ },
+ "s_023.mp3": {
+  "text": "Một đêm tháng mười một năm ấy, ông rời quê, sang Tây Đức.",
+  "words": [
+   {
+    "w": "Một",
+    "start": 0.0,
+    "end": 0.8
+   },
+   {
+    "w": "đêm",
+    "start": 0.8,
+    "end": 1.06
+   },
+   {
+    "w": "tháng",
+    "start": 1.06,
+    "end": 1.28
+   },
+   {
+    "w": "mười",
+    "start": 1.28,
+    "end": 1.56
+   },
+   {
+    "w": "một",
+    "start": 1.28,
+    "end": 1.56
+   },
+   {
+    "w": "năm",
+    "start": 1.56,
+    "end": 1.86
+   },
+   {
+    "w": "ấy,",
+    "start": 1.86,
+    "end": 2.16
+   },
+   {
+    "w": "ông",
+    "start": 2.36,
+    "end": 2.66
+   },
+   {
+    "w": "rời",
+    "start": 2.66,
+    "end": 2.98
+   },
+   {
+    "w": "quê,",
+    "start": 2.98,
+    "end": 3.28
+   },
+   {
+    "w": "sang",
+    "start": 3.28,
+    "end": 3.8
+   },
+   {
+    "w": "Tây",
+    "start": 3.8,
+    "end": 4.08
+   },
+   {
+    "w": "Đức.",
+    "start": 4.08,
+    "end": 4.32
+   }
+  ]
+ },
+ "s_024.mp3": {
+  "text": "Nhưng nỗi sợ mỏ u-ra-ni-um ấy chỉ là lời ông kể, và mình chưa thấy nguồn nào khác xác nhận.",
+  "words": [
+   {
+    "w": "Nhưng",
+    "start": 0.0,
+    "end": 0.84
+   },
+   {
+    "w": "nỗi",
+    "start": 0.84,
+    "end": 1.06
+   },
+   {
+    "w": "sợ",
+    "start": 1.06,
+    "end": 1.34
+   },
+   {
+    "w": "mỏ",
+    "start": 1.34,
+    "end": 1.66
+   },
+   {
+    "w": "u-ra-ni-um",
+    "start": 1.66,
+    "end": 2.18
+   },
+   {
+    "w": "ấy",
+    "start": 2.18,
+    "end": 2.6
+   },
+   {
+    "w": "chỉ",
+    "start": 2.6,
+    "end": 2.94
+   },
+   {
+    "w": "là",
+    "start": 2.94,
+    "end": 3.18
+   },
+   {
+    "w": "lời",
+    "start": 3.18,
+    "end": 3.38
+   },
+   {
+    "w": "ông",
+    "start": 3.38,
+    "end": 3.56
+   },
+   {
+    "w": "kể,",
+    "start": 3.56,
+    "end": 3.92
+   },
+   {
+    "w": "và",
+    "start": 3.92,
+    "end": 4.48
+   },
+   {
+    "w": "mình",
+    "start": 4.48,
+    "end": 4.7
+   },
+   {
+    "w": "chưa",
+    "start": 4.7,
+    "end": 4.92
+   },
+   {
+    "w": "thấy",
+    "start": 4.92,
+    "end": 5.18
+   },
+   {
+    "w": "nguồn",
+    "start": 5.18,
+    "end": 5.44
+   },
+   {
+    "w": "nào",
+    "start": 5.44,
+    "end": 5.62
+   },
+   {
+    "w": "khác",
+    "start": 5.62,
+    "end": 5.9
+   },
+   {
+    "w": "xác",
+    "start": 5.9,
+    "end": 6.16
+   },
+   {
+    "w": "nhận.",
+    "start": 6.16,
+    "end": 6.44
+   }
+  ]
+ },
+ "s_025.mp3": {
+  "text": "Theo mình, bỏ lại quê và hãng của gia đình trong một đêm là chuyện ít ai dám chắc mình sẽ làm khác.",
+  "words": [
+   {
+    "w": "Theo",
+    "start": 0.0,
+    "end": 1.06
+   },
+   {
+    "w": "mình,",
+    "start": 1.06,
+    "end": 1.32
+   },
+   {
+    "w": "bỏ",
+    "start": 1.7,
+    "end": 1.9
+   },
+   {
+    "w": "lại",
+    "start": 1.9,
+    "end": 2.1
+   },
+   {
+    "w": "quê",
+    "start": 2.1,
+    "end": 2.38
+   },
+   {
+    "w": "và",
+    "start": 2.38,
+    "end": 2.66
+   },
+   {
+    "w": "hãng",
+    "start": 2.66,
+    "end": 2.98
+   },
+   {
+    "w": "của",
+    "start": 2.98,
+    "end": 3.14
+   },
+   {
+    "w": "gia",
+    "start": 3.14,
+    "end": 3.32
+   },
+   {
+    "w": "đình",
+    "start": 3.32,
+    "end": 3.54
+   },
+   {
+    "w": "trong",
+    "start": 3.54,
+    "end": 3.74
+   },
+   {
+    "w": "một",
+    "start": 3.74,
+    "end": 3.96
+   },
+   {
+    "w": "đêm",
+    "start": 3.96,
+    "end": 4.22
+   },
+   {
+    "w": "là",
+    "start": 4.22,
+    "end": 4.66
+   },
+   {
+    "w": "chuyện",
+    "start": 4.66,
+    "end": 5.04
+   },
+   {
+    "w": "ít",
+    "start": 5.04,
+    "end": 5.3
+   },
+   {
+    "w": "ai",
+    "start": 5.3,
+    "end": 5.5
+   },
+   {
+    "w": "dám",
+    "start": 5.5,
+    "end": 5.78
+   },
+   {
+    "w": "chắc",
+    "start": 5.78,
+    "end": 6.02
+   },
+   {
+    "w": "mình",
+    "start": 6.02,
+    "end": 6.24
+   },
+   {
+    "w": "sẽ",
+    "start": 6.24,
+    "end": 6.44
+   },
+   {
+    "w": "làm",
+    "start": 6.44,
+    "end": 6.64
+   },
+   {
+    "w": "khác.",
+    "start": 6.64,
+    "end": 6.94
+   }
+  ]
+ },
+ "s_026.mp3": {
+  "text": "Cha ông sang sống cùng ông ở Phooc-xơ-hai-m.",
+  "words": [
+   {
+    "w": "Cha",
+    "start": 0.15,
+    "end": 0.71
+   },
+   {
+    "w": "ông",
+    "start": 0.71,
+    "end": 0.97
+   },
+   {
+    "w": "sang",
+    "start": 0.97,
+    "end": 1.27
+   },
+   {
+    "w": "sống",
+    "start": 1.27,
+    "end": 1.55
+   },
+   {
+    "w": "cùng",
+    "start": 1.55,
+    "end": 1.75
+   },
+   {
+    "w": "ông",
+    "start": 1.75,
+    "end": 1.99
+   },
+   {
+    "w": "ở",
+    "start": 1.99,
+    "end": 2.31
+   },
+   {
+    "w": "Phooc-xơ-hai-m.",
+    "start": 2.31,
+    "end": 3.11
+   }
+  ]
+ },
+ "s_027.mp3": {
+  "text": "Theo lời ông, cha không chịu nổi việc mất hãng và mất nhà, và qua đời chưa đầy một năm sau.",
+  "words": [
+   {
+    "w": "Theo",
+    "start": 0.15,
+    "end": 0.41
+   },
+   {
+    "w": "lời",
+    "start": 0.41,
+    "end": 0.65
+   },
+   {
+    "w": "ông,",
+    "start": 0.65,
+    "end": 0.87
+   },
+   {
+    "w": "cha",
+    "start": 1.23,
+    "end": 1.37
+   },
+   {
+    "w": "không",
+    "start": 1.37,
+    "end": 1.57
+   },
+   {
+    "w": "chịu",
+    "start": 1.57,
+    "end": 1.81
+   },
+   {
+    "w": "nổi",
+    "start": 1.81,
+    "end": 2.05
+   },
+   {
+    "w": "việc",
+    "start": 2.05,
+    "end": 2.31
+   },
+   {
+    "w": "mất",
+    "start": 2.31,
+    "end": 2.53
+   },
+   {
+    "w": "hãng",
+    "start": 2.53,
+    "end": 2.85
+   },
+   {
+    "w": "và",
+    "start": 2.85,
+    "end": 3.03
+   },
+   {
+    "w": "mất",
+    "start": 3.03,
+    "end": 3.25
+   },
+   {
+    "w": "nhà,",
+    "start": 3.25,
+    "end": 3.55
+   },
+   {
+    "w": "và",
+    "start": 3.55,
+    "end": 4.13
+   },
+   {
+    "w": "qua",
+    "start": 4.13,
+    "end": 4.49
+   },
+   {
+    "w": "đời",
+    "start": 4.49,
+    "end": 4.75
+   },
+   {
+    "w": "chưa",
+    "start": 4.75,
+    "end": 4.97
+   },
+   {
+    "w": "đầy",
+    "start": 4.97,
+    "end": 5.21
+   },
+   {
+    "w": "một",
+    "start": 5.21,
+    "end": 5.37
+   },
+   {
+    "w": "năm",
+    "start": 5.37,
+    "end": 5.61
+   },
+   {
+    "w": "sau.",
+    "start": 5.61,
+    "end": 5.95
+   }
+  ]
+ },
+ "s_028.mp3": {
+  "text": "Năm một nghìn chín trăm năm mươi mốt, các hãng bị tịch thu ở Glat-shu-tơ bị ép gộp lại thành một doanh nghiệp nhà nước, tên là Ghê-u-bê.",
+  "words": [
+   {
+    "w": "Năm",
+    "start": 0.15,
+    "end": 0.67
+   },
+   {
+    "w": "một",
+    "start": 0.67,
+    "end": 1.19
+   },
+   {
+    "w": "nghìn",
+    "start": 0.67,
+    "end": 1.19
+   },
+   {
+    "w": "chín",
+    "start": 0.67,
+    "end": 1.19
+   },
+   {
+    "w": "trăm",
+    "start": 0.67,
+    "end": 1.19
+   },
+   {
+    "w": "năm",
+    "start": 0.67,
+    "end": 1.19
+   },
+   {
+    "w": "mươi",
+    "start": 0.67,
+    "end": 1.19
+   },
+   {
+    "w": "mốt,",
+    "start": 0.67,
+    "end": 1.19
+   },
+   {
+    "w": "các",
+    "start": 1.49,
+    "end": 1.81
+   },
+   {
+    "w": "hãng",
+    "start": 1.81,
+    "end": 2.05
+   },
+   {
+    "w": "bị",
+    "start": 2.05,
+    "end": 2.23
+   },
+   {
+    "w": "tịch",
+    "start": 2.23,
+    "end": 2.45
+   },
+   {
+    "w": "thu",
+    "start": 2.45,
+    "end": 2.71
+   },
+   {
+    "w": "ở",
+    "start": 2.71,
+    "end": 2.99
+   },
+   {
+    "w": "Glat-shu-tơ",
+    "start": 2.99,
+    "end": 3.29
+   },
+   {
+    "w": "bị",
+    "start": 3.71,
+    "end": 4.29
+   },
+   {
+    "w": "ép",
+    "start": 4.29,
+    "end": 4.55
+   },
+   {
+    "w": "gộp",
+    "start": 4.55,
+    "end": 4.87
+   },
+   {
+    "w": "lại",
+    "start": 4.87,
+    "end": 5.17
+   },
+   {
+    "w": "thành",
+    "start": 5.17,
+    "end": 5.55
+   },
+   {
+    "w": "một",
+    "start": 5.55,
+    "end": 5.73
+   },
+   {
+    "w": "doanh",
+    "start": 5.73,
+    "end": 6.01
+   },
+   {
+    "w": "nghiệp",
+    "start": 6.01,
+    "end": 6.23
+   },
+   {
+    "w": "nhà",
+    "start": 6.23,
+    "end": 6.39
+   },
+   {
+    "w": "nước,",
+    "start": 6.39,
+    "end": 6.69
+   },
+   {
+    "w": "tên",
+    "start": 6.69,
+    "end": 7.21
+   },
+   {
+    "w": "là",
+    "start": 7.21,
+    "end": 7.53
+   },
+   {
+    "w": "Ghê-u-bê.",
+    "start": 7.53,
+    "end": 7.89
+   }
+  ]
+ },
+ "s_029.mp3": {
+  "text": "Chính trang của hãng Lang-ê sau này kể rằng Ghê-u-bê trở thành nơi làm việc lớn nhất vùng.",
+  "words": [
+   {
+    "w": "Chính",
+    "start": 0.15,
+    "end": 0.67
+   },
+   {
+    "w": "trang",
+    "start": 0.67,
+    "end": 0.99
+   },
+   {
+    "w": "của",
+    "start": 0.99,
+    "end": 1.17
+   },
+   {
+    "w": "hãng",
+    "start": 1.17,
+    "end": 1.45
+   },
+   {
+    "w": "Lang-ê",
+    "start": 1.45,
+    "end": 1.65
+   },
+   {
+    "w": "sau",
+    "start": 1.93,
+    "end": 2.19
+   },
+   {
+    "w": "này",
+    "start": 2.19,
+    "end": 2.41
+   },
+   {
+    "w": "kể",
+    "start": 2.41,
+    "end": 2.69
+   },
+   {
+    "w": "rằng",
+    "start": 2.69,
+    "end": 2.97
+   },
+   {
+    "w": "Ghê-u-bê",
+    "start": 2.97,
+    "end": 3.61
+   },
+   {
+    "w": "trở",
+    "start": 4.31,
+    "end": 4.53
+   },
+   {
+    "w": "thành",
+    "start": 4.53,
+    "end": 4.73
+   },
+   {
+    "w": "nơi",
+    "start": 4.73,
+    "end": 4.93
+   },
+   {
+    "w": "làm",
+    "start": 4.93,
+    "end": 5.13
+   },
+   {
+    "w": "việc",
+    "start": 5.13,
+    "end": 5.33
+   },
+   {
+    "w": "lớn",
+    "start": 5.33,
+    "end": 5.63
+   },
+   {
+    "w": "nhất",
+    "start": 5.63,
+    "end": 5.79
+   },
+   {
+    "w": "vùng.",
+    "start": 5.79,
+    "end": 6.09
+   }
+  ]
+ },
+ "s_030.mp3": {
+  "text": "Còn tên Lang-ê thì biến khỏi mặt số.",
+  "words": [
+   {
+    "w": "Còn",
+    "start": 0.15,
+    "end": 0.33
+   },
+   {
+    "w": "tên",
+    "start": 0.33,
+    "end": 0.57
+   },
+   {
+    "w": "Lang-ê",
+    "start": 0.57,
+    "end": 0.73
+   },
+   {
+    "w": "thì",
+    "start": 1.07,
+    "end": 1.45
+   },
+   {
+    "w": "biến",
+    "start": 1.45,
+    "end": 1.77
+   },
+   {
+    "w": "khỏi",
+    "start": 1.77,
+    "end": 2.09
+   },
+   {
+    "w": "mặt",
+    "start": 2.09,
+    "end": 2.33
+   },
+   {
+    "w": "số.",
+    "start": 2.33,
+    "end": 2.63
+   }
+  ]
+ },
+ "s_031.mp3": {
+  "text": "Chỉ trong sáu năm, hãng mất toà nhà chính, mất quyền sở hữu, rồi mất cả cái tên.",
+  "words": [
+   {
+    "w": "Chỉ",
+    "start": 0.15,
+    "end": 0.71
+   },
+   {
+    "w": "trong",
+    "start": 0.71,
+    "end": 0.97
+   },
+   {
+    "w": "sáu",
+    "start": 0.97,
+    "end": 1.25
+   },
+   {
+    "w": "năm,",
+    "start": 1.25,
+    "end": 1.59
+   },
+   {
+    "w": "hãng",
+    "start": 1.95,
+    "end": 2.09
+   },
+   {
+    "w": "mất",
+    "start": 2.09,
+    "end": 2.29
+   },
+   {
+    "w": "toà",
+    "start": 2.29,
+    "end": 2.53
+   },
+   {
+    "w": "nhà",
+    "start": 2.53,
+    "end": 2.69
+   },
+   {
+    "w": "chính,",
+    "start": 2.69,
+    "end": 2.97
+   },
+   {
+    "w": "mất",
+    "start": 3.31,
+    "end": 3.51
+   },
+   {
+    "w": "quyền",
+    "start": 3.51,
+    "end": 3.79
+   },
+   {
+    "w": "sở",
+    "start": 3.79,
+    "end": 4.01
+   },
+   {
+    "w": "hữu,",
+    "start": 4.01,
+    "end": 4.43
+   },
+   {
+    "w": "rồi",
+    "start": 4.49,
+    "end": 4.79
+   },
+   {
+    "w": "mất",
+    "start": 4.79,
+    "end": 5.05
+   },
+   {
+    "w": "cả",
+    "start": 5.05,
+    "end": 5.35
+   },
+   {
+    "w": "cái",
+    "start": 5.35,
+    "end": 5.59
+   },
+   {
+    "w": "tên.",
+    "start": 5.59,
+    "end": 5.89
+   }
+  ]
+ },
+ "s_032.mp3": {
+  "text": "Cái tên ấy sẽ nằm im gần bốn mươi năm.",
+  "words": [
+   {
+    "w": "Cái",
+    "start": 0.0,
+    "end": 1.04
+   },
+   {
+    "w": "tên",
+    "start": 1.04,
+    "end": 1.22
+   },
+   {
+    "w": "ấy",
+    "start": 1.22,
+    "end": 1.48
+   },
+   {
+    "w": "sẽ",
+    "start": 1.48,
+    "end": 1.82
+   },
+   {
+    "w": "nằm",
+    "start": 1.82,
+    "end": 2.12
+   },
+   {
+    "w": "im",
+    "start": 2.12,
+    "end": 2.3
+   },
+   {
+    "w": "gần",
+    "start": 2.3,
+    "end": 2.66
+   },
+   {
+    "w": "bốn",
+    "start": 2.66,
+    "end": 3.04
+   },
+   {
+    "w": "mươi",
+    "start": 2.66,
+    "end": 3.04
+   },
+   {
+    "w": "năm.",
+    "start": 3.04,
+    "end": 3.38
+   }
+  ]
+ },
+ "s_033.mp3": {
+  "text": "Còn lại gì để nó sống dậy?",
+  "words": [
+   {
+    "w": "Còn",
+    "start": 0.0,
+    "end": 1.04
+   },
+   {
+    "w": "lại",
+    "start": 1.04,
+    "end": 1.22
+   },
+   {
+    "w": "gì",
+    "start": 1.22,
+    "end": 1.5
+   },
+   {
+    "w": "để",
+    "start": 1.5,
+    "end": 1.72
+   },
+   {
+    "w": "nó",
+    "start": 1.72,
+    "end": 1.92
+   },
+   {
+    "w": "sống",
+    "start": 1.92,
+    "end": 2.18
+   },
+   {
+    "w": "dậy?",
+    "start": 2.18,
+    "end": 2.5
+   }
+  ]
+ }
+}

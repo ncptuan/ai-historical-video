@@ -1,0 +1,2 @@
+elevenlabs|eleven_v3|6Xq32rHt6oAu98TBDKfr|{'stability': 0.5}
+[steady] Còn tên Lang-ê thì biến khỏi mặt số.

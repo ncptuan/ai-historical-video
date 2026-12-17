@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Trang dựng chương (đọc data.json sinh từ chapters.json)</title>
+<style>
+  @font-face { font-family: 'Hand'; src: url(assets/PatrickHand.ttf); }
+  html, body { margin: 0; background: #F4EFE4; overflow: hidden; }
+  canvas { display: block; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<script>
+// Trang dựng một đoạn của chương: ảnh bằng chứng rơi xuống bàn giấy, nét mực pick ý, camera theo ý.
+// Toàn bộ trạng thái (bàn, camera, nét) tính tất định từ thời gian của CẢ chương (T0 + t), nên đoạn nào cũng
+// bắt đầu đúng trạng thái bàn của đoạn trước. Dữ liệu: data.json (build_part.py sinh từ chapters.json).
+const W = 1080, H = 1920, CY = H * 0.46;
+const cv = document.getElementById('c'); cv.width = W; cv.height = H;
+const ctx = cv.getContext('2d');
+window.DUR = 1; window.READY = false;
+
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const lerp = (a, b, t) => a + (b - a) * t;
+const seg = (t, a, b) => clamp((t - a) / (b - a));
+const ss = t => { t = clamp(t); return t * t * (3 - 2 * t); };
+const eo = t => 1 - Math.pow(1 - clamp(t), 3);
+const hash = n => { n = Math.sin(n * 127.1 + 311.7) * 43758.5453; return n - Math.floor(n); };
+const vnoise = x => { const i = Math.floor(x), f = x - i, u = f * f * (3 - 2 * f); return lerp(hash(i), hash(i + 1), u); };
+const INK = '29,26,23', RED = '179,38,30';
+const inkOf = k => k === 'red' ? RED : INK;
+
+let D = null, T0 = 0;
+const IMG = {};
+
+// ---------- giấy ----------
+const TILE = 512, tile = document.createElement('canvas'); tile.width = tile.height = TILE;
+(function makePaper() {
+  const g = tile.getContext('2d'), d = g.createImageData(TILE, TILE), waves = [];
+  for (let i = 0; i < 24; i++) waves.push({ kx: 1 + Math.floor(hash(i * 3.1) * 9) * (hash(i * 1.7) > 0.5 ? 1 : -1), ky: 1 + Math.floor(hash(i * 5.7) * 9), ph: hash(i * 9.3) * 6.283, a: 0.5 + hash(i * 2.2) });
+  for (let y = 0; y < TILE; y++) for (let x = 0; x < TILE; x++) {
+    let m = 0; for (const w of waves) m += w.a * Math.sin(6.283 * (w.kx * x + w.ky * y) / TILE + w.ph);
+    m /= 24; const v = m * 4 + (hash(x * 12.9898 + y * 78.233) - 0.5) * 7, k = (y * TILE + x) * 4;
+    d.data[k] = 244 + v; d.data[k + 1] = 239 + v; d.data[k + 2] = 228 + v * 1.1; d.data[k + 3] = 255;
+  }
+  g.putImageData(d, 0, 0);
+})();
+let tilePattern = null;
+
+// ---------- hình học nét mực (toạ độ cục bộ của ảnh, gốc ở tâm ảnh) ----------
+function ellipse(cx, cy, rx, ry, turns = 1.12, a0 = -1.2, seed = 1) {
+  const pts = [], N = 110;
+  for (let i = 0; i <= N; i++) { const u = i / N, a = a0 + turns * 6.283 * u, w = 1 + 0.045 * Math.sin(u * 9 + seed) + 0.05 * u; pts.push([cx + Math.cos(a) * rx * w, cy + Math.sin(a) * ry * w]); }
+  return pts;
+}
+function line(a, b, amp = 3, seed = 1, n = 50) {
+  const pts = [], dx = b[0] - a[0], dy = b[1] - a[1], L = Math.hypot(dx, dy) || 1, nx = -dy / L, ny = dx / L;
+  for (let i = 0; i <= n; i++) { const u = i / n, o = amp * Math.sin(u * 7 + seed) * (0.6 + 0.4 * Math.sin(u * 3 + seed * 2)); pts.push([a[0] + dx * u + nx * o, a[1] + dy * u + ny * o]); }
+  return pts;
+}
+
+// hình vẽ tay độc lập (toạ độ cục bộ của nhóm, gốc ở tâm nhóm): trả về các nét (mỗi nét một mảng điểm)
+function inkParts(it) {
+  const sd = (it.x0 || 0) * 0.013 + (it.y0 || 0) * 0.007 + 1;
+  switch (it.k) {
+    case 'line': return [line(it.from, it.to, it.amp == null ? 2.5 : it.amp, sd)];
+    case 'arrow': {
+      const [a, b] = [it.from, it.to], ang = Math.atan2(b[1] - a[1], b[0] - a[0]), L = it.head || 34;
+      const l = [b[0] - L * Math.cos(ang - 0.5), b[1] - L * Math.sin(ang - 0.5)], r = [b[0] - L * Math.cos(ang + 0.5), b[1] - L * Math.sin(ang + 0.5)];
+      return [line(a, b, it.amp == null ? 3 : it.amp, sd), [l, b, r]];
+    }
+    case 'circle': return [ellipse(it.ctr[0], it.ctr[1], it.rx, it.ry || it.rx, 1.12, -1.9, sd)];
+    case 'rect': { const [x0, y0, x1, y1] = it.r, P = [[x0, y0], [x1, y0], [x1, y1], [x0, y1], [x0 - 3, y0 + 2]]; let o = []; for (let i = 0; i < 4; i++) o = o.concat(line(P[i], P[i + 1], 2, sd + i, 16)); return [o]; }
+    case 'cross': { const [x0, y0, x1, y1] = it.r; return [line([x0, y0], [x1, y1], 3, sd, 24), line([x1, y0], [x0, y1], 3, sd + 2, 24)]; }
+    case 'wave': { const [a, b] = [it.from, it.to], n = 60, o = []; for (let i = 0; i <= n; i++) { const u = i / n; o.push([lerp(a[0], b[0], u), lerp(a[1], b[1], u) + 7 * Math.sin(u * Math.hypot(b[0] - a[0], b[1] - a[1]) / 14)]); } return [o]; }
+    case 'path': return [it.pts];
+    case 'curve': { const [a, c, b] = it.pts, n = 40, o = []; for (let i = 0; i <= n; i++) { const u = i / n, v = 1 - u; o.push([v * v * a[0] + 2 * u * v * c[0] + u * u * b[0], v * v * a[1] + 2 * u * v * c[1] + u * u * b[1]]); } return [o]; }
+    case 'watch': {   // đồng hồ đeo tay phác: vỏ, bốn vạch, hai kim, núm
+      const [cx, cy] = it.ctr, r = it.r, o = [ellipse(cx, cy, r, r, 1.05, -1.9, sd)];
+      for (let i = 0; i < 4; i++) { const a = i * Math.PI / 2; o.push([[cx + Math.cos(a) * r * 0.78, cy + Math.sin(a) * r * 0.78], [cx + Math.cos(a) * r * 0.92, cy + Math.sin(a) * r * 0.92]]); }
+      o.push([[cx, cy], [cx + r * 0.05, cy - r * 0.55]], [[cx, cy], [cx + r * 0.42, cy + r * 0.12]]);
+      o.push([[cx + r * 1.0, cy - r * 0.12], [cx + r * 1.24, cy - r * 0.12], [cx + r * 1.24, cy + r * 0.12], [cx + r * 1.0, cy + r * 0.12]]);
+      o.push([[cx - r * 0.5, cy - r * 1.0], [cx - r * 0.4, cy - r * 1.45], [cx + r * 0.4, cy - r * 1.45], [cx + r * 0.5, cy - r * 1.0]], [[cx - r * 0.5, cy + r * 1.0], [cx - r * 0.4, cy + r * 1.45], [cx + r * 0.4, cy + r * 1.45], [cx + r * 0.5, cy + r * 1.0]]);
+      return o;
+    }
+    case 'bank': {   // toà nhà ngân hàng: mái, trụ, nền
+      const [cx, cy] = it.ctr, s = it.sc || 1;
+      return [[[cx - 120 * s, cy - 40 * s], [cx, cy - 120 * s], [cx + 120 * s, cy - 40 * s], [cx - 120 * s, cy - 40 * s]],
+        [[cx - 110 * s, cy - 20 * s], [cx + 110 * s, cy - 20 * s]],
+        ...[-80, -27, 27, 80].map(x => [[cx + x * s, cy - 10 * s], [cx + x * s, cy + 70 * s]]),
+        [[cx - 120 * s, cy + 82 * s], [cx + 120 * s, cy + 82 * s]]];
+    }
+  }
+  return [];
+}
+
+// ---------- bàn: vị trí từng ảnh (tất định theo thứ tự rơi) ----------
+const placed = {};   // id -> {cx, cy, w, h, rot, tin, tout, ref, label}
+const strokes = [];  // {item, pts, t0, t1, color, w}
+const texts = [];    // chữ viết tay trên giấy: {item, text, x, y, s, c, a, t0, t1, r}
+let LINES = [];
+function layout() {
+  let lastLanded = null, n = 0, lastPlaced = null;
+  LINES.forEach(l => {
+    for (const c of l.clear || []) if (placed[c.evidence]) placed[c.evidence].tout = c.at;
+    for (const ld of [...l.lands].sort((a, b) => a.at - b.at)) {
+      const im = D.items[ld.evidence], asp = im.w / im.h;
+      let w, h;
+      if (ld.w) { w = ld.w; h = w / asp; }   // ảnh minh hoạ: cỡ do kế hoạch chọn (không để ảnh dọc to che ảnh khác)
+      else if (asp >= 2.2) { w = 860; h = w / asp; } else if (asp >= 1.1) { w = 780; h = w / asp; } else { h = 1000; w = h * asp; }
+      const here = Object.values(placed).filter(p => p.tin <= ld.at && p.tout > ld.at);
+      let cy;
+      if (ld.same_row && lastLanded) cy = lastLanded.cy - lastLanded.h / 2 + h / 2;   // đặt cạnh ảnh vừa rơi, cùng mép trên
+      else if (here.length) cy = Math.max(...here.map(p => p.cy + p.h / 2)) + 78 + h / 2;
+      else cy = lastPlaced ? lastPlaced.cy : 0;
+      const cx = ld.dx != null ? ld.dx : [0, 46, -46, 28, -28][n % 5], rot = (hash(n * 3.3) - 0.5) * 0.04;
+      placed[ld.evidence] = { id: ld.evidence, cx, cy, w, h, rot, illus: !!ld.w, tin: ld.at, tout: 1e9, ref: (l.refs || {})[ld.evidence] || '', label: (l.label && (!l.label_for || l.label_for.includes(ld.evidence))) ? l.label : null };
+      lastLanded = lastPlaced = placed[ld.evidence]; n++;
+    }
+    // nét vẽ độc lập trên giấy: mỗi nhóm là một mảng bàn trống (w×h) để viết/vẽ lên, đặt dưới mọi thứ đang nằm trên bàn
+    for (const g of l.ink || []) {
+      const here = Object.values(placed).filter(p => p.tin <= g.start && p.tout > g.start);
+      const w = g.w || 960, h = g.h;
+      const cy = here.length ? Math.max(...here.map(p => p.cy + p.h / 2)) + 70 + h / 2 : (lastPlaced ? lastPlaced.cy : 0);
+      placed[g.id] = { id: g.id, kind: 'ink', cx: 0, cy, w, h, rot: 0, tin: g.start, tout: 1e9 };
+      lastPlaced = placed[g.id];
+      let k = 0;
+      for (const it of g.items) {
+        const dur = it.t1 - it.t0, parts = inkParts(it);
+        if (it.k === 'text') texts.push({ item: g.id, ...it });
+        else {
+          const lens = parts.map(pp => pp.reduce((s, q, i) => i ? s + Math.hypot(q[0] - pp[i - 1][0], q[1] - pp[i - 1][1]) : 0, 0) + 30), tot = lens.reduce((a, b) => a + b, 0);
+          let c = it.t0;
+          parts.forEach((pts, i) => { const d = dur * lens[i] / tot; strokes.push({ item: g.id, pts, t0: c, t1: c + d, color: inkOf(it.c), w: it.w || 6.5, seed: (k++) * 5.31 + g.start }); c += d; });
+        }
+      }
+    }
+  });
+}
+const toWorld = (p, lx, ly) => { const c = Math.cos(p.rot), s = Math.sin(p.rot); return [p.cx + lx * c - ly * s, p.cy + lx * s + ly * c]; };
+const frac = (p, fx, fy) => [(fx - 0.5) * p.w, (fy - 0.5) * p.h];
+
+function buildStrokes() {
+  LINES.forEach((l, li) => (l.marks || []).forEach((m, mi) => {
+    const p = placed[m.evidence]; if (!p || !m.box) return;
+    const boxes = m.box, col = inkOf(m.ink), per = m.dur / boxes.length;
+    boxes.forEach((b, bi) => {
+      const [x0, y0] = frac(p, b[0], b[1]), [x1, y1] = frac(p, b[2], b[3]);
+      const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2, bw = x1 - x0, bh = y1 - y0, seed = li * 7 + mi * 3 + bi;
+      const pts = m.type === 'underline'
+        ? line([x0 - 4, y1 + 6], [x1 + 4, y1 + 6], 2.5, seed)
+        : ellipse(cx, cy, bw / 2 * 1.12 + 16, bh / 2 * 1.45 + 10, 1.12, -1.9, seed)
+            .map(([x, y]) => [clamp(x, -p.w / 2 + 8, p.w / 2 - 8), clamp(y, -p.h / 2 + 6, p.h / 2 - 6)]);   // nét không ra khỏi mép ảnh
+      strokes.push({ item: m.evidence, pts, t0: m.start + bi * per, t1: m.start + (bi + 1) * per, color: col, w: 6.5, seed: seed * 7.13 });
+    });
+  }));
+}
+
+// ---------- camera ----------
+const rectOf = (p, b) => { const [x0, y0] = frac(p, b[0], b[1]), [x1, y1] = frac(p, b[2], b[3]); const a = toWorld(p, x0, y0), c = toWorld(p, x1, y1); return [Math.min(a[0], c[0]), Math.min(a[1], c[1]), Math.max(a[0], c[0]), Math.max(a[1], c[1])]; };
+const union = rs => [Math.min(...rs.map(r => r[0])), Math.min(...rs.map(r => r[1])), Math.max(...rs.map(r => r[2])), Math.max(...rs.map(r => r[3]))];
+const itemRect = p => [p.cx - p.w / 2, p.cy - p.h / 2, p.cx + p.w / 2, p.cy + p.h / 2];
+const camKeys = [];   // {t: thời điểm tới nơi, cx, cy, z}
+function buildCamera() {
+  let prev = null;
+  LINES.forEach(l => {
+    const t0 = l.start, t1 = l.start + l.dur;
+    const live = Object.values(placed).filter(p => p.tin <= t1 && p.tout > t0);
+    const lineMarks = (l.marks || []).filter(m => placed[m.evidence] && m.box);
+    let st = null;
+    const inkG = (l.ink || []).map(g => placed[g.id]).filter(Boolean);
+    if (l.camera === 'ink') {   // khung theo mảng nét vẽ của câu (hoặc nhóm nét vẽ đang nằm trên bàn)
+      const g = l.frame ? l.frame.map(i => placed[i]).filter(Boolean) : inkG.length ? inkG : live.filter(p => p.kind === 'ink').slice(-1);
+      if (g.length) { const r = union(g.map(itemRect)); st = { cx: (r[0] + r[2]) / 2, cy: (r[1] + r[3]) / 2, z: clamp(Math.min(1000 / (r[2] - r[0]), 1500 / (r[3] - r[1])), 0.6, 1.25) }; }
+    } else if (l.camera === 'out') {
+      if (live.length) { const r = union(live.map(itemRect)); st = { cx: (r[0] + r[2]) / 2, cy: (r[1] + r[3]) / 2, z: clamp(Math.min(980 / (r[2] - r[0]), 1500 / (r[3] - r[1])), 0.3, 1.15) }; }
+    } else if (l.camera === 'in') {
+      if (lineMarks.length) {
+        const r = union(lineMarks.flatMap(m => m.box.map(b => rectOf(placed[m.evidence], b))));
+        st = { cx: (r[0] + r[2]) / 2, cy: (r[1] + r[3]) / 2, z: clamp(900 / Math.max(r[2] - r[0], 1), 1.25, 2.3) };
+      } else {
+        const f = placed[[].concat(l.focus || [])[0]] || live[live.length - 1];
+        if (f) st = { cx: f.cx, cy: f.cy, z: clamp(Math.min(940 / f.w, 1480 / f.h), 0.9, 1.8) };
+      }
+    }
+    if (!st && prev) {   // hold: giữ nguyên, trừ khi nét mực hoặc ảnh mới rơi nằm ngoài khung
+      st = { ...prev };
+      if (lineMarks.length) {
+        const r = union(lineMarks.flatMap(m => m.box.map(b => rectOf(placed[m.evidence], b)))), hw = 500 / st.z, hh = 800 / st.z;
+        if (r[0] < st.cx - hw || r[2] > st.cx + hw || r[1] < st.cy - hh || r[3] > st.cy + hh)
+          st = { cx: (r[0] + r[2]) / 2, cy: (r[1] + r[3]) / 2, z: clamp(900 / Math.max(r[2] - r[0], 1), 1.25, 2.3) };
+      }
+      for (const ld of [...l.lands, ...(l.ink || []).map(g => ({ evidence: g.id }))]) {
+        const p = placed[ld.evidence], hw = 520 / st.z, hh = 880 / st.z;
+        if (p.cx - p.w / 2 < st.cx - hw || p.cx + p.w / 2 > st.cx + hw || p.cy - p.h / 2 < st.cy - hh * 0.9 || p.cy + p.h / 2 > st.cy + hh * 0.9) {
+          st = { cx: p.cx, cy: p.cy, z: clamp(Math.min(st.z, 940 / p.w, 1480 / p.h), 0.8, 1.8) };
+        }
+      }
+    }
+    if (!st) st = { cx: 0, cy: 0, z: 1 };
+    if (!prev) camKeys.push({ t: -10, ...st });
+    else camKeys.push({ t: l.start + 0.5, ...st, moveFrom: l.start - 0.35 });
+    prev = st;
+  });
+}
+function cam(t) {
+  let i = 0;
+  while (i < camKeys.length - 1 && t >= camKeys[i + 1].moveFrom) i++;
+  const a = camKeys[i], b = camKeys[i + 1];
+  if (!b) return a;
+  const u = ss(seg(t, b.moveFrom, b.t));
+  return { cx: lerp(a.cx, b.cx, u), cy: lerp(a.cy, b.cy, u), z: lerp(a.z, b.z, u) };
+}
+
+// ---------- vẽ ----------
+function drawStroke(s, t, z) {
+  const u = clamp((t - s.t0) / (s.t1 - s.t0)); if (u <= 0) return;
+  const e = u < 0.5 ? 2 * u * u : 1 - Math.pow(-2 * u + 2, 2) / 2, eu = lerp(u, e, 0.6);
+  const n = s.pts.length - 1, upto = eu * n, base = Math.max(s.w, 3.4 / z);
+  ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+  for (let pass = -1; pass < 2; pass++) {
+    const style = pass === -1 ? 'rgba(250,246,236,0.36)' : pass === 0 ? `rgba(${s.color},0.14)` : `rgba(${s.color},0.93)`;
+    const wm = pass === -1 ? 3.0 : pass === 0 ? 1.9 : 1;
+    for (let i = 0; i <= Math.floor(upto) && i < n; i++) {
+      const a = s.pts[i], b = s.pts[i + 1], f = Math.min(1, upto - i), press = 0.72 + 0.55 * vnoise(i * 0.33 + s.seed);
+      ctx.strokeStyle = style; ctx.lineWidth = base * wm * (i < Math.floor(upto) ? press : 0.9);
+      ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(lerp(a[0], b[0], f), lerp(a[1], b[1], f)); ctx.stroke();
+    }
+  }
+}
+function writeOn(text, x, y, prog, font, fill, align = 'left') {
+  ctx.font = font; ctx.textBaseline = 'alphabetic'; ctx.textAlign = 'left';
+  const full = ctx.measureText(text).width, part = text.slice(0, Math.floor(text.length * prog + 1e-6));
+  const left = align === 'right' ? x - full : align === 'center' ? x - full / 2 : x;
+  ctx.fillStyle = fill; ctx.fillText(part, left, y);
+}
+function lineAt(t) { let k = 0; LINES.forEach((l, i) => { if (t >= l.start - 0.2) k = i; }); return k; }
+function dimAmount(p, t) {
+  // Quy tắc (chủ kênh chốt 2026-12-16): chỉ mờ ảnh KHÔNG được tương tác trong câu. Không bao giờ mờ: ảnh minh hoạ (lands.w),
+  // ảnh có nét mực/khoanh trong câu đó, ảnh nằm trong `focus` (chuỗi hoặc mảng).
+  const k = lineAt(t);
+  const f = i => { const L = LINES[i]; if (!L || !L.focus || p.illus) return 0;
+    if ((L.marks || []).some(m => m.evidence === p.id)) return 0;
+    return [].concat(L.focus).includes(p.id) ? 0 : 1; };
+  const cur = f(k), prev = k > 0 ? f(k - 1) : cur;
+  return lerp(prev, cur, ss(seg(t, LINES[k].start - 0.2, LINES[k].start + 0.3)));
+}
+
+function drawInk(p, t, z, a) {
+  ctx.save(); ctx.translate(p.cx, p.cy); ctx.globalAlpha = a;
+  for (const s of strokes) if (s.item === p.id) drawStroke(s, t, z);
+  for (const x of texts) {
+    if (x.item !== p.id || t < x.t0) continue;
+    ctx.save(); ctx.translate(x.x, x.y); ctx.rotate(x.r || 0);
+    writeOn(x.text, 0, 0, clamp((t - x.t0) / Math.max(0.2, x.t1 - x.t0)), (x.s || 56) + 'px Hand', `rgba(${inkOf(x.c)},0.93)`, x.a || 'left');
+    ctx.restore();
+  }
+  ctx.restore();
+}
+window.render = function (tl) {
+  const t = T0 + tl, c = cam(t);
+  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = '#F4EFE4'; ctx.fillRect(0, 0, W, H);
+  ctx.setTransform(c.z, 0, 0, c.z, W / 2 - c.cx * c.z, CY - c.cy * c.z);
+  if (!tilePattern) tilePattern = ctx.createPattern(tile, 'repeat');
+  const x0 = c.cx - W / 2 / c.z - 20, y0 = c.cy - CY / c.z - 20, ww = W / c.z + 40, hh = H / c.z + 40;
+  ctx.fillStyle = tilePattern; ctx.fillRect(x0, y0, ww, hh);
+  { const G = 52; ctx.strokeStyle = 'rgba(96,128,168,0.24)'; ctx.lineWidth = Math.max(1.4, 1.5 / c.z); ctx.beginPath();
+    for (let gx = Math.floor(x0 / G) * G; gx < x0 + ww; gx += G) { ctx.moveTo(gx, y0); ctx.lineTo(gx, y0 + hh); }
+    for (let gy = Math.floor(y0 / G) * G; gy < y0 + hh; gy += G) { ctx.moveTo(x0, gy); ctx.lineTo(x0 + ww, gy); }
+    ctx.stroke(); }
+
+  for (const p of Object.values(placed)) {
+    if (t < p.tin - 0.01 || t > p.tout + 0.6) continue;
+    const drop = seg(t, p.tin, p.tin + 0.5), k = 1 - eo(drop), since = t - (p.tin + 0.5);
+    const spr = since > 0 ? 0.012 * Math.exp(-since * 12) * Math.cos(since * 40) : 0;
+    const alpha = ss(seg(t, p.tin, p.tin + 0.15)) * (1 - ss(seg(t, p.tout, p.tout + 0.5)));
+    if (alpha <= 0) continue;
+    if (p.kind === 'ink') { drawInk(p, t, c.z, 1 - ss(seg(t, p.tout, p.tout + 0.5))); continue; }
+    const dim = dimAmount(p, t), out = ss(seg(t, p.tout, p.tout + 0.5));
+    ctx.save();
+    ctx.translate(p.cx, p.cy - 70 * k - 36 * out); ctx.rotate(p.rot + 0.05 * k);
+    const sc = 1 + 0.16 * k + spr; ctx.scale(sc, sc);
+    ctx.globalAlpha = alpha * (1 - 0.28 * dim);
+    if (dim > 0.01) ctx.filter = `blur(${(2.6 * dim).toFixed(2)}px)`;
+    ctx.shadowColor = 'rgba(40,30,20,0.38)'; ctx.shadowBlur = 14 + 56 * k; ctx.shadowOffsetY = 8 + 44 * k;
+    ctx.fillStyle = '#FBF8F1'; const M = 14; ctx.fillRect(-p.w / 2 - M, -p.h / 2 - M, p.w + 2 * M, p.h + 2 * M);
+    ctx.shadowColor = 'transparent';
+    ctx.imageSmoothingEnabled = true; ctx.imageSmoothingQuality = 'high';
+    ctx.drawImage(IMG[p.id], -p.w / 2, -p.h / 2, p.w, p.h);
+    ctx.fillStyle = 'rgba(224,206,158,0.72)';
+    for (const sx of [-1, 1]) { ctx.save(); ctx.translate(sx * (p.w / 2 - 20), -p.h / 2 + 2); ctx.rotate(sx * -0.62); ctx.fillRect(-60, -16, 120, 32); ctx.restore(); }
+    ctx.filter = 'none';
+    for (const s of strokes) if (s.item === p.id) drawStroke(s, t, c.z);
+    // nguồn viết tay + nhãn
+    const wr = seg(t, p.tin + 0.45, p.tin + 1.2);
+    if (p.ref && wr > 0) writeOn(p.ref, p.w / 2 + 6, p.h / 2 + 52, wr, '28px Hand', `rgba(${INK},0.85)`, 'right');
+    if (p.label && wr > 0) {   // nhãn: mảnh giấy nhỏ dán lên góc ảnh, chữ viết tay
+      ctx.save(); ctx.translate(-p.w / 2 + 18, -p.h / 2 + 22); ctx.rotate(-0.05); ctx.font = '40px Hand';
+      const tw = ctx.measureText(p.label).width + 36;
+      ctx.shadowColor = 'rgba(40,30,20,0.35)'; ctx.shadowBlur = 10; ctx.shadowOffsetY = 4;
+      ctx.fillStyle = 'rgba(248,244,233,0.97)'; ctx.fillRect(0, 0, tw, 66); ctx.shadowColor = 'transparent';
+      writeOn(p.label, 18, 47, wr, '40px Hand', `rgba(${INK},0.92)`); ctx.restore();
+    }
+    ctx.restore();
+  }
+
+  // ---------- màn hình ----------
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  const lk = lineAt(t), ln = LINES[lk];
+  if (ln && ln.kind === 'opinion') {
+    const on = ss(seg(t, ln.start, ln.start + 0.4)) * (1 - ss(seg(t, ln.start + ln.dur - 0.4, ln.start + ln.dur)));
+    if (on > 0) {
+      ctx.save(); ctx.globalAlpha = on; const txt = 'ý kiến của mình'; ctx.font = '58px Hand';
+      const tw = ctx.measureText(txt).width, pw = tw + 70, ph = 84; ctx.translate(W / 2, 250); ctx.rotate(-0.02);
+      ctx.strokeStyle = `rgba(${RED},0.9)`; ctx.lineWidth = 4; ctx.strokeRect(-pw / 2, -ph / 2, pw, ph);
+      ctx.fillStyle = `rgba(${RED},0.95)`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(txt, 0, 4); ctx.restore();
+    }
+  }
+  const g = ctx.createRadialGradient(W / 2, H / 2, H * 0.35, W / 2, H / 2, H * 0.75);
+  g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(60,45,30,0.18)'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+};
+
+// ---------- nạp ----------
+fetch('data.json').then(r => r.json()).then(async d => {
+  D = d; T0 = d.T0; LINES = d.lines; window.DUR = d.DUR;
+  layout(); buildStrokes(); buildCamera();
+  await Promise.all([
+    document.fonts.load('40px Hand', 'ý kiến của mình nguồn Donzé'),
+    ...Object.entries(d.items).map(([id, it]) => new Promise((res, rej) => { const im = new Image(); im.onload = res; im.onerror = () => rej(new Error('ảnh lỗi ' + it.file)); im.src = it.file; IMG[id] = im; }))
+  ]);
+  window.READY = true; window.render(0);
+});
+</script>
+</body>
+</html>

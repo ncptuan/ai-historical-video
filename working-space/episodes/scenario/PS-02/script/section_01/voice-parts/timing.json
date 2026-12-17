@@ -1,0 +1,336 @@
+{
+ "source": "part_01.mp3",
+ "total": 167.44,
+ "sentences": [
+  {
+   "file": "voice-parts/s_001.mp3",
+   "start": 0.0,
+   "dur": 3.47,
+   "speech": [
+    0.0,
+    3.28
+   ],
+   "text": "Có một hãng đồng hồ Đức lập từ năm một nghìn tám trăm bốn mươi lăm."
+  },
+  {
+   "file": "voice-parts/s_002.mp3",
+   "start": 3.47,
+   "dur": 3.84,
+   "speech": [
+    3.62,
+    7.14
+   ],
+   "text": "Hơn một trăm năm sau, tên hãng biến khỏi mặt số đồng hồ."
+  },
+  {
+   "file": "voice-parts/s_003.mp3",
+   "start": 7.31,
+   "dur": 2.3,
+   "speech": [
+    7.46,
+    8.92
+   ],
+   "text": "Chuyện gì đã xảy ra?"
+  },
+  {
+   "file": "voice-parts/s_004.mp3",
+   "start": 9.61,
+   "dur": 8.18,
+   "speech": [
+    9.76,
+    16.86
+   ],
+   "text": "Hãng ấy là A Lang-ơ un Sun-nờ, ở Glat-shu-tơ, một thị trấn thuộc vùng Zắc-xen."
+  },
+  {
+   "file": "voice-parts/s_005.mp3",
+   "start": 17.79,
+   "dur": 8.22,
+   "speech": [
+    17.94,
+    25.58
+   ],
+   "text": "Năm một nghìn chín trăm bốn mươi lăm, những ngày cuối chiến tranh, bom rơi xuống Glat-shu-tơ và phá nát gần hết toà nhà chính của hãng."
+  },
+  {
+   "file": "voice-parts/s_006.mp3",
+   "start": 26.01,
+   "dur": 6.5,
+   "speech": [
+    26.16,
+    32.26
+   ],
+   "text": "Theo lời Van-tơ Lang-ê, khi ấy ông là một người lính bị thương, về nghỉ phép ở Glat-shu-tơ."
+  },
+  {
+   "file": "voice-parts/s_007.mp3",
+   "start": 32.51,
+   "dur": 3.43,
+   "speech": [
+    32.66,
+    35.94
+   ],
+   "text": "Báo động vang lên, rồi toà nhà bị phá."
+  },
+  {
+   "file": "voice-parts/s_008.mp3",
+   "start": 35.94,
+   "dur": 9.28,
+   "speech": [
+    35.94,
+    45.22
+   ],
+   "text": "Còn một chuyện mình chưa kiểm chứng được, nhưng phải nói cho công bằng: có tài liệu ghi rằng thời chiến hãng cũng dùng lao động cưỡng bức cho sản xuất quân sự."
+  },
+  {
+   "file": "voice-parts/s_009.mp3",
+   "start": 45.22,
+   "dur": 4.49,
+   "speech": [
+    45.22,
+    49.04
+   ],
+   "text": "Mình chưa tự kiểm được, nên chỉ nhắc, không kết luận."
+  },
+  {
+   "file": "voice-parts/s_010.mp3",
+   "start": 49.71,
+   "dur": 6.15,
+   "speech": [
+    49.86,
+    55.86
+   ],
+   "text": "Tháng tư năm một nghìn chín trăm bốn mươi tám, Liên Xô đang chiếm đóng vùng này, và họ tịch thu hãng."
+  },
+  {
+   "file": "voice-parts/s_011.mp3",
+   "start": 55.86,
+   "dur": 4.75,
+   "speech": [
+    55.86,
+    60.04
+   ],
+   "text": "Nhà Lang-ê mất quyền sở hữu, hãng thành doanh nghiệp nhà nước."
+  },
+  {
+   "file": "voice-parts/s_012.mp3",
+   "start": 60.61,
+   "dur": 7.12,
+   "speech": [
+    60.76,
+    67.16
+   ],
+   "text": "Từ đây phần lớn là lời kể của chính Van-tơ Lang-ê, và mình sẽ nói rõ chỗ nào chỉ mình ông kể."
+  },
+  {
+   "file": "voice-parts/s_013.mp3",
+   "start": 67.73,
+   "dur": 3.63,
+   "speech": [
+    67.88,
+    71.36
+   ],
+   "text": "Cha ông và hai người chú không còn được bước vào nhà máy."
+  },
+  {
+   "file": "voice-parts/s_014.mp3",
+   "start": 71.36,
+   "dur": 1.89,
+   "speech": [
+    71.36,
+    73.1
+   ],
+   "text": "Người ta mời ông vào công đoàn."
+  },
+  {
+   "file": "voice-parts/s_015.mp3",
+   "start": 73.25,
+   "dur": 1.11,
+   "speech": [
+    73.4,
+    74.36
+   ],
+   "text": "Ông từ chối."
+  },
+  {
+   "file": "voice-parts/s_016.mp3",
+   "start": 74.36,
+   "dur": 6.27,
+   "speech": [
+    74.36,
+    80.04
+   ],
+   "text": "Theo lời ông, ở lại thì ông có thể bị bắt đi lao động cưỡng bức ở mỏ u-ra-ni-um."
+  },
+  {
+   "file": "voice-parts/s_017.mp3",
+   "start": 80.63,
+   "dur": 3.99,
+   "speech": [
+    80.78,
+    84.62
+   ],
+   "text": "Áp phích tuyển thợ cho Wismut thì ghi chữ \"tự nguyện\"."
+  },
+  {
+   "file": "voice-parts/s_018.mp3",
+   "start": 84.62,
+   "dur": 8.55,
+   "speech": [
+    84.62,
+    92.16
+   ],
+   "text": "Nhưng theo một nghiên cứu sử học, khi tuyển không đủ người, họ đã dùng cả ép buộc, nhiều nhất vào năm một nghìn chín trăm bốn mươi bảy."
+  },
+  {
+   "file": "voice-parts/s_019.mp3",
+   "start": 93.17,
+   "dur": 3.06,
+   "speech": [
+    93.32,
+    95.88
+   ],
+   "text": "Bây giờ bạn là Van-tơ Lang-ê."
+  },
+  {
+   "file": "voice-parts/s_020.mp3",
+   "start": 96.23,
+   "dur": 5.83,
+   "speech": [
+    96.38,
+    102.06
+   ],
+   "text": "Hãng đã mất, bạn đã từ chối công đoàn, và mỏ u-ra-ni-um có thể là bước kế tiếp."
+  },
+  {
+   "file": "voice-parts/s_021.mp3",
+   "start": 102.06,
+   "dur": 3.09,
+   "speech": [
+    102.06,
+    104.6
+   ],
+   "text": "Bạn ở lại, hay bạn chạy?"
+  },
+  {
+   "file": "voice-parts/s_022.mp3",
+   "start": 105.15,
+   "dur": 1.41,
+   "speech": [
+    105.3,
+    106.56
+   ],
+   "text": "Ông chọn chạy."
+  },
+  {
+   "file": "voice-parts/s_023.mp3",
+   "start": 106.56,
+   "dur": 4.32,
+   "speech": [
+    106.56,
+    110.88
+   ],
+   "text": "Một đêm tháng mười một năm ấy, ông rời quê, sang Tây Đức."
+  },
+  {
+   "file": "voice-parts/s_024.mp3",
+   "start": 110.88,
+   "dur": 6.44,
+   "speech": [
+    110.88,
+    117.32
+   ],
+   "text": "Nhưng nỗi sợ mỏ u-ra-ni-um ấy chỉ là lời ông kể, và mình chưa thấy nguồn nào khác xác nhận."
+  },
+  {
+   "file": "voice-parts/s_025.mp3",
+   "start": 117.32,
+   "dur": 7.61,
+   "speech": [
+    117.32,
+    124.26
+   ],
+   "text": "Theo mình, bỏ lại quê và hãng của gia đình trong một đêm là chuyện ít ai dám chắc mình sẽ làm khác."
+  },
+  {
+   "file": "voice-parts/s_026.mp3",
+   "start": 124.93,
+   "dur": 3.56,
+   "speech": [
+    125.08,
+    128.04
+   ],
+   "text": "Cha ông sang sống cùng ông ở Phooc-xơ-hai-m."
+  },
+  {
+   "file": "voice-parts/s_027.mp3",
+   "start": 128.49,
+   "dur": 7.64,
+   "speech": [
+    128.64,
+    134.44
+   ],
+   "text": "Theo lời ông, cha không chịu nổi việc mất hãng và mất nhà, và qua đời chưa đầy một năm sau."
+  },
+  {
+   "file": "voice-parts/s_028.mp3",
+   "start": 136.13,
+   "dur": 8.78,
+   "speech": [
+    136.28,
+    144.02
+   ],
+   "text": "Năm một nghìn chín trăm năm mươi mốt, các hãng bị tịch thu ở Glat-shu-tơ bị ép gộp lại thành một doanh nghiệp nhà nước, tên là Ghê-u-bê."
+  },
+  {
+   "file": "voice-parts/s_029.mp3",
+   "start": 144.91,
+   "dur": 6.38,
+   "speech": [
+    145.06,
+    151.0
+   ],
+   "text": "Chính trang của hãng Lang-ê sau này kể rằng Ghê-u-bê trở thành nơi làm việc lớn nhất vùng."
+  },
+  {
+   "file": "voice-parts/s_030.mp3",
+   "start": 151.29,
+   "dur": 3.3,
+   "speech": [
+    151.44,
+    153.92
+   ],
+   "text": "Còn tên Lang-ê thì biến khỏi mặt số."
+  },
+  {
+   "file": "voice-parts/s_031.mp3",
+   "start": 154.59,
+   "dur": 5.89,
+   "speech": [
+    154.74,
+    160.48
+   ],
+   "text": "Chỉ trong sáu năm, hãng mất toà nhà chính, mất quyền sở hữu, rồi mất cả cái tên."
+  },
+  {
+   "file": "voice-parts/s_032.mp3",
+   "start": 160.48,
+   "dur": 3.38,
+   "speech": [
+    160.48,
+    163.86
+   ],
+   "text": "Cái tên ấy sẽ nằm im gần bốn mươi năm."
+  },
+  {
+   "file": "voice-parts/s_033.mp3",
+   "start": 163.86,
+   "dur": 3.58,
+   "speech": [
+    163.86,
+    166.36
+   ],
+   "text": "Còn lại gì để nó sống dậy?"
+  }
+ ]
+}

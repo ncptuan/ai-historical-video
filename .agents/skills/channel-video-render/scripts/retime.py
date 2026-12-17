@@ -5,6 +5,7 @@
 """Tính lại thời điểm trong chapters.json theo độ dài thật của voice-parts/s_*.mp3 (ffprobe) + gap.mp3.
 Cập nhật: audio.start/dur của từng câu, start/dur của đoạn, est_seconds, và dịch lands/clear/sfx theo đầu câu.
 Thời điểm nét mực chỉ được ước lượng lại (vị trí chữ khoá trong câu); căn từ thật làm bằng tools/align/.
+Nếu có voice-parts/timing.json (voice gen một lượt, tools/align/align_longtake.py) thì lấy start/dur câu từ đó, không cộng gap.
 Chạy lại nhiều lần vẫn cho cùng kết quả. Dùng: retime.py <section_dir>"""
 import sys, os, json, subprocess
 sec = os.path.abspath(sys.argv[1])
@@ -12,9 +13,11 @@ path = os.path.join(sec, 'chapters.json'); d = json.load(open(path))
 c = d['chapters'][0]; L = c['lines']
 r2 = lambda x: round(x + 1e-9, 2)
 def dur(f): return float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', os.path.join(sec, f)]))
-gap = dur('voice-parts/gap.mp3'); t = 0.0; moved = []
-for l in L:
-    a = l['audio']; D = dur(a['file']); old = a['start']; ns = r2(t); delta = ns - old
+tf = os.path.join(sec, 'voice-parts', 'timing.json'); TM = json.load(open(tf))['sentences'] if os.path.exists(tf) else None
+if TM: assert len(TM) == len(L), f'timing.json {len(TM)} câu, chapters.json {len(L)} câu'
+gap = 0.0 if TM else dur('voice-parts/gap.mp3'); t = 0.0; moved = []
+for i, l in enumerate(L):
+    a = l['audio']; D = TM[i]['dur'] if TM else dur(a['file']); old = a['start']; ns = r2(TM[i]['start'] if TM else t); delta = ns - old
     newmk = {}
     for m in l['marks']:
         i = l['vi'].lower().find(m['keyword'].lower()); i = max(i, 0)

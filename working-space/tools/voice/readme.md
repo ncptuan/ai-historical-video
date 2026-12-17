@@ -1,7 +1,7 @@
 # Voice: tạo giọng đọc cho kịch bản
 
 `render_voice.py` đọc một file kịch bản (`script.vi.txt`) và xuất ra một file mp3 giọng đọc.
-Có hai engine:
+Có ba engine (edge, azure: gen từng câu; elevenlabs: mặc định gen cả chương một lượt, xem mục ElevenLabs):
 
 | Engine | Chi phí | Ghi chú |
 |---|---|---|
@@ -50,7 +50,7 @@ Các file từng câu nằm trong thư mục `<tên-file-out>-parts/` cạnh fil
 làm rơi mất phần cuối mà không báo lỗi (đã gặp ở PS-01 chương 1: mất khoảng 20 giây cuối). Tách câu và
 thử lại tránh được lỗi đó. Nếu một câu vẫn lỗi sau 4 lần, script dừng và in rõ câu nào, không âm thầm bỏ câu.
 
-## Chạy với ElevenLabs
+## Chạy với ElevenLabs (cả chương một lượt)
 
 Cài một lần:
 
@@ -58,19 +58,34 @@ Cài một lần:
 cd working-space/tools/voice
 cp .env.example .env                  # điền ELEVENLABS_API_KEY
 cp voices.example.json voices.json    # điền voice ID cho "narrator"
+python3 -m venv ~/.venvs/align && ~/.venvs/align/bin/pip install mlx-whisper   # để căn câu (lần đầu tải model whisper)
 ```
 
-Chạy:
+Chạy (một lệnh, `--out` phải là `<thư mục chương>/voice.mp3`):
 
 ```bash
 python3 working-space/tools/voice/render_voice.py \
-  working-space/episodes/scenario/PS-01/script/section_01/script.vi.txt \
-  --out working-space/episodes/scenario/PS-01/script/section_01/voice.mp3
+  working-space/episodes/scenario/PS-02/script/section_01/script.vi.txt \
+  --out working-space/episodes/scenario/PS-02/script/section_01/voice.mp3
 ```
 
-Mặc định là `--model eleven_v3` (giữ tag cảm xúc, stability 0.5, có phiên âm từ `pronounce.json`). Đây là cấu hình được chọn sau khi nghe thử (xem `test/04_eleven_v3_tag_respell.mp3`). Muốn dùng model cũ thì thêm `--model eleven_multilingual_v2`.
+Lệnh làm ba việc:
 
-Tùy chọn khác: `--stability`, `--similarity`, `--style`, `--lang vi`.
+1. Gửi **cả chương trong một request** (tối đa 5000 ký tự với v3; chương dài hơn thì tách chương) và ghi `voice-parts/part_01.mp3` cùng `part_01.txt` (khoá cache: chữ, giọng, model, stability). Chạy lại mà không đổi gì thì in `cached`, không tốn credit.
+2. Gọi `tools/align/align_longtake.py`: chạy whisper trên file dài, khớp từng từ với `script.vi.txt` (đã áp `pronounce.json`), rồi cắt thành `voice-parts/s_NNN.mp3` nối liền nhau, ghi `voice-parts/timing.json` (start/dur từng câu) và `words.json` (thời điểm từng từ).
+3. Ghi `voice.mp3` = file dài qua bộ lọc giọng (nhịp nghỉ tự nhiên được giữ, không ghép).
+
+In ra `khớp N/N từ`; dưới ~95% nghĩa là audio và script lệch nhau, nên nghe lại trước khi dựng.
+
+**Vì sao một lượt, không gửi từng câu:** model v3 chọn cao độ, tốc độ và mức cảm xúc riêng cho mỗi request và không nhận `previous_request_ids` (API trả 400). Gen từng câu nghe như các mảnh ghép lại. Cả chương một lượt thì nghe như một lần đọc. Thẻ `[sad]`, `[curious]`... chỉ cần ghi một lần ở đầu đoạn đổi cảm xúc.
+
+Mặc định là `--model eleven_v3` (giữ tag cảm xúc, stability 0.5, có phiên âm từ `pronounce.json`; xem `test/04_eleven_v3_tag_respell.mp3`). Muốn dùng model cũ: `--model eleven_multilingual_v2`. Tùy chọn khác: `--stability`, `--similarity`, `--style`, `--lang vi`.
+
+**Thử một câu / gen từng câu:** thêm `--mode sentence` (mỗi câu một request, cache từng câu, thẻ cảm xúc lặp ở mỗi câu). Dùng để thử giọng hoặc sửa một câu, không dùng cho bản đăng.
+
+**Sửa một câu sau khi đã có bản một lượt:** v3 không cho gen nối vào giữa, nên sửa chữ thì gen lại cả chương (cache nhận ra chữ đổi). Nghe lại trước khi dựng lại hình; mốc câu đổi nên phải chạy lại `retime.py` và `apply_alignment.py` (xem skill `channel-video-render`).
+
+**Cả hai flow cho ra cùng một bố cục** trong thư mục chương: `voice.mp3`, `voice-parts/s_NNN.mp3`, và khi là bản một lượt thêm `part_01.mp3` + `timing.json`. Các bước sau (kế hoạch dựng, dựng hình) không cần biết giọng nào.
 
 ## Định dạng kịch bản
 

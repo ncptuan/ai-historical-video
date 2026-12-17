@@ -13,7 +13,7 @@ Input: a slate id (`PS-01`), optionally one chapter (`section_01`). Default: eve
 
 1. `working-space/rules/channel-rules.md`: R2 (no invention), R4 (evidence labels), R5, **R6** (three layers, ink, camera, desk density, sound), R8 (voice), R9 (source line), R10 (technical), R11.1 (the planner is not the reviewer of the same chapter), R12.7 (watch photos).
 2. `working-space/docs/channel-spec.md` sections 6 (`chapters.json`) and 7 (review checklist).
-3. For each chapter, in `working-space/episodes/scenario/{ID}/script/section_NN/`: `script.vi.txt`, `script-trace.md`, `voice-parts/` (`s_NNN.mp3`, `gap.mp3`).
+3. For each chapter, in `working-space/episodes/scenario/{ID}/script/section_NN/`: `script.vi.txt`, `script-trace.md`, `voice-parts/` (`s_NNN.mp3`, `gap.mp3`; for an ElevenLabs one take: `s_NNN.mp3` slices, `timing.json`, `part_01.mp3`, no `gap.mp3`).
 4. `working-space/episodes/evidences/{ID}/evidence.md`, and the image files beside it (open the ones you plan to pick on: you must know where the picked words are).
 5. `outline.md` (the beat and the emotion of each chapter) and each chapter's `evaluation/review.md` / `evaluation/script-check.md` if present: a sentence they flag as unproven stays plain, with no mark that asserts it.
 
@@ -51,6 +51,10 @@ Everything below follows the rules; where a rule and a taste clash, the rule win
 **Desk and camera (R6)**
 - `density` per sentence: `thưa`, `vừa`, `đầy`, `chồng`, `gọn`. Follow the story's emotion from `outline.md` and the tag (calm opening → sparse; crisis → piled up; recovery → tidy). Pictures that sink behind are blurred, but never one that is being drawn on in that sentence, and never an illustration photo (`minh hoạ`): `focus` is one id or a list of every picture with a mark in the sentence. Illustration photos get `lands[].w` ≈ 380 (small, whole in frame), and the sentences that show them use camera `out`; keep one camera mode across a run of sentences (no `in`/`out` flicker every 3 s). Owner's rule, 2026-12-16.
 - `camera`: `in` (detail, fact), `out` (scale, consequence), `hold`, `ink` (frame the hand-drawn group). A zoom serves what is being said.
+- **A picture that lands twice** gets a second id on its second landing: `e30@2` everywhere that sentence names it (`evidence`, `desk`, `lands`, `clear`, `focus`, `labels`, `marks.evidence`, `marks.to`). One id for two landings makes the renderer overwrite the first position.
+- **`in` and ink do not mix.** `in` frames only the marks, so ink written in the same sentence falls outside the frame. A sentence with marks and ink takes `camera: ink` and `frame: ["<picture>", "<ink group>"]`; use `in` only when the sentence has marks and no ink. Do not plan `out` once more than ~6 pictures sit on the desk (the zoom-out makes text unreadable on a phone): plan `ink` with a `frame` instead.
+- **Tall pictures** (portrait posters, ~1000 px on the desk) must leave the desk once the story is done with them, before any sentence that needs a picture above them and ink below them in one frame. Plan the `clear`.
+- **Always write the keys** `lands`, `clear`, `focus`, `refs`, `marks` on every sentence (empty list or `null` when unused); a missing key is not the same as an empty one for the renderer.
 - Segments of 30–60 s are the render unit (R10.2): cut at a sentence boundary and fill `segments`.
 
 **Sound (R6)**: `sfx` per event: `paper` when a picture lands, `pen` for each mark, `tick` only at the key moment. SFX stay under the voice. Name them; do not mix anything.

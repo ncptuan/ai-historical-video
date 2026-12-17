@@ -26,7 +26,7 @@
           "dur": 55.31
         }
       ],
-      "timing_note": "37 file s_001..s_037 khớp 37 câu của splitter; tổng 160,80 s (37 file + 36 gap 0,522 s), voice.mp3 160,82 s, lệch 0,02 s. Thời điểm nét mực trong câu là ước lượng theo tỉ lệ âm tiết, chưa có word timing.",
+      "timing_note": "Thời điểm câu tính từ độ dài thật của voice-parts (ffprobe) + gap 0,522 s. Nét trên ảnh căn bằng mlx-whisper (word timestamps từng câu), bắt đầu 0,3 s trước từ khoá; 'aligned-approx' = whisper nghe tên riêng/số khác chữ nên lấy theo từ whisper cùng vị trí. Nét giấy (R6.1) vẫn ước lượng theo tỉ lệ âm tiết, chưa căn. AUDIO STALE: câu 02-10 và 02-20 đã đổi lời (chủ kênh chọn A2, A3, 2026-12-17) nhưng s_010.mp3 và s_020.mp3 chưa render lại; mọi thời điểm sau 02-10 (cộng độ lệch độ dài câu mới) đều sai cho tới khi render lại hai file, ghép lại voice.mp3 và chạy lại tools/align (transcribe_words.py, apply_alignment.py). Thời điểm nét của hai câu này là ước lượng.",
       "lines": [
         {
           "id": "02-1",
@@ -54,9 +54,9 @@
               "ink": "black",
               "keyword": "hai nghìn",
               "at": "keyword",
-              "timing": "estimated",
-              "keyword_est": 8.1,
-              "start": 7.65,
+              "timing": "aligned-approx",
+              "keyword_est": 8.08,
+              "start": 7.78,
               "gloss": "gần hai nghìn người"
             }
           ],
@@ -69,11 +69,11 @@
             },
             {
               "sound": "pen",
-              "at": 7.65
+              "at": 7.78
             }
           ],
           "flags": [
-            "ước lượng thời điểm: nét bắt đầu = từ khoá ước lượng − 0,45 s; cần căn từ (ASR) trước khi render"
+            "căn từ ASR (mlx-whisper)"
           ],
           "ink": [
             {
@@ -165,8 +165,7 @@
             }
           ],
           "flags": [
-            "ý kiến thiếu \"theo mình\": câu hỏi gửi người xem (R5 loại 3), nét đỏ trên giấy; chủ kênh quyết giữ như câu hỏi",
-            "ước lượng thời điểm: nét bắt đầu = từ khoá ước lượng − 0,45 s; cần căn từ (ASR) trước khi render"
+            "ý kiến thiếu \"theo mình\": câu hỏi gửi người xem (R5 loại 3), nét đỏ trên giấy; chủ kênh quyết giữ như câu hỏi"
           ],
           "ink": [
             {
@@ -230,36 +229,67 @@
             "e06"
           ],
           "label": null,
-          "marks": [],
+          "marks": [
+            {
+              "evidence": "e06",
+              "type": "circle",
+              "target": "người bên trái (Günter Blümlein, theo chú thích của hãng và của trang phỏng vấn)",
+              "region": [
+                0.18,
+                0.37,
+                0.33,
+                0.62
+              ],
+              "label": "Blümlein",
+              "ink": "black",
+              "keyword": "Günter",
+              "at": "keyword",
+              "timing": "aligned-approx",
+              "keyword_est": 15.53,
+              "start": 15.23,
+              "gloss": "Blümlein"
+            },
+            {
+              "evidence": "e06",
+              "type": "circle",
+              "target": "người bên phải (Walter Lange, theo chú thích của hãng và của trang phỏng vấn)",
+              "region": [
+                0.75,
+                0.42,
+                0.9,
+                0.64
+              ],
+              "label": "Lange",
+              "ink": "black",
+              "keyword": "Walter Lange",
+              "at": "keyword",
+              "timing": "aligned-approx",
+              "keyword_est": 18.23,
+              "start": 17.93,
+              "gloss": "Lange"
+            }
+          ],
           "density": "thưa",
           "camera": "hold",
           "sfx": [
             {
               "sound": "paper",
-              "at": 14.87
+              "at": 14.869
+            },
+            {
+              "sound": "pen",
+              "at": 14.869
+            },
+            {
+              "sound": "pen",
+              "at": 14.869
             }
           ],
           "flags": [
             "rủi ro bản quyền cao: e06 là ảnh hãng (press kit, không ghi giấy phép); chủ kênh chấp nhận 2026-12-17 (R9.3–9.4). Năm 1991 chỉ từ chú thích của hãng, không thấy trên ảnh; ảnh không chứng minh vốn hay sở hữu",
-            "ước lượng thời điểm: nét bắt đầu = từ khoá ước lượng − 0,45 s; cần căn từ (ASR) trước khi render"
+            "căn từ ASR (mlx-whisper)"
           ],
-          "ink": [
-            {
-              "id": "02-5-ink",
-              "start": 14.87,
-              "items": [
-                {
-                  "kind": "text",
-                  "t": "Blümlein ≠ Walter Lange",
-                  "ink": "black",
-                  "keyword": "Günter",
-                  "t0": 15.39,
-                  "t1": 16.69,
-                  "timing": "estimated"
-                }
-              ]
-            }
-          ],
+          "ink": [],
           "desk": [
             "e22",
             "e06"
@@ -294,9 +324,7 @@
           "density": "thưa",
           "camera": "hold",
           "sfx": [],
-          "flags": [
-            "ước lượng thời điểm: nét bắt đầu = từ khoá ước lượng − 0,45 s; cần căn từ (ASR) trước khi render"
-          ],
+          "flags": [],
           "ink": [
             {
               "id": "02-6-ink",
@@ -350,8 +378,7 @@
             }
           ],
           "flags": [
-            "lưu ý: e01 chụp 9.1952 ở hội chợ, một năm sau 1951 (ref ghi năm 1952); thấy biển VEB/GUB, không chứng minh tên Lange biến khỏi mặt số; ảnh 800 px, không pick biển",
-            "ước lượng thời điểm: nét bắt đầu = từ khoá ước lượng − 0,45 s; cần căn từ (ASR) trước khi render"
+            "lưu ý: e01 chụp 9.1952 ở hội chợ, một năm sau 1951 (ref ghi năm 1952); thấy biển VEB/GUB, không chứng minh tên Lange biến khỏi mặt số; ảnh 800 px, không pick biển"
           ],
           "ink": [
             {
@@ -423,8 +450,7 @@
             }
           ],
           "flags": [
-            "lưu ý: e15 là bức tường Berlin 11.1989 (bối cảnh, mờ chuyển động), không phải cuộc nói chuyện với GUB; nhãn tay \"bối cảnh\" (chủ kênh chốt 2026-12-17)",
-            "ước lượng thời điểm: nét bắt đầu = từ khoá ước lượng − 0,45 s; cần căn từ (ASR) trước khi render"
+            "lưu ý: e15 là bức tường Berlin 11.1989 (bối cảnh, mờ chuyển động), không phải cuộc nói chuyện với GUB; nhãn tay \"bối cảnh\" (chủ kênh chốt 2026-12-17)"
           ],
           "ink": [
             {
@@ -483,8 +509,7 @@
           "camera": "out",
           "sfx": [],
           "flags": [
-            "thiếu ảnh: hồi ký của Lange (nguồn Hodinkee) không có ảnh trong evidence.md",
-            "ước lượng thời điểm: nét bắt đầu = từ khoá ước lượng − 0,45 s; cần căn từ (ASR) trước khi render"
+            "thiếu ảnh: hồi ký của Lange (nguồn Hodinkee) không có ảnh trong evidence.md"
           ],
           "ink": [
             {
@@ -514,7 +539,7 @@
         },
         {
           "id": "02-10",
-          "vi": "Còn theo Blümlein, lãnh đạo tổng công ty muốn nhóm của ông nhận luôn cả bộ máy, gần hai nghìn người.",
+          "vi": "Còn theo Blümlein, hơn nửa năm trước khi nước Đức thống nhất, lãnh đạo liên hợp xí nghiệp nhà nước muốn nhóm của ông nhận luôn cả bộ máy, gần hai nghìn người.",
           "tag": "steady",
           "claims": [
             "c14"
@@ -523,7 +548,8 @@
           "audio": {
             "file": "voice-parts/s_010.mp3",
             "start": 46.69,
-            "dur": 5.557
+            "dur": 5.557,
+            "stale": true
           },
           "evidence": [
             "e22"
@@ -538,8 +564,8 @@
               "keyword": "hai nghìn",
               "at": "keyword",
               "timing": "estimated",
-              "keyword_est": 51.45,
-              "start": 51.0,
+              "keyword_est": 51.53,
+              "start": 51.23,
               "gloss": "gần hai nghìn người"
             }
           ],
@@ -552,12 +578,13 @@
             },
             {
               "sound": "pen",
-              "at": 51.0
+              "at": 51.23
             }
           ],
           "flags": [
             "e22 đã rơi ở câu 1 rồi trượt đi ở câu 7; rơi lại đúng lúc câu nói tới \"gần hai nghìn người\"",
-            "ước lượng thời điểm: nét bắt đầu = từ khoá ước lượng − 0,45 s; cần căn từ (ASR) trước khi render"
+            "lời mới (A2, chủ kênh chọn): mốc \"hơn nửa năm trước khi nước Đức thống nhất\" và \"liên hợp xí nghiệp\" lấy từ trang phỏng vấn (e22 dòng cuối: \"ein gutes halbes Jahr vor der [Wiedervereinigung]\", \"Kombinatsleiter\"); research c14 chưa có mốc, cần claim mới. s_010.mp3 cần render lại, thời điểm nét câu này là ước lượng cho tới khi căn lại",
+            "ước lượng thời điểm: audio câu này sẽ render lại; căn từ lại sau khi render"
           ],
           "lands": [
             {
@@ -604,9 +631,7 @@
           "density": "thưa",
           "camera": "hold",
           "sfx": [],
-          "flags": [
-            "ước lượng thời điểm: nét bắt đầu = từ khoá ước lượng − 0,45 s; cần căn từ (ASR) trước khi render"
-          ],
+          "flags": [],
           "ink": [
             {
               "id": "02-11-ink",
@@ -644,46 +669,61 @@
             "start": 54.555,
             "dur": 5.903
           },
-          "evidence": [],
-          "label": null,
-          "marks": [],
-          "density": "thưa",
-          "camera": "ink",
-          "sfx": [],
-          "flags": [
-            "thiếu ảnh: lý do \"gánh nặng doanh nghiệp nhà nước cứng nhắc\" không nằm trong crop e22/e23, evidence chưa có ảnh cho nó",
-            "ước lượng thời điểm: nét bắt đầu = từ khoá ước lượng − 0,45 s; cần căn từ (ASR) trước khi render"
+          "evidence": [
+            "e35"
           ],
-          "ink": [
+          "label": null,
+          "marks": [
             {
-              "id": "02-12-ink",
-              "start": 54.555,
-              "items": [
-                {
-                  "kind": "text",
-                  "t": "lời Blümlein",
-                  "ink": "red",
-                  "keyword": "Lý do",
-                  "t0": 54.555,
-                  "t1": 55.855,
-                  "timing": "estimated"
-                },
-                {
-                  "kind": "text",
-                  "t": "tách khỏi gánh nặng nhà nước",
-                  "ink": "black",
-                  "keyword": "tách",
-                  "t0": 57.06,
-                  "t1": 58.36,
-                  "timing": "estimated"
-                }
-              ]
+              "evidence": "e35",
+              "type": "underline",
+              "target": "Altlasten eines unflexiblen «VEB»",
+              "ink": "black",
+              "keyword": "gánh nặng",
+              "at": "keyword",
+              "timing": "aligned",
+              "keyword_est": 58.56,
+              "start": 58.26,
+              "gloss": "gánh nặng của doanh nghiệp nhà nước cứng nhắc"
             }
           ],
-          "desk": [
-            "e22"
+          "density": "thưa",
+          "camera": "in",
+          "sfx": [
+            {
+              "sound": "paper",
+              "at": 54.555
+            },
+            {
+              "sound": "pen",
+              "at": 58.26
+            }
           ],
-          "focus": []
+          "flags": [
+            "e35 là lý do Blümlein từ chối (c14): chỉ pick cụm \"Altlasten eines unflexiblen «VEB»\"; nửa dòng đầu crop là đuôi câu hỏi trước, không pick",
+            "căn từ ASR (mlx-whisper)"
+          ],
+          "ink": [],
+          "desk": [
+            "e35"
+          ],
+          "focus": [
+            "e35"
+          ],
+          "lands": [
+            {
+              "evidence": "e35",
+              "at": 54.555,
+              "w": null
+            }
+          ],
+          "clear": [
+            {
+              "evidence": "e22",
+              "at": 54.555,
+              "how": "trượt ra mép bàn"
+            }
+          ]
         },
         {
           "id": "02-13",
@@ -710,9 +750,9 @@
               "ink": "black",
               "keyword": "không hối tiếc",
               "at": "keyword",
-              "timing": "estimated",
-              "keyword_est": 63.11,
-              "start": 62.66,
+              "timing": "aligned",
+              "keyword_est": 63.3,
+              "start": 63.0,
               "gloss": "không hối tiếc"
             }
           ],
@@ -725,12 +765,12 @@
             },
             {
               "sound": "pen",
-              "at": 62.66
+              "at": 63.0
             }
           ],
           "flags": [
             "dòng đầu crop e23 là câu trước, không pick",
-            "ước lượng thời điểm: nét bắt đầu = từ khoá ước lượng − 0,45 s; cần căn từ (ASR) trước khi render"
+            "căn từ ASR (mlx-whisper)"
           ],
           "lands": [
             {
@@ -740,7 +780,7 @@
             }
           ],
           "desk": [
-            "e22",
+            "e35",
             "e23"
           ],
           "focus": [
@@ -765,8 +805,7 @@
           "camera": "ink",
           "sfx": [],
           "flags": [
-            "ý kiến thiếu \"theo mình\": câu hỏi nhắc lại, 1,05 s; nét đỏ chạy sang câu 15",
-            "ước lượng thời điểm: nét bắt đầu = từ khoá ước lượng − 0,45 s; cần căn từ (ASR) trước khi render"
+            "ý kiến thiếu \"theo mình\": câu hỏi nhắc lại, 1,05 s; nét đỏ chạy sang câu 15"
           ],
           "ink": [
             {
@@ -787,7 +826,7 @@
           ],
           "clear": [
             {
-              "evidence": "e22",
+              "evidence": "e35",
               "at": 65.501,
               "how": "trượt ra mép bàn"
             }
@@ -814,9 +853,7 @@
           "density": "thưa",
           "camera": "ink",
           "sfx": [],
-          "flags": [
-            "ước lượng thời điểm: nét bắt đầu = từ khoá ước lượng − 0,45 s; cần căn từ (ASR) trước khi render"
-          ],
+          "flags": [],
           "ink": [
             {
               "id": "02-15-ink",
@@ -866,8 +903,7 @@
           "camera": "ink",
           "sfx": [],
           "flags": [
-            "ý kiến thiếu \"theo mình\": câu nêu giới hạn nguồn của chính mình (\"mình chỉ nghe một phía\"), nét đỏ; mở bằng \"Theo mình\" ở câu 15 liền trước",
-            "ước lượng thời điểm: nét bắt đầu = từ khoá ước lượng − 0,45 s; cần căn từ (ASR) trước khi render"
+            "ý kiến thiếu \"theo mình\": câu nêu giới hạn nguồn của chính mình (\"mình chỉ nghe một phía\"), nét đỏ; mở bằng \"Theo mình\" ở câu 15 liền trước"
           ],
           "ink": [
             {
@@ -909,8 +945,7 @@
           "camera": "ink",
           "sfx": [],
           "flags": [
-            "ý kiến thiếu \"theo mình\": như câu 16 (giới hạn nguồn, đúng theo research)",
-            "ước lượng thời điểm: nét bắt đầu = từ khoá ước lượng − 0,45 s; cần căn từ (ASR) trước khi render"
+            "ý kiến thiếu \"theo mình\": như câu 16 (giới hạn nguồn, đúng theo research)"
           ],
           "ink": [
             {
@@ -984,8 +1019,8 @@
               "ink": "black",
               "keyword": "bảy",
               "at": "keyword",
-              "timing": "estimated",
-              "keyword_est": 83.03,
+              "timing": "aligned-approx",
+              "keyword_est": 82.9,
               "start": 82.743,
               "gloss": "Ngày bảy tháng mười hai năm 1990"
             },
@@ -996,9 +1031,9 @@
               "ink": "black",
               "keyword": "Lange Uhren",
               "at": "keyword",
-              "timing": "estimated",
-              "keyword_est": 90.86,
-              "start": 90.41,
+              "timing": "aligned",
+              "keyword_est": 90.16,
+              "start": 89.86,
               "gloss": "Lange Uhren GmbH"
             }
           ],
@@ -1015,12 +1050,12 @@
             },
             {
               "sound": "pen",
-              "at": 90.41
+              "at": 89.86
             }
           ],
           "flags": [
             "hai nét trên e19: ngày (đầu câu) và tên công ty (cuối câu), hai ý lớn; crop e19 thấy cả hai",
-            "ước lượng thời điểm: nét bắt đầu = từ khoá ước lượng − 0,45 s; cần căn từ (ASR) trước khi render"
+            "căn từ ASR (mlx-whisper)"
           ],
           "ink": [
             {
@@ -1062,7 +1097,7 @@
         },
         {
           "id": "02-20",
-          "vi": "Blümlein nói động lực ban đầu của ông ấy là cảm xúc khá yêu nước.",
+          "vi": "Blümlein nói động lực ban đầu của ông và của Lange là cảm xúc khá yêu nước.",
           "tag": "warmly",
           "claims": [
             "c13"
@@ -1071,7 +1106,8 @@
           "audio": {
             "file": "voice-parts/s_020.mp3",
             "start": 92.254,
-            "dur": 3.42
+            "dur": 3.42,
+            "stale": true
           },
           "evidence": [
             "e21"
@@ -1087,7 +1123,7 @@
               "at": "keyword",
               "timing": "estimated",
               "keyword_est": 94.53,
-              "start": 94.08,
+              "start": 94.23,
               "gloss": "cảm xúc khá yêu nước"
             }
           ],
@@ -1100,12 +1136,13 @@
             },
             {
               "sound": "pen",
-              "at": 94.08
+              "at": 94.23
             }
           ],
           "flags": [
             "e21 chỉ một dòng; chỉ pick cụm đã ghi trong evidence.md",
-            "ước lượng thời điểm: nét bắt đầu = từ khoá ước lượng − 0,45 s; cần căn từ (ASR) trước khi render"
+            "lời mới (A3, chủ kênh chọn): \"của ông và của Lange\" theo nguồn (\"haben Walter Lange und wir\"); s_020.mp3 cần render lại, thời điểm nét câu này là ước lượng cho tới khi căn lại",
+            "ước lượng thời điểm: audio câu này sẽ render lại; căn từ lại sau khi render"
           ],
           "lands": [
             {
@@ -1141,37 +1178,55 @@
             "start": 96.196,
             "dur": 4.149
           },
-          "evidence": [],
-          "label": null,
-          "marks": [],
-          "density": "thưa",
-          "camera": "ink",
-          "sfx": [],
-          "flags": [
-            "thiếu ảnh: \"tinh thần tập thể của cả một vùng\" (\"kollektiven Geist\") nằm ngoài crop e21; evidence ghi chỉ dùng cụm đã pick, nên không nét trên ảnh",
-            "ước lượng thời điểm: nét bắt đầu = từ khoá ước lượng − 0,45 s; cần căn từ (ASR) trước khi render"
+          "evidence": [
+            "e36"
           ],
-          "ink": [
+          "label": null,
+          "marks": [
             {
-              "id": "02-21-ink",
-              "start": 96.2,
-              "items": [
-                {
-                  "kind": "text",
-                  "t": "thương hiệu ↔ tinh thần vùng",
-                  "ink": "black",
-                  "keyword": "thương hiệu",
-                  "t0": 96.48,
-                  "t1": 97.78,
-                  "timing": "estimated"
-                }
-              ]
+              "evidence": "e36",
+              "type": "underline",
+              "target": "kollektiven Geist einer Region",
+              "ink": "black",
+              "keyword": "tinh thần tập thể",
+              "at": "keyword",
+              "timing": "aligned",
+              "keyword_est": 98.58,
+              "start": 98.28,
+              "gloss": "tinh thần tập thể của một vùng"
             }
           ],
-          "desk": [
-            "e21"
+          "density": "thưa",
+          "camera": "in",
+          "sfx": [
+            {
+              "sound": "paper",
+              "at": 96.196
+            },
+            {
+              "sound": "pen",
+              "at": 98.28
+            }
           ],
-          "focus": []
+          "flags": [
+            "e36 là crop 4 dòng từ cùng trang phỏng vấn; chỉ pick cụm \"kollektiven Geist einer Region\"; lời nói về kế hoạch IWC–Lange thập niên 1960 nằm ở các dòng quanh nó, không nói trong câu",
+            "căn từ ASR (mlx-whisper)"
+          ],
+          "ink": [],
+          "desk": [
+            "e21",
+            "e36"
+          ],
+          "focus": [
+            "e36"
+          ],
+          "lands": [
+            {
+              "evidence": "e36",
+              "at": 96.196,
+              "w": null
+            }
+          ]
         },
         {
           "id": "02-22",
@@ -1192,9 +1247,7 @@
           "density": "thưa",
           "camera": "ink",
           "sfx": [],
-          "flags": [
-            "ước lượng thời điểm: nét bắt đầu = từ khoá ước lượng − 0,45 s; cần căn từ (ASR) trước khi render"
-          ],
+          "flags": [],
           "ink": [
             {
               "id": "02-22-ink",
@@ -1213,7 +1266,8 @@
             }
           ],
           "desk": [
-            "e21"
+            "e21",
+            "e36"
           ],
           "focus": []
         },
@@ -1243,9 +1297,9 @@
               "ink": "black",
               "keyword": "nhà riêng",
               "at": "keyword",
-              "timing": "estimated",
-              "keyword_est": 107.0,
-              "start": 106.55,
+              "timing": "aligned",
+              "keyword_est": 106.88,
+              "start": 106.58,
               "gloss": "nhà riêng của một người bạn học"
             }
           ],
@@ -1258,12 +1312,12 @@
             },
             {
               "sound": "pen",
-              "at": 106.55
+              "at": 106.58
             }
           ],
           "flags": [
             "dòng đầu crop e20 là đuôi câu trước; không pick địa chỉ Ernst-Thälmann-Straße vì lời không nói",
-            "ước lượng thời điểm: nét bắt đầu = từ khoá ước lượng − 0,45 s; cần căn từ (ASR) trước khi render"
+            "căn từ ASR (mlx-whisper)"
           ],
           "lands": [
             {
@@ -1275,6 +1329,11 @@
           "clear": [
             {
               "evidence": "e21",
+              "at": 105.483,
+              "how": "trượt ra mép bàn"
+            },
+            {
+              "evidence": "e36",
               "at": 105.483,
               "how": "trượt ra mép bàn"
             }
@@ -1307,8 +1366,7 @@
           "camera": "ink",
           "sfx": [],
           "flags": [
-            "thiếu ảnh: lời Lange về địa chỉ mượn (trang hãng [18], c37) chưa chụp thành evidence; chỉ có phía Blümlein (e20)",
-            "ước lượng thời điểm: nét bắt đầu = từ khoá ước lượng − 0,45 s; cần căn từ (ASR) trước khi render"
+            "thiếu ảnh: lời Lange về địa chỉ mượn (trang hãng [18], c37) chưa chụp thành evidence; chỉ có phía Blümlein (e20)"
           ],
           "ink": [
             {
@@ -1350,8 +1408,7 @@
           "camera": "ink",
           "sfx": [],
           "flags": [
-            "ý kiến thiếu \"theo mình\": câu hài [wry] vào tình huống (R7), không vào người; chủ kênh quyết giữ như câu bình",
-            "ước lượng thời điểm: nét bắt đầu = từ khoá ước lượng − 0,45 s; cần căn từ (ASR) trước khi render"
+            "ý kiến thiếu \"theo mình\": câu hài [wry] vào tình huống (R7), không vào người; chủ kênh quyết giữ như câu bình"
           ],
           "ink": [
             {
@@ -1403,8 +1460,7 @@
             }
           ],
           "flags": [
-            "bàn thưa có chủ ý: một mình e25, nói \"từ số không\"; không nét trên ảnh vì e25 không có chữ \"từ số không\" (chỉ \"we didn't have much\")",
-            "ước lượng thời điểm: nét bắt đầu = từ khoá ước lượng − 0,45 s; cần căn từ (ASR) trước khi render"
+            "bàn thưa có chủ ý: một mình e25, nói \"từ số không\"; không nét trên ảnh vì e25 không có chữ \"từ số không\" (chỉ \"we didn't have much\")"
           ],
           "ink": [
             {
@@ -1476,9 +1532,9 @@
               "ink": "black",
               "keyword": "không có đồng hồ",
               "at": "keyword",
-              "timing": "estimated",
-              "keyword_est": 121.56,
-              "start": 121.11,
+              "timing": "aligned",
+              "keyword_est": 121.71,
+              "start": 121.41,
               "gloss": "không có đồng hồ nào"
             }
           ],
@@ -1487,12 +1543,12 @@
           "sfx": [
             {
               "sound": "pen",
-              "at": 121.11
+              "at": 121.41
             }
           ],
           "flags": [
             "một nét gạch chạy qua hai dòng (đồng hồ, nhân viên, nhà xưởng, máy móc cùng một danh sách)",
-            "ước lượng thời điểm: nét bắt đầu = từ khoá ước lượng − 0,45 s; cần căn từ (ASR) trước khi render"
+            "căn từ ASR (mlx-whisper)"
           ],
           "desk": [
             "e25"
@@ -1526,8 +1582,8 @@
               "ink": "black",
               "keyword": "một tầm nhìn",
               "at": "keyword",
-              "timing": "estimated",
-              "keyword_est": 127.39,
+              "timing": "aligned",
+              "keyword_est": 127.24,
               "start": 126.94,
               "gloss": "một tầm nhìn"
             }
@@ -1542,7 +1598,7 @@
           ],
           "flags": [
             "crop e25 cắt ở \"vision of\"; \"những chiếc đồng hồ tốt nhất thế giới\" không hiện trên ảnh",
-            "ước lượng thời điểm: nét bắt đầu = từ khoá ước lượng − 0,45 s; cần căn từ (ASR) trước khi render"
+            "căn từ ASR (mlx-whisper)"
           ],
           "desk": [
             "e25"
@@ -1576,9 +1632,9 @@
               "ink": "black",
               "keyword": "tăng vốn",
               "at": "keyword",
-              "timing": "estimated",
-              "keyword_est": 134.0,
-              "start": 133.55,
+              "timing": "aligned",
+              "keyword_est": 133.91,
+              "start": 133.61,
               "gloss": "đợt tăng vốn lớn"
             },
             {
@@ -1588,9 +1644,9 @@
               "ink": "black",
               "keyword": "đa số",
               "at": "keyword",
-              "timing": "estimated",
-              "keyword_est": 135.21,
-              "start": 134.76,
+              "timing": "aligned",
+              "keyword_est": 135.25,
+              "start": 134.95,
               "gloss": "nắm đa số"
             }
           ],
@@ -1603,16 +1659,16 @@
             },
             {
               "sound": "pen",
-              "at": 133.55
+              "at": 133.61
             },
             {
               "sound": "pen",
-              "at": 134.76
+              "at": 134.95
             }
           ],
           "flags": [
             "e19 rơi lần hai (đã rơi ở câu 19), cạnh e25 để hai lời nằm cạnh nhau; e25 chìm, mờ",
-            "ước lượng thời điểm: nét bắt đầu = từ khoá ước lượng − 0,45 s; cần căn từ (ASR) trước khi render"
+            "căn từ ASR (mlx-whisper)"
           ],
           "lands": [
             {
@@ -1656,9 +1712,9 @@
               "ink": "red",
               "keyword": "không có gì",
               "at": "keyword",
-              "timing": "estimated",
-              "keyword_est": 138.42,
-              "start": 137.97,
+              "timing": "aligned",
+              "keyword_est": 138.36,
+              "start": 138.06,
               "gloss": "không có gì trong tay"
             }
           ],
@@ -1667,12 +1723,12 @@
           "sfx": [
             {
               "sound": "pen",
-              "at": 137.97
+              "at": 138.06
             }
           ],
           "flags": [
             "nét đỏ link nối hai ảnh là suy diễn của mình (có \"Theo mình\"); không thành sự kiện",
-            "ước lượng thời điểm: nét bắt đầu = từ khoá ước lượng − 0,45 s; cần căn từ (ASR) trước khi render"
+            "căn từ ASR (mlx-whisper)"
           ],
           "desk": [
             "e25",
@@ -1703,8 +1759,7 @@
           "camera": "ink",
           "sfx": [],
           "flags": [
-            "câu chuyển ý mang câu hỏi gieo cho chương 3; nét đỏ trên giấy, không nét trên ảnh",
-            "ước lượng thời điểm: nét bắt đầu = từ khoá ước lượng − 0,45 s; cần căn từ (ASR) trước khi render"
+            "câu chuyển ý mang câu hỏi gieo cho chương 3; nét đỏ trên giấy, không nét trên ảnh"
           ],
           "ink": [
             {
@@ -1749,8 +1804,7 @@
           "camera": "ink",
           "sfx": [],
           "flags": [
-            "không vẽ con số nào (không bịa số, R6.1.4)",
-            "ước lượng thời điểm: nét bắt đầu = từ khoá ước lượng − 0,45 s; cần căn từ (ASR) trước khi render"
+            "không vẽ con số nào (không bịa số, R6.1.4)"
           ],
           "ink": [
             {
@@ -1793,8 +1847,7 @@
           "camera": "ink",
           "sfx": [],
           "flags": [
-            "lời hứa \"mình sẽ quay lại\": chương 3 phải trả (kết quả 90%/10% năm 2000)",
-            "ước lượng thời điểm: nét bắt đầu = từ khoá ước lượng − 0,45 s; cần căn từ (ASR) trước khi render"
+            "lời hứa \"mình sẽ quay lại\": chương 3 phải trả (kết quả 90%/10% năm 2000)"
           ],
           "ink": [
             {
@@ -1897,9 +1950,9 @@
               "ink": "black",
               "keyword": "một chục",
               "at": "keyword",
-              "timing": "estimated",
-              "keyword_est": 153.72,
-              "start": 153.27,
+              "timing": "aligned",
+              "keyword_est": 153.92,
+              "start": 153.62,
               "gloss": "một chục người"
             }
           ],
@@ -1908,12 +1961,12 @@
           "sfx": [
             {
               "sound": "pen",
-              "at": 153.27
+              "at": 153.62
             }
           ],
           "flags": [
             "không pick \"120\" (lời không nói; outline: 120 đơn lên màn hình hoặc bỏ)",
-            "ước lượng thời điểm: nét bắt đầu = từ khoá ước lượng − 0,45 s; cần căn từ (ASR) trước khi render"
+            "căn từ ASR (mlx-whisper)"
           ],
           "desk": [
             "e24"
@@ -1942,9 +1995,7 @@
           "density": "thưa",
           "camera": "ink",
           "sfx": [],
-          "flags": [
-            "ước lượng thời điểm: nét bắt đầu = từ khoá ước lượng − 0,45 s; cần căn từ (ASR) trước khi render"
-          ],
+          "flags": [],
           "ink": [
             {
               "id": "02-36-ink",
@@ -1990,8 +2041,7 @@
             }
           ],
           "flags": [
-            "câu treo sang chương 3",
-            "ước lượng thời điểm: nét bắt đầu = từ khoá ước lượng − 0,45 s; cần căn từ (ASR) trước khi render"
+            "câu treo sang chương 3"
           ],
           "ink": [
             {

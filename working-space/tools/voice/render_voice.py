@@ -7,7 +7,7 @@ voices.json / chunk / stitch layout, but one voice and the plain TTS endpoint.
 Script format: plain text. Paragraphs are separated by a blank line and are never
 split mid-paragraph. Lines starting with '#' are ignored.
 
-Usage (add --engine edge for the free Edge voice; needs `pip install edge-tts` and ffmpeg):
+Usage (--engine edge|azure|elevenlabs all write voice-parts/s_NNN.mp3 + gap.mp3 + one voice.mp3; edge is free; needs `pip install edge-tts` and ffmpeg):
     cp .env.example .env              # put ELEVENLABS_API_KEY in .env
     cp voices.example.json voices.json
     python3 render_voice.py path/to/script.vi.txt [--out path/to/voice.mp3]
@@ -108,7 +108,7 @@ def render(api_key: str, voice_id: str, text: str, model: str, prev_ids: list[st
         body["voice_settings"] = settings
     if lang and model != "eleven_multilingual_v2":
         body["language_code"] = lang
-    if prev_ids:
+    if prev_ids and "v3" not in model:  # v3 rejects request stitching (400 unsupported_model)
         body["previous_request_ids"] = prev_ids[-3:]
     req = urllib.request.Request(
         API.format(voice_id=voice_id),
@@ -125,11 +125,29 @@ def render(api_key: str, voice_id: str, text: str, model: str, prev_ids: list[st
 
 
 EDGE_VOICE = "vi-VN-HoaiMyNeural"
-SENTENCE_RE = re.compile(r"(?<=[.?!…])\s+")
+SENTENCE_RE = re.compile(r"(?<=[.?!…])(?<!\b[A-Z]\.)\s+")  # not after an initial like "A. Lange"
 
 
 def split_sentences(paras: list[str]) -> list[str]:
     return [s for p in paras for s in SENTENCE_RE.split(p) if s.strip()]
+
+
+LEAD_TAG_RE = re.compile(r"^(\[[^\]\n]{1,40}\])\s*")
+
+
+def split_sentences_tagged(paras: list[str]) -> list[str]:
+    """Like split_sentences, but every sentence carries the latest [tag] (v3 emotion) before it,
+    because each sentence is now a separate request. Tags sit at the start of a script line."""
+    out, tag = [], ""
+    for p in paras:
+        for sent in (x for x in SENTENCE_RE.split(p) if x.strip()):
+            m = LEAD_TAG_RE.match(sent)
+            if m:
+                tag = m.group(1) + " "
+            else:
+                sent = tag + sent
+            out.append(sent)
+    return out
 
 
 def edge_render(text: str, voice: str, rate: str, timeout: float = 25, tries: int = 6, pitch: str = "+0Hz", volume: str = "+0%") -> bytes:
@@ -205,13 +223,13 @@ def azure_render(text: str, voice: str, rate: str, tries: int = 4) -> bytes:
     raise SystemExit(f"Azure TTS failed after {tries} tries on: {text[:60]!r} ({last!r})")
 
 
-def silence(path: Path, seconds: float) -> None:
+def silence(path: Path, seconds: float, rate: int = 24000, bitrate: str = "48k") -> None:
     ffmpeg = shutil.which("ffmpeg")
     if not ffmpeg:
         raise SystemExit("ffmpeg is required for --engine edge (pauses between sentences).")
     subprocess.run(
-        [ffmpeg, "-y", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono", "-t", str(seconds),
-         "-c:a", "libmp3lame", "-b:a", "48k", str(path)],
+        [ffmpeg, "-y", "-f", "lavfi", "-i", f"anullsrc=r={rate}:cl=mono", "-t", str(seconds),
+         "-c:a", "libmp3lame", "-b:a", bitrate, str(path)],
         check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
     )
 
@@ -224,24 +242,47 @@ TRIM_FILTER = (
 )
 
 
-def trim_silence(src: Path, dst: Path) -> None:
+def trim_silence(src: Path, dst: Path, rate: int = 24000, bitrate: str = "48k") -> None:
     """Edge pads every sentence with ~0.2 s of silence before and ~0.85 s after. Cut it,
     so --pause is the only gap between sentences."""
     subprocess.run(
         [shutil.which("ffmpeg") or "ffmpeg", "-y", "-i", str(src), "-af", TRIM_FILTER,
-         "-c:a", "libmp3lame", "-b:a", "48k", str(dst)],
+         "-ar", str(rate), "-ac", "1", "-c:a", "libmp3lame", "-b:a", bitrate, str(dst)],
         check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
     )
 
 
+def eleven_setup(args: argparse.Namespace) -> dict:
+    """ElevenLabs settings shared by every sentence request."""
+    load_env(HERE / ".env")
+    api_key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
+    if not api_key:
+        raise SystemExit(f"Set ELEVENLABS_API_KEY in {HERE / '.env'}")
+    if not args.voices.exists():
+        raise SystemExit(f"Missing {args.voices}. Copy voices.example.json to voices.json and paste the voice ID.")
+    voice_id = str(json.loads(args.voices.read_text()).get(args.voice, "")).strip()
+    if not voice_id or "PASTE_" in voice_id:
+        raise SystemExit(f"Paste a real voice ID for '{args.voice}' in {args.voices}")
+    stability = args.stability if args.stability is not None else (0.5 if "v3" in args.model else 0.75)
+    settings = {"stability": stability, "similarity_boost": args.similarity, "style": args.style, "use_speaker_boost": True}
+    if "v3" in args.model:  # v3 takes only stability
+        settings = {"stability": stability}
+    return {"api_key": api_key, "voice_id": voice_id, "settings": settings, "ids": []}
+
+
 def render_edge(args: argparse.Namespace) -> None:
-    paras = parse_paragraphs(args.script.read_text(), keep_tags=False, pronounce=load_pronounce(args.pronounce))
-    sentences = split_sentences(paras)
+    """One sentence = one request = voice-parts/s_NNN.mp3 for every engine, so the video
+    steps (retime, word alignment) work the same whichever voice made the audio."""
+    eleven = args.engine == "elevenlabs"
+    paras = parse_paragraphs(args.script.read_text(), keep_tags=eleven and "v3" in args.model, pronounce=load_pronounce(args.pronounce))
+    sentences = split_sentences_tagged(paras) if eleven else split_sentences(paras)
+    el = eleven_setup(args) if eleven else None
+    rate_hz, bitrate = (44100, "128k") if eleven else (24000, "48k")
     out = args.out or (HERE / "out" / f"{args.script.stem}.mp3")
     part_dir = out.parent / f"{out.stem}-parts"
     part_dir.mkdir(parents=True, exist_ok=True)
     gap = part_dir / "gap.mp3"
-    silence(gap, args.pause)
+    silence(gap, args.pause, rate_hz, bitrate)
 
     parts = []
     for i, text in enumerate(sentences, 1):
@@ -250,21 +291,65 @@ def render_edge(args: argparse.Namespace) -> None:
         txt = part_dir / f"s_{i:03d}.txt"
         # Cache key: plain text for edge (keeps older parts valid); engine+voice+rate prefix for azure,
         # so switching engine never reuses the other engine's audio.
-        key = (text if (args.pitch, args.volume) == ("+0Hz", "+0%") else f"edge|{args.pitch}|{args.volume}|{args.rate}\n{text}") if args.engine == "edge" else f"azure|{args.edge_voice}|{args.rate}\n{text}"
+        if eleven:
+            key = f"elevenlabs|{args.model}|{el['voice_id']}|{el['settings']}\n{text}"
+        else:
+          key = (text if (args.pitch, args.volume) == ("+0Hz", "+0%") else f"edge|{args.pitch}|{args.volume}|{args.rate}\n{text}") if args.engine == "edge" else f"azure|{args.edge_voice}|{args.rate}\n{text}"
         # Resume: reuse a finished sentence if its text has not changed.
         if part.exists() and part.stat().st_size > 0 and txt.exists() and txt.read_text() == key:
             parts += [part, gap]
             print(f"{part.name}: cached", flush=True)
             continue
-        render_fn = azure_render if args.engine == "azure" else edge_render
-        raw.write_bytes(render_fn(text, args.edge_voice, args.rate, **({"pitch": args.pitch, "volume": args.volume} if args.engine == "edge" else {})))
-        trim_silence(raw, part)
+        if eleven:
+            audio, rid = render(el["api_key"], el["voice_id"], text, args.model, el["ids"], None, args.lang, el["settings"])
+            if rid:
+                el["ids"].append(rid)
+            raw.write_bytes(audio)
+        else:
+            render_fn = azure_render if args.engine == "azure" else edge_render
+            raw.write_bytes(render_fn(text, args.edge_voice, args.rate, **({"pitch": args.pitch, "volume": args.volume} if args.engine == "edge" else {})))
+        trim_silence(raw, part, rate_hz, bitrate)
         raw.unlink()
         txt.write_text(key)
         parts += [part, gap]
         print(f"{part.name}: {len(text)} chars", flush=True)
     stitch(parts[:-1], out)
     print(f"{len(sentences)} sentences -> {out}")
+
+
+LONGTAKE_LIMIT = 5000  # eleven_v3 request limit (characters)
+
+
+def render_longtake(args: argparse.Namespace) -> None:
+    """ElevenLabs: the whole chapter in ONE request -> voice-parts/part_01.mp3 (one continuous take,
+    no seams between sentences). Then align_longtake.py cuts it into voice-parts/s_NNN.mp3 + timing.json
+    + voice.mp3, so every later step sees the same layout as the per-sentence flow."""
+    el = eleven_setup(args)
+    paras = parse_paragraphs(args.script.read_text(), keep_tags="v3" in args.model, pronounce=load_pronounce(args.pronounce))
+    text = " ".join(paras)
+    if len(text) > LONGTAKE_LIMIT:
+        raise SystemExit(f"Chapter text is {len(text)} characters; one request takes at most {LONGTAKE_LIMIT}. "
+                         "Split the chapter, or use --mode sentence.")
+    out = args.out or (HERE / "out" / f"{args.script.stem}.mp3")
+    part_dir = out.parent / f"{out.stem}-parts"
+    part_dir.mkdir(parents=True, exist_ok=True)
+    part, key_file = part_dir / "part_01.mp3", part_dir / "part_01.txt"
+    key = f"elevenlabs|{args.model}|{el['voice_id']}|{el['settings']}\n{text}"
+    if part.exists() and part.stat().st_size > 0 and key_file.exists() and key_file.read_text() == key:
+        print(f"{part.name}: cached (same text, voice, model, settings)", flush=True)
+    else:
+        audio, _ = render(el["api_key"], el["voice_id"], text, args.model, [], None, args.lang, el["settings"])
+        part.write_bytes(audio)
+        key_file.write_text(key)
+        print(f"{part.name}: {len(text)} chars", flush=True)
+    align = HERE.parent / "align" / "align_longtake.py"
+    py = Path.home() / ".venvs" / "align" / "bin" / "python"
+    if out.name != "voice.mp3" or not py.exists():
+        print(f"Next: {py} {align} {out.parent}   (cuts the take into s_NNN.mp3 + timing.json, writes voice.mp3)")
+        if out.name != "voice.mp3":
+            print("Note: align_longtake.py expects --out to be <section>/voice.mp3.")
+        return
+    subprocess.run([str(py), str(align), str(out.parent)], check=True)
 
 
 def stitch(parts: list[Path], out: Path) -> None:
@@ -303,45 +388,20 @@ def main() -> None:
     ap.add_argument("--pitch", default="+0Hz", help="edge: pitch, e.g. +8Hz (higher = brighter) or -5Hz")
     ap.add_argument("--volume", default="+0%", help="edge: volume, e.g. +10%%")
     ap.add_argument("--rate", default="+0%", help="edge/azure speaking rate, e.g. -10%%")
+    ap.add_argument("--mode", choices=["auto", "longtake", "sentence"], default="auto",
+                    help="longtake = whole chapter in one request, then align_longtake.py cuts it (elevenlabs only, default there); "
+                         "sentence = one request per sentence (default for edge/azure; also for elevenlabs when trying one line)")
     ap.add_argument("--pause", type=float, default=0.25, help="edge/azure: seconds of silence between sentences")
     args = ap.parse_args()
 
-    if args.engine in ("edge", "azure"):
-        load_env(HERE / ".env")
-        render_edge(args)
-        return
-
     load_env(HERE / ".env")
-    api_key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
-    if not api_key:
-        raise SystemExit(f"Set ELEVENLABS_API_KEY in {HERE / '.env'}")
-    if not args.voices.exists():
-        raise SystemExit(f"Missing {args.voices}. Copy voices.example.json to voices.json and paste the voice ID.")
-    voice_id = str(json.loads(args.voices.read_text()).get(args.voice, "")).strip()
-    if not voice_id or "PASTE_" in voice_id:
-        raise SystemExit(f"Paste a real voice ID for '{args.voice}' in {args.voices}")
-
-    chunks = chunk(parse_paragraphs(args.script.read_text(), keep_tags="v3" in args.model, pronounce=load_pronounce(args.pronounce)))
-    out = args.out or (HERE / "out" / f"{args.script.stem}.mp3")
-    part_dir = out.parent / f"{out.stem}-parts"
-    part_dir.mkdir(parents=True, exist_ok=True)
-
-    stability = args.stability if args.stability is not None else (0.5 if "v3" in args.model else 0.75)
-    settings = {"stability": stability, "similarity_boost": args.similarity, "style": args.style, "use_speaker_boost": True}
-    if "v3" in args.model:  # v3 takes only stability
-        settings = {"stability": stability}
-
-    parts, ids = [], []
-    for i, text in enumerate(chunks, 1):
-        audio, rid = render(api_key, voice_id, text, args.model, ids, None, args.lang, settings)
-        if rid:
-            ids.append(rid)
-        part = part_dir / f"part_{i:02d}.mp3"
-        part.write_bytes(audio)
-        parts.append(part)
-        print(f"{part.name}: {len(text)} chars")
-    stitch(parts, out)
-    print(out)
+    mode = args.mode if args.mode != "auto" else ("longtake" if args.engine == "elevenlabs" else "sentence")
+    if mode == "longtake":
+        if args.engine != "elevenlabs":
+            raise SystemExit("--mode longtake is for --engine elevenlabs only.")
+        render_longtake(args)
+    else:
+        render_edge(args)
 
 
 if __name__ == "__main__":
