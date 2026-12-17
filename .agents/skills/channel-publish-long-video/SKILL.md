@@ -38,3 +38,7 @@ The script prints JSON: `output`, `duration`, `channel_name`, `tagline`, `chapte
 ## When it fails
 
 A non-zero exit prints one line on stderr. Report that line and fix what it names, then run again: a missing `section_NN/video.mp4` (render it with `channel-video-render`), a missing `title.txt` or channel file, a title too long for the tagline, `side_scenes.py` missing a chapter. Needs `~/lemo-opuscar` (node) and ffmpeg, like `channel-publish-short-video`.
+
+## After it succeeds
+
+Only when the script exited 0 and you have looked at `check_sheet`: in `working-space/channel_planning/phrase_01_planning.md`, find the table row whose ID column is exactly this slate id and set its **Status** cell to `✅ xong`. Touch only that cell: leave Link and every other row as they are. When no row has the id, say so in the report and add nothing. When the script failed, change nothing. Add "đã đổi {ID} sang ✅ xong" to the report.
