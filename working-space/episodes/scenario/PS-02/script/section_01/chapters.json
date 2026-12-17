@@ -94,7 +94,10 @@
         }
        ]
       }
-     ]
+     ],
+     "refs": {
+      "e04": "ref: Karel K., 2009, public domain (Wikimedia Commons)"
+     }
     },
     {
      "id": "01-2",
@@ -132,13 +135,15 @@
       {
        "evidence": "e30",
        "at": 3.47,
-       "w": 380
+       "w": 380,
+       "dx": -215
       },
       {
        "evidence": "e02",
        "at": 4.17,
        "w": 380,
-       "same_row": true
+       "same_row": true,
+       "dx": 215
       }
      ],
      "desk": [
@@ -154,7 +159,11 @@
       "e30",
       "e02"
      ],
-     "clear": []
+     "clear": [],
+     "refs": {
+      "e30": "ref: Ventus55, CC BY-SA 4.0",
+      "e02": "ref: Wuselig, CC BY-SA 4.0"
+     }
     },
     {
      "id": "01-3",
@@ -281,7 +290,10 @@
         }
        ]
       }
-     ]
+     ],
+     "refs": {
+      "e03": "ref: 1971markus, 2018, CC BY-SA 4.0 (Wikimedia Commons)"
+     }
     },
     {
      "id": "01-5",
@@ -391,7 +403,10 @@
         }
        ]
       }
-     ]
+     ],
+     "refs": {
+      "e28": "ref: trang A. Lange & Söhne \"is reborn\" (chụp 17.12.2026)"
+     }
     },
     {
      "id": "01-6",
@@ -630,7 +645,10 @@
      "frame": [
       "e32",
       "gWalter"
-     ]
+     ],
+     "refs": {
+      "e32": "ref: Luxuo, \"An Interview with Walter Lange\", 11.9.2014"
+     }
     },
     {
      "id": "01-7",
@@ -820,7 +838,10 @@
      "clear": [],
      "frame": [
       "gWalter"
-     ]
+     ],
+     "refs": {
+      "e33": "ref: Luxuo, \"An Interview with Walter Lange\", 11.9.2014"
+     }
     },
     {
      "id": "01-10",
@@ -1660,7 +1681,10 @@
       "e16"
      ],
      "density": "vừa",
-     "clear": []
+     "clear": [],
+     "refs": {
+      "e16": "ref: Norbert Kaiser, 2016, CC BY-SA 4.0 (Wikimedia Commons)"
+     }
     },
     {
      "id": "01-18",
@@ -2448,7 +2472,10 @@
      "frame": [
       "e34",
       "gPfor"
-     ]
+     ],
+     "refs": {
+      "e34": "ref: Luxuo, \"An Interview with Walter Lange\", 11.9.2014"
+     }
     },
     {
      "id": "01-27",
@@ -2710,7 +2737,10 @@
      "frame": [
       "e01",
       "gGub"
-     ]
+     ],
+     "refs": {
+      "e01": "ref: Roger Rössing, Deutsche Fotothek, 1952, CC BY-SA 3.0 de"
+     }
     },
     {
      "id": "01-29",
@@ -2760,13 +2790,15 @@
       {
        "evidence": "e02@2",
        "at": 144.91,
-       "w": 380
+       "w": 380,
+       "dx": -215
       },
       {
        "evidence": "e31",
        "at": 145.61,
        "w": 380,
-       "same_row": true
+       "same_row": true,
+       "dx": 215
       }
      ],
      "desk": [
@@ -2790,7 +2822,11 @@
       "e02@2",
       "e31",
       "e30@2"
-     ]
+     ],
+     "refs": {
+      "e02@2": "ref: Wuselig, CC BY-SA 4.0",
+      "e31": "ref: ArtMechanic, CC BY-SA 3.0"
+     }
     },
     {
      "id": "01-30",
@@ -2895,7 +2931,10 @@
       "e02@2",
       "e31",
       "e30@2"
-     ]
+     ],
+     "refs": {
+      "e30@2": "ref: Ventus55, CC BY-SA 4.0"
+     }
     },
     {
      "id": "01-31",

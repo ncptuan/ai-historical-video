@@ -311,7 +311,16 @@ window.render = function (tl) {
     const on = ss(seg(t, ln.start, ln.start + 0.4)) * (1 - ss(seg(t, ln.start + ln.dur - 0.4, ln.start + ln.dur)));
     if (on > 0) {
       ctx.save(); ctx.globalAlpha = on; const txt = 'ý kiến của mình'; ctx.font = '58px Hand';
-      const tw = ctx.measureText(txt).width, pw = tw + 70, ph = 84; ctx.translate(W / 2, 250); ctx.rotate(-0.02);
+      const tw = ctx.measureText(txt).width, pw = tw + 70, ph = 84;
+      // nhãn không được đè lên ảnh: thử vài vị trí, chọn chỗ có ít diện tích ảnh (trên màn hình) nằm dưới nhãn nhất
+      const shots = Object.values(placed).filter(p => p.kind !== 'ink' && t >= p.tin - 0.01 && t <= p.tout).map(p => {
+        const a = (p.cx - p.w / 2 - c.cx) * c.z + W / 2, b = (p.cy - p.h / 2 - c.cy) * c.z + CY;
+        return [a - 14 * c.z, b - 14 * c.z, a + (p.w + 14) * c.z, b + (p.h + 14) * c.z]; });
+      const hit = y => { const r = [W / 2 - pw / 2, y - ph / 2, W / 2 + pw / 2, y + ph / 2];
+        return shots.reduce((s, q) => s + Math.max(0, Math.min(r[2], q[2]) - Math.max(r[0], q[0])) * Math.max(0, Math.min(r[3], q[3]) - Math.max(r[1], q[1])), 0); };
+      let by = 250, bh = hit(250);
+      for (const y of [90, H - 110, H - 260, 1500, 1250, 480]) { const h = hit(y); if (h < bh - 1) { by = y; bh = h; } if (bh === 0) break; }
+      ctx.translate(W / 2, by); ctx.rotate(-0.02);
       ctx.strokeStyle = `rgba(${RED},0.9)`; ctx.lineWidth = 4; ctx.strokeRect(-pw / 2, -ph / 2, pw, ph);
       ctx.fillStyle = `rgba(${RED},0.95)`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(txt, 0, 4); ctx.restore();
     }

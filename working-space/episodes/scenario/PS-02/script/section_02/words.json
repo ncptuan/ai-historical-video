@@ -1,231 +1,226 @@
 {
  "s_001.mp3": {
-  "text": "Một nhà quản lý nhóm đồng hồ thuộc tập đoàn Manus Mang kể rằng, theo lời chính một người mà mình chưa kiểm chứng được, người ấy từng được đề nghị nhận cả một bộ máy gần 2.000 người.",
+  "text": "Một nhà quản lý nhóm đồng hồ thuộc tập đoàn Ma-nơ-xờ-man kể rằng, theo lời chính một người mà mình chưa kiểm chứng được, người ấy từng được đề nghị nhận cả một bộ máy gần hai nghìn người.",
   "words": [
    {
     "w": "Một",
     "start": 0.0,
-    "end": 0.18
+    "end": 0.22
    },
    {
     "w": "nhà",
-    "start": 0.18,
-    "end": 0.3
+    "start": 0.22,
+    "end": 0.38
    },
    {
     "w": "quản",
-    "start": 0.3,
-    "end": 0.52
+    "start": 0.38,
+    "end": 0.64
    },
    {
     "w": "lý",
-    "start": 0.52,
-    "end": 0.68
+    "start": 0.64,
+    "end": 0.84
    },
    {
     "w": "nhóm",
-    "start": 0.68,
-    "end": 0.92
-   },
-   {
-    "w": "đồng",
-    "start": 0.92,
+    "start": 0.84,
     "end": 1.14
    },
    {
-    "w": "hồ",
+    "w": "đồng",
     "start": 1.14,
-    "end": 1.32
+    "end": 1.34
+   },
+   {
+    "w": "hồ",
+    "start": 1.34,
+    "end": 1.58
    },
    {
     "w": "thuộc",
-    "start": 1.32,
-    "end": 1.56
+    "start": 1.58,
+    "end": 1.86
    },
    {
     "w": "tập",
-    "start": 1.56,
-    "end": 1.7
+    "start": 1.86,
+    "end": 2.04
    },
    {
     "w": "đoàn",
-    "start": 1.7,
-    "end": 1.92
-   },
-   {
-    "w": "Manus",
-    "start": 1.92,
+    "start": 2.04,
     "end": 2.3
    },
    {
-    "w": "Mang",
+    "w": "Ma-nơ-xờ-man",
     "start": 2.3,
-    "end": 2.52
+    "end": 3.0
    },
    {
     "w": "kể",
-    "start": 2.52,
-    "end": 2.78
+    "start": 3.0,
+    "end": 3.3
    },
    {
     "w": "rằng,",
-    "start": 2.78,
-    "end": 3.04
+    "start": 3.3,
+    "end": 3.56
    },
    {
     "w": "theo",
-    "start": 3.26,
-    "end": 3.54
+    "start": 3.76,
+    "end": 4.22
    },
    {
     "w": "lời",
-    "start": 3.54,
-    "end": 3.7
-   },
-   {
-    "w": "chính",
-    "start": 3.7,
-    "end": 3.88
-   },
-   {
-    "w": "một",
-    "start": 3.88,
-    "end": 4.08
-   },
-   {
-    "w": "người",
-    "start": 4.08,
-    "end": 4.26
-   },
-   {
-    "w": "mà",
-    "start": 4.26,
+    "start": 4.22,
     "end": 4.4
    },
    {
-    "w": "mình",
+    "w": "chính",
     "start": 4.4,
-    "end": 4.58
-   },
-   {
-    "w": "chưa",
-    "start": 4.58,
-    "end": 4.8
-   },
-   {
-    "w": "kiểm",
-    "start": 4.8,
-    "end": 5.0
-   },
-   {
-    "w": "chứng",
-    "start": 5.0,
-    "end": 5.2
-   },
-   {
-    "w": "được,",
-    "start": 5.2,
-    "end": 5.4
-   },
-   {
-    "w": "người",
-    "start": 5.72,
-    "end": 5.9
-   },
-   {
-    "w": "ấy",
-    "start": 5.9,
-    "end": 6.06
-   },
-   {
-    "w": "từng",
-    "start": 6.06,
-    "end": 6.3
-   },
-   {
-    "w": "được",
-    "start": 6.3,
-    "end": 6.4
-   },
-   {
-    "w": "đề",
-    "start": 6.4,
-    "end": 6.6
-   },
-   {
-    "w": "nghị",
-    "start": 6.6,
-    "end": 6.78
-   },
-   {
-    "w": "nhận",
-    "start": 6.78,
-    "end": 7.02
-   },
-   {
-    "w": "cả",
-    "start": 7.02,
-    "end": 7.18
+    "end": 4.6
    },
    {
     "w": "một",
-    "start": 7.18,
+    "start": 4.6,
+    "end": 4.78
+   },
+   {
+    "w": "người",
+    "start": 4.78,
+    "end": 5.02
+   },
+   {
+    "w": "mà",
+    "start": 5.02,
+    "end": 5.22
+   },
+   {
+    "w": "mình",
+    "start": 5.22,
+    "end": 5.4
+   },
+   {
+    "w": "chưa",
+    "start": 5.4,
+    "end": 5.6
+   },
+   {
+    "w": "kiểm",
+    "start": 5.6,
+    "end": 5.82
+   },
+   {
+    "w": "chứng",
+    "start": 5.82,
+    "end": 6.02
+   },
+   {
+    "w": "được,",
+    "start": 6.02,
+    "end": 6.24
+   },
+   {
+    "w": "người",
+    "start": 6.68,
+    "end": 6.88
+   },
+   {
+    "w": "ấy",
+    "start": 6.88,
+    "end": 7.08
+   },
+   {
+    "w": "từng",
+    "start": 7.08,
     "end": 7.36
    },
    {
-    "w": "bộ",
+    "w": "được",
     "start": 7.36,
-    "end": 7.54
+    "end": 7.48
+   },
+   {
+    "w": "đề",
+    "start": 7.48,
+    "end": 7.7
+   },
+   {
+    "w": "nghị",
+    "start": 7.7,
+    "end": 7.92
+   },
+   {
+    "w": "nhận",
+    "start": 7.92,
+    "end": 8.18
+   },
+   {
+    "w": "cả",
+    "start": 8.18,
+    "end": 8.36
+   },
+   {
+    "w": "một",
+    "start": 8.36,
+    "end": 8.58
+   },
+   {
+    "w": "bộ",
+    "start": 8.58,
+    "end": 8.76
    },
    {
     "w": "máy",
-    "start": 7.54,
-    "end": 7.84
+    "start": 8.76,
+    "end": 9.02
    },
    {
     "w": "gần",
-    "start": 7.84,
-    "end": 8.08
+    "start": 9.02,
+    "end": 9.24
    },
    {
-    "w": "2",
-    "start": 8.08,
-    "end": 8.3
+    "w": "hai",
+    "start": 9.24,
+    "end": 9.46
    },
    {
-    "w": ".000",
-    "start": 8.3,
-    "end": 8.48
+    "w": "nghìn",
+    "start": 9.46,
+    "end": 9.62
    },
    {
     "w": "người.",
-    "start": 8.48,
-    "end": 8.66
+    "start": 9.62,
+    "end": 9.96
    }
   ]
  },
  "s_002.mp3": {
-  "text": "Người ấy nói không?",
+  "text": "Người ấy nói không.",
   "words": [
    {
     "w": "Người",
-    "start": 0.0,
-    "end": 0.24
+    "start": 0.15,
+    "end": 0.57
    },
    {
     "w": "ấy",
-    "start": 0.24,
-    "end": 0.46
+    "start": 0.57,
+    "end": 0.73
    },
    {
     "w": "nói",
-    "start": 0.46,
-    "end": 0.74
+    "start": 0.73,
+    "end": 0.93
    },
    {
-    "w": "không?",
-    "start": 0.74,
-    "end": 0.96
+    "w": "không.",
+    "start": 0.93,
+    "end": 1.19
    }
   ]
  },
@@ -234,33 +229,33 @@
   "words": [
    {
     "w": "Quyết",
-    "start": 0.0,
-    "end": 0.2
+    "start": 0.15,
+    "end": 0.41
    },
    {
     "w": "định",
-    "start": 0.2,
-    "end": 0.4
+    "start": 0.41,
+    "end": 0.57
    },
    {
     "w": "ấy",
-    "start": 0.4,
-    "end": 0.56
+    "start": 0.57,
+    "end": 0.75
    },
    {
     "w": "đúng",
-    "start": 0.56,
-    "end": 0.84
+    "start": 0.75,
+    "end": 1.01
    },
    {
     "w": "hay",
-    "start": 0.84,
-    "end": 1.02
+    "start": 1.01,
+    "end": 1.21
    },
    {
     "w": "sai?",
-    "start": 1.02,
-    "end": 1.3
+    "start": 1.21,
+    "end": 1.55
    }
   ]
  },
@@ -269,933 +264,1003 @@
   "words": [
    {
     "w": "Bạn",
-    "start": 0.0,
-    "end": 0.24
+    "start": 0.15,
+    "end": 0.41
    },
    {
     "w": "cứ",
-    "start": 0.24,
-    "end": 0.44
+    "start": 0.41,
+    "end": 0.59
    },
    {
     "w": "nghĩ",
-    "start": 0.44,
-    "end": 0.68
+    "start": 0.59,
+    "end": 0.81
    },
    {
     "w": "trong",
-    "start": 0.68,
-    "end": 1.0
+    "start": 0.81,
+    "end": 1.07
    },
    {
     "w": "lúc",
-    "start": 1.0,
-    "end": 1.2
+    "start": 1.07,
+    "end": 1.25
    },
    {
     "w": "nghe.",
-    "start": 1.2,
-    "end": 1.5
+    "start": 1.25,
+    "end": 1.53
    }
   ]
  },
  "s_005.mp3": {
-  "text": "Người ấy là Winter Blumlen, một người khác, không phải Vanter Langhe ở chương trước.",
+  "text": "Người ấy là Guyn-tơ Bluym-lain, một người khác, không phải Van-tơ Lang-ê ở chương trước.",
   "words": [
    {
     "w": "Người",
-    "start": 0.0,
-    "end": 0.22
+    "start": 0.15,
+    "end": 0.57
    },
    {
     "w": "ấy",
-    "start": 0.22,
-    "end": 0.4
+    "start": 0.57,
+    "end": 0.75
    },
    {
     "w": "là",
-    "start": 0.4,
-    "end": 0.66
+    "start": 0.75,
+    "end": 1.01
    },
    {
-    "w": "Winter",
-    "start": 0.66,
-    "end": 0.98
+    "w": "Guyn-tơ",
+    "start": 1.01,
+    "end": 1.45
    },
    {
-    "w": "Blumlen,",
-    "start": 0.98,
-    "end": 1.62
+    "w": "Bluym-lain,",
+    "start": 1.45,
+    "end": 2.27
    },
    {
     "w": "một",
-    "start": 2.1,
-    "end": 2.26
+    "start": 2.59,
+    "end": 2.85
    },
    {
     "w": "người",
-    "start": 2.26,
-    "end": 2.44
+    "start": 2.85,
+    "end": 3.05
    },
    {
     "w": "khác,",
-    "start": 2.44,
-    "end": 2.72
+    "start": 3.05,
+    "end": 3.37
    },
    {
     "w": "không",
-    "start": 3.0,
-    "end": 3.14
+    "start": 3.59,
+    "end": 3.85
    },
    {
     "w": "phải",
-    "start": 3.14,
-    "end": 3.36
+    "start": 3.85,
+    "end": 4.09
    },
    {
-    "w": "Vanter",
-    "start": 3.36,
-    "end": 3.74
+    "w": "Van-tơ",
+    "start": 4.09,
+    "end": 4.57
    },
    {
-    "w": "Langhe",
-    "start": 3.74,
-    "end": 4.14
+    "w": "Lang-ê",
+    "start": 4.57,
+    "end": 4.83
    },
    {
     "w": "ở",
-    "start": 4.14,
-    "end": 4.4
+    "start": 5.03,
+    "end": 5.29
    },
    {
     "w": "chương",
-    "start": 4.4,
-    "end": 4.6
+    "start": 5.29,
+    "end": 5.49
    },
    {
     "w": "trước.",
-    "start": 4.6,
-    "end": 4.78
+    "start": 5.49,
+    "end": 5.79
    }
   ]
  },
  "s_006.mp3": {
-  "text": "Chuyện từ chối này mình chỉ có từ 9 volume lên, trong một cuộc phỏng vấn cuối thập niên 90.",
+  "text": "Chuyện từ chối này mình chỉ có từ chính Bluym-lain, trong một cuộc phỏng vấn cuối thập niên chín mươi.",
   "words": [
    {
     "w": "Chuyện",
-    "start": 0.0,
-    "end": 0.22
+    "start": 0.15,
+    "end": 0.47
    },
    {
     "w": "từ",
-    "start": 0.22,
-    "end": 0.36
+    "start": 0.47,
+    "end": 0.61
    },
    {
     "w": "chối",
-    "start": 0.36,
-    "end": 0.6
+    "start": 0.61,
+    "end": 0.83
    },
    {
     "w": "này",
-    "start": 0.6,
-    "end": 0.78
+    "start": 0.83,
+    "end": 1.05
    },
    {
     "w": "mình",
-    "start": 0.78,
-    "end": 1.0
+    "start": 1.05,
+    "end": 1.31
    },
    {
     "w": "chỉ",
-    "start": 1.0,
-    "end": 1.2
+    "start": 1.31,
+    "end": 1.49
    },
    {
     "w": "có",
-    "start": 1.2,
-    "end": 1.42
+    "start": 1.49,
+    "end": 1.73
    },
    {
     "w": "từ",
-    "start": 1.42,
-    "end": 1.6
+    "start": 1.73,
+    "end": 1.91
    },
    {
-    "w": "9",
-    "start": 1.6,
-    "end": 1.84
+    "w": "chính",
+    "start": 1.91,
+    "end": 2.17
    },
    {
-    "w": "volume",
-    "start": 1.84,
-    "end": 2.16
-   },
-   {
-    "w": "lên,",
-    "start": 2.16,
-    "end": 2.4
+    "w": "Bluym-lain,",
+    "start": 2.17,
+    "end": 2.89
    },
    {
     "w": "trong",
-    "start": 2.62,
-    "end": 2.92
+    "start": 2.89,
+    "end": 3.41
    },
    {
     "w": "một",
-    "start": 2.92,
-    "end": 3.08
+    "start": 3.41,
+    "end": 3.59
    },
    {
     "w": "cuộc",
-    "start": 3.08,
-    "end": 3.2
+    "start": 3.59,
+    "end": 3.75
    },
    {
     "w": "phỏng",
-    "start": 3.2,
-    "end": 3.46
+    "start": 3.75,
+    "end": 4.01
    },
    {
     "w": "vấn",
-    "start": 3.46,
-    "end": 3.66
+    "start": 4.01,
+    "end": 4.19
    },
    {
     "w": "cuối",
-    "start": 3.66,
-    "end": 3.92
+    "start": 4.19,
+    "end": 4.49
    },
    {
     "w": "thập",
-    "start": 3.92,
-    "end": 4.1
+    "start": 4.49,
+    "end": 4.71
    },
    {
     "w": "niên",
-    "start": 4.1,
-    "end": 4.32
+    "start": 4.71,
+    "end": 4.91
    },
    {
-    "w": "90.",
-    "start": 4.32,
-    "end": 4.48
+    "w": "chín",
+    "start": 4.91,
+    "end": 5.29
+   },
+   {
+    "w": "mươi.",
+    "start": 4.91,
+    "end": 5.29
    }
   ]
  },
  "s_007.mp3": {
-  "text": "Bộ máy ý là GUB, tổng công ty đồng hồ nhà nước ở Glashuter, nơi gột các hãng cũ lại, trong đó có la nghe từ 551.",
+  "text": "Bộ máy ấy là Ghê-u-bê, tổng công ty đồng hồ nhà nước ở Glat-shu-tơ, nơi gộp các hãng cũ lại, trong đó có Lang-ê, từ năm năm mốt.",
   "words": [
    {
     "w": "Bộ",
-    "start": 0.0,
-    "end": 0.22
+    "start": 0.15,
+    "end": 0.63
    },
    {
     "w": "máy",
-    "start": 0.22,
-    "end": 0.46
+    "start": 0.63,
+    "end": 0.83
    },
    {
-    "w": "ý",
-    "start": 0.46,
-    "end": 0.6
+    "w": "ấy",
+    "start": 0.83,
+    "end": 1.01
    },
    {
     "w": "là",
-    "start": 0.6,
-    "end": 0.86
+    "start": 1.01,
+    "end": 1.29
    },
    {
-    "w": "GUB,",
-    "start": 0.86,
-    "end": 1.44
+    "w": "Ghê-u-bê,",
+    "start": 1.29,
+    "end": 1.99
    },
    {
     "w": "tổng",
-    "start": 1.76,
-    "end": 2.0
+    "start": 2.35,
+    "end": 2.63
    },
    {
     "w": "công",
-    "start": 2.0,
-    "end": 2.08
+    "start": 2.63,
+    "end": 2.77
    },
    {
     "w": "ty",
-    "start": 2.08,
-    "end": 2.28
+    "start": 2.77,
+    "end": 2.97
    },
    {
     "w": "đồng",
-    "start": 2.28,
-    "end": 2.5
+    "start": 2.97,
+    "end": 3.19
    },
    {
     "w": "hồ",
-    "start": 2.5,
-    "end": 2.68
+    "start": 3.19,
+    "end": 3.37
    },
    {
     "w": "nhà",
-    "start": 2.68,
-    "end": 2.84
+    "start": 3.37,
+    "end": 3.57
    },
    {
     "w": "nước",
-    "start": 2.84,
-    "end": 3.08
+    "start": 3.57,
+    "end": 3.81
    },
    {
     "w": "ở",
-    "start": 3.08,
-    "end": 3.34
+    "start": 3.81,
+    "end": 4.13
    },
    {
-    "w": "Glashuter,",
-    "start": 3.34,
-    "end": 4.0
+    "w": "Glat-shu-tơ,",
+    "start": 4.13,
+    "end": 4.51
    },
    {
     "w": "nơi",
-    "start": 4.32,
-    "end": 4.6
+    "start": 5.29,
+    "end": 5.71
    },
    {
-    "w": "gột",
-    "start": 4.6,
-    "end": 4.76
+    "w": "gộp",
+    "start": 5.71,
+    "end": 5.89
    },
    {
     "w": "các",
-    "start": 4.76,
-    "end": 4.92
+    "start": 5.89,
+    "end": 6.05
    },
    {
     "w": "hãng",
-    "start": 4.92,
-    "end": 5.16
+    "start": 6.05,
+    "end": 6.31
    },
    {
     "w": "cũ",
-    "start": 5.16,
-    "end": 5.34
+    "start": 6.31,
+    "end": 6.49
    },
    {
     "w": "lại,",
-    "start": 5.34,
-    "end": 5.56
+    "start": 6.49,
+    "end": 6.77
    },
    {
     "w": "trong",
-    "start": 5.88,
-    "end": 6.06
+    "start": 7.03,
+    "end": 7.17
    },
    {
     "w": "đó",
-    "start": 6.06,
-    "end": 6.24
+    "start": 7.17,
+    "end": 7.39
    },
    {
     "w": "có",
-    "start": 6.24,
-    "end": 6.5
+    "start": 7.39,
+    "end": 7.69
    },
    {
-    "w": "la",
-    "start": 6.5,
-    "end": 6.68
-   },
-   {
-    "w": "nghe",
-    "start": 6.68,
-    "end": 6.94
+    "w": "Lang-ê,",
+    "start": 7.69,
+    "end": 7.97
    },
    {
     "w": "từ",
-    "start": 6.94,
-    "end": 7.32
+    "start": 8.19,
+    "end": 8.71
    },
    {
-    "w": "551.",
-    "start": 7.32,
-    "end": 7.88
+    "w": "năm",
+    "start": 8.71,
+    "end": 8.93
+   },
+   {
+    "w": "năm",
+    "start": 9.35,
+    "end": 10.23
+   },
+   {
+    "w": "mốt.",
+    "start": 10.23,
+    "end": 11.33
    }
   ]
  },
  "s_008.mp3": {
-  "text": "Năm 1989, Glim lên ngồi nói chuyện với bang lãnh đạo GUP về chuyện hợp tác.",
+  "text": "Năm một nghìn chín trăm tám mươi chín, Bluym-lain ngồi nói chuyện với ban lãnh đạo Ghê-u-bê về chuyện hợp tác.",
   "words": [
    {
     "w": "Năm",
     "start": 0.0,
-    "end": 0.2
+    "end": 1.1
    },
    {
-    "w": "1989,",
-    "start": 0.2,
-    "end": 1.12
+    "w": "một",
+    "start": 0.0,
+    "end": 1.1
    },
    {
-    "w": "Glim",
-    "start": 1.88,
-    "end": 2.04
+    "w": "nghìn",
+    "start": 0.0,
+    "end": 1.1
    },
    {
-    "w": "lên",
-    "start": 2.04,
-    "end": 2.18
+    "w": "chín",
+    "start": 1.92,
+    "end": 2.1
    },
    {
-    "w": "ngồi",
-    "start": 2.18,
+    "w": "trăm",
+    "start": 1.92,
+    "end": 2.1
+   },
+   {
+    "w": "tám",
+    "start": 1.92,
+    "end": 2.1
+   },
+   {
+    "w": "mươi",
+    "start": 2.1,
     "end": 2.4
    },
    {
-    "w": "nói",
+    "w": "chín,",
+    "start": 2.1,
+    "end": 2.4
+   },
+   {
+    "w": "Bluym-lain",
+    "start": 2.1,
+    "end": 2.4
+   },
+   {
+    "w": "ngồi",
     "start": 2.4,
-    "end": 2.58
+    "end": 2.66
+   },
+   {
+    "w": "nói",
+    "start": 2.66,
+    "end": 2.84
    },
    {
     "w": "chuyện",
-    "start": 2.58,
-    "end": 2.86
+    "start": 2.84,
+    "end": 3.12
    },
    {
     "w": "với",
-    "start": 2.86,
-    "end": 3.06
-   },
-   {
-    "w": "bang",
-    "start": 3.06,
+    "start": 3.12,
     "end": 3.3
    },
    {
-    "w": "lãnh",
+    "w": "ban",
     "start": 3.3,
     "end": 3.5
    },
    {
-    "w": "đạo",
+    "w": "lãnh",
     "start": 3.5,
-    "end": 3.7
+    "end": 3.72
    },
    {
-    "w": "GUP",
-    "start": 3.7,
-    "end": 4.18
+    "w": "đạo",
+    "start": 3.72,
+    "end": 3.94
+   },
+   {
+    "w": "Ghê-u-bê",
+    "start": 3.94,
+    "end": 4.56
    },
    {
     "w": "về",
-    "start": 4.18,
-    "end": 4.54
+    "start": 4.56,
+    "end": 5.08
    },
    {
     "w": "chuyện",
-    "start": 4.54,
-    "end": 4.8
+    "start": 5.08,
+    "end": 5.32
    },
    {
     "w": "hợp",
-    "start": 4.8,
-    "end": 5.02
+    "start": 5.32,
+    "end": 5.56
    },
    {
     "w": "tác.",
-    "start": 5.02,
-    "end": 5.2
+    "start": 5.56,
+    "end": 5.84
    }
   ]
  },
  "s_009.mp3": {
-  "text": "Theo hồi ký của Van Ter Lange, hai bên không đi đến đâu, vì bang lãnh đạo khi ấy còn mơ hồ về kinh tế thị trường.",
+  "text": "Theo hồi ký của Van-tơ Lang-ê, hai bên không đi đến đâu, vì ban lãnh đạo khi ấy còn mơ hồ về kinh tế thị trường.",
   "words": [
    {
     "w": "Theo",
     "start": 0.0,
-    "end": 0.12
+    "end": 0.78
    },
    {
     "w": "hồi",
-    "start": 0.12,
-    "end": 0.32
-   },
-   {
-    "w": "ký",
-    "start": 0.32,
-    "end": 0.54
-   },
-   {
-    "w": "của",
-    "start": 0.54,
-    "end": 0.8
-   },
-   {
-    "w": "Van",
-    "start": 0.8,
+    "start": 0.78,
     "end": 1.0
    },
    {
-    "w": "Ter",
+    "w": "ký",
     "start": 1.0,
-    "end": 1.16
+    "end": 1.24
    },
    {
-    "w": "Lange,",
-    "start": 1.16,
-    "end": 1.48
+    "w": "của",
+    "start": 1.24,
+    "end": 1.52
+   },
+   {
+    "w": "Van-tơ",
+    "start": 1.52,
+    "end": 2.0
+   },
+   {
+    "w": "Lang-ê,",
+    "start": 2.0,
+    "end": 2.26
    },
    {
     "w": "hai",
-    "start": 1.86,
-    "end": 2.02
+    "start": 2.98,
+    "end": 3.08
    },
    {
     "w": "bên",
-    "start": 2.02,
-    "end": 2.18
+    "start": 3.08,
+    "end": 3.28
    },
    {
     "w": "không",
-    "start": 2.18,
-    "end": 2.36
+    "start": 3.28,
+    "end": 3.46
    },
    {
     "w": "đi",
-    "start": 2.36,
-    "end": 2.52
+    "start": 3.46,
+    "end": 3.66
    },
    {
     "w": "đến",
-    "start": 2.52,
-    "end": 2.72
-   },
-   {
-    "w": "đâu,",
-    "start": 2.72,
-    "end": 2.94
-   },
-   {
-    "w": "vì",
-    "start": 3.26,
-    "end": 3.44
-   },
-   {
-    "w": "bang",
-    "start": 3.44,
-    "end": 3.64
-   },
-   {
-    "w": "lãnh",
-    "start": 3.64,
+    "start": 3.66,
     "end": 3.84
    },
    {
-    "w": "đạo",
+    "w": "đâu,",
     "start": 3.84,
-    "end": 4.04
+    "end": 4.08
    },
    {
-    "w": "khi",
-    "start": 4.04,
-    "end": 4.2
+    "w": "vì",
+    "start": 4.08,
+    "end": 4.58
    },
    {
-    "w": "ấy",
-    "start": 4.2,
-    "end": 4.38
+    "w": "ban",
+    "start": 4.58,
+    "end": 4.8
    },
    {
-    "w": "còn",
-    "start": 4.38,
-    "end": 4.64
-   },
-   {
-    "w": "mơ",
-    "start": 4.64,
-    "end": 4.82
-   },
-   {
-    "w": "hồ",
-    "start": 4.82,
+    "w": "lãnh",
+    "start": 4.8,
     "end": 5.04
    },
    {
-    "w": "về",
+    "w": "đạo",
     "start": 5.04,
-    "end": 5.28
+    "end": 5.22
+   },
+   {
+    "w": "khi",
+    "start": 5.22,
+    "end": 5.42
+   },
+   {
+    "w": "ấy",
+    "start": 5.42,
+    "end": 5.62
+   },
+   {
+    "w": "còn",
+    "start": 5.62,
+    "end": 5.92
+   },
+   {
+    "w": "mơ",
+    "start": 5.92,
+    "end": 6.16
+   },
+   {
+    "w": "hồ",
+    "start": 6.16,
+    "end": 6.44
+   },
+   {
+    "w": "về",
+    "start": 6.44,
+    "end": 6.68
    },
    {
     "w": "kinh",
-    "start": 5.28,
-    "end": 5.52
+    "start": 6.68,
+    "end": 6.92
    },
    {
     "w": "tế",
-    "start": 5.52,
-    "end": 5.76
+    "start": 6.92,
+    "end": 7.1
    },
    {
     "w": "thị",
-    "start": 5.76,
-    "end": 5.98
+    "start": 7.1,
+    "end": 7.3
    },
    {
     "w": "trường.",
-    "start": 5.98,
-    "end": 6.22
+    "start": 7.3,
+    "end": 7.64
    }
   ]
  },
  "s_010.mp3": {
-  "text": "Còn theo Blume lên, lãnh đạo tổng công ty muốn nhóm của ông nhận luôn cả bộ máy, gần 2.000 người.",
+  "text": "Còn theo Bluym-lain, hơn nửa năm trước khi nước Đức thống nhất, lãnh đạo liên hợp xí nghiệp nhà nước muốn nhóm của ông nhận luôn cả bộ máy, gần hai nghìn người.",
   "words": [
    {
     "w": "Còn",
     "start": 0.0,
-    "end": 0.18
+    "end": 0.8
    },
    {
     "w": "theo",
-    "start": 0.18,
-    "end": 0.42
+    "start": 0.8,
+    "end": 1.06
    },
    {
-    "w": "Blume",
-    "start": 0.42,
-    "end": 0.74
+    "w": "Bluym-lain,",
+    "start": 1.06,
+    "end": 1.44
    },
    {
-    "w": "lên,",
-    "start": 0.74,
-    "end": 0.94
+    "w": "hơn",
+    "start": 1.94,
+    "end": 2.36
    },
    {
-    "w": "lãnh",
-    "start": 1.4,
-    "end": 1.56
+    "w": "nửa",
+    "start": 2.36,
+    "end": 2.56
    },
    {
-    "w": "đạo",
-    "start": 1.56,
-    "end": 1.74
+    "w": "năm",
+    "start": 2.56,
+    "end": 2.76
    },
    {
-    "w": "tổng",
-    "start": 1.74,
-    "end": 1.96
-   },
-   {
-    "w": "công",
-    "start": 1.96,
-    "end": 2.12
-   },
-   {
-    "w": "ty",
-    "start": 2.12,
-    "end": 2.32
-   },
-   {
-    "w": "muốn",
-    "start": 2.32,
-    "end": 2.52
-   },
-   {
-    "w": "nhóm",
-    "start": 2.52,
-    "end": 2.8
-   },
-   {
-    "w": "của",
-    "start": 2.8,
-    "end": 2.96
-   },
-   {
-    "w": "ông",
-    "start": 2.96,
-    "end": 3.18
-   },
-   {
-    "w": "nhận",
-    "start": 3.18,
-    "end": 3.38
-   },
-   {
-    "w": "luôn",
-    "start": 3.38,
-    "end": 3.58
-   },
-   {
-    "w": "cả",
-    "start": 3.58,
-    "end": 3.76
-   },
-   {
-    "w": "bộ",
-    "start": 3.76,
-    "end": 4.0
-   },
-   {
-    "w": "máy,",
-    "start": 4.0,
-    "end": 4.36
-   },
-   {
-    "w": "gần",
-    "start": 4.5,
-    "end": 4.84
-   },
-   {
-    "w": "2",
-    "start": 4.84,
-    "end": 5.06
-   },
-   {
-    "w": ".000",
-    "start": 5.06,
-    "end": 5.26
-   },
-   {
-    "w": "người.",
-    "start": 5.26,
-    "end": 5.44
-   }
-  ]
- },
- "s_011.mp3": {
-  "text": "Bloom lên từ chối.",
-  "words": [
-   {
-    "w": "Bloom",
-    "start": 0.0,
-    "end": 0.28
-   },
-   {
-    "w": "lên",
-    "start": 0.28,
-    "end": 0.58
-   },
-   {
-    "w": "từ",
-    "start": 0.58,
-    "end": 0.86
-   },
-   {
-    "w": "chối.",
-    "start": 0.86,
-    "end": 1.18
-   }
-  ]
- },
- "s_012.mp3": {
-  "text": "Lý do, theo BlumeLane, thương hiệu Lange chỉ hồ sinh được khi tách khỏi gánh nặng của một doanh nghiệp nhà nước cứng nhắc.",
-  "words": [
-   {
-    "w": "Lý",
-    "start": 0.0,
-    "end": 0.2
-   },
-   {
-    "w": "do,",
-    "start": 0.2,
-    "end": 0.46
-   },
-   {
-    "w": "theo",
-    "start": 0.66,
-    "end": 0.98
-   },
-   {
-    "w": "BlumeLane,",
-    "start": 0.98,
-    "end": 1.54
-   },
-   {
-    "w": "thương",
-    "start": 1.92,
-    "end": 2.08
-   },
-   {
-    "w": "hiệu",
-    "start": 2.08,
-    "end": 2.28
-   },
-   {
-    "w": "Lange",
-    "start": 2.28,
-    "end": 2.58
-   },
-   {
-    "w": "chỉ",
-    "start": 2.58,
-    "end": 2.84
-   },
-   {
-    "w": "hồ",
-    "start": 2.84,
-    "end": 3.04
-   },
-   {
-    "w": "sinh",
-    "start": 3.04,
-    "end": 3.28
-   },
-   {
-    "w": "được",
-    "start": 3.28,
-    "end": 3.42
+    "w": "trước",
+    "start": 2.76,
+    "end": 2.94
    },
    {
     "w": "khi",
-    "start": 3.42,
-    "end": 3.6
+    "start": 2.94,
+    "end": 3.16
    },
    {
-    "w": "tách",
-    "start": 3.6,
+    "w": "nước",
+    "start": 3.16,
+    "end": 3.36
+   },
+   {
+    "w": "Đức",
+    "start": 3.36,
+    "end": 3.56
+   },
+   {
+    "w": "thống",
+    "start": 3.56,
     "end": 3.8
    },
    {
-    "w": "khỏi",
+    "w": "nhất,",
     "start": 3.8,
     "end": 4.0
    },
    {
-    "w": "gánh",
-    "start": 4.0,
-    "end": 4.18
+    "w": "lãnh",
+    "start": 4.48,
+    "end": 4.62
    },
    {
-    "w": "nặng",
-    "start": 4.18,
-    "end": 4.42
+    "w": "đạo",
+    "start": 4.62,
+    "end": 4.82
    },
    {
-    "w": "của",
-    "start": 4.42,
-    "end": 4.58
+    "w": "liên",
+    "start": 4.82,
+    "end": 5.04
    },
    {
-    "w": "một",
-    "start": 4.58,
-    "end": 4.74
+    "w": "hợp",
+    "start": 5.04,
+    "end": 5.26
    },
    {
-    "w": "doanh",
-    "start": 4.74,
-    "end": 4.96
+    "w": "xí",
+    "start": 5.26,
+    "end": 5.44
    },
    {
     "w": "nghiệp",
-    "start": 4.96,
-    "end": 5.12
+    "start": 5.44,
+    "end": 5.7
    },
    {
     "w": "nhà",
-    "start": 5.12,
-    "end": 5.28
+    "start": 5.7,
+    "end": 5.86
    },
    {
     "w": "nước",
+    "start": 5.86,
+    "end": 6.14
+   },
+   {
+    "w": "muốn",
+    "start": 6.46,
+    "end": 6.66
+   },
+   {
+    "w": "nhóm",
+    "start": 6.66,
+    "end": 6.94
+   },
+   {
+    "w": "của",
+    "start": 6.94,
+    "end": 7.12
+   },
+   {
+    "w": "ông",
+    "start": 7.12,
+    "end": 7.3
+   },
+   {
+    "w": "nhận",
+    "start": 7.3,
+    "end": 7.6
+   },
+   {
+    "w": "luôn",
+    "start": 7.6,
+    "end": 7.8
+   },
+   {
+    "w": "cả",
+    "start": 7.8,
+    "end": 8.0
+   },
+   {
+    "w": "bộ",
+    "start": 8.0,
+    "end": 8.22
+   },
+   {
+    "w": "máy,",
+    "start": 8.22,
+    "end": 8.56
+   },
+   {
+    "w": "gần",
+    "start": 8.72,
+    "end": 9.08
+   },
+   {
+    "w": "hai",
+    "start": 9.08,
+    "end": 9.3
+   },
+   {
+    "w": "nghìn",
+    "start": 9.3,
+    "end": 9.5
+   },
+   {
+    "w": "người.",
+    "start": 9.5,
+    "end": 9.8
+   }
+  ]
+ },
+ "s_011.mp3": {
+  "text": "Bluym-lain từ chối.",
+  "words": [
+   {
+    "w": "Bluym-lain",
+    "start": 0.0,
+    "end": 0.8
+   },
+   {
+    "w": "từ",
+    "start": 1.14,
+    "end": 1.36
+   },
+   {
+    "w": "chối.",
+    "start": 1.36,
+    "end": 1.78
+   }
+  ]
+ },
+ "s_012.mp3": {
+  "text": "Lý do, theo Bluym-lain: thương hiệu Lang-ê chỉ hồi sinh được khi tách khỏi gánh nặng của một doanh nghiệp nhà nước cứng nhắc.",
+  "words": [
+   {
+    "w": "Lý",
+    "start": 0.0,
+    "end": 0.82
+   },
+   {
+    "w": "do,",
+    "start": 0.82,
+    "end": 1.1
+   },
+   {
+    "w": "theo",
+    "start": 1.28,
+    "end": 1.42
+   },
+   {
+    "w": "Bluym-lain:",
+    "start": 1.42,
+    "end": 1.8
+   },
+   {
+    "w": "thương",
+    "start": 2.54,
+    "end": 2.72
+   },
+   {
+    "w": "hiệu",
+    "start": 2.72,
+    "end": 2.96
+   },
+   {
+    "w": "Lang-ê",
+    "start": 2.96,
+    "end": 3.2
+   },
+   {
+    "w": "chỉ",
+    "start": 3.42,
+    "end": 3.68
+   },
+   {
+    "w": "hồi",
+    "start": 3.68,
+    "end": 3.92
+   },
+   {
+    "w": "sinh",
+    "start": 3.92,
+    "end": 4.16
+   },
+   {
+    "w": "được",
+    "start": 4.16,
+    "end": 4.34
+   },
+   {
+    "w": "khi",
+    "start": 4.34,
+    "end": 4.82
+   },
+   {
+    "w": "tách",
+    "start": 4.82,
+    "end": 5.04
+   },
+   {
+    "w": "khỏi",
+    "start": 5.04,
+    "end": 5.28
+   },
+   {
+    "w": "gánh",
     "start": 5.28,
-    "end": 5.52
+    "end": 5.48
+   },
+   {
+    "w": "nặng",
+    "start": 5.48,
+    "end": 5.68
+   },
+   {
+    "w": "của",
+    "start": 5.68,
+    "end": 5.86
+   },
+   {
+    "w": "một",
+    "start": 5.86,
+    "end": 6.04
+   },
+   {
+    "w": "doanh",
+    "start": 6.04,
+    "end": 6.28
+   },
+   {
+    "w": "nghiệp",
+    "start": 6.28,
+    "end": 6.48
+   },
+   {
+    "w": "nhà",
+    "start": 6.48,
+    "end": 6.66
+   },
+   {
+    "w": "nước",
+    "start": 6.66,
+    "end": 6.88
    },
    {
     "w": "cứng",
-    "start": 5.52,
-    "end": 5.72
+    "start": 6.88,
+    "end": 7.14
    },
    {
     "w": "nhắc.",
-    "start": 5.72,
-    "end": 5.88
+    "start": 7.14,
+    "end": 7.38
    }
   ]
  },
  "s_013.mp3": {
-  "text": "Và Blim lên nói thẳng, nhóm của ông ấy không hối tiếc vì đã không nhận.",
+  "text": "Và Bluym-lain nói thẳng, nhóm của ông ấy không hối tiếc vì đã không nhận.",
   "words": [
    {
     "w": "Và",
     "start": 0.0,
-    "end": 0.16
+    "end": 0.68
    },
    {
-    "w": "Blim",
-    "start": 0.16,
-    "end": 0.52
-   },
-   {
-    "w": "lên",
-    "start": 0.52,
-    "end": 0.7
+    "w": "Bluym-lain",
+    "start": 0.68,
+    "end": 1.08
    },
    {
     "w": "nói",
-    "start": 0.7,
-    "end": 0.92
+    "start": 1.34,
+    "end": 1.58
    },
    {
     "w": "thẳng,",
-    "start": 0.92,
-    "end": 1.28
+    "start": 1.58,
+    "end": 1.9
    },
    {
     "w": "nhóm",
-    "start": 1.5,
-    "end": 1.78
+    "start": 2.22,
+    "end": 2.54
    },
    {
     "w": "của",
-    "start": 1.78,
-    "end": 1.94
+    "start": 2.54,
+    "end": 2.72
    },
    {
     "w": "ông",
-    "start": 1.94,
-    "end": 2.12
+    "start": 2.72,
+    "end": 2.86
    },
    {
     "w": "ấy",
-    "start": 2.12,
-    "end": 2.32
+    "start": 2.86,
+    "end": 3.06
    },
    {
     "w": "không",
-    "start": 2.32,
-    "end": 2.58
+    "start": 3.06,
+    "end": 3.32
    },
    {
     "w": "hối",
-    "start": 2.58,
-    "end": 2.78
+    "start": 3.32,
+    "end": 3.54
    },
    {
     "w": "tiếc",
-    "start": 2.78,
-    "end": 3.04
+    "start": 3.54,
+    "end": 3.8
    },
    {
     "w": "vì",
-    "start": 3.04,
-    "end": 3.26
+    "start": 3.8,
+    "end": 4.04
    },
    {
     "w": "đã",
-    "start": 3.26,
-    "end": 3.46
+    "start": 4.04,
+    "end": 4.22
    },
    {
     "w": "không",
-    "start": 3.46,
-    "end": 3.68
+    "start": 4.22,
+    "end": 4.44
    },
    {
     "w": "nhận.",
-    "start": 3.68,
-    "end": 3.94
+    "start": 4.44,
+    "end": 4.72
    }
   ]
  },
@@ -1204,218 +1269,213 @@
   "words": [
    {
     "w": "Vậy",
-    "start": 0.0,
-    "end": 0.24
+    "start": 0.15,
+    "end": 0.63
    },
    {
     "w": "đúng",
-    "start": 0.24,
-    "end": 0.46
+    "start": 0.63,
+    "end": 0.89
    },
    {
     "w": "hay",
-    "start": 0.46,
-    "end": 0.68
+    "start": 0.89,
+    "end": 1.09
    },
    {
     "w": "sai?",
-    "start": 0.68,
-    "end": 0.96
+    "start": 1.09,
+    "end": 1.45
    }
   ]
  },
  "s_015.mp3": {
-  "text": "Theo mình, nghiêng về đúng, cánh cả bộ máy ấy, cái tên la nghe khó mà đứng riêng được.",
+  "text": "Theo mình, nghiêng về đúng: gánh cả bộ máy ấy, cái tên Lang-ê khó mà đứng riêng được.",
   "words": [
    {
     "w": "Theo",
     "start": 0.0,
-    "end": 0.14
+    "end": 0.76
    },
    {
     "w": "mình,",
-    "start": 0.14,
-    "end": 0.4
+    "start": 0.76,
+    "end": 1.04
    },
    {
     "w": "nghiêng",
-    "start": 0.7,
-    "end": 0.98
-   },
-   {
-    "w": "về",
-    "start": 0.98,
-    "end": 1.14
-   },
-   {
-    "w": "đúng,",
-    "start": 1.14,
+    "start": 1.2,
     "end": 1.38
    },
    {
-    "w": "cánh",
-    "start": 1.76,
-    "end": 1.9
+    "w": "về",
+    "start": 1.38,
+    "end": 1.6
+   },
+   {
+    "w": "đúng:",
+    "start": 1.6,
+    "end": 1.88
+   },
+   {
+    "w": "gánh",
+    "start": 2.4,
+    "end": 2.54
    },
    {
     "w": "cả",
-    "start": 1.9,
-    "end": 2.06
+    "start": 2.54,
+    "end": 2.7
    },
    {
     "w": "bộ",
-    "start": 2.06,
-    "end": 2.28
+    "start": 2.7,
+    "end": 2.9
    },
    {
     "w": "máy",
-    "start": 2.28,
-    "end": 2.52
+    "start": 2.9,
+    "end": 3.12
    },
    {
     "w": "ấy,",
-    "start": 2.52,
-    "end": 2.74
+    "start": 3.12,
+    "end": 3.36
    },
    {
     "w": "cái",
-    "start": 3.02,
-    "end": 3.2
+    "start": 3.56,
+    "end": 3.84
    },
    {
     "w": "tên",
-    "start": 3.2,
-    "end": 3.42
+    "start": 3.84,
+    "end": 4.08
    },
    {
-    "w": "la",
-    "start": 3.42,
-    "end": 3.58
-   },
-   {
-    "w": "nghe",
-    "start": 3.58,
-    "end": 3.74
+    "w": "Lang-ê",
+    "start": 4.08,
+    "end": 4.32
    },
    {
     "w": "khó",
-    "start": 3.74,
-    "end": 4.02
+    "start": 4.52,
+    "end": 4.88
    },
    {
     "w": "mà",
-    "start": 4.02,
-    "end": 4.28
+    "start": 4.88,
+    "end": 5.08
    },
    {
     "w": "đứng",
-    "start": 4.28,
-    "end": 4.52
+    "start": 5.08,
+    "end": 5.28
    },
    {
     "w": "riêng",
-    "start": 4.52,
-    "end": 4.76
+    "start": 5.28,
+    "end": 5.54
    },
    {
     "w": "được.",
-    "start": 4.76,
-    "end": 4.86
+    "start": 5.54,
+    "end": 5.78
    }
   ]
  },
  "s_016.mp3": {
-  "text": "Nhưng nhớ là mình chỉ nghe một phía, người đang giải thích cho quyết định của chính mình.",
+  "text": "Nhưng nhớ là mình chỉ nghe một phía: người đang giải thích cho quyết định của chính mình.",
   "words": [
    {
     "w": "Nhưng",
     "start": 0.0,
-    "end": 0.2
+    "end": 0.82
    },
    {
     "w": "nhớ",
-    "start": 0.2,
-    "end": 0.42
+    "start": 0.82,
+    "end": 1.08
    },
    {
     "w": "là",
-    "start": 0.42,
-    "end": 0.58
+    "start": 1.08,
+    "end": 1.32
    },
    {
     "w": "mình",
-    "start": 0.58,
-    "end": 0.76
+    "start": 1.32,
+    "end": 1.5
    },
    {
     "w": "chỉ",
-    "start": 0.76,
-    "end": 0.96
+    "start": 1.5,
+    "end": 1.66
    },
    {
     "w": "nghe",
-    "start": 0.96,
-    "end": 1.22
+    "start": 1.66,
+    "end": 1.92
    },
    {
     "w": "một",
-    "start": 1.22,
-    "end": 1.4
+    "start": 1.92,
+    "end": 2.14
    },
    {
-    "w": "phía,",
-    "start": 1.4,
-    "end": 1.72
+    "w": "phía:",
+    "start": 2.14,
+    "end": 2.46
    },
    {
     "w": "người",
-    "start": 1.92,
-    "end": 2.24
+    "start": 2.82,
+    "end": 3.08
    },
    {
     "w": "đang",
-    "start": 2.24,
-    "end": 2.44
-   },
-   {
-    "w": "giải",
-    "start": 2.44,
-    "end": 2.66
-   },
-   {
-    "w": "thích",
-    "start": 2.66,
-    "end": 2.82
-   },
-   {
-    "w": "cho",
-    "start": 2.82,
-    "end": 3.0
-   },
-   {
-    "w": "quyết",
-    "start": 3.0,
+    "start": 3.08,
     "end": 3.24
    },
    {
-    "w": "định",
+    "w": "giải",
     "start": 3.24,
-    "end": 3.4
+    "end": 3.5
+   },
+   {
+    "w": "thích",
+    "start": 3.5,
+    "end": 3.7
+   },
+   {
+    "w": "cho",
+    "start": 3.7,
+    "end": 3.94
+   },
+   {
+    "w": "quyết",
+    "start": 3.94,
+    "end": 4.18
+   },
+   {
+    "w": "định",
+    "start": 4.18,
+    "end": 4.34
    },
    {
     "w": "của",
-    "start": 3.4,
-    "end": 3.64
+    "start": 4.34,
+    "end": 4.52
    },
    {
     "w": "chính",
-    "start": 3.64,
-    "end": 3.82
+    "start": 4.52,
+    "end": 4.72
    },
    {
     "w": "mình.",
-    "start": 3.82,
-    "end": 4.02
+    "start": 4.72,
+    "end": 5.02
    }
   ]
  },
@@ -1425,62 +1485,62 @@
    {
     "w": "Còn",
     "start": 0.0,
-    "end": 0.18
+    "end": 0.64
    },
    {
     "w": "những",
-    "start": 0.18,
-    "end": 0.32
+    "start": 0.64,
+    "end": 0.78
    },
    {
     "w": "người",
-    "start": 0.32,
-    "end": 0.6
+    "start": 0.78,
+    "end": 1.02
    },
    {
     "w": "ở",
-    "start": 0.6,
-    "end": 0.8
+    "start": 1.02,
+    "end": 1.22
    },
    {
     "w": "nhà",
-    "start": 0.8,
-    "end": 1.0
+    "start": 1.22,
+    "end": 1.4
    },
    {
     "w": "máy,",
-    "start": 1.0,
-    "end": 1.36
+    "start": 1.4,
+    "end": 1.7
    },
    {
     "w": "mình",
-    "start": 1.54,
-    "end": 1.86
+    "start": 1.98,
+    "end": 2.06
    },
    {
     "w": "chưa",
-    "start": 1.86,
-    "end": 2.08
+    "start": 2.06,
+    "end": 2.3
    },
    {
     "w": "nghe",
-    "start": 2.08,
-    "end": 2.36
+    "start": 2.3,
+    "end": 2.54
    },
    {
     "w": "được",
-    "start": 2.36,
-    "end": 2.58
+    "start": 2.54,
+    "end": 2.74
    },
    {
     "w": "lời",
-    "start": 2.58,
-    "end": 2.82
+    "start": 2.74,
+    "end": 2.94
    },
    {
     "w": "nào.",
-    "start": 2.82,
-    "end": 3.02
+    "start": 2.94,
+    "end": 3.24
    }
   ]
  },
@@ -1489,593 +1549,598 @@
   "words": [
    {
     "w": "Vậy",
-    "start": 0.0,
-    "end": 0.26
+    "start": 0.15,
+    "end": 0.63
    },
    {
     "w": "ai",
-    "start": 0.26,
-    "end": 0.5
+    "start": 0.63,
+    "end": 0.93
    },
    {
     "w": "dựng",
-    "start": 0.5,
-    "end": 0.8
+    "start": 0.93,
+    "end": 1.11
    },
    {
     "w": "lại",
-    "start": 0.8,
-    "end": 1.0
+    "start": 1.11,
+    "end": 1.31
    },
    {
     "w": "hãng?",
-    "start": 1.0,
-    "end": 1.34
+    "start": 1.31,
+    "end": 1.69
    }
   ]
  },
  "s_019.mp3": {
-  "text": "Ngày 7 tháng 12 năm 1990, Vanter Lange, người từng bỏ Glacchuter chạy sang miền Tây, đăng ký lại hãng với tên Lange U Rừng GmbH.",
+  "text": "Ngày bảy tháng mười hai năm một nghìn chín trăm chín mươi, Van-tơ Lang-ê, người từng bỏ Glat-shu-tơ chạy sang miền Tây, đăng ký lại hãng với tên Lang-ê U-rần Ghê-em-bê-ha.",
   "words": [
    {
     "w": "Ngày",
-    "start": 0.0,
-    "end": 0.16
+    "start": 0.15,
+    "end": 0.63
    },
    {
-    "w": "7",
-    "start": 0.16,
-    "end": 0.34
+    "w": "bảy",
+    "start": 0.63,
+    "end": 0.83
    },
    {
     "w": "tháng",
-    "start": 0.34,
-    "end": 0.54
+    "start": 0.83,
+    "end": 1.05
    },
    {
-    "w": "12",
-    "start": 0.54,
-    "end": 0.84
+    "w": "mười",
+    "start": 1.05,
+    "end": 1.43
+   },
+   {
+    "w": "hai",
+    "start": 1.05,
+    "end": 1.43
    },
    {
     "w": "năm",
-    "start": 0.84,
-    "end": 1.1
+    "start": 1.43,
+    "end": 1.77
    },
    {
-    "w": "1990,",
-    "start": 1.1,
-    "end": 1.88
+    "w": "một",
+    "start": 1.77,
+    "end": 2.73
    },
    {
-    "w": "Vanter",
-    "start": 2.62,
-    "end": 2.92
+    "w": "nghìn",
+    "start": 1.77,
+    "end": 2.73
    },
    {
-    "w": "Lange,",
-    "start": 2.92,
-    "end": 3.24
+    "w": "chín",
+    "start": 3.69,
+    "end": 4.03
+   },
+   {
+    "w": "trăm",
+    "start": 3.69,
+    "end": 4.03
+   },
+   {
+    "w": "chín",
+    "start": 4.03,
+    "end": 4.31
+   },
+   {
+    "w": "mươi,",
+    "start": 4.03,
+    "end": 4.31
+   },
+   {
+    "w": "Van-tơ",
+    "start": 4.31,
+    "end": 4.57
+   },
+   {
+    "w": "Lang-ê,",
+    "start": 4.31,
+    "end": 4.57
    },
    {
     "w": "người",
-    "start": 3.56,
-    "end": 3.82
+    "start": 4.89,
+    "end": 5.15
    },
    {
     "w": "từng",
-    "start": 3.82,
-    "end": 4.06
+    "start": 5.15,
+    "end": 5.39
    },
    {
     "w": "bỏ",
-    "start": 4.06,
-    "end": 4.26
+    "start": 5.39,
+    "end": 5.59
    },
    {
-    "w": "Glacchuter",
-    "start": 4.26,
-    "end": 4.84
+    "w": "Glat-shu-tơ",
+    "start": 5.59,
+    "end": 5.91
    },
    {
     "w": "chạy",
-    "start": 4.84,
-    "end": 5.2
+    "start": 6.43,
+    "end": 6.73
    },
    {
     "w": "sang",
-    "start": 5.2,
-    "end": 5.36
+    "start": 6.73,
+    "end": 6.95
    },
    {
     "w": "miền",
-    "start": 5.36,
-    "end": 5.6
+    "start": 6.95,
+    "end": 7.19
    },
    {
     "w": "Tây,",
-    "start": 5.6,
-    "end": 5.84
+    "start": 7.19,
+    "end": 7.49
    },
    {
     "w": "đăng",
-    "start": 6.22,
-    "end": 6.38
+    "start": 7.49,
+    "end": 8.17
    },
    {
     "w": "ký",
-    "start": 6.38,
-    "end": 6.52
+    "start": 8.17,
+    "end": 8.33
    },
    {
     "w": "lại",
-    "start": 6.52,
-    "end": 6.7
+    "start": 8.33,
+    "end": 8.49
    },
    {
     "w": "hãng",
-    "start": 6.7,
-    "end": 6.94
+    "start": 8.49,
+    "end": 8.85
    },
    {
     "w": "với",
-    "start": 6.94,
-    "end": 7.14
+    "start": 8.85,
+    "end": 9.11
    },
    {
     "w": "tên",
-    "start": 7.14,
-    "end": 7.42
+    "start": 9.11,
+    "end": 9.43
    },
    {
-    "w": "Lange",
-    "start": 7.42,
-    "end": 7.74
+    "w": "Lang-ê",
+    "start": 9.43,
+    "end": 10.03
    },
    {
-    "w": "U",
-    "start": 7.74,
-    "end": 7.9
+    "w": "U-rần",
+    "start": 10.03,
+    "end": 10.29
    },
    {
-    "w": "Rừng",
-    "start": 7.9,
-    "end": 8.14
-   },
-   {
-    "w": "GmbH.",
-    "start": 8.14,
-    "end": 8.88
+    "w": "Ghê-em-bê-ha.",
+    "start": 10.65,
+    "end": 10.91
    }
   ]
  },
  "s_020.mp3": {
-  "text": "Glimlên nói động lực ban đầu của ông ấy là cảm xúc khá yêu nước.",
+  "text": "Bluym-lain nói động lực ban đầu của ông và của Lang-ê là cảm xúc khá yêu nước.",
   "words": [
    {
-    "w": "Glimlên",
-    "start": 0.0,
-    "end": 0.46
+    "w": "Bluym-lain",
+    "start": 0.15,
+    "end": 0.63
    },
    {
     "w": "nói",
-    "start": 0.46,
-    "end": 0.7
+    "start": 0.87,
+    "end": 1.27
    },
    {
     "w": "động",
-    "start": 0.7,
-    "end": 0.88
+    "start": 1.27,
+    "end": 1.79
    },
    {
     "w": "lực",
-    "start": 0.88,
-    "end": 1.06
+    "start": 1.79,
+    "end": 1.97
    },
    {
     "w": "ban",
-    "start": 1.06,
-    "end": 1.26
+    "start": 1.97,
+    "end": 2.17
    },
    {
     "w": "đầu",
-    "start": 1.26,
-    "end": 1.46
+    "start": 2.17,
+    "end": 2.35
    },
    {
     "w": "của",
-    "start": 1.46,
-    "end": 1.64
+    "start": 2.35,
+    "end": 2.53
    },
    {
     "w": "ông",
-    "start": 1.64,
-    "end": 1.84
+    "start": 2.53,
+    "end": 2.75
    },
    {
-    "w": "ấy",
-    "start": 1.84,
-    "end": 2.04
+    "w": "và",
+    "start": 2.75,
+    "end": 3.03
+   },
+   {
+    "w": "của",
+    "start": 3.03,
+    "end": 3.23
+   },
+   {
+    "w": "Lang-ê",
+    "start": 3.23,
+    "end": 3.51
    },
    {
     "w": "là",
-    "start": 2.04,
-    "end": 2.28
+    "start": 3.73,
+    "end": 4.25
    },
    {
     "w": "cảm",
-    "start": 2.28,
-    "end": 2.5
+    "start": 4.25,
+    "end": 4.49
    },
    {
     "w": "xúc",
-    "start": 2.5,
-    "end": 2.7
+    "start": 4.49,
+    "end": 4.79
    },
    {
     "w": "khá",
-    "start": 2.7,
-    "end": 2.98
+    "start": 4.79,
+    "end": 5.11
    },
    {
     "w": "yêu",
-    "start": 2.98,
-    "end": 3.2
+    "start": 5.11,
+    "end": 5.33
    },
    {
     "w": "nước.",
-    "start": 3.2,
-    "end": 3.34
+    "start": 5.33,
+    "end": 5.61
    }
   ]
  },
  "s_021.mp3": {
-  "text": "Glimlên còn nói thương hiệu như la nghe gắn với tinh thần tập thể của cả một vùng.",
+  "text": "Bluym-lain còn nói thương hiệu như Lang-ê gắn với tinh thần tập thể của cả một vùng.",
   "words": [
    {
-    "w": "Glimlên",
+    "w": "Bluym-lain",
     "start": 0.0,
-    "end": 0.48
+    "end": 0.84
    },
    {
     "w": "còn",
-    "start": 0.48,
-    "end": 0.74
+    "start": 1.18,
+    "end": 1.38
    },
    {
     "w": "nói",
-    "start": 0.74,
-    "end": 0.92
+    "start": 1.38,
+    "end": 1.74
    },
    {
     "w": "thương",
-    "start": 0.92,
-    "end": 1.12
+    "start": 1.74,
+    "end": 2.3
    },
    {
     "w": "hiệu",
-    "start": 1.12,
-    "end": 1.34
+    "start": 2.3,
+    "end": 2.54
    },
    {
     "w": "như",
-    "start": 1.34,
-    "end": 1.54
+    "start": 2.54,
+    "end": 2.74
    },
    {
-    "w": "la",
-    "start": 1.54,
-    "end": 1.7
-   },
-   {
-    "w": "nghe",
-    "start": 1.7,
-    "end": 1.88
-   },
-   {
-    "w": "gắn",
-    "start": 1.88,
-    "end": 2.12
-   },
-   {
-    "w": "với",
-    "start": 2.12,
-    "end": 2.38
-   },
-   {
-    "w": "tinh",
-    "start": 2.38,
-    "end": 2.6
-   },
-   {
-    "w": "thần",
-    "start": 2.6,
-    "end": 2.78
-   },
-   {
-    "w": "tập",
-    "start": 2.78,
+    "w": "Lang-ê",
+    "start": 2.74,
     "end": 2.98
    },
    {
-    "w": "thể",
+    "w": "gắn",
     "start": 2.98,
-    "end": 3.2
+    "end": 3.26
+   },
+   {
+    "w": "với",
+    "start": 3.56,
+    "end": 3.74
+   },
+   {
+    "w": "tinh",
+    "start": 3.74,
+    "end": 3.94
+   },
+   {
+    "w": "thần",
+    "start": 3.94,
+    "end": 4.14
+   },
+   {
+    "w": "tập",
+    "start": 4.14,
+    "end": 4.38
+   },
+   {
+    "w": "thể",
+    "start": 4.38,
+    "end": 4.6
    },
    {
     "w": "của",
-    "start": 3.2,
-    "end": 3.42
+    "start": 4.6,
+    "end": 4.88
    },
    {
     "w": "cả",
-    "start": 3.42,
-    "end": 3.64
+    "start": 4.88,
+    "end": 5.08
    },
    {
     "w": "một",
-    "start": 3.64,
-    "end": 3.86
+    "start": 5.08,
+    "end": 5.3
    },
    {
     "w": "vùng.",
-    "start": 3.86,
-    "end": 4.06
+    "start": 5.3,
+    "end": 5.58
    }
   ]
  },
  "s_022.mp3": {
-  "text": "Cả hai ý này đều chỉ có từ Blim lên, chưa có người thứ hai xác nhận.",
+  "text": "Cả hai ý này đều chỉ có từ Bluym-lain, chưa có người thứ hai xác nhận.",
   "words": [
    {
     "w": "Cả",
     "start": 0.0,
-    "end": 0.18
+    "end": 0.8
    },
    {
     "w": "hai",
-    "start": 0.18,
-    "end": 0.34
+    "start": 0.8,
+    "end": 0.98
    },
    {
     "w": "ý",
-    "start": 0.34,
-    "end": 0.54
+    "start": 0.98,
+    "end": 1.18
    },
    {
     "w": "này",
-    "start": 0.54,
-    "end": 0.74
-   },
-   {
-    "w": "đều",
-    "start": 0.74,
-    "end": 1.02
-   },
-   {
-    "w": "chỉ",
-    "start": 1.02,
-    "end": 1.16
-   },
-   {
-    "w": "có",
-    "start": 1.16,
+    "start": 1.18,
     "end": 1.4
    },
    {
-    "w": "từ",
+    "w": "đều",
     "start": 1.4,
-    "end": 1.62
+    "end": 1.74
    },
    {
-    "w": "Blim",
-    "start": 1.62,
-    "end": 1.98
-   },
-   {
-    "w": "lên,",
-    "start": 1.98,
-    "end": 2.18
-   },
-   {
-    "w": "chưa",
-    "start": 2.42,
-    "end": 2.7
+    "w": "chỉ",
+    "start": 1.74,
+    "end": 1.88
    },
    {
     "w": "có",
-    "start": 2.7,
-    "end": 2.92
+    "start": 1.88,
+    "end": 2.16
+   },
+   {
+    "w": "từ",
+    "start": 2.16,
+    "end": 2.44
+   },
+   {
+    "w": "Bluym-lain,",
+    "start": 2.44,
+    "end": 2.84
+   },
+   {
+    "w": "chưa",
+    "start": 3.32,
+    "end": 3.7
+   },
+   {
+    "w": "có",
+    "start": 3.7,
+    "end": 3.9
    },
    {
     "w": "người",
-    "start": 2.92,
-    "end": 3.06
+    "start": 3.9,
+    "end": 4.12
    },
    {
     "w": "thứ",
-    "start": 3.06,
-    "end": 3.28
+    "start": 4.12,
+    "end": 4.3
    },
    {
     "w": "hai",
-    "start": 3.28,
-    "end": 3.54
+    "start": 4.3,
+    "end": 4.58
    },
    {
     "w": "xác",
-    "start": 3.54,
-    "end": 3.8
+    "start": 4.58,
+    "end": 4.88
    },
    {
     "w": "nhận.",
-    "start": 3.8,
-    "end": 4.02
+    "start": 4.88,
+    "end": 5.12
    }
   ]
  },
  "s_023.mp3": {
-  "text": "Địa chỉ đầu tiên của hãng là nhà riêng của một người bạn học tiểu học của Lan E.",
+  "text": "Địa chỉ đầu tiên của hãng là nhà riêng của một người bạn học tiểu học của Lang-ê.",
   "words": [
    {
     "w": "Địa",
     "start": 0.0,
-    "end": 0.22
+    "end": 0.92
    },
    {
     "w": "chỉ",
-    "start": 0.22,
-    "end": 0.36
+    "start": 0.92,
+    "end": 1.04
    },
    {
     "w": "đầu",
-    "start": 0.36,
-    "end": 0.58
+    "start": 1.04,
+    "end": 1.28
    },
    {
     "w": "tiên",
-    "start": 0.58,
-    "end": 0.82
+    "start": 1.28,
+    "end": 1.54
    },
    {
     "w": "của",
-    "start": 0.82,
-    "end": 0.98
+    "start": 1.54,
+    "end": 1.72
    },
    {
     "w": "hãng",
-    "start": 0.98,
-    "end": 1.24
+    "start": 1.72,
+    "end": 2.06
    },
    {
     "w": "là",
-    "start": 1.24,
-    "end": 1.4
+    "start": 2.06,
+    "end": 2.5
    },
    {
     "w": "nhà",
-    "start": 1.4,
-    "end": 1.6
+    "start": 2.5,
+    "end": 2.7
    },
    {
     "w": "riêng",
-    "start": 1.6,
-    "end": 1.9
-   },
-   {
-    "w": "của",
-    "start": 1.9,
-    "end": 2.04
-   },
-   {
-    "w": "một",
-    "start": 2.04,
-    "end": 2.22
-   },
-   {
-    "w": "người",
-    "start": 2.22,
-    "end": 2.38
-   },
-   {
-    "w": "bạn",
-    "start": 2.38,
-    "end": 2.6
-   },
-   {
-    "w": "học",
-    "start": 2.6,
-    "end": 2.76
-   },
-   {
-    "w": "tiểu",
-    "start": 2.76,
+    "start": 2.7,
     "end": 3.02
    },
    {
-    "w": "học",
+    "w": "của",
     "start": 3.02,
-    "end": 3.18
+    "end": 3.2
+   },
+   {
+    "w": "một",
+    "start": 3.2,
+    "end": 3.36
+   },
+   {
+    "w": "người",
+    "start": 3.36,
+    "end": 3.56
+   },
+   {
+    "w": "bạn",
+    "start": 3.56,
+    "end": 3.76
+   },
+   {
+    "w": "học",
+    "start": 3.76,
+    "end": 3.98
+   },
+   {
+    "w": "tiểu",
+    "start": 3.98,
+    "end": 4.22
+   },
+   {
+    "w": "học",
+    "start": 4.22,
+    "end": 4.42
    },
    {
     "w": "của",
-    "start": 3.18,
-    "end": 3.42
+    "start": 4.42,
+    "end": 4.66
    },
    {
-    "w": "Lan",
-    "start": 3.42,
-    "end": 3.64
-   },
-   {
-    "w": "E.",
-    "start": 3.64,
-    "end": 3.82
+    "w": "Lang-ê.",
+    "start": 4.66,
+    "end": 4.94
    }
   ]
  },
  "s_024.mp3": {
-  "text": "Cả la nghe lẫn bơ liêm lên đều kể chi tiết này.",
+  "text": "Cả Lang-ê lẫn Bluym-lain đều kể chi tiết này.",
   "words": [
    {
     "w": "Cả",
-    "start": 0.0,
-    "end": 0.2
+    "start": 0.13,
+    "end": 1.03
    },
    {
-    "w": "la",
-    "start": 0.2,
-    "end": 0.36
-   },
-   {
-    "w": "nghe",
-    "start": 0.36,
-    "end": 0.56
+    "w": "Lang-ê",
+    "start": 1.03,
+    "end": 1.27
    },
    {
     "w": "lẫn",
-    "start": 0.56,
-    "end": 0.78
+    "start": 1.51,
+    "end": 1.83
    },
    {
-    "w": "bơ",
-    "start": 0.78,
-    "end": 1.02
-   },
-   {
-    "w": "liêm",
-    "start": 1.02,
-    "end": 1.16
-   },
-   {
-    "w": "lên",
-    "start": 1.16,
-    "end": 1.38
+    "w": "Bluym-lain",
+    "start": 1.83,
+    "end": 2.15
    },
    {
     "w": "đều",
-    "start": 1.38,
-    "end": 1.78
+    "start": 2.43,
+    "end": 2.97
    },
    {
     "w": "kể",
-    "start": 1.78,
-    "end": 2.0
+    "start": 2.97,
+    "end": 3.17
    },
    {
     "w": "chi",
-    "start": 2.0,
-    "end": 2.18
+    "start": 3.17,
+    "end": 3.37
    },
    {
     "w": "tiết",
-    "start": 2.18,
-    "end": 2.44
+    "start": 3.37,
+    "end": 3.61
    },
    {
     "w": "này.",
-    "start": 2.44,
-    "end": 2.62
+    "start": 3.61,
+    "end": 3.85
    }
   ]
  },
@@ -2085,447 +2150,442 @@
    {
     "w": "Một",
     "start": 0.0,
-    "end": 0.2
+    "end": 0.82
    },
    {
     "w": "hãng",
-    "start": 0.2,
-    "end": 0.44
+    "start": 0.82,
+    "end": 1.04
    },
    {
     "w": "đồng",
-    "start": 0.44,
-    "end": 0.6
+    "start": 1.04,
+    "end": 1.2
    },
    {
     "w": "hồ",
-    "start": 0.6,
-    "end": 0.8
+    "start": 1.2,
+    "end": 1.42
    },
    {
     "w": "cả",
-    "start": 0.8,
-    "end": 1.0
+    "start": 1.42,
+    "end": 1.66
    },
    {
     "w": "trăm",
-    "start": 1.0,
-    "end": 1.26
+    "start": 1.66,
+    "end": 1.92
    },
    {
     "w": "năm",
-    "start": 1.26,
-    "end": 1.4
+    "start": 1.92,
+    "end": 2.08
    },
    {
     "w": "tuổi,",
-    "start": 1.4,
-    "end": 1.74
+    "start": 2.08,
+    "end": 2.4
    },
    {
     "w": "mở",
-    "start": 1.92,
-    "end": 2.24
+    "start": 2.4,
+    "end": 2.94
    },
    {
     "w": "lại",
-    "start": 2.24,
-    "end": 2.48
+    "start": 2.94,
+    "end": 3.16
    },
    {
     "w": "ở",
-    "start": 2.48,
-    "end": 2.7
+    "start": 3.16,
+    "end": 3.36
    },
    {
     "w": "địa",
-    "start": 2.7,
-    "end": 2.88
+    "start": 3.36,
+    "end": 3.58
    },
    {
     "w": "chỉ",
-    "start": 2.88,
-    "end": 3.04
+    "start": 3.58,
+    "end": 3.74
    },
    {
     "w": "nhà",
-    "start": 3.04,
-    "end": 3.28
+    "start": 3.74,
+    "end": 4.06
    },
    {
     "w": "bạn",
-    "start": 3.28,
-    "end": 3.54
+    "start": 4.06,
+    "end": 4.28
    },
    {
     "w": "học",
-    "start": 3.54,
-    "end": 3.7
+    "start": 4.28,
+    "end": 4.46
    },
    {
     "w": "cũ.",
-    "start": 3.7,
-    "end": 3.98
+    "start": 4.46,
+    "end": 4.78
    }
   ]
  },
  "s_026.mp3": {
-  "text": "Hãng nói họ bắt đầu từ số 0.",
+  "text": "Hãng nói họ bắt đầu từ số không.",
   "words": [
    {
     "w": "Hãng",
-    "start": 0.0,
-    "end": 0.22
+    "start": 0.15,
+    "end": 0.63
    },
    {
     "w": "nói",
-    "start": 0.22,
-    "end": 0.38
+    "start": 0.63,
+    "end": 0.87
    },
    {
     "w": "họ",
-    "start": 0.38,
-    "end": 0.64
+    "start": 0.87,
+    "end": 1.09
    },
    {
     "w": "bắt",
-    "start": 0.64,
-    "end": 0.88
+    "start": 1.09,
+    "end": 1.29
    },
    {
     "w": "đầu",
-    "start": 0.88,
-    "end": 1.1
+    "start": 1.29,
+    "end": 1.49
    },
    {
     "w": "từ",
-    "start": 1.1,
-    "end": 1.32
+    "start": 1.49,
+    "end": 1.69
    },
    {
     "w": "số",
-    "start": 1.32,
-    "end": 1.62
+    "start": 1.69,
+    "end": 1.97
    },
    {
-    "w": "0.",
-    "start": 1.62,
-    "end": 1.8
+    "w": "không.",
+    "start": 1.97,
+    "end": 2.25
    }
   ]
  },
  "s_027.mp3": {
-  "text": "Theo lời La Nghê, lúc ấy không có đồng hồ nào để làm và bán, không nhân viên, không nhà xưởng, không máy móc.",
+  "text": "Theo lời Lang-ê, lúc ấy không có đồng hồ nào để làm và bán, không nhân viên, không nhà xưởng, không máy móc.",
   "words": [
    {
     "w": "Theo",
     "start": 0.0,
-    "end": 0.12
+    "end": 0.66
    },
    {
     "w": "lời",
-    "start": 0.12,
-    "end": 0.36
+    "start": 0.66,
+    "end": 0.98
    },
    {
-    "w": "La",
-    "start": 0.36,
-    "end": 0.54
-   },
-   {
-    "w": "Nghê,",
-    "start": 0.54,
-    "end": 0.82
+    "w": "Lang-ê,",
+    "start": 0.98,
+    "end": 1.26
    },
    {
     "w": "lúc",
-    "start": 1.04,
-    "end": 1.32
+    "start": 1.86,
+    "end": 2.1
    },
    {
     "w": "ấy",
-    "start": 1.32,
-    "end": 1.48
+    "start": 2.1,
+    "end": 2.3
    },
    {
     "w": "không",
-    "start": 1.48,
-    "end": 1.68
+    "start": 2.3,
+    "end": 2.56
    },
    {
     "w": "có",
-    "start": 1.68,
-    "end": 1.9
+    "start": 2.56,
+    "end": 2.78
    },
    {
     "w": "đồng",
-    "start": 1.9,
-    "end": 2.06
+    "start": 2.78,
+    "end": 3.0
    },
    {
     "w": "hồ",
-    "start": 2.06,
-    "end": 2.24
+    "start": 3.0,
+    "end": 3.16
    },
    {
     "w": "nào",
-    "start": 2.24,
-    "end": 2.46
+    "start": 3.16,
+    "end": 3.4
    },
    {
     "w": "để",
-    "start": 2.46,
-    "end": 2.66
+    "start": 3.4,
+    "end": 3.62
    },
    {
     "w": "làm",
-    "start": 2.66,
-    "end": 2.92
+    "start": 3.62,
+    "end": 3.92
    },
    {
     "w": "và",
-    "start": 2.92,
-    "end": 3.1
+    "start": 3.92,
+    "end": 4.12
    },
    {
     "w": "bán,",
-    "start": 3.1,
-    "end": 3.38
+    "start": 4.12,
+    "end": 4.42
    },
    {
     "w": "không",
-    "start": 3.7,
-    "end": 3.86
+    "start": 4.42,
+    "end": 5.06
    },
    {
     "w": "nhân",
-    "start": 3.86,
-    "end": 4.02
+    "start": 5.06,
+    "end": 5.26
    },
    {
     "w": "viên,",
-    "start": 4.02,
-    "end": 4.32
+    "start": 5.26,
+    "end": 5.58
    },
    {
     "w": "không",
-    "start": 4.56,
-    "end": 4.76
+    "start": 5.86,
+    "end": 6.12
    },
    {
     "w": "nhà",
-    "start": 4.76,
-    "end": 4.96
+    "start": 6.12,
+    "end": 6.32
    },
    {
     "w": "xưởng,",
-    "start": 4.96,
-    "end": 5.24
+    "start": 6.32,
+    "end": 6.62
    },
    {
     "w": "không",
-    "start": 5.6,
-    "end": 5.74
+    "start": 6.92,
+    "end": 7.08
    },
    {
     "w": "máy",
-    "start": 5.74,
-    "end": 5.98
+    "start": 7.08,
+    "end": 7.32
    },
    {
     "w": "móc.",
-    "start": 5.98,
-    "end": 6.12
+    "start": 7.32,
+    "end": 7.58
    }
   ]
  },
  "s_028.mp3": {
-  "text": "Chỉ có một tầm nhìn, những chiếc đồng hồ tốt nhất thế giới.",
+  "text": "Chỉ có một tầm nhìn: những chiếc đồng hồ tốt nhất thế giới.",
   "words": [
    {
     "w": "Chỉ",
     "start": 0.0,
-    "end": 0.16
-   },
-   {
-    "w": "có",
-    "start": 0.16,
-    "end": 0.34
-   },
-   {
-    "w": "một",
-    "start": 0.34,
-    "end": 0.56
-   },
-   {
-    "w": "tầm",
-    "start": 0.56,
-    "end": 0.8
-   },
-   {
-    "w": "nhìn,",
-    "start": 0.8,
-    "end": 1.04
-   },
-   {
-    "w": "những",
-    "start": 1.26,
-    "end": 1.56
-   },
-   {
-    "w": "chiếc",
-    "start": 1.56,
-    "end": 1.84
-   },
-   {
-    "w": "đồng",
-    "start": 1.84,
-    "end": 1.98
-   },
-   {
-    "w": "hồ",
-    "start": 1.98,
-    "end": 2.2
-   },
-   {
-    "w": "tốt",
-    "start": 2.2,
-    "end": 2.44
-   },
-   {
-    "w": "nhất",
-    "start": 2.44,
-    "end": 2.64
-   },
-   {
-    "w": "thế",
-    "start": 2.64,
-    "end": 2.82
-   },
-   {
-    "w": "giới.",
-    "start": 2.82,
-    "end": 3.08
-   }
-  ]
- },
- "s_029.mp3": {
-  "text": "Nhưng cũng chính Blimlen nói nhóm đồng hồ ý góp vốn bằng một đợt tăng vốn lớn và nắm đa số công ty.",
-  "words": [
-   {
-    "w": "Nhưng",
-    "start": 0.0,
-    "end": 0.22
-   },
-   {
-    "w": "cũng",
-    "start": 0.22,
-    "end": 0.4
-   },
-   {
-    "w": "chính",
-    "start": 0.4,
     "end": 0.62
    },
    {
-    "w": "Blimlen",
+    "w": "có",
     "start": 0.62,
-    "end": 1.06
+    "end": 0.76
    },
    {
-    "w": "nói",
-    "start": 1.06,
-    "end": 1.34
+    "w": "một",
+    "start": 0.76,
+    "end": 0.96
    },
    {
-    "w": "nhóm",
-    "start": 1.34,
-    "end": 1.58
+    "w": "tầm",
+    "start": 0.96,
+    "end": 1.2
+   },
+   {
+    "w": "nhìn:",
+    "start": 1.2,
+    "end": 1.52
+   },
+   {
+    "w": "những",
+    "start": 1.74,
+    "end": 2.06
+   },
+   {
+    "w": "chiếc",
+    "start": 2.06,
+    "end": 2.28
    },
    {
     "w": "đồng",
-    "start": 1.58,
-    "end": 1.78
-   },
-   {
-    "w": "hồ",
-    "start": 1.78,
-    "end": 2.02
-   },
-   {
-    "w": "ý",
-    "start": 2.02,
-    "end": 2.18
-   },
-   {
-    "w": "góp",
-    "start": 2.18,
+    "start": 2.28,
     "end": 2.48
    },
    {
-    "w": "vốn",
+    "w": "hồ",
     "start": 2.48,
     "end": 2.7
    },
    {
-    "w": "bằng",
+    "w": "tốt",
     "start": 2.7,
-    "end": 2.92
-   },
-   {
-    "w": "một",
-    "start": 2.92,
     "end": 3.04
    },
    {
-    "w": "đợt",
+    "w": "nhất",
     "start": 3.04,
-    "end": 3.3
+    "end": 3.22
    },
    {
-    "w": "tăng",
-    "start": 3.3,
+    "w": "thế",
+    "start": 3.22,
     "end": 3.46
    },
    {
-    "w": "vốn",
+    "w": "giới.",
     "start": 3.46,
-    "end": 3.68
+    "end": 3.82
+   }
+  ]
+ },
+ "s_029.mp3": {
+  "text": "Nhưng cũng chính Bluym-lain nói nhóm đồng hồ ấy góp vốn bằng một đợt tăng vốn lớn, và nắm đa số công ty.",
+  "words": [
+   {
+    "w": "Nhưng",
+    "start": 0.15,
+    "end": 0.63
    },
    {
-    "w": "lớn",
-    "start": 3.68,
-    "end": 4.02
+    "w": "cũng",
+    "start": 0.63,
+    "end": 0.79
+   },
+   {
+    "w": "chính",
+    "start": 0.79,
+    "end": 1.07
+   },
+   {
+    "w": "Bluym-lain",
+    "start": 1.07,
+    "end": 1.43
+   },
+   {
+    "w": "nói",
+    "start": 1.71,
+    "end": 2.07
+   },
+   {
+    "w": "nhóm",
+    "start": 2.07,
+    "end": 2.67
+   },
+   {
+    "w": "đồng",
+    "start": 2.67,
+    "end": 2.89
+   },
+   {
+    "w": "hồ",
+    "start": 2.89,
+    "end": 3.05
+   },
+   {
+    "w": "ấy",
+    "start": 3.05,
+    "end": 3.25
+   },
+   {
+    "w": "góp",
+    "start": 3.25,
+    "end": 3.47
+   },
+   {
+    "w": "vốn",
+    "start": 3.47,
+    "end": 3.73
+   },
+   {
+    "w": "bằng",
+    "start": 3.73,
+    "end": 4.01
+   },
+   {
+    "w": "một",
+    "start": 4.01,
+    "end": 4.17
+   },
+   {
+    "w": "đợt",
+    "start": 4.17,
+    "end": 4.43
+   },
+   {
+    "w": "tăng",
+    "start": 4.43,
+    "end": 4.63
+   },
+   {
+    "w": "vốn",
+    "start": 4.63,
+    "end": 4.87
+   },
+   {
+    "w": "lớn,",
+    "start": 4.87,
+    "end": 5.21
    },
    {
     "w": "và",
-    "start": 4.02,
-    "end": 4.42
+    "start": 5.21,
+    "end": 5.71
    },
    {
     "w": "nắm",
-    "start": 4.42,
-    "end": 4.64
+    "start": 5.71,
+    "end": 5.99
    },
    {
     "w": "đa",
-    "start": 4.64,
-    "end": 4.82
+    "start": 5.99,
+    "end": 6.21
    },
    {
     "w": "số",
-    "start": 4.82,
-    "end": 5.08
+    "start": 6.21,
+    "end": 6.45
    },
    {
     "w": "công",
-    "start": 5.08,
-    "end": 5.28
+    "start": 6.45,
+    "end": 6.69
    },
    {
     "w": "ty.",
-    "start": 5.28,
-    "end": 5.48
+    "start": 6.69,
+    "end": 6.95
    }
   ]
  },
@@ -2535,92 +2595,92 @@
    {
     "w": "Theo",
     "start": 0.0,
-    "end": 0.14
+    "end": 0.88
    },
    {
     "w": "mình,",
-    "start": 0.14,
-    "end": 0.4
+    "start": 0.88,
+    "end": 1.16
    },
    {
     "w": "nghĩa",
-    "start": 0.64,
-    "end": 1.02
+    "start": 1.16,
+    "end": 1.76
    },
    {
     "w": "là",
-    "start": 1.02,
-    "end": 1.1
+    "start": 1.76,
+    "end": 1.94
    },
    {
     "w": "hãng",
-    "start": 1.1,
-    "end": 1.32
+    "start": 1.94,
+    "end": 2.3
    },
    {
     "w": "có",
-    "start": 1.32,
-    "end": 1.46
+    "start": 2.3,
+    "end": 2.46
    },
    {
     "w": "thể",
-    "start": 1.46,
-    "end": 1.66
+    "start": 2.46,
+    "end": 2.66
    },
    {
     "w": "không",
-    "start": 1.66,
-    "end": 1.88
+    "start": 2.66,
+    "end": 2.94
    },
    {
     "w": "có",
-    "start": 1.88,
-    "end": 2.08
+    "start": 2.94,
+    "end": 3.18
    },
    {
     "w": "gì",
-    "start": 2.08,
-    "end": 2.24
-   },
-   {
-    "w": "trong",
-    "start": 2.24,
-    "end": 2.44
-   },
-   {
-    "w": "tay,",
-    "start": 2.44,
-    "end": 2.68
-   },
-   {
-    "w": "mà",
-    "start": 2.9,
-    "end": 3.2
-   },
-   {
-    "w": "vẫn",
-    "start": 3.2,
+    "start": 3.18,
     "end": 3.4
    },
    {
-    "w": "có",
+    "w": "trong",
     "start": 3.4,
     "end": 3.62
    },
    {
-    "w": "người",
+    "w": "tay,",
     "start": 3.62,
-    "end": 3.86
+    "end": 3.9
+   },
+   {
+    "w": "mà",
+    "start": 3.9,
+    "end": 4.46
+   },
+   {
+    "w": "vẫn",
+    "start": 4.46,
+    "end": 4.68
+   },
+   {
+    "w": "có",
+    "start": 4.68,
+    "end": 4.88
+   },
+   {
+    "w": "người",
+    "start": 4.88,
+    "end": 5.14
    },
    {
     "w": "đứng",
-    "start": 3.86,
-    "end": 4.08
+    "start": 5.14,
+    "end": 5.4
    },
    {
     "w": "sau.",
-    "start": 4.08,
-    "end": 4.32
+    "start": 5.4,
+    "end": 5.7
    }
   ]
  },
@@ -2630,56 +2690,6 @@
    {
     "w": "Đa",
     "start": 0.0,
-    "end": 0.2
-   },
-   {
-    "w": "số",
-    "start": 0.2,
-    "end": 0.46
-   },
-   {
-    "w": "là",
-    "start": 0.46,
-    "end": 0.72
-   },
-   {
-    "w": "bao",
-    "start": 0.72,
-    "end": 0.96
-   },
-   {
-    "w": "nhiêu?",
-    "start": 0.96,
-    "end": 1.24
-   }
-  ]
- },
- "s_032.mp3": {
-  "text": "Mình chưa tìm được con số nào đáng tin cho thời điểm ấy.",
-  "words": [
-   {
-    "w": "Mình",
-    "start": 0.0,
-    "end": 0.22
-   },
-   {
-    "w": "chưa",
-    "start": 0.22,
-    "end": 0.4
-   },
-   {
-    "w": "tìm",
-    "start": 0.4,
-    "end": 0.62
-   },
-   {
-    "w": "được",
-    "start": 0.62,
-    "end": 0.76
-   },
-   {
-    "w": "con",
-    "start": 0.76,
     "end": 1.0
    },
    {
@@ -2688,39 +2698,89 @@
     "end": 1.22
    },
    {
-    "w": "nào",
+    "w": "là",
     "start": 1.22,
-    "end": 1.46
+    "end": 1.44
+   },
+   {
+    "w": "bao",
+    "start": 1.44,
+    "end": 1.64
+   },
+   {
+    "w": "nhiêu?",
+    "start": 1.64,
+    "end": 1.96
+   }
+  ]
+ },
+ "s_032.mp3": {
+  "text": "Mình chưa tìm được con số nào đáng tin cho thời điểm ấy.",
+  "words": [
+   {
+    "w": "Mình",
+    "start": 0.12,
+    "end": 0.52
+   },
+   {
+    "w": "chưa",
+    "start": 0.52,
+    "end": 0.68
+   },
+   {
+    "w": "tìm",
+    "start": 0.68,
+    "end": 0.9
+   },
+   {
+    "w": "được",
+    "start": 0.9,
+    "end": 1.08
+   },
+   {
+    "w": "con",
+    "start": 1.08,
+    "end": 1.28
+   },
+   {
+    "w": "số",
+    "start": 1.28,
+    "end": 1.48
+   },
+   {
+    "w": "nào",
+    "start": 1.48,
+    "end": 1.72
    },
    {
     "w": "đáng",
-    "start": 1.46,
-    "end": 1.68
+    "start": 1.72,
+    "end": 2.0
    },
    {
     "w": "tin",
-    "start": 1.68,
-    "end": 1.88
+    "start": 2.0,
+    "end": 2.26
    },
    {
     "w": "cho",
-    "start": 1.88,
-    "end": 2.12
+    "start": 2.26,
+    "end": 2.54
    },
    {
     "w": "thời",
-    "start": 2.12,
-    "end": 2.34
+    "start": 2.54,
+    "end": 2.76
    },
    {
     "w": "điểm",
-    "start": 2.34,
-    "end": 2.58
+    "start": 2.76,
+    "end": 2.98
    },
    {
     "w": "ấy.",
-    "start": 2.58,
-    "end": 2.74
+    "start": 2.98,
+    "end": 3.24
    }
   ]
  },
@@ -2730,57 +2790,57 @@
    {
     "w": "Bạn",
     "start": 0.0,
-    "end": 0.22
+    "end": 0.72
    },
    {
     "w": "cứ",
-    "start": 0.22,
-    "end": 0.44
+    "start": 0.72,
+    "end": 0.9
    },
    {
     "w": "nhớ",
-    "start": 0.44,
-    "end": 0.68
+    "start": 0.9,
+    "end": 1.16
    },
    {
     "w": "câu",
-    "start": 0.68,
-    "end": 0.94
+    "start": 1.16,
+    "end": 1.42
    },
    {
     "w": "hỏi",
-    "start": 0.94,
-    "end": 1.12
+    "start": 1.42,
+    "end": 1.62
    },
    {
     "w": "này,",
-    "start": 1.12,
-    "end": 1.36
+    "start": 1.62,
+    "end": 1.88
    },
    {
     "w": "vì",
-    "start": 1.58,
-    "end": 1.86
-   },
-   {
-    "w": "mình",
-    "start": 1.86,
-    "end": 2.06
-   },
-   {
-    "w": "sẽ",
-    "start": 2.06,
+    "start": 1.88,
     "end": 2.32
    },
    {
-    "w": "quay",
+    "w": "mình",
     "start": 2.32,
     "end": 2.58
    },
    {
-    "w": "lại.",
+    "w": "sẽ",
     "start": 2.58,
-    "end": 2.78
+    "end": 2.88
+   },
+   {
+    "w": "quay",
+    "start": 2.88,
+    "end": 3.16
+   },
+   {
+    "w": "lại.",
+    "start": 3.16,
+    "end": 3.48
    }
   ]
  },
@@ -2789,78 +2849,73 @@
   "words": [
    {
     "w": "Đội",
-    "start": 0.0,
-    "end": 0.24
+    "start": 0.15,
+    "end": 0.67
    },
    {
     "w": "đầu",
-    "start": 0.24,
-    "end": 0.46
+    "start": 0.67,
+    "end": 0.87
    },
    {
     "w": "tiên",
-    "start": 0.46,
-    "end": 0.8
+    "start": 0.87,
+    "end": 1.13
    },
    {
     "w": "rất",
-    "start": 0.8,
-    "end": 1.0
+    "start": 1.13,
+    "end": 1.35
    },
    {
     "w": "nhỏ.",
-    "start": 1.0,
-    "end": 1.3
+    "start": 1.35,
+    "end": 1.71
    }
   ]
  },
  "s_035.mp3": {
-  "text": "cũng theo volume lên, chỉ khoảng một chục người.",
+  "text": "Cũng theo Bluym-lain, chỉ khoảng một chục người.",
   "words": [
    {
-    "w": "cũng",
+    "w": "Cũng",
     "start": 0.0,
-    "end": 0.14
+    "end": 0.66
    },
    {
     "w": "theo",
-    "start": 0.14,
-    "end": 0.38
+    "start": 0.66,
+    "end": 0.9
    },
    {
-    "w": "volume",
-    "start": 0.38,
-    "end": 0.76
-   },
-   {
-    "w": "lên,",
-    "start": 0.76,
-    "end": 1.0
+    "w": "Bluym-lain,",
+    "start": 0.9,
+    "end": 1.28
    },
    {
     "w": "chỉ",
-    "start": 1.24,
-    "end": 1.48
+    "start": 1.6,
+    "end": 2.1
    },
    {
     "w": "khoảng",
-    "start": 1.48,
-    "end": 1.76
+    "start": 2.1,
+    "end": 2.42
    },
    {
     "w": "một",
-    "start": 1.76,
-    "end": 1.96
+    "start": 2.42,
+    "end": 2.64
    },
    {
     "w": "chục",
-    "start": 1.96,
-    "end": 2.16
+    "start": 2.64,
+    "end": 2.84
    },
    {
     "w": "người.",
-    "start": 2.16,
-    "end": 2.4
+    "start": 2.84,
+    "end": 3.16
    }
   ]
  },
@@ -2870,67 +2925,67 @@
    {
     "w": "Một",
     "start": 0.0,
-    "end": 0.22
+    "end": 0.88
    },
    {
     "w": "chục",
-    "start": 0.22,
-    "end": 0.4
+    "start": 0.88,
+    "end": 1.06
    },
    {
     "w": "người,",
-    "start": 0.4,
-    "end": 0.68
+    "start": 1.06,
+    "end": 1.38
    },
    {
     "w": "trong",
-    "start": 0.9,
-    "end": 1.14
+    "start": 1.38,
+    "end": 1.84
    },
    {
     "w": "tay",
-    "start": 1.14,
-    "end": 1.36
+    "start": 1.84,
+    "end": 2.08
    },
    {
     "w": "chưa",
-    "start": 1.36,
-    "end": 1.56
+    "start": 2.08,
+    "end": 2.36
    },
    {
     "w": "có",
-    "start": 1.56,
-    "end": 1.8
-   },
-   {
-    "w": "chiếc",
-    "start": 1.8,
-    "end": 2.02
-   },
-   {
-    "w": "đồng",
-    "start": 2.02,
-    "end": 2.16
-   },
-   {
-    "w": "hồ",
-    "start": 2.16,
-    "end": 2.38
-   },
-   {
-    "w": "nào",
-    "start": 2.38,
+    "start": 2.36,
     "end": 2.62
    },
    {
-    "w": "để",
+    "w": "chiếc",
     "start": 2.62,
     "end": 2.82
    },
    {
-    "w": "bán.",
+    "w": "đồng",
     "start": 2.82,
-    "end": 3.08
+    "end": 2.98
+   },
+   {
+    "w": "hồ",
+    "start": 2.98,
+    "end": 3.18
+   },
+   {
+    "w": "nào",
+    "start": 3.18,
+    "end": 3.42
+   },
+   {
+    "w": "để",
+    "start": 3.42,
+    "end": 3.62
+   },
+   {
+    "w": "bán.",
+    "start": 3.62,
+    "end": 3.94
    }
   ]
  },
@@ -2940,42 +2995,42 @@
    {
     "w": "Bao",
     "start": 0.0,
-    "end": 0.2
-   },
-   {
-    "w": "giờ",
-    "start": 0.2,
-    "end": 0.42
-   },
-   {
-    "w": "hãng",
-    "start": 0.42,
     "end": 0.68
    },
    {
-    "w": "mới",
+    "w": "giờ",
     "start": 0.68,
-    "end": 0.88
+    "end": 0.96
+   },
+   {
+    "w": "hãng",
+    "start": 0.96,
+    "end": 1.28
+   },
+   {
+    "w": "mới",
+    "start": 1.28,
+    "end": 1.36
    },
    {
     "w": "có",
-    "start": 0.88,
-    "end": 1.14
+    "start": 1.36,
+    "end": 1.58
    },
    {
     "w": "chiếc",
-    "start": 1.14,
-    "end": 1.42
+    "start": 1.58,
+    "end": 1.84
    },
    {
     "w": "đầu",
-    "start": 1.42,
-    "end": 1.54
+    "start": 1.84,
+    "end": 2.02
    },
    {
     "w": "tiên?",
-    "start": 1.54,
-    "end": 1.88
+    "start": 2.02,
+    "end": 2.32
    }
   ]
  }

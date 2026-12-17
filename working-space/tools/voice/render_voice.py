@@ -101,8 +101,10 @@ def chunk(paras: list[str]) -> list[str]:
     return chunks
 
 
-def render(api_key: str, voice_id: str, text: str, model: str, prev_ids: list[str], next_text: str | None, lang: str = "", settings: dict | None = None) -> tuple[bytes, str | None]:
+def render(api_key: str, voice_id: str, text: str, model: str, prev_ids: list[str], next_text: str | None, lang: str = "", settings: dict | None = None, seed: int | None = None) -> tuple[bytes, str | None]:
     body: dict = {"text": text, "model_id": model}
+    if seed is not None:
+        body["seed"] = seed  # same text + seed = near-repeatable take; change it to re-roll a bad take
     # multilingual_v2 has no language_code (it guesses from text); v3 / turbo / flash accept it.
     if settings:
         body["voice_settings"] = settings
@@ -334,11 +336,11 @@ def render_longtake(args: argparse.Namespace) -> None:
     part_dir = out.parent / f"{out.stem}-parts"
     part_dir.mkdir(parents=True, exist_ok=True)
     part, key_file = part_dir / "part_01.mp3", part_dir / "part_01.txt"
-    key = f"elevenlabs|{args.model}|{el['voice_id']}|{el['settings']}\n{text}"
+    key = f"elevenlabs|{args.model}|{el['voice_id']}|{el['settings']}" + (f"|seed={args.seed}" if args.seed is not None else "") + f"\n{text}"
     if part.exists() and part.stat().st_size > 0 and key_file.exists() and key_file.read_text() == key:
         print(f"{part.name}: cached (same text, voice, model, settings)", flush=True)
     else:
-        audio, _ = render(el["api_key"], el["voice_id"], text, args.model, [], None, args.lang, el["settings"])
+        audio, _ = render(el["api_key"], el["voice_id"], text, args.model, [], None, args.lang, el["settings"], args.seed)
         part.write_bytes(audio)
         key_file.write_text(key)
         print(f"{part.name}: {len(text)} chars", flush=True)
@@ -378,6 +380,7 @@ def main() -> None:
     ap.add_argument("--lang", default="vi", help="ISO language code forced on the model (not used by eleven_multilingual_v2)")
     ap.add_argument("--pronounce", type=Path, default=HERE / "pronounce.json", help="name respelling table")
     ap.add_argument("--stability", type=float, default=None, help="default 0.75 (v3: 0.5)")
+    ap.add_argument("--seed", type=int, default=None, help="elevenlabs longtake: re-roll a take with a bad pronunciation")
     ap.add_argument("--similarity", type=float, default=0.9)
     ap.add_argument("--style", type=float, default=0.0)
     ap.add_argument("--engine", choices=["elevenlabs", "edge", "azure"], default="elevenlabs",

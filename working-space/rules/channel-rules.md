@@ -101,6 +101,8 @@ Loại 3–5 là ý kiến nên không vi phạm R2, miễn là nói rõ "theo m
 5. **Hình phác không thay ảnh thật:** vẽ đồng hồ/vật bằng mực chỉ là chỗ giữ; có ảnh thật đủ nguồn và giấy phép thì thả ảnh thay vào.
 6. **Ảnh minh hoạ không che nhau:** ảnh dọc/ảnh đồng hồ minh hoạ thu nhỏ (cao tối đa khoảng 480 px trên bàn), đứng cạnh nhau, ảnh này không được che ảnh kia.
 7. **Bàn:** nhóm nét vẽ đặt dưới mọi thứ đang nằm trên bàn; dọn ảnh cũ trước khi vẽ sơ đồ cần chỗ rộng.
+8. **Nguồn kẹp dưới ảnh (chủ kênh chốt 2026-12-17):** mọi ảnh evidence và ảnh minh hoạ hiện trên bàn đều có dòng nguồn viết tay ngay bên dưới (`refs` trong `chapters.json`, lấy từ cột `ref` của `evidence.md`: tác giả, năm, giấy phép). Ảnh nào không có dòng này là lỗi. Ảnh minh hoạ nhỏ dùng bản rút gọn ("Tác giả, CC BY-SA 4.0") để hai dòng nguồn cạnh nhau không chạm nhau.
+9. **Chữ cho khán giả không đè lên ảnh (chủ kênh chốt 2026-12-17):** chữ viết tay, nhãn "ý kiến của mình", nhãn `minh hoạ` và mọi chữ khác dành cho người xem không được nằm chồng lên ảnh evidence, nhất là ảnh chữ (trích văn bản): khán giả sẽ không đọc được cả hai. Chữ nằm ở chỗ giấy trống (dưới hoặc cạnh ảnh); nhãn "ý kiến của mình" do `page.html` tự dời tới chỗ ít chồng ảnh nhất. Ảnh minh hoạ đặt cạnh nhau phải có `dx` riêng, không để cùng giữa bàn.
 
 **Camera và bàn:**
 - Zoom in = chi tiết, sự thật. Zoom out = quy mô, hệ quả.
@@ -213,6 +215,7 @@ Kênh kể chuyện, không đọc báo cáo. Kịch bản chính xác nhưng kh
 
 | Ngày | Thay đổi |
 |---|---|
+| 2026-12-17 | R6.1 thêm mục 8 (mọi ảnh có dòng nguồn viết tay bên dưới) và 9 (chữ cho khán giả không đè lên ảnh evidence), theo review video PS-02 chương 1 |
 | 2026-12-15 | v1.3.0: R6.1 mới: nét vẽ độc lập trên giấy (phủ nét, màu, không bịa số, hình phác, ảnh minh hoạ không che nhau). Nới câu "chỉ khoanh, gạch, nối" cho nét trên ảnh |
 | 2026-12-14 | v1.0.0: tổng hợp lần đầu từ hai brainstorm và pipeline-spec 0.1.0 |
 | 2026-12-14 | v1.2.0: R12.8 mới: nguồn lệch / `tranh cãi` / `chưa kiểm chứng` mà chương sắp dùng thì phải mở nguồn thứ hai kiểm lại trước khi viết (ghi vào bản research). R12.8 cũ thành R12.9 |
