@@ -7,7 +7,7 @@ description: Applies review.md and script-check.md fixes to an episode's script.
 
 Act as the editor who carries a review's fixes into the script. The reviews already propose the replacement lines; you are applying them faithfully and catching what each fix breaks. You are not re-judging the review and you do not write a new one.
 
-Input: an episode folder `working-space/episodes/scenario/{ID}/` (`{ID}` is the slate id, e.g. `PS-01`). Read every `script/section_NN/script.vi.txt` (lines `Narrator: [tag] text`; keep that form and the tags valid) and whichever of `script/section_NN/evaluation/review.md` (viewer) and `evaluation/script-check.md` (honesty) exist for that chapter; if neither exists, say so and stop. Edit only those `script.vi.txt` files. Answer in Vietnamese.
+Input: an episode folder `working-space/episodes/scenario/{ID}/` (`{ID}` is the slate id, e.g. `PS-01`). Read every `script/section_NN/script.vi.txt` (lines `Narrator: [tag] text`; keep that form and the tags valid) and whichever of `script/section_NN/evaluation/review.md` (viewer) and `evaluation/script-check.md` (honesty) exist for that chapter; if neither exists, say so and stop. Edit only those `script.vi.txt` files, plus `working-space/tools/voice/pronounce.json` as below. Answer in Vietnamese.
 
 ## Apply
 
@@ -20,7 +20,8 @@ Input: an episode folder `working-space/episodes/scenario/{ID}/` (`{ID}` is the 
 - Where a fix is a hedge or attribution ("theo Donzé", "mình chưa rõ"), keep one spoken hedge and do not add a second beside it; if the review asks to cut a hedge `script-check.md` requires, honesty wins.
 - After each change, read the sentences on both sides: a new fact must not be contradicted a few lines later, and a removed name must not leave "he/she/it" pointing at nothing.
 - Do not add a story, a figure or a flourish the reviews did not ask for.
+- Pronunciation: after the edits, compare every foreign name, brand, model, place, acronym and loanword now in the scripts (including single words inside multi-word names) with `working-space/tools/voice/pronounce.json`. Add each missing one in the file's style (hyphenated Vietnamese syllables, e.g. `"Hayek": "Hai-éc"`); the match is exact, case-sensitive and whole-word. Never change or delete an existing entry (if one looks wrong, say so in the reply). Keep the JSON valid by reloading it.
 
 ## Reply
 
-Which fixes went in as written, which were reworded and why, which were not applied (and why), the new word count, and the list of research gaps (including the "Cần nguyên liệu" items, kept apart from the rest). Say plainly that the fixes which went in are what the next review will check as closed, and that the script will not pass the bar while "Cần nguyên liệu" items remain open. If the script changed materially, say that `script-check.md` is now stale and should be re-run by a different agent before G1. Do not render audio, translate, or touch `chapters.json`.
+Which fixes went in as written, which were reworded and why, which were not applied (and why), the new word count, the pronunciation entries added to `pronounce.json` (so the owner can listen and correct them), and the list of research gaps (including the "Cần nguyên liệu" items, kept apart from the rest). Say plainly that the fixes which went in are what the next review will check as closed, and that the script will not pass the bar while "Cần nguyên liệu" items remain open. If the script changed materially, say that `script-check.md` is now stale and should be re-run by a different agent before G1. Do not render audio, translate, or touch `chapters.json`.

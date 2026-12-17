@@ -36,7 +36,7 @@ Narrator: [tag] Lời đọc của một hơi: một đến ba câu ngắn.
 - **Speaker**: `Narrator`, the one fixed voice of the channel (R8). Rename it in one place once the owner picks a voice.
 - **Tag**: one emotion tag in square brackets after the colon, from this set: `clear`, `warmly`, `gentle`, `soft`, `quiet`, `steady`, `serious`, `sad`, `smiling`, `tired`, `unsure`, `relieved`, `curious`, `tense`, `firm`, `wry`. The tag follows the story, not the paragraph: change it where the feeling turns (a loss, a doubt, a dry joke), and keep it for runs of plain facts (`steady`, `clear`). Never two tags on a line. A tag colours the voice; it never adds a fact.
 - **Line**: a breath group, usually 15–40 words. A new line where the voice should pause or the feeling changes. No line is a list.
-- **Words for the ear** (R12): short sentences, one idea each, "mình" and "bạn". Numbers and years are written as they are spoken, in words, and rounded the way the claim allows. A name that a Vietnamese reader will stumble on keeps its original spelling in the file; list it in the trace under "Tên cần nghe lại".
+- **Words for the ear** (R12): short sentences, one idea each, "mình" and "bạn". Numbers and years are written as they are spoken, in words, and rounded the way the claim allows. A name that a Vietnamese reader will stumble on keeps its original spelling in the file; list it in the trace under "Tên cần nghe lại". Also add its respelling to `working-space/tools/voice/pronounce.json` (see "The pronunciation table").
 - **No double quotes `"` inside the spoken text** (voice rule, found in PS-01 section 02): the voice engine mispronounces words next to them (it read "vụ hợp nhất là" as "hợp nhất LÀY"). Write a quoted phrase as plain speech, and attribute it in words ("chính phủ gọi vụ hợp nhất này có lẽ là lối thoát duy nhất") instead of marking it. Use a colon or a comma, never `"…"`. Check `script.vi.txt` for `"` before the voice is made.
 - **No** report voice ("cụ thể là", "đáng chú ý", "có thể thấy rằng"), **no** words that point at a picture ("như bạn thấy", "nhìn vào", "trên hình", "ở đây"), **no** "chương trước". The script must stand on the voice alone (R6); the pictures are decided later.
 
@@ -74,6 +74,15 @@ The author's account of its own sentences, for the reviewers and the editor. It 
 
 `dòng.câu` is the line number of `script.vi.txt` and the sentence's place in it. One row per sentence. A `fact` row names its claims; an `opinion` row has `ý kiến` and the claim it comments on; `transition` rows name no claim. `ảnh đồng hồ` lists the watch rows (evidence ids) whose picture could sit on that sentence, with `đúng vật?`, and a sentence about a watch that has no row says so in `ghi chú`.
 
+## The pronunciation table: `working-space/tools/voice/pronounce.json`
+
+The voice tool respells names from this table before it reads the script (key = spelling in the script, value = how a Vietnamese narrator says it; match is exact, case-sensitive, whole word, longest key first). After writing all chapters:
+
+1. Collect every foreign name, brand, model, place, acronym and loanword the scripts hold, including the ones listed under "Tên cần nghe lại" in each trace. Include single words inside multi-word names (`Lange`, `Walter`), since a key only matches the exact spelling in the file.
+2. Read the file and add each one that is missing, in the file's style (hyphenated syllables, Vietnamese letters, e.g. `"Hayek": "Hai-éc"`). Never change or delete an existing entry; if one looks wrong for this episode, say so in the reply instead.
+3. Keep valid JSON (reload it to check). Add only names that appear in the scripts just written.
+4. Name the entries added in the reply, so the owner can listen and correct them.
+
 ## Checks you can run before you finish
 
 Mechanical, on each `script.vi.txt`; fix and rerun until clean:
@@ -81,6 +90,7 @@ Mechanical, on each `script.vi.txt`; fix and rerun until clean:
 - Word count and the minutes it makes at 150 words a minute, inside the outline's estimate.
 - None of: `như bạn thấy`, `như hình`, `ở đây`, `nhìn vào`, `trên hình`, `cụ thể là`, `đáng chú ý`, `có thể thấy rằng`, `chương trước`.
 - Every claim id in a trace exists in the research file.
+- `pronounce.json` parses, and every name under "Tên cần nghe lại" has a key in it.
 
 You do not review your own text. The owner's reading is the first review; then `channel-script-viewer-review` and `channel-script-honesty-check`, by another agent (R11.1). Say so in the reply.
 
@@ -96,4 +106,4 @@ Add a line to `working-space/episodes/scenario/{ID}/LOG.md`: date, step (write),
 
 ## Reply
 
-The folders written, and for each chapter: words, minutes, and the debate question it asks (the question, not the script). The chapters skipped and why; the sentences left out or spoken with a limit; the names to hear again; what the root-layout removal did; and that the review comes from another agent. Do not paste or quote the script.
+The pronunciation entries added to `pronounce.json`. The folders written, and for each chapter: words, minutes, and the debate question it asks (the question, not the script). The chapters skipped and why; the sentences left out or spoken with a limit; the names to hear again; what the root-layout removal did; and that the review comes from another agent. Do not paste or quote the script.
