@@ -5,29 +5,29 @@
   {
    "id": "03",
    "title": "Bốn chiếc đồng hồ và người mua",
-   "est_seconds": 136.71,
-   "total_seconds": 136.71,
+   "est_seconds": 146.62,
+   "total_seconds": 146.62,
    "segments": [
     {
      "from": "03-1",
      "to": "03-9",
-     "start": 0,
-     "dur": 54.4
+     "start": 0.0,
+     "dur": 55.86
     },
     {
      "from": "03-10",
      "to": "03-17",
-     "start": 54.93,
-     "dur": 34.38
+     "start": 56.26,
+     "dur": 38.87
     },
     {
      "from": "03-18",
      "to": "03-26",
-     "start": 89.83,
-     "dur": 46.88
+     "start": 95.53,
+     "dur": 51.09
     }
    ],
-   "timing_note": "Thời điểm câu = độ dài thật của voice-parts (ffprobe) + khe 0,522 s; câu 1 = s_001 + khe + s_002. Thời điểm nét mực là ƯỚC LƯỢNG theo tỉ lệ ký tự (chưa có words.json); cần căn từ (tools/align) trước khi render. Chủ kênh sửa câu 9 (bỏ \"theo lời Lange,\"): s_010.mp3 chưa render lại, mọi thời điểm từ câu 9 trở đi sẽ dời khi có audio mới (audio.stale ở 03-9). Câu 17 đổi lời (thêm vế đáp án cho câu hỏi chương 2): s_018.mp3 chưa render lại, dur dài hơn, mọi thời điểm từ câu 17 trở đi sẽ dời; keyword_est của nét e41 theo audio cũ.",
+   "timing_note": "Thời điểm câu tính từ độ dài thật của voice-parts (ffprobe) + gap 0,522 s. Thời điểm nét mực căn bằng mlx-whisper (word timestamps, từng câu), nét bắt đầu 0.3 s trước từ khoá; 'aligned-approx' = whisper nghe từ khoá khác chữ (số, tên riêng) nên lấy theo từ whisper ở cùng vị trí.",
    "lines": [
     {
      "id": "03-1",
@@ -41,13 +41,8 @@
      "trace_row": "1.1",
      "audio": {
       "file": "voice-parts/s_001.mp3",
-      "start": 0,
-      "dur": 9.36,
-      "files": [
-       "voice-parts/s_001.mp3",
-       "voice-parts/s_002.mp3"
-      ],
-      "note": "khe 0.522 s ở 3.29 s (tách nhầm ở \"A.\")"
+      "start": 0.0,
+      "dur": 9.23
      },
      "evidence": [
       "e25"
@@ -61,9 +56,9 @@
        "ink": "black",
        "keyword": "chưa có",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 7.53,
-       "start": 6.78,
+       "timing": "aligned",
+       "keyword_est": 7.22,
+       "start": 6.92,
        "gloss": "chưa có chiếc đồng hồ nào để bán",
        "box": [
         [
@@ -86,22 +81,23 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 0
+       "at": 0.0
       },
       {
        "sound": "pen",
-       "at": 6.78
+       "at": 6.92
       }
      ],
      "flags": [
       "ước lượng thời điểm: chưa có word timing",
       "lệch số câu: audio câu này gồm hai file s_001 (0–3.29 s) + s_002; renderer tách nhầm ở \"A.\" nên có khe 0.522 s giữa câu (tại 3.29 s); ghép thành một file khi render lại",
-      "theo hãng: lời Lange (c21, c37) đã nói trong lời (\"Theo lời Walter Lange\"); crop e25 ngắt dòng giữa cụm pick nên nét gạch đi hai dòng"
+      "theo hãng: lời Lange (c21, c37) đã nói trong lời (\"Theo lời Walter Lange\"); crop e25 ngắt dòng giữa cụm pick nên nét gạch đi hai dòng",
+      "căn từ ASR (mlx-whisper)"
      ],
      "lands": [
       {
        "evidence": "e25",
-       "at": 0,
+       "at": 0.0,
        "w": null
       }
      ],
@@ -124,9 +120,9 @@
      "kind": "transition",
      "trace_row": "1.2",
      "audio": {
-      "file": "voice-parts/s_003.mp3",
-      "start": 9.88,
-      "dur": 2.45
+      "file": "voice-parts/s_002.mp3",
+      "start": 9.63,
+      "dur": 2.6
      },
      "evidence": [],
      "label": null,
@@ -135,16 +131,24 @@
      "camera": "ink",
      "sfx": [
       {
+       "sound": "pen",
+       "at": 9.96,
+       "dur": 1.12,
+       "ink": true
+      },
+      {
        "sound": "tick",
-       "at": 10.89
+       "at": 10.64
       }
      ],
-     "flags": [],
+     "flags": [
+      "nét vẽ: nhóm gHook (mực độc lập trên giấy)"
+     ],
      "lands": [],
      "clear": [
       {
        "evidence": "e25",
-       "at": 9.88,
+       "at": 9.63,
        "how": "trượt ra mép bàn"
       }
      ],
@@ -162,22 +166,22 @@
      ],
      "ink": [
       {
-       "id": "gQ1",
-       "start": 9.88,
+       "id": "gHook",
+       "start": 9.63,
        "w": 960,
-       "h": 240,
+       "h": 200,
        "items": [
         {
          "k": "text",
          "text": "ra mắt: mang gì?",
          "x": 0,
          "y": 0,
-         "s": 90,
+         "s": 96,
          "c": "red",
          "a": "center",
          "r": 0,
-         "t0": 10.69,
-         "t1": 11.65
+         "t0": 9.96,
+         "t1": 11.08
         }
        ]
       }
@@ -193,9 +197,9 @@
      "kind": "fact",
      "trace_row": "2.1",
      "audio": {
-      "file": "voice-parts/s_004.mp3",
-      "start": 12.85,
-      "dur": 4.5
+      "file": "voice-parts/s_003.mp3",
+      "start": 12.64,
+      "dur": 4.72
      },
      "evidence": [
       "e19"
@@ -209,9 +213,9 @@
        "ink": "black",
        "keyword": "tháng mười hai",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 13.31,
-       "start": 12.96,
+       "timing": "aligned",
+       "keyword_est": 13.0,
+       "start": 12.7,
        "gloss": "ngày bảy tháng mười hai năm 1990",
        "box": [
         [
@@ -228,25 +232,32 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 12.85
+       "at": 12.64
       },
       {
        "sound": "pen",
-       "at": 12.96
+       "at": 12.7
       }
      ],
      "flags": [
-      "ước lượng thời điểm",
+      "căn từ ASR (mlx-whisper)",
       "e19 chữ Đức: người xem chỉ cần thấy ngày; pick đúng \"7. Dezember 1990\""
      ],
      "lands": [
       {
        "evidence": "e19",
-       "at": 12.85,
+       "at": 12.64,
        "w": null
       }
      ],
-     "clear": [],
+     "clear": [
+      {
+       "evidence": "gHook",
+       "at": 12.64,
+       "how": "fade",
+       "ink": true
+      }
+     ],
      "desk": [
       "e19"
      ],
@@ -274,9 +285,9 @@
      "kind": "fact",
      "trace_row": "2.2",
      "audio": {
-      "file": "voice-parts/s_005.mp3",
-      "start": 17.87,
-      "dur": 7.18
+      "file": "voice-parts/s_004.mp3",
+      "start": 17.75,
+      "dur": 8.0
      },
      "evidence": [
       "e10",
@@ -289,11 +300,11 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 17.87
+       "at": 17.75
       },
       {
        "sound": "paper",
-       "at": 23.51
+       "at": 23.39
       }
      ],
      "flags": [
@@ -305,12 +316,12 @@
      "lands": [
       {
        "evidence": "e10",
-       "at": 17.87,
+       "at": 17.75,
        "w": null
       },
       {
        "evidence": "e07",
-       "at": 23.51,
+       "at": 23.39,
        "w": 420
       }
      ],
@@ -339,9 +350,9 @@
      "kind": "fact",
      "trace_row": "2.3",
      "audio": {
-      "file": "voice-parts/s_006.mp3",
-      "start": 25.58,
-      "dur": 3.74
+      "file": "voice-parts/s_005.mp3",
+      "start": 26.15,
+      "dur": 3.84
      },
      "evidence": [
       "e19"
@@ -355,9 +366,9 @@
        "ink": "black",
        "keyword": "bỏ vốn",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 27.87,
-       "start": 27.12,
+       "timing": "aligned",
+       "keyword_est": 28.17,
+       "start": 27.87,
        "gloss": "bỏ vốn (tăng vốn đáng kể)",
        "box": [
         [
@@ -374,11 +385,11 @@
      "sfx": [
       {
        "sound": "pen",
-       "at": 27.12
+       "at": 27.87
       }
      ],
      "flags": [
-      "ước lượng thời điểm",
+      "căn từ ASR (mlx-whisper)",
       "e19 rơi từ câu 3 rồi chìm ở câu 4; nét ở câu 5 đưa e19 trở lại sắc nét (focus)",
       "e19 không có con số vốn; lời không nói số (đúng c09)"
      ],
@@ -404,9 +415,9 @@
      "kind": "fact",
      "trace_row": "3.1",
      "audio": {
-      "file": "voice-parts/s_007.mp3",
-      "start": 29.84,
-      "dur": 5.04
+      "file": "voice-parts/s_006.mp3",
+      "start": 30.39,
+      "dur": 4.71
      },
      "evidence": [
       "e12",
@@ -422,9 +433,9 @@
        "ink": "black",
        "keyword": "Arkade",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 34.36,
-       "start": 33.71,
+       "timing": "aligned-approx",
+       "keyword_est": 34.47,
+       "start": 34.17,
        "gloss": "Arkade",
        "box": [
         [
@@ -441,15 +452,15 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 30.43
+       "at": 30.98
       },
       {
        "sound": "paper",
-       "at": 33.1
+       "at": 33.65
       },
       {
        "sound": "pen",
-       "at": 33.71
+       "at": 34.17
       }
      ],
      "flags": [
@@ -459,19 +470,20 @@
       "nghe lại \"Pour le Mérite\" (đọc tiếng Pháp), \"Saxonia\", \"Arkade\"",
       "bỏ e14 (chủ kênh, 2026-12-18; watermark SJX): Tourbillon không có ảnh riêng; rủi ro bản quyền cao còn e12 (Dr. Crott/Fratello), e13 (đại lý), e10",
       "hai ảnh nhỏ rộng 320, `dx` −180/+180",
-      "Tourbillon và Arkade không có ảnh riêng ngoài e10"
+      "Tourbillon và Arkade không có ảnh riêng ngoài e10",
+      "căn từ ASR (mlx-whisper)"
      ],
      "lands": [
       {
        "evidence": "e12",
-       "at": 30.43,
+       "at": 30.98,
        "w": 320,
        "dx": -180,
        "same_row": true
       },
       {
        "evidence": "e13",
-       "at": 33.1,
+       "at": 33.65,
        "w": 320,
        "dx": 180,
        "same_row": true
@@ -480,12 +492,12 @@
      "clear": [
       {
        "evidence": "e07",
-       "at": 29.84,
+       "at": 30.39,
        "how": "trượt ra mép bàn"
       },
       {
        "evidence": "e19",
-       "at": 29.84,
+       "at": 30.39,
        "how": "trượt ra mép bàn"
       }
      ],
@@ -520,9 +532,9 @@
      "kind": "fact",
      "trace_row": "4.1",
      "audio": {
-      "file": "voice-parts/s_008.mp3",
-      "start": 35.4,
-      "dur": 6.37
+      "file": "voice-parts/s_007.mp3",
+      "start": 35.5,
+      "dur": 7.56
      },
      "evidence": [
       "e10",
@@ -537,9 +549,9 @@
        "ink": "black",
        "keyword": "ô hiển thị ngày",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 37.09,
-       "start": 36.14,
+       "timing": "aligned",
+       "keyword_est": 37.64,
+       "start": 37.34,
        "gloss": "ô ngày cỡ lớn (ba áp phích)",
        "box": [
         [
@@ -569,10 +581,18 @@
        "ink": "black",
        "keyword": "bằng sáng chế",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 38.94,
-       "start": 38.4,
-       "gloss": "nộp bằng sáng chế năm 1992"
+       "timing": "aligned",
+       "keyword_est": 40.06,
+       "start": 39.76,
+       "gloss": "nộp bằng sáng chế năm 1992",
+       "box": [
+        [
+         0.38,
+         0.08,
+         0.86,
+         0.4
+        ]
+       ]
       }
      ],
      "density": "thưa",
@@ -580,39 +600,39 @@
      "sfx": [
       {
        "sound": "pen",
-       "at": 36.14
+       "at": 37.34
       },
       {
        "sound": "paper",
-       "at": 38.2
+       "at": 38.3
       },
       {
        "sound": "pen",
-       "at": 38.4
+       "at": 39.76
       }
      ],
      "flags": [
       "nét trên ảnh `ảnh` (không phải chữ): chỉ khoanh ô ngày thấy được, toạ độ ước lượng",
       "e38 (trang hãng, \"outsize date\") thay nét giấy \"1992\": ảnh nói 1992 và ba trong bốn mẫu; không phải giấy tờ bằng sáng chế",
-      "ước lượng thời điểm",
+      "căn từ ASR (mlx-whisper)",
       "theo hãng: nói trong lời (c28)"
      ],
      "lands": [
       {
        "evidence": "e38",
-       "at": 38.2,
+       "at": 38.3,
        "w": null
       }
      ],
      "clear": [
       {
        "evidence": "e12",
-       "at": 35.4,
+       "at": 35.5,
        "how": "trượt ra mép bàn"
       },
       {
        "evidence": "e13",
-       "at": 35.4,
+       "at": 35.5,
        "how": "trượt ra mép bàn"
       }
      ],
@@ -639,9 +659,9 @@
      "kind": "fact",
      "trace_row": "5.1",
      "audio": {
-      "file": "voice-parts/s_009.mp3",
-      "start": 42.29,
-      "dur": 5.62
+      "file": "voice-parts/s_008.mp3",
+      "start": 43.46,
+      "dur": 6.63
      },
      "evidence": [
       "e37"
@@ -655,10 +675,18 @@
        "ink": "black",
        "keyword": "vài trăm",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 45.08,
-       "start": 44.4,
-       "gloss": "vài trăm chiếc"
+       "timing": "aligned",
+       "keyword_est": 46.62,
+       "start": 46.32,
+       "gloss": "vài trăm chiếc",
+       "box": [
+        [
+         0.42,
+         0.43,
+         0.66,
+         0.57
+        ]
+       ]
       },
       {
        "evidence": "e37",
@@ -667,10 +695,18 @@
        "ink": "black",
        "keyword": "ba nghìn",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 47.16,
-       "start": 46.5,
-       "gloss": "khoảng 3.000 chiếc mỗi năm"
+       "timing": "aligned-approx",
+       "keyword_est": 49.26,
+       "start": 48.96,
+       "gloss": "khoảng 3.000 chiếc mỗi năm",
+       "box": [
+        [
+         0.25,
+         0.53,
+         0.5,
+         0.67
+        ]
+       ]
       }
      ],
      "density": "thưa",
@@ -678,37 +714,37 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 42.29
+       "at": 43.46
       },
       {
        "sound": "pen",
-       "at": 44.4
+       "at": 46.32
       },
       {
        "sound": "pen",
-       "at": 46.5
+       "at": 48.96
       }
      ],
      "flags": [
       "e37 (TimeZone, phỏng vấn 2.1999) thay nét giấy: crop có cả \"7.500\" mà lời không nói; chỉ pick \"few hundreds\" và \"3.000\"",
-      "ước lượng thời điểm"
+      "căn từ ASR (mlx-whisper)"
      ],
      "lands": [
       {
        "evidence": "e37",
-       "at": 42.29,
+       "at": 43.46,
        "w": null
       }
      ],
      "clear": [
       {
        "evidence": "e10",
-       "at": 42.29,
+       "at": 43.46,
        "how": "trượt ra mép bàn"
       },
       {
        "evidence": "e38",
-       "at": 42.29,
+       "at": 43.46,
        "how": "trượt ra mép bàn"
       }
      ],
@@ -733,28 +769,53 @@
      "kind": "opinion",
      "trace_row": "6.1",
      "audio": {
-      "file": "voice-parts/s_010.mp3",
-      "start": 48.43,
-      "dur": 5.97,
-      "stale": true
+      "file": "voice-parts/s_009.mp3",
+      "start": 50.49,
+      "dur": 5.37
      },
      "evidence": [],
      "label": null,
      "marks": [],
      "density": "thưa",
      "camera": "ink",
-     "sfx": [],
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 51.18,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 51.82,
+       "dur": 0.91,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 53.08,
+       "dur": 0.77,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 54.36,
+       "dur": 0.56,
+       "ink": true
+      }
+     ],
      "flags": [
       "bàn trống (S9–S10, 10,1 s), có nét giấy phủ",
       "ước lượng thời điểm",
       "ý kiến có \"theo mình\"; \"bốn mẫu\", không \"bốn chiếc\" (script-check 6.1 đã sửa)",
-      "lời đã đổi (chủ kênh bỏ \"theo lời Lange,\"): s_010.mp3 cần render lại, mọi thời điểm sau câu 9 là cũ cho tới khi ghép lại"
+      "lời đã đổi (chủ kênh bỏ \"theo lời Lange,\"): s_010.mp3 cần render lại, mọi thời điểm sau câu 9 là cũ cho tới khi ghép lại",
+      "nét vẽ: nhóm gNice (mực độc lập trên giấy)"
      ],
      "lands": [],
      "clear": [
       {
        "evidence": "e37",
-       "at": 48.43,
+       "at": 50.49,
        "how": "trượt ra mép bàn"
       }
      ],
@@ -772,58 +833,58 @@
      ],
      "ink": [
       {
-       "id": "gBeau",
-       "start": 48.43,
+       "id": "gNice",
+       "start": 50.49,
        "w": 960,
-       "h": 330,
+       "h": 420,
        "items": [
         {
          "k": "text",
          "text": "4 năm",
          "x": 0,
-         "y": -108,
-         "s": 56,
+         "y": -150,
+         "s": 80,
          "c": "red",
          "a": "center",
          "r": 0,
-         "t0": 48.79,
-         "t1": 49.39
+         "t0": 51.18,
+         "t1": 51.68
         },
         {
          "k": "text",
-         "text": "1990: 0",
+         "text": "1990: 0 chiếc",
          "x": 0,
-         "y": -36,
-         "s": 84,
+         "y": -50,
+         "s": 64,
          "c": "red",
          "a": "center",
          "r": 0,
-         "t0": 49.44,
-         "t1": 50.04
+         "t0": 51.82,
+         "t1": 52.73
         },
         {
          "k": "text",
          "text": "1994: 4 mẫu",
          "x": 0,
-         "y": 36,
-         "s": 84,
+         "y": 40,
+         "s": 64,
          "c": "red",
          "a": "center",
          "r": 0,
-         "t0": 51.47,
-         "t1": 52.13
+         "t0": 53.08,
+         "t1": 53.85
         },
         {
          "k": "text",
          "text": "phần đẹp",
          "x": 0,
-         "y": 108,
-         "s": 64,
+         "y": 140,
+         "s": 90,
          "c": "red",
          "a": "center",
          "r": 0,
-         "t0": 52.67,
-         "t1": 53.27
+         "t0": 54.36,
+         "t1": 54.92
         }
        ]
       }
@@ -837,9 +898,9 @@
      "kind": "transition",
      "trace_row": "7.1",
      "audio": {
-      "file": "voice-parts/s_011.mp3",
-      "start": 54.93,
-      "dur": 3.06
+      "file": "voice-parts/s_010.mp3",
+      "start": 56.26,
+      "dur": 3.24
      },
      "evidence": [],
      "label": null,
@@ -848,16 +909,30 @@
      "camera": "ink",
      "sfx": [
       {
+       "sound": "pen",
+       "at": 58.43,
+       "dur": 1.19,
+       "ink": true
+      },
+      {
        "sound": "tick",
-       "at": 57.18
+       "at": 58.51
       }
      ],
      "flags": [
       "bàn trống (S9–S10, 10,1 s), có nét giấy phủ",
-      "ước lượng thời điểm"
+      "ước lượng thời điểm",
+      "nét vẽ: nhóm gWho (mực độc lập trên giấy)"
      ],
      "lands": [],
-     "clear": [],
+     "clear": [
+      {
+       "evidence": "gNice",
+       "at": 56.26,
+       "how": "fade",
+       "ink": true
+      }
+     ],
      "desk": [],
      "focus": null,
      "refs": {},
@@ -870,33 +945,33 @@
        "until": "03-10"
       }
      ],
+     "ink_clear": [
+      {
+       "id": "gBeau",
+       "at": 54.93,
+       "how": "fade"
+      }
+     ],
      "ink": [
       {
-       "id": "gThuoc",
-       "start": 54.93,
+       "id": "gWho",
+       "start": 56.26,
        "w": 960,
-       "h": 260,
+       "h": 220,
        "items": [
         {
          "k": "text",
          "text": "hãng thuộc về ai?",
          "x": 0,
          "y": 0,
-         "s": 96,
+         "s": 100,
          "c": "red",
          "a": "center",
          "r": 0,
-         "t0": 56.98,
-         "t1": 58.0
+         "t0": 58.43,
+         "t1": 59.62
         }
        ]
-      }
-     ],
-     "ink_clear": [
-      {
-       "id": "gBeau",
-       "at": 54.93,
-       "how": "fade"
       }
      ]
     },
@@ -910,9 +985,9 @@
      "kind": "fact",
      "trace_row": "8.1",
      "audio": {
-      "file": "voice-parts/s_012.mp3",
-      "start": 58.51,
-      "dur": 3.6
+      "file": "voice-parts/s_011.mp3",
+      "start": 59.9,
+      "dur": 3.59
      },
      "evidence": [
       "e19@2"
@@ -926,9 +1001,9 @@
        "ink": "black",
        "keyword": "đa số",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 61.68,
-       "start": 60.73,
+       "timing": "aligned",
+       "keyword_est": 62.8,
+       "start": 62.5,
        "gloss": "đa số",
        "box": [
         [
@@ -945,26 +1020,40 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 58.51
+       "at": 59.9
       },
       {
        "sound": "pen",
-       "at": 60.73
+       "at": 62.5
+      },
+      {
+       "sound": "pen",
+       "at": 62.65,
+       "dur": 0.63,
+       "ink": true
       }
      ],
      "flags": [
       "e19 rơi lần hai (đã rơi ở câu 3) nên dùng id e19@2",
       "trả lời của chương 3 cho câu 33 chương 2 (\"đa số là bao nhiêu?\") nằm ở S16–S17 (90% / 10%); lời chương này không nói đó là câu trả lời: chỉ có nét giấy đỏ (xem Cần người xem)",
-      "ước lượng thời điểm"
+      "căn từ ASR (mlx-whisper)",
+      "nét vẽ: nhóm gMaj (mực độc lập trên giấy)"
      ],
      "lands": [
       {
        "evidence": "e19@2",
-       "at": 58.51,
+       "at": 59.9,
        "w": null
       }
      ],
-     "clear": [],
+     "clear": [
+      {
+       "evidence": "gWho",
+       "at": 59.9,
+       "how": "fade",
+       "ink": true
+      }
+     ],
      "desk": [
       "e19@2"
      ],
@@ -983,33 +1072,33 @@
        "until": "03-11"
       }
      ],
+     "ink_clear": [
+      {
+       "id": "gThuoc",
+       "at": 58.51,
+       "how": "fade"
+      }
+     ],
      "ink": [
       {
        "id": "gMaj",
-       "start": 58.51,
+       "start": 59.9,
        "w": 960,
-       "h": 230,
+       "h": 190,
        "items": [
         {
          "k": "text",
          "text": "đa số = ?",
          "x": 0,
          "y": 0,
-         "s": 96,
+         "s": 100,
          "c": "red",
          "a": "center",
          "r": 0,
-         "t0": 61.38,
-         "t1": 61.98
+         "t0": 62.65,
+         "t1": 63.28
         }
        ]
-      }
-     ],
-     "ink_clear": [
-      {
-       "id": "gThuoc",
-       "at": 58.51,
-       "how": "fade"
       }
      ],
      "frame": [
@@ -1028,9 +1117,9 @@
      "kind": "fact",
      "trace_row": "8.2",
      "audio": {
-      "file": "voice-parts/s_013.mp3",
-      "start": 62.63,
-      "dur": 2.08
+      "file": "voice-parts/s_012.mp3",
+      "start": 63.89,
+      "dur": 2.22
      },
      "evidence": [
       "e17"
@@ -1042,26 +1131,51 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 62.63
+       "at": 63.89
+      },
+      {
+       "sound": "pen",
+       "at": 63.89,
+       "dur": 0.91,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 64.5,
+       "dur": 0.4,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 65.0,
+       "dur": 0.7,
+       "ink": true
       }
      ],
      "flags": [
       "e17 (toà Mannesmann ở Düsseldorf, cảnh 2015) là ảnh minh hoạ tên; không có chữ để pick, không chứng minh sở hữu (evidence.md)",
       "c11 chưa kiểm chứng (Blümlein đứng đầu nhóm) không được nói trong lời; c32 chắc chắn",
-      "ước lượng thời điểm"
+      "ước lượng thời điểm",
+      "nét vẽ: nhóm gMan (mực độc lập trên giấy)"
      ],
      "lands": [
       {
        "evidence": "e17",
-       "at": 62.63,
+       "at": 63.89,
        "w": null
       }
      ],
      "clear": [
       {
        "evidence": "e19@2",
-       "at": 62.63,
+       "at": 63.89,
        "how": "trượt ra mép bàn"
+      },
+      {
+       "evidence": "gMaj",
+       "at": 63.89,
+       "how": "fade",
+       "ink": true
       }
      ],
      "desk": [
@@ -1080,45 +1194,71 @@
        "until": "03-12"
       }
      ],
-     "ink": [
-      {
-       "id": "gMan",
-       "start": 62.63,
-       "w": 960,
-       "h": 240,
-       "items": [
-        {
-         "k": "text",
-         "text": "nhóm",
-         "x": 0,
-         "y": -46,
-         "s": 70,
-         "c": "black",
-         "a": "center",
-         "r": 0,
-         "t0": 62.48,
-         "t1": 63.08
-        },
-        {
-         "k": "text",
-         "text": "Mannesmann",
-         "x": 0,
-         "y": 46,
-         "s": 84,
-         "c": "black",
-         "a": "center",
-         "r": 0,
-         "t0": 63.74,
-         "t1": 64.34
-        }
-       ]
-      }
-     ],
      "ink_clear": [
       {
        "id": "gMaj",
        "at": 62.63,
        "how": "fade"
+      }
+     ],
+     "ink": [
+      {
+       "id": "gMan",
+       "start": 63.89,
+       "w": 960,
+       "h": 330,
+       "items": [
+        {
+         "k": "text",
+         "text": "nhóm Blümlein",
+         "x": 0,
+         "y": -110,
+         "s": 64,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 63.89,
+         "t1": 64.8
+        },
+        {
+         "k": "arrow",
+         "c": "black",
+         "from": [
+          0,
+          -60
+         ],
+         "to": [
+          0,
+          0
+         ],
+         "t0": 64.5,
+         "t1": 64.9
+        },
+        {
+         "k": "text",
+         "text": "Mannesmann",
+         "x": 0,
+         "y": 70,
+         "s": 90,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 65.0,
+         "t1": 65.7
+        },
+        {
+         "k": "text",
+         "text": "2000",
+         "x": 0,
+         "y": 150,
+         "s": 110,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 67.08,
+         "t1": 67.58
+        }
+       ]
       }
      ],
      "frame": [
@@ -1136,16 +1276,23 @@
      "kind": "fact",
      "trace_row": "9.1",
      "audio": {
-      "file": "voice-parts/s_014.mp3",
-      "start": 65.23,
-      "dur": 1.37
+      "file": "voice-parts/s_013.mp3",
+      "start": 66.51,
+      "dur": 1.31
      },
      "evidence": [],
      "label": null,
      "marks": [],
      "density": "thưa",
      "camera": "ink",
-     "sfx": [],
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 67.08,
+       "dur": 0.5,
+       "ink": true
+      }
+     ],
      "flags": [
       "câu ngắn 1,37 s: chỉ một mốc năm"
      ],
@@ -1165,31 +1312,9 @@
        "until": "03-13"
       }
      ],
-     "ink": [
-      {
-       "id": "g2000",
-       "start": 65.23,
-       "w": 960,
-       "h": 200,
-       "items": [
-        {
-         "k": "text",
-         "text": "2000",
-         "x": 0,
-         "y": 0,
-         "s": 110,
-         "c": "black",
-         "a": "center",
-         "r": 0,
-         "t0": 65.43,
-         "t1": 66.03
-        }
-       ]
-      }
-     ],
      "frame": [
       "e17",
-      "g2000"
+      "gMan"
      ]
     },
     {
@@ -1202,9 +1327,9 @@
      "kind": "fact",
      "trace_row": "9.2",
      "audio": {
-      "file": "voice-parts/s_015.mp3",
-      "start": 67.12,
-      "dur": 4.91
+      "file": "voice-parts/s_014.mp3",
+      "start": 68.21,
+      "dur": 5.15
      },
      "evidence": [
       "e17",
@@ -1219,10 +1344,24 @@
        "ink": "black",
        "keyword": "Vodafone",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 67.64,
-       "start": 67.3,
-       "gloss": "Vodafone mua Mannesmann"
+       "timing": "aligned",
+       "keyword_est": 68.61,
+       "start": 68.31,
+       "gloss": "Vodafone mua Mannesmann",
+       "box": [
+        [
+         0.36,
+         0.4,
+         0.92,
+         0.66
+        ],
+        [
+         0.04,
+         0.67,
+         0.17,
+         0.93
+        ]
+       ]
       },
       {
        "evidence": "e40",
@@ -1231,10 +1370,24 @@
        "ink": "black",
        "keyword": "quyết định bán",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 69.89,
-       "start": 69.3,
-       "gloss": "Mannesmann quyết bán"
+       "timing": "aligned",
+       "keyword_est": 71.37,
+       "start": 71.07,
+       "gloss": "Mannesmann quyết bán",
+       "box": [
+        [
+         0.69,
+         0.14,
+         0.93,
+         0.38
+        ],
+        [
+         0.04,
+         0.4,
+         0.16,
+         0.66
+        ]
+       ]
       }
      ],
      "density": "thưa",
@@ -1242,29 +1395,36 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 67.12
+       "at": 68.21
       },
       {
        "sound": "pen",
-       "at": 67.3
+       "at": 68.31
       },
       {
        "sound": "pen",
-       "at": 69.3
+       "at": 71.07
       }
      ],
      "flags": [
       "e40 (thông cáo Richemont) ghi \"Vodafone AirTouch\", lời nói \"Vodafone\"; Mannesmann nắm LMH từ 1993",
-      "ước lượng thời điểm"
+      "căn từ ASR (mlx-whisper)"
      ],
      "lands": [
       {
        "evidence": "e40",
-       "at": 67.12,
+       "at": 68.21,
        "w": null
       }
      ],
-     "clear": [],
+     "clear": [
+      {
+       "evidence": "gMan",
+       "at": 68.21,
+       "how": "fade",
+       "ink": true
+      }
+     ],
      "desk": [
       "e17",
       "e40"
@@ -1287,9 +1447,9 @@
      "kind": "fact",
      "trace_row": "10.1",
      "audio": {
-      "file": "voice-parts/s_016.mp3",
-      "start": 72.56,
-      "dur": 3.23
+      "file": "voice-parts/s_015.mp3",
+      "start": 73.76,
+      "dur": 3.34
      },
      "evidence": [
       "e26"
@@ -1303,9 +1463,9 @@
        "ink": "black",
        "keyword": "hàng xa xỉ",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 75.05,
-       "start": 74.3,
+       "timing": "aligned",
+       "keyword_est": 76.12,
+       "start": 75.82,
        "gloss": "hàng xa xỉ",
        "box": [
         [
@@ -1322,33 +1482,33 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 72.93
+       "at": 74.13
       },
       {
        "sound": "pen",
-       "at": 74.3
+       "at": 75.82
       }
      ],
      "flags": [
       "e26 rơi sớm một câu so với trace (trace gán e26 cho 10.2, ở đây dùng cho \"tập đoàn hàng xa xỉ\"); trong phạm vi cho phép (một câu)",
-      "ước lượng thời điểm"
+      "căn từ ASR (mlx-whisper)"
      ],
      "lands": [
       {
        "evidence": "e26",
-       "at": 72.93,
+       "at": 74.13,
        "w": null
       }
      ],
      "clear": [
       {
        "evidence": "e17",
-       "at": 72.56,
+       "at": 73.76,
        "how": "trượt ra mép bàn"
       },
       {
        "evidence": "e40",
-       "at": 72.56,
+       "at": 73.76,
        "how": "trượt ra mép bàn"
       }
      ],
@@ -1384,9 +1544,9 @@
      "kind": "fact",
      "trace_row": "10.2",
      "audio": {
-      "file": "voice-parts/s_017.mp3",
-      "start": 76.31,
-      "dur": 7.77
+      "file": "voice-parts/s_016.mp3",
+      "start": 77.5,
+      "dur": 8.43
      },
      "evidence": [
       "e39"
@@ -1400,10 +1560,18 @@
        "ink": "black",
        "keyword": "tháng bảy",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 77.46,
-       "start": 76.8,
-       "gloss": "21.7.2000"
+       "timing": "aligned",
+       "keyword_est": 78.12,
+       "start": 77.82,
+       "gloss": "21.7.2000",
+       "box": [
+        [
+         0.04,
+         0.04,
+         0.22,
+         0.14
+        ]
+       ]
       },
       {
        "evidence": "e39",
@@ -1412,10 +1580,18 @@
        "ink": "black",
        "keyword": "chín mươi phần trăm",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 82.11,
-       "start": 81.4,
-       "gloss": "90% hãng Lange"
+       "timing": "aligned-approx",
+       "keyword_est": 84.1,
+       "start": 83.8,
+       "gloss": "90% hãng Lange",
+       "box": [
+        [
+         0.04,
+         0.86,
+         0.56,
+         0.98
+        ]
+       ]
       }
      ],
      "density": "thưa",
@@ -1423,35 +1599,35 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 76.31
+       "at": 77.5
       },
       {
        "sound": "pen",
-       "at": 76.8
+       "at": 77.82
       },
       {
        "sound": "pen",
-       "at": 81.4
+       "at": 83.8
       }
      ],
      "flags": [
       "e39 thay nét giấy \"21.7.2000\", \"Lange: 90%\": thông cáo ghi bên bán là Mannesmann AG; crop không có giá",
       "e26 rời bàn đầu câu 16: trang History ghi mua cả A. Lange & Söhne, không nói 90%",
       "IWC, Jaeger-LeCoultre không có ảnh riêng (e18 IWC có trong evidence.md nhưng trace không gán)",
-      "ước lượng thời điểm",
+      "căn từ ASR (mlx-whisper)",
       "nghe lại \"Jaeger-LeCoultre\", \"IWC\", \"Richemont\""
      ],
      "lands": [
       {
        "evidence": "e39",
-       "at": 76.31,
+       "at": 77.5,
        "w": null
       }
      ],
      "clear": [
       {
        "evidence": "e26",
-       "at": 76.31,
+       "at": 77.5,
        "how": "trượt ra mép bàn"
       }
      ],
@@ -1467,7 +1643,7 @@
     },
     {
      "id": "03-17",
-     "vi": "Mười phần trăm còn lại, theo chính thông cáo của Richemont, do gia đình Lange giữ: đó là đáp án cho câu hỏi đa số là bao nhiêu.",
+     "vi": "Mười phần trăm còn lại, theo chính thông cáo của Richemont, do gia đình Lange giữ: đó là đáp án cho câu hỏi đa số là bao nhiêu của chương trước.",
      "tag": "firm",
      "claims": [
       "c41"
@@ -1475,10 +1651,9 @@
      "kind": "fact",
      "trace_row": "11.1",
      "audio": {
-      "file": "voice-parts/s_018.mp3",
-      "start": 84.6,
-      "dur": 4.71,
-      "stale": true
+      "file": "voice-parts/s_017.mp3",
+      "start": 86.33,
+      "dur": 8.8
      },
      "evidence": [
       "e41"
@@ -1492,10 +1667,24 @@
        "ink": "black",
        "keyword": "gia đình Lange",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 88.22,
-       "start": 87.5,
-       "gloss": "gia đình Lange giữ 10%"
+       "timing": "aligned",
+       "keyword_est": 90.25,
+       "start": 89.95,
+       "gloss": "gia đình Lange giữ 10%",
+       "box": [
+        [
+         0.46,
+         0.55,
+         0.84,
+         0.74
+        ],
+        [
+         0.04,
+         0.75,
+         0.67,
+         0.94
+        ]
+       ]
       }
      ],
      "density": "thưa",
@@ -1503,30 +1692,30 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 84.6
+       "at": 86.33
       },
       {
        "sound": "pen",
-       "at": 87.5
+       "at": 89.95
       }
      ],
      "flags": [
       "e41 thay nét giấy \"10%\": thông cáo nói thẳng gia đình Lange giữ 10% (c41)",
       "trả lời câu hỏi \"đa số là bao nhiêu?\" của chương 2: 90% (câu 16, e39) + 10% (câu 17, e41)",
-      "ước lượng thời điểm",
+      "căn từ ASR (mlx-whisper)",
       "lời đã đổi (thêm vế \"đó là đáp án cho câu hỏi đa số là bao nhiêu\", chủ kênh chọn 2026-12-18): s_018.mp3 cần render lại, câu dài hơn nên các thời điểm sau câu 17 sẽ dời; keyword_est của nét e41 tính theo audio cũ"
      ],
      "lands": [
       {
        "evidence": "e41",
-       "at": 84.6,
+       "at": 86.33,
        "w": null
       }
      ],
      "clear": [
       {
        "evidence": "e39",
-       "at": 84.6,
+       "at": 86.33,
        "how": "trượt ra mép bàn"
       }
      ],
@@ -1550,9 +1739,9 @@
      "kind": "fact",
      "trace_row": "12.1",
      "audio": {
-      "file": "voice-parts/s_019.mp3",
-      "start": 89.83,
-      "dur": 7.19
+      "file": "voice-parts/s_018.mp3",
+      "start": 95.53,
+      "dur": 8.34
      },
      "evidence": [
       "e42"
@@ -1566,10 +1755,18 @@
        "ink": "black",
        "keyword": "hai nghìn",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 91.74,
-       "start": 91.1,
-       "gloss": "năm 2000"
+       "timing": "aligned-approx",
+       "keyword_est": 97.67,
+       "start": 97.37,
+       "gloss": "năm 2000",
+       "box": [
+        [
+         0.225,
+         0.33,
+         0.4,
+         0.56
+        ]
+       ]
       },
       {
        "evidence": "e42",
@@ -1578,10 +1775,24 @@
        "ink": "black",
        "keyword": "mua lại",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 93.86,
-       "start": 93.2,
-       "gloss": "mua lại toà nhà từ thành phố Glashütte"
+       "timing": "aligned",
+       "keyword_est": 100.27,
+       "start": 99.97,
+       "gloss": "mua lại toà nhà từ thành phố Glashütte",
+       "box": [
+        [
+         0.69,
+         0.33,
+         0.96,
+         0.56
+        ],
+        [
+         0.03,
+         0.66,
+         0.55,
+         0.92
+        ]
+       ]
       }
      ],
      "density": "thưa",
@@ -1589,32 +1800,32 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 89.83
+       "at": 95.53
       },
       {
        "sound": "pen",
-       "at": 91.1
+       "at": 97.37
       },
       {
        "sound": "pen",
-       "at": 93.2
+       "at": 99.97
       }
      ],
      "flags": [
       "e42 thay nét giấy: lời Walter Lange (theo hãng); crop không nói toà nhà nào (\"the building\" ở đoạn trước, ngoài crop)",
-      "ước lượng thời điểm"
+      "căn từ ASR (mlx-whisper)"
      ],
      "lands": [
       {
        "evidence": "e42",
-       "at": 89.83,
+       "at": 95.53,
        "w": null
       }
      ],
      "clear": [
       {
        "evidence": "e41",
-       "at": 89.83,
+       "at": 95.53,
        "how": "trượt ra mép bàn"
       }
      ],
@@ -1638,9 +1849,9 @@
      "kind": "fact",
      "trace_row": "12.2",
      "audio": {
-      "file": "voice-parts/s_020.mp3",
-      "start": 97.55,
-      "dur": 2.48
+      "file": "voice-parts/s_019.mp3",
+      "start": 104.27,
+      "dur": 2.73
      },
      "evidence": [
       "e29",
@@ -1655,9 +1866,9 @@
        "ink": "black",
        "keyword": "dọn về",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 98.79,
-       "start": 97.8,
+       "timing": "aligned",
+       "keyword_est": 105.59,
+       "start": 105.29,
        "gloss": "7.12.2001: về lại toà nhà (một năm sau năm 2000)",
        "box": [
         [
@@ -1680,39 +1891,39 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 97.55
+       "at": 104.27
       },
       {
        "sound": "pen",
-       "at": 97.8
+       "at": 105.29
       },
       {
        "sound": "paper",
-       "at": 98.77
+       "at": 105.49
       }
      ],
      "flags": [
       "e03 là cảnh 2018, không chứng minh là toà nhà ấy (evidence.md; trace 12.2 cho phép dùng); nhãn tay \"Glashütte hôm nay (ảnh 2018)\" để người xem không tưởng là toà nhà năm 2001: chủ kênh duyệt",
       "e29 gọi \"historical building\" nhưng lời nói \"toà nhà đó\" (toà nhà xưa mua lại năm 2000): c36 theo hãng/lời Lange; không dùng e29 để gọi e03 là toà nhà ấy",
-      "ước lượng thời điểm",
+      "căn từ ASR (mlx-whisper)",
       "từ khoá của nét e29 là \"dọn về\"; nét bắt đầu ngay khi e29 rơi (97,8 s), sớm hơn từ khoá 0,99 s"
      ],
      "lands": [
       {
        "evidence": "e29",
-       "at": 97.55,
+       "at": 104.27,
        "w": null
       },
       {
        "evidence": "e03",
-       "at": 98.77,
+       "at": 105.49,
        "w": null
       }
      ],
      "clear": [
       {
        "evidence": "e42",
-       "at": 97.55,
+       "at": 104.27,
        "how": "trượt ra mép bàn"
       }
      ],
@@ -1745,9 +1956,9 @@
      "kind": "fact",
      "trace_row": "13.1",
      "audio": {
-      "file": "voice-parts/s_021.mp3",
-      "start": 100.55,
-      "dur": 5.49
+      "file": "voice-parts/s_020.mp3",
+      "start": 107.4,
+      "dur": 6.35
      },
      "evidence": [
       "e27"
@@ -1761,9 +1972,9 @@
        "ink": "black",
        "keyword": "linh ba",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 101.82,
-       "start": 101.32,
+       "timing": "aligned-approx",
+       "keyword_est": 107.6,
+       "start": 107.4,
        "gloss": "năm 2003",
        "box": [
         [
@@ -1781,9 +1992,9 @@
        "ink": "black",
        "keyword": "mười phần trăm",
        "at": "keyword",
-       "timing": "estimated",
-       "keyword_est": 104.87,
-       "start": 104.12,
+       "timing": "aligned-approx",
+       "keyword_est": 112.3,
+       "start": 112.0,
        "gloss": "mua nốt 10%",
        "box": [
         [
@@ -1806,37 +2017,37 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 100.55
+       "at": 107.4
       },
       {
        "sound": "pen",
-       "at": 101.32
+       "at": 107.4
       },
       {
        "sound": "pen",
-       "at": 104.12
+       "at": 112.0
       }
      ],
      "flags": [
       "theo hãng: \"theo trang lịch sử của chính Richemont\" đã nói trong lời (c19)",
-      "ước lượng thời điểm"
+      "căn từ ASR (mlx-whisper)"
      ],
      "lands": [
       {
        "evidence": "e27",
-       "at": 100.55,
+       "at": 107.4,
        "w": null
       }
      ],
      "clear": [
       {
        "evidence": "e29",
-       "at": 100.55,
+       "at": 107.4,
        "how": "trượt ra mép bàn"
       },
       {
        "evidence": "e03",
-       "at": 100.55,
+       "at": 107.4,
        "how": "trượt ra mép bàn"
       }
      ],
@@ -1860,18 +2071,26 @@
      "kind": "fact",
      "trace_row": "13.2",
      "audio": {
-      "file": "voice-parts/s_022.mp3",
-      "start": 106.56,
-      "dur": 1.54
+      "file": "voice-parts/s_021.mp3",
+      "start": 114.14,
+      "dur": 1.55
      },
      "evidence": [],
      "label": null,
      "marks": [],
      "density": "thưa",
      "camera": "ink",
-     "sfx": [],
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 114.67,
+       "dur": 0.7,
+       "ink": true
+      }
+     ],
      "flags": [
-      "câu ngắn 1,54 s; e27 không có chữ \"không nói bên bán\" để pick (đúng: nguồn không nêu)"
+      "câu ngắn 1,54 s; e27 không có chữ \"không nói bên bán\" để pick (đúng: nguồn không nêu)",
+      "nét vẽ: nhóm gFrom (mực độc lập trên giấy)"
      ],
      "lands": [],
      "clear": [],
@@ -1891,10 +2110,10 @@
      ],
      "ink": [
       {
-       "id": "gWho1",
-       "start": 106.56,
+       "id": "gFrom",
+       "start": 114.14,
        "w": 960,
-       "h": 220,
+       "h": 200,
        "items": [
         {
          "k": "text",
@@ -1905,15 +2124,11 @@
          "c": "red",
          "a": "center",
          "r": 0,
-         "t0": 107.4,
-         "t1": 108.0
+         "t0": 114.67,
+         "t1": 115.37
         }
        ]
       }
-     ],
-     "frame": [
-      "e27",
-      "gWho1"
      ]
     },
     {
@@ -1927,21 +2142,42 @@
      "kind": "fact",
      "trace_row": "13.3",
      "audio": {
-      "file": "voice-parts/s_023.mp3",
-      "start": 108.62,
-      "dur": 2.75
+      "file": "voice-parts/s_022.mp3",
+      "start": 116.09,
+      "dur": 2.84
      },
      "evidence": [],
      "label": null,
      "marks": [],
      "density": "thưa",
      "camera": "ink",
-     "sfx": [],
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 116.6,
+       "dur": 0.63,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 117.82,
+       "dur": 0.77,
+       "ink": true
+      }
+     ],
      "flags": [
-      "kind theo trace = fact (c41, c19 \"nhiều khả năng\") nhưng lời là phỏng đoán (\"mình đoán… chỉ là đoán\"): nét giấy đỏ (R6.1.2, lời rào đón); không có nét trên ảnh"
+      "kind theo trace = fact (c41, c19 \"nhiều khả năng\") nhưng lời là phỏng đoán (\"mình đoán… chỉ là đoán\"): nét giấy đỏ (R6.1.2, lời rào đón); không có nét trên ảnh",
+      "nét vẽ: nhóm gGuess (mực độc lập trên giấy)"
      ],
      "lands": [],
-     "clear": [],
+     "clear": [
+      {
+       "evidence": "gFrom",
+       "at": 116.09,
+       "how": "fade",
+       "ink": true
+      }
+     ],
      "desk": [
       "e27"
      ],
@@ -1958,8 +2194,8 @@
      ],
      "ink": [
       {
-       "id": "gWho2",
-       "start": 108.62,
+       "id": "gGuess",
+       "start": 116.09,
        "w": 960,
        "h": 260,
        "items": [
@@ -1968,31 +2204,27 @@
          "text": "gia đình?",
          "x": 0,
          "y": -50,
-         "s": 84,
+         "s": 100,
          "c": "red",
          "a": "center",
          "r": 0,
-         "t0": 109.13,
-         "t1": 109.73
+         "t0": 116.6,
+         "t1": 117.23
         },
         {
          "k": "text",
          "text": "chỉ là đoán",
          "x": 0,
-         "y": 50,
-         "s": 60,
+         "y": 70,
+         "s": 64,
          "c": "red",
          "a": "center",
          "r": 0,
-         "t0": 110.32,
-         "t1": 110.98
+         "t0": 117.82,
+         "t1": 118.59
         }
        ]
       }
-     ],
-     "frame": [
-      "e27",
-      "gWho2"
      ]
     },
     {
@@ -2007,27 +2239,53 @@
      "kind": "opinion",
      "trace_row": "14.1",
      "audio": {
-      "file": "voice-parts/s_024.mp3",
-      "start": 111.89,
-      "dur": 6.6
+      "file": "voice-parts/s_023.mp3",
+      "start": 119.33,
+      "dur": 7.38
      },
      "evidence": [],
      "label": null,
      "marks": [],
      "density": "thưa",
      "camera": "ink",
-     "sfx": [],
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 120.7,
+       "dur": 0.7,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 121.82,
+       "dur": 1.89,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 124.98,
+       "dur": 1.26,
+       "ink": true
+      }
+     ],
      "flags": [
       "ý kiến có \"theo mình\"",
       "bàn trống (S23–S26, 24,8 s), có chủ ý: phần ý kiến chỉ bằng nét đỏ trên giấy",
-      "ước lượng thời điểm"
+      "ước lượng thời điểm",
+      "nét vẽ: nhóm gSum (mực độc lập trên giấy)"
      ],
      "lands": [],
      "clear": [
       {
        "evidence": "e27",
-       "at": 111.89,
+       "at": 119.33,
        "how": "trượt ra mép bàn"
+      },
+      {
+       "evidence": "gGuess",
+       "at": 119.33,
+       "how": "fade",
+       "ink": true
       }
      ],
      "desk": [],
@@ -2042,52 +2300,6 @@
        "until": "03-23"
       }
      ],
-     "ink": [
-      {
-       "id": "gSum",
-       "start": 111.89,
-       "w": 960,
-       "h": 360,
-       "items": [
-        {
-         "k": "text",
-         "text": "tên: Lange",
-         "x": 0,
-         "y": -100,
-         "s": 80,
-         "c": "red",
-         "a": "center",
-         "r": 0,
-         "t0": 112.81,
-         "t1": 113.41
-        },
-        {
-         "k": "text",
-         "text": "phần lớn vốn: nhóm Blümlein",
-         "x": 0,
-         "y": 0,
-         "s": 62,
-         "c": "red",
-         "a": "center",
-         "r": 0,
-         "t0": 113.73,
-         "t1": 115.35
-        },
-        {
-         "k": "text",
-         "text": "cả hãng: Richemont",
-         "x": 0,
-         "y": 100,
-         "s": 80,
-         "c": "red",
-         "a": "center",
-         "r": 0,
-         "t0": 116.72,
-         "t1": 117.8
-        }
-       ]
-      }
-     ],
      "ink_clear": [
       {
        "id": "gWho1",
@@ -2099,6 +2311,52 @@
        "at": 111.89,
        "how": "fade"
       }
+     ],
+     "ink": [
+      {
+       "id": "gSum",
+       "start": 119.33,
+       "w": 960,
+       "h": 400,
+       "items": [
+        {
+         "k": "text",
+         "text": "tên: Lange",
+         "x": 0,
+         "y": -120,
+         "s": 76,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 120.7,
+         "t1": 121.4
+        },
+        {
+         "k": "text",
+         "text": "phần lớn vốn: nhóm Blümlein",
+         "x": 0,
+         "y": 0,
+         "s": 58,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 121.82,
+         "t1": 123.71
+        },
+        {
+         "k": "text",
+         "text": "cả hãng: Richemont",
+         "x": 0,
+         "y": 120,
+         "s": 76,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 124.98,
+         "t1": 126.24
+        }
+       ]
+      }
      ]
     },
     {
@@ -2109,9 +2367,9 @@
      "kind": "opinion",
      "trace_row": "15.1",
      "audio": {
-      "file": "voice-parts/s_025.mp3",
-      "start": 119.02,
-      "dur": 4.74
+      "file": "voice-parts/s_024.mp3",
+      "start": 127.1,
+      "dur": 5.37
      },
      "evidence": [],
      "label": null,
@@ -2120,16 +2378,48 @@
      "camera": "ink",
      "sfx": [
       {
+       "sound": "pen",
+       "at": 127.85,
+       "dur": 1.19,
+       "ink": true
+      },
+      {
        "sound": "tick",
-       "at": 119.79
+       "at": 127.87
+      },
+      {
+       "sound": "pen",
+       "at": 130.51,
+       "dur": 0.56,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 131.01,
+       "dur": 0.4,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 131.49,
+       "dur": 0.56,
+       "ink": true
       }
      ],
      "flags": [
       "ý kiến thiếu \"theo mình\": câu hỏi gửi người xem (R5 loại 4), nét đỏ; như chương 2, chủ kênh chấp nhận kiểu câu này",
-      "bàn trống (S23–S26)"
+      "bàn trống (S23–S26)",
+      "nét vẽ: nhóm gStill (mực độc lập trên giấy)"
      ],
      "lands": [],
-     "clear": [],
+     "clear": [
+      {
+       "evidence": "gSum",
+       "at": 127.1,
+       "how": "fade",
+       "ink": true
+      }
+     ],
      "desk": [],
      "focus": null,
      "refs": {},
@@ -2142,10 +2432,17 @@
        "until": "03-24"
       }
      ],
+     "ink_clear": [
+      {
+       "id": "gSum",
+       "at": 119.02,
+       "how": "fade"
+      }
+     ],
      "ink": [
       {
-       "id": "gAsk",
-       "start": 119.02,
+       "id": "gStill",
+       "start": 127.1,
        "w": 960,
        "h": 330,
        "items": [
@@ -2153,34 +2450,53 @@
          "k": "text",
          "text": "còn của gia đình?",
          "x": 0,
-         "y": -63,
-         "s": 100,
+         "y": -80,
+         "s": 84,
          "c": "red",
          "a": "center",
          "r": 0,
-         "t0": 119.59,
-         "t1": 120.61
+         "t0": 127.85,
+         "t1": 129.04
         },
         {
          "k": "text",
-         "text": "tập đoàn → tập đoàn",
-         "x": 0,
-         "y": 63,
+         "text": "tập đoàn",
+         "x": -200,
+         "y": 70,
          "s": 60,
          "c": "red",
          "a": "center",
          "r": 0,
-         "t0": 121.88,
-         "t1": 123.02
+         "t0": 130.51,
+         "t1": 131.07
+        },
+        {
+         "k": "arrow",
+         "c": "red",
+         "from": [
+          -80,
+          70
+         ],
+         "to": [
+          60,
+          70
+         ],
+         "t0": 131.01,
+         "t1": 131.41
+        },
+        {
+         "k": "text",
+         "text": "tập đoàn",
+         "x": 200,
+         "y": 70,
+         "s": 60,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 131.49,
+         "t1": 132.05
         }
        ]
-      }
-     ],
-     "ink_clear": [
-      {
-       "id": "gSum",
-       "at": 119.02,
-       "how": "fade"
       }
      ]
     },
@@ -2192,22 +2508,43 @@
      "kind": "opinion",
      "trace_row": "16.1",
      "audio": {
-      "file": "voice-parts/s_026.mp3",
-      "start": 124.28,
-      "dur": 5.21
+      "file": "voice-parts/s_025.mp3",
+      "start": 132.88,
+      "dur": 5.54
      },
      "evidence": [],
      "label": null,
      "marks": [],
      "density": "thưa",
      "camera": "ink",
-     "sfx": [],
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 133.53,
+       "dur": 2.03,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 136.93,
+       "dur": 1.33,
+       "ink": true
+      }
+     ],
      "flags": [
       "ý kiến có \"theo mình\"",
-      "bàn trống (S23–S26)"
+      "bàn trống (S23–S26)",
+      "nét vẽ: nhóm gLean (mực độc lập trên giấy)"
      ],
      "lands": [],
-     "clear": [],
+     "clear": [
+      {
+       "evidence": "gStill",
+       "at": 132.88,
+       "how": "fade",
+       "ink": true
+      }
+     ],
      "desk": [],
      "focus": null,
      "refs": {},
@@ -2220,10 +2557,17 @@
        "until": "03-25"
       }
      ],
+     "ink_clear": [
+      {
+       "id": "gAsk",
+       "at": 124.28,
+       "how": "fade"
+      }
+     ],
      "ink": [
       {
-       "id": "gView",
-       "start": 124.28,
+       "id": "gLean",
+       "start": 132.88,
        "w": 960,
        "h": 330,
        "items": [
@@ -2231,34 +2575,27 @@
          "k": "text",
          "text": "tên + tinh thần: của gia đình",
          "x": 0,
-         "y": -63,
-         "s": 60,
+         "y": -60,
+         "s": 64,
          "c": "red",
          "a": "center",
          "r": 0,
-         "t0": 125.74,
-         "t1": 127.48
+         "t0": 133.53,
+         "t1": 135.56
         },
         {
          "k": "text",
          "text": "quyền sở hữu: không",
          "x": 0,
-         "y": 63,
+         "y": 60,
          "s": 70,
          "c": "red",
          "a": "center",
          "r": 0,
-         "t0": 127.89,
-         "t1": 129.03
+         "t0": 136.93,
+         "t1": 138.26
         }
        ]
-      }
-     ],
-     "ink_clear": [
-      {
-       "id": "gAsk",
-       "at": 124.28,
-       "how": "fade"
       }
      ]
     },
@@ -2273,24 +2610,51 @@
      "kind": "opinion",
      "trace_row": "16.2",
      "audio": {
-      "file": "voice-parts/s_027.mp3",
-      "start": 130.01,
-      "dur": 6.7
+      "file": "voice-parts/s_026.mp3",
+      "start": 138.81,
+      "dur": 7.81
      },
      "evidence": [],
      "label": null,
      "marks": [],
      "density": "thưa",
      "camera": "ink",
-     "sfx": [],
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 138.86,
+       "dur": 0.63,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 140.24,
+       "dur": 1.89,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 144.22,
+       "dur": 1.54,
+       "ink": true
+      }
+     ],
      "flags": [
       "ý kiến thiếu \"theo mình\": giới hạn nguồn của chính người kể; \"theo mình\" ở câu 25 liền trước (như chương 2)",
       "bàn trống (S23–S26)",
       "không có câu treo sang chương sau: chương kết tập (outline)",
-      "nét giấy \"Walter Lange giữ bao nhiêu?\" bắt đầu muộn hơn từ khoá \"Walter Lange\" do nét trước chưa xong: căn lại khi có word timing"
+      "nét giấy \"Walter Lange giữ bao nhiêu?\" bắt đầu muộn hơn từ khoá \"Walter Lange\" do nét trước chưa xong: căn lại khi có word timing",
+      "nét vẽ: nhóm gEnd (mực độc lập trên giấy)"
      ],
      "lands": [],
-     "clear": [],
+     "clear": [
+      {
+       "evidence": "gLean",
+       "at": 138.81,
+       "how": "fade",
+       "ink": true
+      }
+     ],
      "desk": [],
      "focus": null,
      "refs": {},
@@ -2303,57 +2667,57 @@
        "until": "03-26"
       }
      ],
-     "ink": [
-      {
-       "id": "gLim",
-       "start": 130.01,
-       "w": 960,
-       "h": 330,
-       "items": [
-        {
-         "k": "text",
-         "text": "chưa biết",
-         "x": 0,
-         "y": -92,
-         "s": 96,
-         "c": "red",
-         "a": "center",
-         "r": 0,
-         "t0": 129.96,
-         "t1": 130.56
-        },
-        {
-         "k": "text",
-         "text": "Walter Lange giữ bao nhiêu?",
-         "x": 0,
-         "y": 0,
-         "s": 64,
-         "c": "red",
-         "a": "center",
-         "r": 0,
-         "t0": 130.61,
-         "t1": 132.23
-        },
-        {
-         "k": "text",
-         "text": "bạn: nghiêng phía khác",
-         "x": 0,
-         "y": 92,
-         "s": 60,
-         "c": "red",
-         "a": "center",
-         "r": 0,
-         "t0": 135.37,
-         "t1": 136.69
-        }
-       ]
-      }
-     ],
      "ink_clear": [
       {
        "id": "gView",
        "at": 130.01,
        "how": "fade"
+      }
+     ],
+     "ink": [
+      {
+       "id": "gEnd",
+       "start": 138.81,
+       "w": 960,
+       "h": 440,
+       "items": [
+        {
+         "k": "text",
+         "text": "chưa biết",
+         "x": 0,
+         "y": -150,
+         "s": 90,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 138.86,
+         "t1": 139.49
+        },
+        {
+         "k": "text",
+         "text": "Walter Lange giữ bao nhiêu?",
+         "x": 0,
+         "y": -40,
+         "s": 56,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 140.24,
+         "t1": 142.13
+        },
+        {
+         "k": "text",
+         "text": "bạn: nghiêng phía khác",
+         "x": 0,
+         "y": 90,
+         "s": 62,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 144.22,
+         "t1": 145.76
+        }
+       ]
       }
      ]
     }

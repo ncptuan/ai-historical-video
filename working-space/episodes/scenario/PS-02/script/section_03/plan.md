@@ -3,38 +3,38 @@
 **Nhịp:** Kết cục nhỏ (hãng ra mắt bốn mẫu đầu, 24.10.1994) → câu hỏi lớn hơn ("hãng này thuộc về ai?") → chuỗi người sở hữu (nhóm Blümlein, Mannesmann, Vodafone, Richemont 2000, 10% năm 2003) → kết sợi dây xuyên tập: "tái sinh này còn là của gia đình không?" (loại 4, ý kiến "theo mình, nghiêng về").
 **Cảm xúc:** tò mò (hook "mang gì ra trước khách?") → thoả (ra mắt, bốn mẫu) → bồn chồn ("thuộc về ai?") → lạnh, từng bước mất quyền (các thương vụ) → trầm, ngẫm (ý kiến). Chương không có khủng hoảng nên bàn không bao giờ quá 3 ảnh; cảm xúc đi bằng nét mực và camera; bốn câu cuối bàn trống, chỉ có nét đỏ.
 
-Nguồn: `script.vi.txt` (16 dòng, **26 câu** theo splitter của `render_voice.py`; câu 9 đã được chủ kênh sửa sau khi lập plan: bỏ "theo lời Lange,"), `voice-parts/` (**27** file `s_*.mp3`, xem Cần người xem 1), `script-trace.md` (**32** hàng, cũ hơn script, xem Cần người xem 2), `evidence.md`, `outline.md`, `evaluation/review.md`, `evaluation/script-check.md`, `evaluation/plan_review.md`. Tổng tiếng 136.71 s (27 file + 26 khe × 0,522 s) theo audio cũ; `voice.mp3` 136,73 s. **`s_010.mp3` (câu 9) là bản cũ so với lời mới**: mọi thời điểm từ câu 9 trở đi sẽ dời khi render lại. **Chưa có `words.json`: mọi thời điểm nét mực là ước lượng theo tỉ lệ ký tự** (`timing: "estimated"`); phải căn từ (tools/align) trước khi render.
+Nguồn: `script.vi.txt` (16 dòng, **26 câu** theo splitter của `render_voice.py`; câu 9 đã được chủ kênh sửa sau khi lập plan: bỏ "theo lời Lange,"), `voice-parts/` (**26** file `s_*.mp3`, khớp 26 câu; chủ kênh thu lại 2026-12-18), `script-trace.md` (**32** hàng, cũ hơn script, xem Cần người xem 2), `evidence.md`, `outline.md`, `evaluation/review.md`, `evaluation/script-check.md`, `evaluation/plan_review.md`. Tổng tiếng 136.71 s (27 file + 26 khe × 0,522 s) theo audio cũ; `voice.mp3` 136,73 s. **`s_010.mp3` (câu 9) là bản cũ so với lời mới**: mọi thời điểm từ câu 9 trở đi sẽ dời khi render lại. **Chưa có `words.json`: mọi thời điểm nét mực là ước lượng theo tỉ lệ ký tự** (`timing: "estimated"`); phải căn từ (tools/align) trước khi render.
 
 ## Kế hoạch từng câu
 
 | câu | thời điểm | lời (rút gọn) | ảnh | nét mực (đen/đỏ, chỗ pick) | bàn / camera | cờ |
 |---|---|---|---|---|---|---|
 | 03-1 | 0:00.0 | Theo lời Walter Lange, người dựng lại hãng đồng hồ A. Lang… | e25 rơi | **đen** underline e25: We didn't have any watches we could build and … | thưa / in | ước lượng, lệch số câu |
-| 03-2 | 0:09.9 | Vậy lúc ra mắt, họ mang gì ra trước khách? | dọn e25 | đỏ (giấy): ra mắt: mang gì? | thưa / ink |  |
-| 03-3 | 0:12.8 | Ngày bảy tháng mười hai năm một nghìn chín trăm chín mươi,… | e19 rơi | **đen** circle e19: 7. Dezember 1990 | thưa / in | ước lượng |
-| 03-4 | 0:17.9 | Gần bốn năm sau, ngày hai mươi bốn tháng mười năm một nghì… | e10 rơi; e07 rơi | — | vừa / out | ước lượng, rủi ro |
-| 03-5 | 0:25.6 | Nhóm thương hiệu đồng hồ của Blümlein đã bỏ vốn vào hãng c… | (giữ ảnh đang có) | **đen** underline e19: im Zuge einer substanziellen Kapitalerhöhung | vừa / out | ước lượng |
-| 03-6 | 0:29.8 | Bốn mẫu ấy là Lange 1, Tourbillon Pour le Mérite, Saxonia … | e12 rơi; e13 rơi; dọn e07; dọn e19; nhãn tay "cùng mẫu, không phải chiếc trong vụ này" (e12); nhãn tay "cùng mẫu, không phải chiếc trong vụ này" (e13) | **đen** circle e10: áp phích thứ hai từ trái (Arkade: mặt chữ nhật… | vừa / out | ước lượng, rủi ro |
-| 03-7 | 0:35.4 | Theo hãng, ba trong bốn mẫu có ô hiển thị ngày cỡ lớn, và … | e38 rơi; dọn e12; dọn e13 | **đen** circle e10: ba ô ngày cỡ lớn trên áp phích Lange 1, Arkade…; **đen** underline e38: files its first patent as early as 1992 | thưa / out | ước lượng |
-| 03-8 | 0:42.3 | Theo lời Blümlein năm chín mươi chín, hãng khởi đầu với và… | e37 rơi; dọn e10; dọn e38 | **đen** underline e37: a few hundreds; **đen** underline e37: a figure of 3.000 | thưa / in | ước lượng |
-| 03-9 | 0:48.4 | Theo mình, bốn năm từ con số không, đến bốn mẫu đầu tiên l… | dọn e37 | đỏ (giấy): 4 năm; đỏ (giấy): 1990: 0; đỏ (giấy): 1994: 4 mẫu; đỏ (giấy): phần đẹp | thưa / ink | ước lượng, bàn trống, audio cũ |
-| 03-10 | 0:54.9 | Nhưng còn một câu hỏi lớn hơn: hãng này thuộc về ai? | (bàn trống) | đỏ (giấy): hãng thuộc về ai? | thưa / ink | ước lượng, bàn trống |
-| 03-11 | 0:58.5 | Sau đó, theo lời Blümlein, nhóm của ông nắm đa số. | e19@2 rơi | **đen** circle e19@2: mehrheitlich; đỏ (giấy): đa số = ? | thưa / ink | ước lượng |
-| 03-12 | 1:02.6 | Nhóm ấy thuộc tập đoàn Mannesmann. | e17 rơi; dọn e19@2 | đen (giấy): nhóm; đen (giấy): Mannesmann | thưa / ink | ước lượng |
-| 03-13 | 1:05.2 | Rồi đến năm hai nghìn. | (giữ ảnh đang có) | đen (giấy): 2000 | thưa / ink |  |
-| 03-14 | 1:07.1 | Tập đoàn Vodafone mua Mannesmann, và Mannesmann quyết định… | e40 rơi | **đen** underline e40: acquisition of Mannesmann by Vodafone AirTouch; **đen** underline e40: decided to sell the business | thưa / in | ước lượng |
-| 03-15 | 1:12.6 | Người mua là Richemont, một tập đoàn hàng xa xỉ. | e26 rơi; dọn e17; dọn e40 | **đen** underline e26: luxury goods | thưa / in | ước lượng |
-| 03-16 | 1:16.3 | Ngày hai mươi mốt tháng bảy, Richemont thông báo mua cả nh… | e39 rơi; dọn e26 | **đen** circle e39: 21 JUL 2000; **đen** underline e39: and 90 per cent of A. Lange & Söhne. | thưa / in | ước lượng |
-| 03-17 | 1:24.6 | Mười phần trăm còn lại, theo chính thông cáo của Richemont… | e41 rơi; dọn e39 | **đen** underline e41: The Lange family owns the remaining 10 per cen… | thưa / in | ước lượng, audio cũ |
-| 03-18 | 1:29.8 | Có một chi tiết đáng nhớ: cũng năm hai nghìn, theo lời Wal… | e42 rơi; dọn e41 | **đen** circle e42: the year 2000; **đen** underline e42: repurchase the building from the city of Glash… | thưa / out | ước lượng |
-| 03-19 | 1:37.5 | Một năm sau, hãng dọn về toà nhà đó. | e29 rơi; e03 rơi; dọn e42; nhãn tay "Glashütte hôm nay (ảnh 2018)" (e03) | **đen** underline e29: 7 December 2001 … returns to the historical bu… | thưa / out | ước lượng |
-| 03-20 | 1:40.5 | Năm hai nghìn không trăm linh ba, theo trang lịch sử của c… | e27 rơi; dọn e29; dọn e03 | **đen** circle e27: 2003; **đen** underline e27: the remaining 10% interest in A. Lange & Söhne | thưa / in | ước lượng |
-| 03-21 | 1:46.6 | Họ không nói mua từ ai. | (giữ ảnh đang có) | đỏ (giấy): mua từ ai? | thưa / ink |  |
-| 03-22 | 1:48.6 | Mình đoán là gia đình, nhưng đó chỉ là đoán. | (giữ ảnh đang có) | đỏ (giấy): gia đình?; đỏ (giấy): chỉ là đoán | thưa / ink |  |
-| 03-23 | 1:51.9 | Theo mình, tóm lại: tên của Lange, phần lớn vốn của nhóm B… | dọn e27 | đỏ (giấy): tên: Lange; đỏ (giấy): phần lớn vốn: nhóm Blümlein; đỏ (giấy): cả hãng: Richemont | thưa / ink | ước lượng, bàn trống |
-| 03-24 | 1:59.0 | Vậy tái sinh này còn là của gia đình không, khi hãng đứng … | (bàn trống) | đỏ (giấy): còn của gia đình?; đỏ (giấy): tập đoàn → tập đoàn | thưa / ink | bàn trống, ý kiến thiếu "theo mình" |
-| 03-25 | 2:04.3 | Theo mình, nghiêng về thế này: tên và tinh thần là của gia… | (bàn trống) | đỏ (giấy): tên + tinh thần: của gia đình; đỏ (giấy): quyền sở hữu: không | thưa / ink | bàn trống |
-| 03-26 | 2:10.0 | Mình chưa biết Walter Lange giữ bao nhiêu trong những năm … | (bàn trống) | đỏ (giấy): chưa biết; đỏ (giấy): Walter Lange giữ bao nhiêu?; đỏ (giấy): bạn: nghiêng phía khác | thưa / ink | bàn trống, ý kiến thiếu "theo mình" |
+| 03-2 | 0:09.6 | Vậy lúc ra mắt, họ mang gì ra trước khách? | dọn e25 | đỏ (giấy): ra mắt: mang gì? | thưa / ink |  |
+| 03-3 | 0:12.6 | Ngày bảy tháng mười hai năm một nghìn chín trăm chín mươi,… | e19 rơi | **đen** circle e19: 7. Dezember 1990 | thưa / in | ước lượng |
+| 03-4 | 0:17.8 | Gần bốn năm sau, ngày hai mươi bốn tháng mười năm một nghì… | e10 rơi; e07 rơi | — | vừa / out | ước lượng, rủi ro |
+| 03-5 | 0:26.1 | Nhóm thương hiệu đồng hồ của Blümlein đã bỏ vốn vào hãng c… | (giữ ảnh đang có) | **đen** underline e19: im Zuge einer substanziellen Kapitalerhöhung | vừa / out | ước lượng |
+| 03-6 | 0:30.4 | Bốn mẫu ấy là Lange 1, Tourbillon Pour le Mérite, Saxonia … | e12 rơi; e13 rơi; dọn e07; dọn e19; nhãn tay "cùng mẫu, không phải chiếc trong vụ này" (e12); nhãn tay "cùng mẫu, không phải chiếc trong vụ này" (e13) | **đen** circle e10: áp phích thứ hai từ trái (Arkade: mặt chữ nhật… | vừa / out | ước lượng, rủi ro |
+| 03-7 | 0:35.5 | Theo hãng, ba trong bốn mẫu có ô hiển thị ngày cỡ lớn, và … | e38 rơi; dọn e12; dọn e13 | **đen** circle e10: ba ô ngày cỡ lớn trên áp phích Lange 1, Arkade…; **đen** underline e38: files its first patent as early as 1992 | thưa / out | ước lượng |
+| 03-8 | 0:43.5 | Theo lời Blümlein năm chín mươi chín, hãng khởi đầu với và… | e37 rơi; dọn e10; dọn e38 | **đen** underline e37: a few hundreds; **đen** underline e37: a figure of 3.000 | thưa / in | ước lượng |
+| 03-9 | 0:50.5 | Theo mình, bốn năm từ con số không, đến bốn mẫu đầu tiên l… | dọn e37 | đỏ (giấy): 4 năm; đỏ (giấy): 1990: 0; đỏ (giấy): 1994: 4 mẫu; đỏ (giấy): phần đẹp | thưa / ink | ước lượng, bàn trống, audio cũ |
+| 03-10 | 0:56.3 | Nhưng còn một câu hỏi lớn hơn: hãng này thuộc về ai? | (bàn trống) | đỏ (giấy): hãng thuộc về ai? | thưa / ink | ước lượng, bàn trống |
+| 03-11 | 0:59.9 | Sau đó, theo lời Blümlein, nhóm của ông nắm đa số. | e19@2 rơi | **đen** circle e19@2: mehrheitlich; đỏ (giấy): đa số = ? | thưa / ink | ước lượng |
+| 03-12 | 1:03.9 | Nhóm ấy thuộc tập đoàn Mannesmann. | e17 rơi; dọn e19@2 | đen (giấy): nhóm; đen (giấy): Mannesmann | thưa / ink | ước lượng |
+| 03-13 | 1:06.5 | Rồi đến năm hai nghìn. | (giữ ảnh đang có) | đen (giấy): 2000 | thưa / ink |  |
+| 03-14 | 1:08.2 | Tập đoàn Vodafone mua Mannesmann, và Mannesmann quyết định… | e40 rơi | **đen** underline e40: acquisition of Mannesmann by Vodafone AirTouch; **đen** underline e40: decided to sell the business | thưa / in | ước lượng |
+| 03-15 | 1:13.8 | Người mua là Richemont, một tập đoàn hàng xa xỉ. | e26 rơi; dọn e17; dọn e40 | **đen** underline e26: luxury goods | thưa / in | ước lượng |
+| 03-16 | 1:17.5 | Ngày hai mươi mốt tháng bảy, Richemont thông báo mua cả nh… | e39 rơi; dọn e26 | **đen** circle e39: 21 JUL 2000; **đen** underline e39: and 90 per cent of A. Lange & Söhne. | thưa / in | ước lượng |
+| 03-17 | 1:26.3 | Mười phần trăm còn lại, theo chính thông cáo của Richemont… | e41 rơi; dọn e39 | **đen** underline e41: The Lange family owns the remaining 10 per cen… | thưa / in | ước lượng, audio cũ |
+| 03-18 | 1:35.5 | Có một chi tiết đáng nhớ: cũng năm hai nghìn, theo lời Wal… | e42 rơi; dọn e41 | **đen** circle e42: the year 2000; **đen** underline e42: repurchase the building from the city of Glash… | thưa / out | ước lượng |
+| 03-19 | 1:44.3 | Một năm sau, hãng dọn về toà nhà đó. | e29 rơi; e03 rơi; dọn e42; nhãn tay "Glashütte hôm nay (ảnh 2018)" (e03) | **đen** underline e29: 7 December 2001 … returns to the historical bu… | thưa / out | ước lượng |
+| 03-20 | 1:47.4 | Năm hai nghìn không trăm linh ba, theo trang lịch sử của c… | e27 rơi; dọn e29; dọn e03 | **đen** circle e27: 2003; **đen** underline e27: the remaining 10% interest in A. Lange & Söhne | thưa / in | ước lượng |
+| 03-21 | 1:54.1 | Họ không nói mua từ ai. | (giữ ảnh đang có) | đỏ (giấy): mua từ ai? | thưa / ink |  |
+| 03-22 | 1:56.1 | Mình đoán là gia đình, nhưng đó chỉ là đoán. | (giữ ảnh đang có) | đỏ (giấy): gia đình?; đỏ (giấy): chỉ là đoán | thưa / ink |  |
+| 03-23 | 1:59.3 | Theo mình, tóm lại: tên của Lange, phần lớn vốn của nhóm B… | dọn e27 | đỏ (giấy): tên: Lange; đỏ (giấy): phần lớn vốn: nhóm Blümlein; đỏ (giấy): cả hãng: Richemont | thưa / ink | ước lượng, bàn trống |
+| 03-24 | 2:07.1 | Vậy tái sinh này còn là của gia đình không, khi hãng đứng … | (bàn trống) | đỏ (giấy): còn của gia đình?; đỏ (giấy): tập đoàn → tập đoàn | thưa / ink | bàn trống, ý kiến thiếu "theo mình" |
+| 03-25 | 2:12.9 | Theo mình, nghiêng về thế này: tên và tinh thần là của gia… | (bàn trống) | đỏ (giấy): tên + tinh thần: của gia đình; đỏ (giấy): quyền sở hữu: không | thưa / ink | bàn trống |
+| 03-26 | 2:18.8 | Mình chưa biết Walter Lange giữ bao nhiêu trong những năm … | (bàn trống) | đỏ (giấy): chưa biết; đỏ (giấy): Walter Lange giữ bao nhiêu?; đỏ (giấy): bạn: nghiêng phía khác | thưa / ink | bàn trống, ý kiến thiếu "theo mình" |
 
 Chú thích: "(giấy)" là nét vẽ trên giấy (R6.1), chỉ chữ khoá và quan hệ; render step vẽ bằng `doodles.py` (mũi tên, gạch chéo, khung ở mục `ink` của `chapters.json`), plan chỉ quyết vẽ gì. Nhóm nét giấy đặt dưới mọi ảnh, không đè lên ảnh (R6.1.9). Tiếng bút của nét giấy do render step gắn theo từng item; `sfx` trong `chapters.json` chỉ có `paper` (ảnh rơi), `pen` (mỗi nét trên ảnh) và `tick` (câu 10 và 24, hai câu hỏi dẫn và kết sợi dây). Mọi số và năm vẽ lên giấy chỉ lấy từ lời và claim của câu đó (1990 c07, 1994 c16, 2000 c36/c32; các số 1992, vài trăm, 3.000, 21.7.2000, 90%, 10% nay nằm trên ảnh e38, e37, e39, e41, không vẽ lại trên giấy). Không vẽ số vốn, giá hay tỉ lệ của riêng Walter Lange.
 
@@ -58,7 +58,7 @@ Chú thích: "(giấy)" là nét vẽ trên giấy (R6.1), chỉ chữ khoá và
 Mỗi cờ một dòng, theo câu.
 
 - **03-1**: ước lượng thời điểm: chưa có word timing
-- **03-1**: lệch số câu: audio câu này gồm hai file s_001 (0–3.29 s) + s_002; renderer tách nhầm ở "A." nên có khe 0.522 s giữa câu (tại 3.29 s); ghép thành một file khi render lại
+- **03-1**: đã thu lại, một file s_001 (không còn tách nhầm ở "A.")
 - **03-1**: theo hãng: lời Lange (c21, c37) đã nói trong lời ("Theo lời Walter Lange"); crop e25 ngắt dòng giữa cụm pick nên nét gạch đi hai dòng
 - **03-3**: ước lượng thời điểm
 - **03-3**: e19 chữ Đức: người xem chỉ cần thấy ngày; pick đúng "7. Dezember 1990"
@@ -85,7 +85,7 @@ Mỗi cờ một dòng, theo câu.
 - **03-9**: bàn trống (S9–S10, 10,1 s), có nét giấy phủ
 - **03-9**: ước lượng thời điểm
 - **03-9**: ý kiến có "theo mình"; "bốn mẫu", không "bốn chiếc" (script-check 6.1 đã sửa)
-- **03-9**: lời đã đổi (chủ kênh bỏ "theo lời Lange,"): s_010.mp3 cần render lại, mọi thời điểm sau câu 9 là cũ cho tới khi ghép lại
+- **03-9**: lời đã đổi (bỏ "theo lời Lange,"); đã thu lại, thời điểm đã căn theo giọng mới
 - **03-10**: bàn trống (S9–S10, 10,1 s), có nét giấy phủ
 - **03-10**: ước lượng thời điểm
 - **03-11**: e19 rơi lần hai (đã rơi ở câu 3) nên dùng id e19@2
@@ -107,7 +107,7 @@ Mỗi cờ một dòng, theo câu.
 - **03-17**: e41 thay nét giấy "10%": thông cáo nói thẳng gia đình Lange giữ 10% (c41)
 - **03-17**: trả lời câu hỏi "đa số là bao nhiêu?" của chương 2: 90% (câu 16, e39) + 10% (câu 17, e41)
 - **03-17**: ước lượng thời điểm
-- **03-17**: lời đã đổi (thêm vế "đó là đáp án cho câu hỏi đa số là bao nhiêu", chủ kênh chọn 2026-12-18): s_018.mp3 cần render lại, câu dài hơn nên các thời điểm sau câu 17 sẽ dời; keyword_est của nét e41 tính theo audio cũ
+- **03-17**: lời đã đổi (thêm vế "đó là đáp án cho câu hỏi đa số là bao nhiêu", chủ kênh chọn 2026-12-18): đã thu lại (nay thêm "của chương trước"); thời điểm đã căn theo giọng mới
 - **03-18**: e42 thay nét giấy: lời Walter Lange (theo hãng); crop không nói toà nhà nào ("the building" ở đoạn trước, ngoài crop)
 - **03-18**: ước lượng thời điểm
 - **03-19**: e03 là cảnh 2018, không chứng minh là toà nhà ấy (evidence.md; trace 12.2 cho phép dùng); nhãn tay "Glashütte hôm nay (ảnh 2018)" để người xem không tưởng là toà nhà năm 2001: chủ kênh duyệt
@@ -136,12 +136,12 @@ Không có cờ `ảnh không có trong evidence.md` (id dùng: e03, e07, e10, e
 
 Chi tiết ở `evaluation/plan_review.md`. Chủ kênh đã trả lời A1–A6 (2026-12-18): đồng ý hết đề xuất.
 
-1. **Audio cần render lại:** `s_001` + `s_002` thành một file (câu 1 bị tách ở "A." với khe 0,52 s), `s_010` (câu 9, đã bỏ "theo lời Lange,"), `s_018` (câu 17, thêm vế "đó là đáp án cho câu hỏi đa số là bao nhiêu"). `s_018.txt` trong `voice-parts/` vẫn là lời cũ cho tới khi render. Sau đó ghép `voice.mp3`; mọi thời điểm từ câu 1 trở đi là của audio cũ.
+1. **Audio:** đã thu lại 2026-12-18 (26 file khớp 26 câu); thời điểm đã căn theo giọng mới.
 2. **Word timing**: chưa có `words.json`; 20 nét trên ảnh phải căn lại (sau khi render).
 3. **Rủi ro bản quyền cao còn lại**: e12 (Dr. Crott/Fratello), e13 (đại lý) chưa có quyết định riêng (e07, e10 đã chấp nhận, e14 đã bỏ).
 4. **e03** giữ với nhãn "Glashütte hôm nay (ảnh 2018)"; **e07** không khoanh người, tên Blümlein theo chú thích hãng ở dòng ref.
 5. **Phần kết** (câu 23–26) giữ bàn trống với nét đỏ.
 6. **Nghe lại tên riêng** sau khi render lại: Pour le Mérite, Saxonia, Arkade, Jaeger-LeCoultre, IWC, Richemont, Vodafone, Mannesmann, Glashütte.
-7. **`check_plan.py`** còn đúng một lỗi: 27 `s_*.mp3` cho 26 câu (việc 1).
+7. `check_plan.py`: 26 `s_*.mp3` cho 26 câu, đã khớp.
 
 Plan **chưa được duyệt** cho tới khi chủ kênh nói duyệt. Cần agent khác review plan (R11.1: người lập plan không review chính chương này).
