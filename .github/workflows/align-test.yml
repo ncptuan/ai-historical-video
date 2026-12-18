@@ -1,0 +1,85 @@
+# Workflow tạm: thử căn từ bằng faster-whisper trên runner Linux và so với kết quả trên Mac (words.json đã nằm trong git).
+# Lấy voice của PS-02 từ R2, chạy transcribe_words.py cho một chương, đo thời gian và so sánh.
+# KHÔNG gọi Claude, KHÔNG ghi gì vào R2 hay repo (chỉ tải về). Chạy tay: tab Actions > align-test > Run workflow.
+name: align-test
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Mã tập (đã có voice trên R2)"
+        default: "PS-02"
+      section:
+        description: "Số chương, ví dụ 02 (chương có words.json làm từng câu bằng transcribe_words)"
+        default: "02"
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  align:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      EP: ${{ inputs.episode }}
+      SEC: ${{ inputs.section }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Cài faster-whisper và rclone
+        run: |
+          sh working-space/tools/ci/setup-env.sh align rclone
+
+      - name: Tải voice từ R2
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: |
+          D="working-space/episodes/scenario/$EP/script/section_$SEC"
+          test -d "$D" || { echo "Không có $D"; exit 1; }
+          cp "$D/words.json" /tmp/words.mac.json
+          sh working-space/tools/ci/r2.sh pull "$EP/voice/ch$SEC/voice-parts" "$D/voice-parts"
+          echo "số câu (s_*.mp3): $(ls "$D"/voice-parts/s_*.mp3 | wc -l)"
+          total=0
+          for f in "$D"/voice-parts/s_*.mp3; do total=$(python3 -c "print($total + $(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f"))"); done
+          echo "$total" > /tmp/audio_seconds.txt
+          echo "tổng thời lượng âm thanh: $total giây"
+
+      - name: Căn từ (faster-whisper, CPU)
+        run: |
+          D="working-space/episodes/scenario/$EP/script/section_$SEC"
+          start=$(date +%s)
+          ~/.venvs/align/bin/python working-space/tools/align/transcribe_words.py "$D" 2>&1 | tail -5
+          secs=$(( $(date +%s) - start ))
+          audio=$(cat /tmp/audio_seconds.txt)
+          {
+            echo "### Căn từ $EP chương $SEC trên Linux"
+            echo "- Thời gian chạy: $secs giây cho $audio giây âm thanh (tỉ lệ $(python3 -c "print(round($secs / max($audio, 1), 2))") giây chạy / giây âm thanh)"
+          } | tee -a "$GITHUB_STEP_SUMMARY"
+          cp "$D/words.json" /tmp/words.linux.json
+
+      - name: So sánh với bản Mac
+        run: |
+          {
+            echo '```'
+            python3 working-space/tools/ci/compare_words.py /tmp/words.mac.json /tmp/words.linux.json
+            echo '```'
+          } | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: words-linux
+          path: /tmp/words.linux.json
+          retention-days: 7
