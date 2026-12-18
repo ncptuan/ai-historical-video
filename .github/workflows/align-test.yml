@@ -60,6 +60,7 @@ jobs:
 
       - name: Căn từ (faster-whisper, CPU)
         run: |
+          ~/.venvs/align/bin/python -m pip list 2>/dev/null | grep -iE '^(av|faster-whisper|ctranslate2|numpy|onnxruntime|tokenizers) ' | tee -a "$GITHUB_STEP_SUMMARY"
           D="working-space/episodes/scenario/$EP/script/section_$SEC"
           start=$(date +%s)
           ~/.venvs/align/bin/python working-space/tools/align/transcribe_words.py "$D" 2>&1 | tail -5

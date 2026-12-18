@@ -4,3 +4,6 @@
 faster-whisper==1.2.1
 ctranslate2==4.9.3
 numpy==2.5.5
+# av ghim đúng bản chạy được trong venv của lemo-opuscar trên Mac. Không ghim thì pip chọn bản khác trên Linux và faster-whisper 1.2.1 lỗi
+# "open() got an unexpected keyword argument metadata_errors" (align-test lần 2, 2026-12-18).
+av==18.1.1
