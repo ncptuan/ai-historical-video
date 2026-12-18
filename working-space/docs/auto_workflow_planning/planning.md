@@ -1,0 +1,153 @@
+# Kế hoạch triển khai luồng tự động hoá hàng tuần
+
+Ngày lập: 2026-12-18. Trạng thái: **kế hoạch, chưa triển khai gì**.
+Thiết kế và lý do nằm ở [../weekly-automation.md](../weekly-automation.md). File này chỉ liệt kê việc cần làm, theo thứ tự.
+
+## Tóm tắt thiết kế đã chốt
+
+- 3 giai đoạn: (1) kịch bản, cron tối thứ 2; (2) video, chạy khi bạn duyệt; (3) xuất bản (video dài, short, thumbnail), chạy khi bạn duyệt.
+- Mỗi giai đoạn tạo nhánh riêng và mở PR. Merge PR là duyệt. Chưa vừa ý thì sửa tay trên nhánh, hoặc ghi `owner-review.md` để workflow sửa chung chạy.
+- Chạy trên GitHub Actions, Claude dùng token gói đăng ký (gói Pro). Đo thực tế: 1 tập tốn khoảng 80% một cửa sổ 5 giờ, chạy Sonnet 5.5.
+- File lớn lưu ở Cloudflare R2, văn bản và trạng thái ở git.
+- Có preflight (không tốn token) và dry-run (không gọi Claude) trước khi chạy thật.
+
+## Phát hiện khi kiểm tra repo (2026-12-18)
+
+Ba điểm dưới đây ảnh hưởng đến kế hoạch và cần bạn quyết định ở phần "Việc cần chốt".
+
+1. **Căn từ dùng `mlx-whisper`** ([transcribe_words.py](../../tools/align/transcribe_words.py)). Thư viện này chỉ chạy trên chip Apple Silicon. Runner Linux của GitHub không chạy được. Cần thay bằng thư viện chạy trên Linux (ví dụ `faster-whisper` trên CPU, chậm hơn), dùng runner macOS, hoặc dùng runner tự dựng trên Mac của bạn (self-hosted runner).
+2. **Git đang chứa media.** Thư mục `.git` nặng khoảng 2,3 GB và có khoảng 339 file mp4/mp3 đang được theo dõi (ví dụ các file trong `video-parts/` của PS-01). Mỗi lần runner clone sẽ tải hết, chậm và tốn băng thông. Cần bỏ theo dõi các file này và quyết định có dọn lịch sử git không.
+3. **Chưa kiểm kê phần mềm cần cài trên runner.** Công cụ render dùng ffmpeg, Python (numpy, scipy, soundfile) và các trang HTML (`page.html`, `module.html`...) có thể cần trình duyệt không đầu (headless). Cần liệt kê đầy đủ để viết bước cài đặt, và kiểm tra thời gian render trên runner yếu hơn Mac.
+
+Điểm cộng: các skill `channel-*` đã nằm trong `.claude/skills` và được theo dõi bởi git, nên runner có sẵn khi clone.
+
+## Việc cần chốt trước khi viết workflow
+
+Cập nhật 2026-12-18 sau khi bạn trả lời và mình tra tài liệu. Chỉ xét runner GitHub (Linux hoặc macOS), không dùng self-hosted.
+
+| # | Câu hỏi | Kết luận hiện tại | Trạng thái |
+|---|---|---|---|
+| 1 | Runner Linux hay macOS của GitHub? | Nghiêng về Linux vì rẻ hơn khoảng 10 lần ($0,006/phút so với $0,062/phút). Phải thay `mlx-whisper` bằng công cụ chạy trên Linux. Cần thử trước: tốc độ căn từ và kết quả render (font) có giống máy bạn không. Nếu không đạt thì chuyển macOS | Thử nghiệm để chốt |
+| 2 | Media đã nằm trong git | Phải chạy `git rm --cached` rồi commit, thêm `.gitignore` chưa đủ vì file đã được theo dõi vẫn bị theo dõi. Lịch sử git nặng (2,3 GB) ít ảnh hưởng nếu workflow clone nông (`fetch-depth: 1`). Dọn lịch sử để sau | Đã chốt hướng |
+| 3 | Chậm cũng chạy buổi tối | Đúng về việc không ảnh hưởng ai, nhưng có giới hạn: mỗi job có thời gian tối đa (mình nhớ là 6 giờ, trang giá không nêu) và phút chạy tính vào quota tiền. Chia render thành nhiều job nhỏ (theo chương) nếu cần | Đã chốt, cần đo |
+| 4 | Token gói đăng ký trong GitHub Actions | Tài liệu chính thức xác nhận dùng được với gói Pro, tính vào gói chứ không tính API. Token tạo bằng `claude setup-token`, gắn với tài khoản người tạo. Có một báo cáo lỗi đăng nhập sau khi nâng Pro lên Max (chỉ một người báo cáo): nếu đổi gói thì tạo lại token | Đã kiểm, còn kiểm thời hạn token |
+| 5 | Chọn tập kế tiếp thế nào? | Đọc bảng trong file planning, lấy dòng trên cùng có Status `⬜ chưa làm`. Xem mục "Chọn tập và kích hoạt" bên dưới | Đã chốt hướng |
+| 6 | Kênh thông báo | Telegram (bot gửi tin từ workflow, đơn giản). Nhận lệnh từ Telegram là việc riêng, làm sau | Đã chốt hướng |
+| 7 | Preflight Vbee | Gọi tạo thử đoạn text 10 ký tự (bất đồng bộ nên phải poll có timeout) | Đã chốt |
+| 8 | Giới hạn lượt của `claude -p` | Có cờ `--max-turns` (tài liệu chính thức). Cờ giới hạn chi phí chưa kiểm | Đã kiểm một phần |
+| 9 | Cơ chế dừng khi lỗi và khi hết quota, không thử lại vô hạn | Xem mục "Chặn thử lại" bên dưới | Đã chốt hướng |
+
+### Chọn tập và kích hoạt (2026-12-18)
+
+**Chọn tập tự động từ bảng planning**
+- Bảng trong [phrase_01_planning.md](../../channel_planning/phrase_01_planning.md) có cột `ID` (PS-NN) và cột `Status` (`⬜ chưa làm` → `🔎 đang research` → `✍️ có kịch bản` → `🎬 đang dựng` → `✅ xong`).
+- Quy tắc: đọc bảng từ trên xuống, lấy dòng đầu tiên có Status bắt đầu bằng `⬜`. Bảng đã xếp theo thứ hạng nên đó là tập có thứ hạng cao nhất chưa làm.
+- Chỉ định file planning: workflow nhận tham số `planning_file`. Mặc định đọc từ một file cấu hình trong repo (ví dụ `working-space/channel_planning/auto-workflow.config.yml`) liệt kê các file planning theo thứ tự ưu tiên. Hết tập `⬜` ở `phrase_01` thì chuyển sang `phrase_02`. Thêm file mới chỉ cần sửa file cấu hình, không sửa workflow.
+- Bỏ qua một tập: cần một Status riêng (ví dụ `⏸ tạm hoãn`) để workflow không chọn. Lưu ý quy tắc "dòng đầu tiên còn `⬜`" sẽ chọn PS-03 trước (nhóm B, cần mở thêm 1 nguồn độc lập), không phải nhóm A. Nếu muốn ưu tiên nhóm A thì đánh dấu hoãn PS-03 đến PS-05, hoặc chỉ định tập bằng tham số `episode_id`.
+- Tránh chọn trùng: trước khi chọn, workflow kiểm tra có nhánh hoặc PR đang mở của tập nào (`ps-NN/stage-*`) không. Có thì không bắt đầu tập mới, chỉ nhắc bạn. Nhờ đó không cần ghi trạng thái thẳng vào `main` lúc bắt đầu.
+- Cập nhật cột Status đi cùng PR của mỗi giai đoạn (đổi sang `🔎`/`✍️`/`🎬`/`✅` trong nhánh), merge PR thì bảng cập nhật.
+- Trạng thái thất bại (số lần thử, `blocked`) không nằm trên `main`, nên lưu trong `status.json` ở R2 (hoặc đọc từ PR đang mở).
+
+**Nhóm A và nhóm B trong bảng planning nghĩa là gì (giải thích 2026-12-18)**
+- "Nguồn độc lập" là nguồn không phải trang của hãng và không chép lại từ nhau: tài liệu chính phủ, hồ sơ toà, phỏng vấn người trong cuộc, báo đương thời, nghiên cứu học thuật. Luật kênh (`rules/channel-rules.md`): claim có lợi cho hãng lấy từ trang hãng phải có ít nhất 1 nguồn độc lập hoặc gắn `theo hãng`; claim mà hai nguồn nói khác nhau thì phải mở thêm nguồn độc lập kiểm lại trước khi viết.
+- Nhóm A (PS-01, 02, 06, 10): đã có nguồn mạnh dạng tài liệu nhà nước, toà án, phỏng vấn.
+- Nhóm B (PS-03, 04, 05, 08): câu chuyện hay nhưng một số chi tiết quan trọng mới có một nguồn hoặc nguồn lệch nhau. Ví dụ PS-03: hợp đồng Rolex ~7tr CHF chỉ 1 nguồn; PS-04: giá mua 18.000 vs 22.000 CHF lệch; PS-05: chưa mở được memo NASA; PS-08: đội 3 hay 8 người.
+- Hệ quả cho tự động hoá: nhóm B không bị cấm, nhưng bước research và review dễ mất nhiều công tìm nguồn hơn, có thể phải để ghi "còn lệch" trong kịch bản, và cần bạn phán đoán nhiều hơn. Vì vậy nên cho các tập nhóm A chạy trước khi chạy thử luồng tự động.
+
+**Quyết định thứ tự chạy (2026-12-18)**
+- Bắt đầu với nhóm A. PS-01 và PS-02 đã xong, nên lượt tự động còn lại là PS-06 và PS-10.
+- Các tập còn lại (nhóm B, nhóm C, và các tập chưa xếp nhóm) đặt Status `⏸ tạm hoãn` để cron bỏ qua. Chỉ chạy khi bạn kích hoạt thủ công.
+- Chạy thủ công với `episode_id` phải chạy được cả tập đang `⏸ tạm hoãn` (tham số ghi đè quy tắc chọn tự động).
+- Việc cần làm: (a) thêm `⏸ tạm hoãn` vào dòng chú thích Status trong file planning; (b) đổi Status các dòng tương ứng; (c) script chọn tập bỏ qua `⏸`, nhưng `episode_id` thì không bị chặn.
+- Hết tập ở `phrase_01` (sau PS-06 và PS-10, khoảng 2 tuần): chủ kênh dự định tạo `phrase_02_planning` mới. Cron chuyển sang file đó theo thứ tự trong file cấu hình, nên không bị hết tập. Điều kiện: file mới giữ cùng định dạng bảng (cột `ID` và `Status`, cùng bộ giá trị Status) để script đọc được. Nếu hết `⬜` ở mọi file trong danh sách thì workflow gửi thông báo "hết tập khả dụng" thay vì chạy sai.
+- Cần chốt khi tạo phase 2: tiền tố ID (vẫn `PS-NN` hay đổi) để quy ước thư mục tập và nhánh không trùng giữa các phase.
+
+**Kích hoạt thủ công (`workflow_dispatch`)**
+- Chạy từ tab Actions trên web, từ ứng dụng GitHub trên điện thoại, hoặc bằng lệnh `gh workflow run`.
+- Tham số (đều tuỳ chọn): `planning_file`, `episode_id` (ép chạy tập cụ thể, ví dụ PS-06), `stage` (1, 2, 3 hoặc sửa), `dry_run` (true/false).
+- Điều kiện kỹ thuật: file workflow phải nằm trên nhánh mặc định (`main`) thì nút "Run workflow" mới hiện.
+- Cron và chạy tay dùng cùng một workflow, khác nhau ở chỗ có hay không có tham số.
+
+**Kích hoạt từ Telegram (làm sau, tuỳ chọn)**
+- Workflow không nhận tin Telegram trực tiếp. Cần một cầu nối: bot Telegram gọi webhook tới một dịch vụ nhỏ (ví dụ Cloudflare Worker, cùng nhà với R2), dịch vụ này gọi API GitHub (`workflow_dispatch` hoặc `repository_dispatch`) bằng một token riêng.
+- Phải chỉ cho phép đúng tài khoản Telegram của bạn (kiểm `chat id`), nếu không ai nhắn bot cũng chạy được và tốn quota của bạn.
+- Gửi tin từ workflow tới Telegram (thông báo) thì đơn giản hơn nhiều, làm ngay từ đầu.
+- Khuyến nghị: làm chạy tay qua GitHub trước, thêm Telegram sau khi đường ống ổn.
+
+### Quyết định về chế độ chạy không giám sát (2026-12-18)
+
+1. **An toàn:** chỉ cho Claude dùng các công cụ cần thiết (danh sách cho phép), chặn các thao tác nguy hiểm. Khoá R2 và Vbee không đưa vào bước gọi Claude: phần đẩy file lên kho do script thường làm. Lý do: bước research đọc nội dung web, có thể bị cài lệnh giả.
+2. **Quy tắc trong repo:** server có clone repo, nên các file hướng dẫn nằm trong repo đều được dùng (`CLAUDE.md`, thư mục `.claude/`, và các skill đã nằm trong `.claude/skills`). Hiện repo chưa có `CLAUDE.md` hay `AGENTS.md`; quy tắc kênh nằm ở `working-space/rules/channel-rules.md` và được các skill tham chiếu. Ghi nhớ cục bộ trên máy (thư mục memory của Claude) thì server không có. Rà thấy phần lớn đã nằm trong repo (ví dụ Vbee chỉ async nằm ở `working-space/tools/voice/readme.md`); các ghi chú riêng PS-02 không ảnh hưởng PS-06 và PS-10.
+   - Việc làm: tạo `CLAUDE.md` ngắn ở gốc repo, chứa các quy tắc chung (tiếng Việt, không viết bản tiếng Anh) và quy tắc chạy không giám sát bên dưới. Lưu ý: `AGENTS.md` không chắc được Claude Code đọc trực tiếp (cần kiểm), nên dùng `CLAUDE.md`.
+3. **Không có người trả lời:** khi cần chọn về nội dung, Claude tự chọn phương án nó khuyến nghị và cứ tạo, review nội dung thoải mái. Người duyệt kịch bản bằng tay ở cuối giai đoạn 1 vẫn là chốt chặn. Chỉ chặn yêu cầu nguy hiểm (không phải chặn nội dung). Bổ sung: ghi mọi lựa chọn tự quyết vào một **nhật ký quyết định** trong báo cáo của PR, để bạn thấy Claude đã tự chọn gì khi duyệt.
+4. **Không cần khoá chạy đồng thời.** Lịch cố định tối thứ 2, bạn duyệt có chủ đích nên không va nhau.
+5. **Intro, outtro nhẹ (50–100 MB):** để ở `_shared/` trên R2, sẽ tìm cách đẩy lên sau.
+6. **Vbee:** gói 250k mỗi tháng (đơn vị cần xác nhận là ký tự). Đo trên máy: script PS-01 khoảng 14,6k ký tự, PS-02 khoảng 10,1k ký tự. Một tập khoảng 10–15k thì 250k đủ cho khoảng 15–20 lượt đọc mỗi tháng, kể cả đọc lại khi sửa. Preflight 10 ký tự không đáng kể.
+
+### Chặn thử lại (circuit breaker)
+
+Gói Pro: hết quota thì dừng, không cố thử tiếp.
+- Phân loại lỗi. Lỗi quota hoặc đăng nhập thì dừng cả lượt chạy ngay, không thử lại. Lỗi mạng tạm thời (tải lên R2, Vbee) thì thử lại tối đa 1–2 lần, cách nhau một khoảng.
+- `status.json` ghi số lần thất bại của giai đoạn. Từ 2 lần thất bại trở lên thì ngừng, trạng thái `blocked`, gửi thông báo, chờ bạn quyết định. Cron tuần sau thấy giai đoạn đang `blocked` hoặc chưa duyệt thì không bắt đầu tập mới.
+- Không bật tự động chạy lại job lỗi. Không dùng vòng lặp thử lại trong workflow.
+- Mỗi lần gọi Claude có `--max-turns`, mỗi bước và mỗi job có timeout.
+- Preflight có một lệnh Claude rất ngắn. Nếu quota đã hết thì nó lỗi ngay và dừng trước khi vào các bước nặng.
+- Cần thử thực tế để biết thông báo lỗi khi hết quota trông thế nào, để nhận diện chính xác.
+
+## Các giai đoạn thực hiện
+
+### Giai đoạn 0: Chốt quyết định
+- [ ] Chốt: có thêm Status `⏸ tạm hoãn` không, và tập nào đi trước (PS-03 theo thứ hạng hay nhóm A).
+- [ ] Thử nghiệm để chốt mục 1: căn từ bằng công cụ chạy trên Linux và render một chương trên Linux, so với kết quả trên máy bạn.
+- [ ] Kiểm thời hạn token, cờ giới hạn chi phí, thông báo lỗi khi hết quota.
+
+### Giai đoạn 1: Chuẩn bị repo
+- [ ] Sao lưu repo trước khi đổi gì về lịch sử git.
+- [ ] `git rm --cached` các media đang bị theo dõi, rồi commit, và hoàn thiện `.gitignore`.
+- [ ] Dọn lịch sử git theo hướng dẫn riêng: [git-history-cleanup.md](git-history-cleanup.md) (chủ repo tự chạy, làm trước khi bật branch protection).
+- [ ] Kiểm kê toàn bộ phần mềm và thư viện cần có: ffmpeg, Python và thư viện, trình duyệt không đầu nếu có, font, thư viện căn từ. Ghi vào file yêu cầu cài đặt.
+- [ ] Viết script cài môi trường dùng chung (chạy được trên runner và trên máy bạn).
+- [ ] Thay hoặc thích nghi bước căn từ nếu chọn runner Linux.
+- [ ] Quy ước cấu trúc thư mục tập trong repo, `status.json` và `manifest.json`.
+
+### Giai đoạn 2: Hạ tầng
+- [ ] Tạo bucket Cloudflare R2, tạo khoá truy cập giới hạn quyền cho bucket này.
+- [ ] Tạo cấu trúc thư mục theo [../weekly-automation.md](../weekly-automation.md) (mục "Chốt kho").
+- [ ] Đưa vào GitHub Secrets: khoá R2, khoá Vbee, token Claude, token bot thông báo. Mình sẽ liệt kê tên chính xác khi viết workflow.
+- [ ] Bật quyền cho Actions tạo PR, bật branch protection cho `main`.
+- [ ] Tạo bot thông báo.
+- [ ] Ghi `rclone` cấu hình dùng trong workflow, thử tay trên máy trước.
+
+### Giai đoạn 3: Đường ống khung, chưa gọi Claude
+- [ ] Workflow preflight (kiểm secret, ghi thử R2, ffmpeg, đĩa, quyền PR, đăng nhập Claude bằng lệnh ngắn).
+- [ ] Chế độ `DRY_RUN`: các bước AI ghi file giả, phần còn lại chạy thật.
+- [ ] Script đọc bảng planning (theo `planning_file`, `episode_id`), chọn tập, tạo nhánh, đẩy lên R2, cập nhật manifest, mở PR, gửi thông báo.
+- [ ] Logic `status.json` để chạy tiếp được.
+- [ ] Chạy dry-run bằng tập giả, xác nhận cả 3 giai đoạn nối được với nhau qua PR và merge.
+
+### Giai đoạn 4: Giai đoạn 1 chạy thật (kịch bản)
+- [ ] Chạy với một tập thật, theo dõi quota tiêu hao, so với 80% đo trên máy.
+- [ ] Ghi lại thời gian chạy và các chỗ lỗi.
+- [ ] Sửa các bước bị dừng hỏi (nếu có) cho chạy không tương tác.
+- [ ] Gắn bước đẩy log lên R2 kể cả khi lỗi.
+
+### Giai đoạn 5: Giai đoạn 2 (voice, plan, render)
+- [ ] Gọi Vbee (bất đồng bộ, poll chờ kết quả, xử lý timeout).
+- [ ] Căn từ, plan video, review plan, render.
+- [ ] Đo thời gian render trên runner. Nếu quá chậm thì cân nhắc runner khác.
+
+### Giai đoạn 6: Giai đoạn 3 và vòng sửa
+- [ ] Ghép video dài, ghép short, publish pack, thumbnail.
+- [ ] Workflow sửa theo `owner-review.md`: mẫu file cố định (verdict, góp ý theo chương), không `force-push`, chạy lại kiểm tra sau khi sửa.
+- [ ] Workflow kiểm tra khi bạn tự sửa tay và push.
+
+### Giai đoạn 7: Vận hành
+- [ ] Bật cron hàng tuần.
+- [ ] Quy tắc dọn file trung gian sau khi đăng (chỉ giữ video dài, short, thumbnail).
+- [ ] Theo dõi quota theo tuần và chi phí R2 trong vài tuần đầu, điều chỉnh.
+
+## Thứ tự và rủi ro
+
+- Đi tuần tự: 0 → 1 → 2 → 3 → 4 → 5 → 6 → 7. Giai đoạn 3 xong thì đường ống đã kiểm chứng mà chưa tốn token.
+- Rủi ro lớn nhất: bước căn từ và render trên runner (giai đoạn 5), và kích thước repo (giai đoạn 1). Nên chốt cả hai từ sớm.
+- Nếu chọn self-hosted runner trên Mac, nhiều việc ở giai đoạn 1 và 5 sẽ nhẹ đi, nhưng phải giữ Mac bật vào đêm thứ 2 và lúc bạn duyệt.

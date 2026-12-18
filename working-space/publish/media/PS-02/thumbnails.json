@@ -1,0 +1,430 @@
+{
+ "long": {
+  "size": [
+   1280,
+   720
+  ],
+  "grid": 48,
+  "layers": [
+   {
+    "k": "card",
+    "file": "e03",
+    "x": 270,
+    "y": 370,
+    "w": 430,
+    "h": 390,
+    "rot": -4,
+    "border": 18
+   },
+   {
+    "k": "text",
+    "text": "Tái sinh",
+    "x": 560,
+    "y": 250,
+    "s": 150,
+    "c": "ink",
+    "a": "left",
+    "r": 0,
+    "bold": 2,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "của ai?",
+    "x": 560,
+    "y": 392,
+    "s": 150,
+    "c": "ink",
+    "a": "left",
+    "r": 0,
+    "bold": 2,
+    "halo": 0
+   },
+   {
+    "k": "wave",
+    "from": [
+     570,
+     452
+    ],
+    "to": [
+     1210,
+     452
+    ],
+    "c": "red",
+    "w": 8
+   },
+   {
+    "k": "text",
+    "text": "10%",
+    "x": 615,
+    "y": 585,
+    "s": 170,
+    "c": "red",
+    "a": "left",
+    "r": 0,
+    "bold": 3,
+    "halo": 0
+   },
+   {
+    "k": "circle",
+    "ctr": [
+     720,
+     538
+    ],
+    "rx": 150,
+    "ry": 92,
+    "c": "red",
+    "w": 8,
+    "seed": 5
+   },
+   {
+    "k": "text",
+    "text": "gia đình Lange giữ",
+    "x": 895,
+    "y": 538,
+    "s": 50,
+    "c": "ink",
+    "a": "left",
+    "r": 0,
+    "bold": 0,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "theo thông cáo Richemont, 2000 · ảnh toà nhà chụp 2018",
+    "x": 585,
+    "y": 662,
+    "s": 32,
+    "c": "ink",
+    "a": "left",
+    "r": 0,
+    "bold": 0,
+    "halo": 0
+   }
+  ]
+ },
+ "1": {
+  "size": [
+   1080,
+   1920
+  ],
+  "grid": 52,
+  "layers": [
+   {
+    "k": "text",
+    "text": "Chương 1/3",
+    "x": 80,
+    "y": 150,
+    "s": 52,
+    "c": "red",
+    "a": "left",
+    "r": -2,
+    "bold": 0,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "TÊN LANGE",
+    "x": 70,
+    "y": 350,
+    "s": 180,
+    "c": "ink",
+    "a": "left",
+    "r": 0,
+    "bold": 3,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "BIẾN KHỎI",
+    "x": 70,
+    "y": 520,
+    "s": 180,
+    "c": "ink",
+    "a": "left",
+    "r": 0,
+    "bold": 3,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "MẶT SỐ",
+    "x": 70,
+    "y": 690,
+    "s": 180,
+    "c": "red",
+    "a": "left",
+    "r": 0,
+    "bold": 3,
+    "halo": 0
+   },
+   {
+    "k": "wave",
+    "from": [
+     80,
+     740
+    ],
+    "to": [
+     700,
+     740
+    ],
+    "c": "ink",
+    "w": 8
+   },
+   {
+    "k": "text",
+    "text": "1948: ở lại hay chạy?",
+    "x": 70,
+    "y": 860,
+    "s": 70,
+    "c": "red",
+    "a": "left",
+    "r": 0,
+    "bold": 1,
+    "halo": 0
+   },
+   {
+    "k": "card",
+    "file": "e01",
+    "x": 540,
+    "y": 1170,
+    "w": 700,
+    "h": 470,
+    "rot": -3,
+    "border": 18
+   },
+   {
+    "k": "text",
+    "text": "gian hàng doanh nghiệp nhà nước GUB, 9.1952",
+    "x": 540,
+    "y": 1470,
+    "s": 38,
+    "c": "ink",
+    "a": "center",
+    "r": 0,
+    "bold": 0,
+    "halo": 0
+   }
+  ]
+ },
+ "2": {
+  "size": [
+   1080,
+   1920
+  ],
+  "grid": 52,
+  "layers": [
+   {
+    "k": "text",
+    "text": "Chương 2/3",
+    "x": 80,
+    "y": 150,
+    "s": 52,
+    "c": "red",
+    "a": "left",
+    "r": -2,
+    "bold": 0,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "TỪ CHỐI",
+    "x": 70,
+    "y": 350,
+    "s": 180,
+    "c": "ink",
+    "a": "left",
+    "r": 0,
+    "bold": 3,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "2.000 NGƯỜI",
+    "x": 70,
+    "y": 520,
+    "s": 180,
+    "c": "ink",
+    "a": "left",
+    "r": 0,
+    "bold": 3,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "ĐÚNG HAY SAI?",
+    "x": 70,
+    "y": 690,
+    "s": 150,
+    "c": "red",
+    "a": "left",
+    "r": 0,
+    "bold": 3,
+    "halo": 0
+   },
+   {
+    "k": "wave",
+    "from": [
+     80,
+     740
+    ],
+    "to": [
+     700,
+     740
+    ],
+    "c": "ink",
+    "w": 8
+   },
+   {
+    "k": "text",
+    "text": "chỉ có lời Blümlein, chưa kiểm chứng",
+    "x": 70,
+    "y": 860,
+    "s": 56,
+    "c": "red",
+    "a": "left",
+    "r": 0,
+    "bold": 1,
+    "halo": 0
+   },
+   {
+    "k": "card",
+    "file": "e15",
+    "x": 540,
+    "y": 1170,
+    "w": 700,
+    "h": 470,
+    "rot": 3,
+    "border": 18
+   },
+   {
+    "k": "text",
+    "text": "bối cảnh: Berlin, 11.1989",
+    "x": 540,
+    "y": 1470,
+    "s": 38,
+    "c": "ink",
+    "a": "center",
+    "r": 0,
+    "bold": 0,
+    "halo": 0
+   }
+  ]
+ },
+ "3": {
+  "size": [
+   1080,
+   1920
+  ],
+  "grid": 52,
+  "layers": [
+   {
+    "k": "text",
+    "text": "Chương 3/3",
+    "x": 80,
+    "y": 150,
+    "s": 52,
+    "c": "red",
+    "a": "left",
+    "r": -2,
+    "bold": 0,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "HÃNG LANGE",
+    "x": 70,
+    "y": 350,
+    "s": 180,
+    "c": "ink",
+    "a": "left",
+    "r": 0,
+    "bold": 3,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "VỀ TAY AI?",
+    "x": 70,
+    "y": 520,
+    "s": 180,
+    "c": "red",
+    "a": "left",
+    "r": 0,
+    "bold": 3,
+    "halo": 0
+   },
+   {
+    "k": "wave",
+    "from": [
+     80,
+     570
+    ],
+    "to": [
+     700,
+     570
+    ],
+    "c": "ink",
+    "w": 8
+   },
+   {
+    "k": "text",
+    "text": "gia đình giữ",
+    "x": 70,
+    "y": 760,
+    "s": 80,
+    "c": "ink",
+    "a": "left",
+    "r": 0,
+    "bold": 0,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "10%",
+    "x": 500,
+    "y": 770,
+    "s": 150,
+    "c": "red",
+    "a": "left",
+    "r": 0,
+    "bold": 3,
+    "halo": 0
+   },
+   {
+    "k": "circle",
+    "ctr": [
+     600,
+     715
+    ],
+    "rx": 140,
+    "ry": 88,
+    "c": "red",
+    "w": 8,
+    "seed": 7
+   },
+   {
+    "k": "card",
+    "file": "e17",
+    "x": 540,
+    "y": 1170,
+    "w": 700,
+    "h": 500,
+    "rot": -3,
+    "border": 18
+   },
+   {
+    "k": "text",
+    "text": "theo Richemont, 21.7.2000 · ảnh: Mannesmann, Düsseldorf",
+    "x": 520,
+    "y": 1530,
+    "s": 38,
+    "c": "ink",
+    "a": "center",
+    "r": 0,
+    "bold": 0,
+    "halo": 0
+   }
+  ]
+ }
+}
