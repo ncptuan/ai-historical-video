@@ -1,0 +1,81 @@
+# Workflow tạm: thử cài môi trường render trên runner Linux. KHÔNG gọi Claude, không đụng R2, không ghi gì vào repo.
+# Chạy tay: tab Actions > env-test > Run workflow. Mục đích: xem working-space/tools/ci/setup-env.sh có chạy được trên Linux không,
+# tốn bao lâu, và các công cụ cần có (ffmpeg, font, trình duyệt, faster-whisper) hoạt động ra sao.
+name: env-test
+
+on:
+  workflow_dispatch:
+    inputs:
+      load_model:
+        description: "Tải và nạp thử model whisper (tải khoảng vài GB, chậm hơn nhưng kiểm được faster-whisper)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash   # bash có -eo pipefail: lỗi trong lệnh trước dấu | tee không bị nuốt
+
+jobs:
+  env:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Cài môi trường (setup-env.sh)
+        run: |
+          start=$(date +%s)
+          sh working-space/tools/ci/setup-env.sh system lemo align rclone
+          echo "Cài xong sau $(( $(date +%s) - start )) giây" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Kiểm tra (check)
+        run: sh working-space/tools/ci/setup-env.sh check 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Công cụ ffmpeg và font mà render cần
+        run: |
+          {
+            echo '### ffmpeg và font'
+            ffmpeg -hide_banner -version | head -1
+            for f in geq libmp3lame libx264 aac; do
+              printf '%s: ' "$f"
+              (ffmpeg -hide_banner -filters; ffmpeg -hide_banner -encoders) 2>/dev/null | grep -qw "$f" && echo có || echo THIẾU
+            done
+            echo "số font hệ thống: $(fc-list | wc -l)"
+            fc-list ':lang=vi' family | sort -u | head -8
+            echo "PatrickHand (đóng gói trong repo): $(ls working-space/tools/render/assets/PatrickHand.ttf)"
+          } 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Nạp thử model whisper (faster-whisper, CPU)
+        if: inputs.load_model
+        run: |
+          ~/.venvs/align/bin/python - <<'PY' 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
+          import time, sys
+          sys.path.insert(0, 'working-space/tools/align')
+          import whisper_backend as wb
+          print('### whisper')
+          print('backend:', wb.BACKEND, '| model:', wb.DEFAULT_MODEL)
+          t = time.time()
+          from faster_whisper import WhisperModel
+          WhisperModel(wb.DEFAULT_MODEL, device='cpu', compute_type='int8')
+          print(f'tải và nạp model mất {time.time() - t:.0f} giây')
+          PY
+
+      - name: Thông tin máy chạy
+        run: |
+          {
+            echo '### Máy chạy'
+            echo "CPU: $(nproc) lõi; RAM: $(free -g | awk '/Mem:/ {print $2}') GB; đĩa trống: $(df -h / | awk 'NR==2 {print $4}')"
+          } | tee -a "$GITHUB_STEP_SUMMARY"

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Voice gen một lượt (ElevenLabs cả chương) -> cùng bố cục voice-parts/ như flow từng câu.
-Chạy mlx-whisper trên file dài, khớp từ với script.vi.txt (đã respell theo pronounce.json), rồi:
+Chạy whisper (whisper_backend.py: mlx-whisper trên Mac, faster-whisper trên Linux) trên file dài, khớp từ với script.vi.txt (đã respell theo pronounce.json), rồi:
   - voice.mp3        = file dài + SPEECH_FILTER (giữ nguyên nhịp nghỉ tự nhiên, không ghép)
   - voice-parts/s_NNN.mp3 = lát cắt từng câu (liền nhau, không hở: hết câu này là đầu câu sau)
   - voice-parts/timing.json = start/dur từng câu trên trục thời gian voice.mp3 (retime.py đọc file này)
@@ -8,11 +8,11 @@ Chạy mlx-whisper trên file dài, khớp từ với script.vi.txt (đã respel
 Câu sát nhau: điểm cắt = giữa khoảng lặng, nhưng không sớm hơn 0,15 s trước từ đầu của câu sau.
 Dùng: ~/.venvs/align/bin/python align_longtake.py <section_dir> [--src voice-parts/part_01.mp3] [--model REPO]"""
 import sys, os, re, json, glob, shutil, difflib, subprocess, unicodedata, importlib.util
-import mlx_whisper
+import whisper_backend
 sec = os.path.abspath(sys.argv[1])
 arg = lambda k, dflt: sys.argv[sys.argv.index(k) + 1] if k in sys.argv else dflt
 src = os.path.join(sec, arg('--src', 'voice-parts/part_01.mp3'))
-model = arg('--model', 'mlx-community/whisper-large-v3-turbo')
+model = arg('--model', whisper_backend.DEFAULT_MODEL)
 LEAD = 0.15
 here = os.path.dirname(os.path.abspath(__file__))
 spec = importlib.util.spec_from_file_location('rv', os.path.join(here, '..', 'voice', 'render_voice.py'))
@@ -23,7 +23,7 @@ norm = lambda t: re.sub(r'[^\w]', '', unicodedata.normalize('NFC', t.lower()))
 parts = os.path.join(sec, 'voice-parts')
 
 # 1. whisper trên file dài
-r = mlx_whisper.transcribe(src, path_or_hf_repo=model, language='vi', word_timestamps=True, condition_on_previous_text=False)
+r = whisper_backend.transcribe(src, model)
 W = [{'w': w['word'].strip(), 'start': w['start'], 'end': w['end']} for s in r['segments'] for w in s['words']]
 W = [w for w in W if norm(w['w'])]
 # 2. khớp toàn chương

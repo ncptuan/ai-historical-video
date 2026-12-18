@@ -110,7 +110,8 @@ Gói Pro: hết quota thì dừng, không cố thử tiếp.
 - [ ] Dọn lịch sử git theo hướng dẫn riêng: [git-history-cleanup.md](git-history-cleanup.md) (chủ repo tự chạy, làm trước khi bật branch protection).
 - [x] Kiểm kê phần mềm và thư viện (2026-12-18): xem [environment-inventory.md](environment-inventory.md). Phát hiện render phụ thuộc dự án ngoài repo `~/lemo-opuscar` (Node, trình duyệt không đầu, venv riêng) và `mlx-whisper` chỉ chạy trên Mac.
 - [x] Tạo file yêu cầu ghim phiên bản và script cài môi trường `working-space/tools/ci/setup-env.sh` (ghim commit `lemo-opuscar`). Đã chạy thử trên Mac (không đổi gì máy), **chưa thử trên Linux**. Chi tiết và việc còn lại: [environment-inventory.md](environment-inventory.md).
-- [ ] Quyết định fork `lemo-opuscar` về tài khoản GitHub của chủ kênh để ghim an toàn.
+- [ ] Quyết định phương án dự phòng cho `lemo-opuscar`: xem [../lemo-opuscar-fork.md](../lemo-opuscar-fork.md). Chủ kênh tự tìm hiểu rồi quyết định.
+- [x] Adapter căn từ `whisper_backend.py` (Mac không đổi, Linux dùng `faster-whisper`) và workflow tạm `env-test.yml` (xem [environment-inventory.md](environment-inventory.md)). Chưa chạy trên Linux.
 - [ ] Viết script cài môi trường dùng chung (chạy được trên runner và trên máy bạn).
 - [ ] Thay hoặc thích nghi bước căn từ nếu chọn runner Linux.
 - [ ] Quy ước cấu trúc thư mục tập trong repo, `status.json` và `manifest.json`.

@@ -75,8 +75,9 @@ Cần chú ý:
 
 - [x] Tạo file yêu cầu cài đặt ghim phiên bản.
 - [x] Viết script cài môi trường (ghim commit `lemo-opuscar`).
-- [ ] Quyết định có fork `lemo-opuscar` về tài khoản của bạn để chắc chắn commit ghim không biến mất.
+- [ ] Quyết định phương án dự phòng cho `lemo-opuscar` (giữ nguyên, fork, bản nén ở R2, hay repo riêng): giải thích và khuyến nghị ở [../lemo-opuscar-fork.md](../lemo-opuscar-fork.md). Chủ kênh sẽ tìm hiểu rồi quyết định sau.
 - [ ] Dùng cache của Actions (khoảng 10 GB mỗi repo, tính riêng với artifact) cho `node_modules`, trình duyệt Playwright và venv, khoá theo hash của `lemo.pin` và các file yêu cầu, để mỗi lượt không phải cài lại từ đầu.
-- [ ] Workflow tạm `env-test.yml`: chạy `setup-env.sh` trên `ubuntu-latest`, ghi lại thời gian cài và kết quả `check`.
-- [ ] Thử nghiệm so sánh Mac và Linux: render một chương, căn từ một chương (cần viết adapter `faster-whisper` cho `transcribe_words.py` và `align_longtake.py`), so khung hình và `words.json`, ghi lại thời gian.
+- [x] Workflow tạm [.github/workflows/env-test.yml](../../../.github/workflows/env-test.yml) (2026-12-18, chưa chạy): chạy `setup-env.sh` trên `ubuntu-latest`, ghi thời gian cài, kết quả `check`, kiểm filter ffmpeg (`geq`, `libmp3lame`, `libx264`), font tiếng Việt và nạp thử model `faster-whisper`. Không gọi Claude, không dùng R2, không ghi vào repo. Chạy tay trên tab Actions của GitHub (máy này không có `gh`).
+- [x] Adapter căn từ: [whisper_backend.py](../../tools/align/whisper_backend.py), nối vào `transcribe_words.py` và `align_longtake.py` (2026-12-18). Mac dùng `mlx-whisper` như cũ; kiểm trên Mac với một câu của PS-02: kết quả giống hệt gọi `mlx_whisper` trực tiếp. Nhánh Linux (`faster-whisper`) chưa chạy.
+- [ ] Thử nghiệm so sánh Mac và Linux: render một chương, căn từ một chương trên Linux, so khung hình và `words.json`, ghi thời gian. Cần đưa các file media đầu vào (voice) lên nơi runner tải được, nên làm sau khi có R2.
 - [ ] Đọc lại giấy phép `lemo-opuscar` kỹ trước khi kiếm tiền từ kênh, ghi nhận phần cần ghi công (nếu có).
