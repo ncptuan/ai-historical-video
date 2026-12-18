@@ -12,6 +12,8 @@
 #   sh r2.sh du [tiền_tố]               dung lượng
 #   sh r2.sh push <thư_mục_máy> <tiền_tố>   tải lên (chỉ thêm và cập nhật, KHÔNG xoá gì trên R2)
 #   sh r2.sh pull <tiền_tố> <thư_mục_máy>   tải về
+#   sh r2.sh get <đường_dẫn_trên_R2> <file_máy>   tải về MỘT file
+#   sh r2.sh put <file_máy> <đường_dẫn_trên_R2>   tải lên MỘT file
 #   sh r2.sh backup-episode <ID> [--go] [--with-parts]
 #       sao lưu một tập lên R2 theo cấu trúc: <ID>/evidence, <ID>/voice/chNN, <ID>/video/chNN, <ID>/publish.
 #       Mặc định chỉ HIỆN việc sẽ làm (dry-run). Thêm --go để tải lên thật.
@@ -65,6 +67,16 @@ case "$cmd" in
     [ $# -eq 2 ] || { echo "Dùng: r2.sh pull <tiền_tố> <thư_mục_máy>" >&2; exit 1; }
     # shellcheck disable=SC2086
     rclone copy $RC_OPTS "$B/$1" "$2" ;;
+  get)
+    [ $# -eq 2 ] || { echo "Dùng: r2.sh get <đường_dẫn_trên_R2> <file_máy>" >&2; exit 1; }
+    mkdir -p "$(dirname "$2")"
+    # shellcheck disable=SC2086
+    rclone copyto $RC_OPTS "$B/$1" "$2" ;;
+  put)
+    [ $# -eq 2 ] || { echo "Dùng: r2.sh put <file_máy> <đường_dẫn_trên_R2>" >&2; exit 1; }
+    [ -f "$1" ] || { echo "x  Không có file $1" >&2; exit 1; }
+    # shellcheck disable=SC2086
+    rclone copyto $RC_OPTS "$1" "$B/$2" ;;
   backup-episode)
     ID=${1:?Dùng: r2.sh backup-episode <ID> [--go] [--with-parts]}; shift
     GO=0; PARTS=0
@@ -93,5 +105,5 @@ case "$cmd" in
     [ "$GO" = 1 ] && { echo "== Xong. Dung lượng $ID trên R2:"; rclone size "$B/$ID"; } || true
     ;;
   *)
-    sed -n '2,21p' "$0" | sed 's/^# \{0,1\}//'; exit 1 ;;
+    sed -n '2,23p' "$0" | sed 's/^# \{0,1\}//'; exit 1 ;;
 esac

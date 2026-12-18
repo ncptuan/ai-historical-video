@@ -4,7 +4,7 @@ Title: `# Phase NN – Planning: <series or topic>`, then a source line linking 
 
 ## Status and Link
 
-Status values, in order: `⬜ chưa làm` → `🔎 đang research` → `✍️ có kịch bản` → `🎬 đang dựng` → `✅ xong`. New stories start at `⬜ chưa làm`. Link starts empty; the owner fills it with internal paths to research files, scripts and videos.
+Status values, in order: `⬜ chưa làm` → `🔎 đang research` → `✍️ có kịch bản` → `🎬 đang dựng` → `✅ xong`. `⏸ tạm hoãn` sits outside that sequence: the automated workflow skips the story until the owner moves it by hand. A new story starts at `⏸ tạm hoãn` when its source strength is Khá or lower (Khá, Trung bình, Yếu), and at `⬜ chưa làm` only when it is Mạnh. Put the status legend, including `⏸ tạm hoãn`, under the title. Link starts empty; the owner fills it with internal paths to research files, scripts and videos.
 
 ## Sections, in order
 
@@ -13,7 +13,7 @@ Status values, in order: `⬜ chưa làm` → `🔎 đang research` → `✍️ 
 3. Priority groups, listing stories by ID: A (strong primary sources, ready to tell), B (compelling, needs one more independent source), C (single-source, hold).
 4. Missing stories the research did not cover.
 5. Verification notes with the date: what was confirmed, what could not be read and why.
-6. Changes since the previous file (new, merged, dropped stories), when one exists.
+6. Changes since the previous file (new, merged, dropped stories), when the file is a new version of the same slate. For a new phase or series, replace it with one line linking the previous phase file and list only cross-references by ID (overlaps).
 
 ## Table columns
 

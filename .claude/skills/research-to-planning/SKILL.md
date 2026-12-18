@@ -9,11 +9,18 @@ The outcome is a new `phrase_NN_planning.md` in the project's planning folder (d
 
 ## Versioning
 
-Run `uv run scripts/next_planning.py <planning_dir>` first. It reports the newest existing file, the next file name, each old row's ID, story, Status and Link, and the next free ID. Never edit or overwrite an existing planning file. The new file starts from the newest one: every story already there keeps its Status, Link and any hand-written notes, matched by story name. With no earlier file, write `phrase_01`.
+Run `uv run scripts/next_planning.py <planning_dir>` first. It reports the newest existing file, the next file name, each old row's ID, story, Status and Link, and the next free ID (counted over every earlier file). Never edit or overwrite an existing planning file. With no earlier file, write `phrase_01`.
 
-Every story carries an ID like `PS-01`, the first column of the table. The owner uses it to name and reference a story across scripts, videos and conversation, so an ID is permanent: it survives re-ranking, merges and new versions, and is never reused for another story. A new story takes the next free ID from the script; the order of IDs records when a story entered the slate, not its rank. Keep the prefix of the earlier file (default `PS`). Refer to stories by ID in every other section of the file.
+**Decide the mode before writing.** A `phrase_NN` file is one of two things:
 
-Before finishing, run `uv run scripts/next_planning.py <planning_dir> --check <new_file>`. It fails when an old ID has vanished or a Status or Link the owner filled in is gone, because those cells are the owner's tracking record and are lost silently otherwise.
+- **New version of the same slate** (the owner re-ranks, merges or adds stories to the same series). The new file starts from the newest one: every story already there keeps its Status, Link and any hand-written notes, matched by story name. Check with `--check <new_file>`.
+- **New phase or series** (the owner asks for a new series, a new theme or a separate batch of research, for example "chuỗi mới"). The file holds **only the stories of this phase**. Do not copy old rows or old sections into it; the old file stays the record of the old series. Open with one line linking the previous phase file. Check with `--check <new_file> --new-series`.
+
+If the request does not say which, and the new research is about a different theme from the newest file, treat it as a new phase. Ask once only when it is genuinely unclear.
+
+Every story carries an ID like `PS-01`, the first column of the table. The owner uses it to name and reference a story across scripts, videos and conversation, so an ID is permanent: it survives re-ranking, merges, new versions and new phases, and is never reused for another story. A new story takes the next free ID from the script, which continues across phases; the order of IDs records when a story entered a slate, not its rank. Keep the prefix of the earlier file (default `PS`). Refer to stories by ID in every other section of the file. A new phase may cite an old ID to mark an overlap ("trùng PS-08"), but never re-lists the old row.
+
+Before finishing, run the check for your mode. The version check fails when an old ID has vanished or a Status or Link the owner filled in is gone, because those cells are the owner's tracking record. The `--new-series` check fails when the file reuses an ID from an earlier file or repeats one inside itself.
 
 ## Judging candidates
 
@@ -22,6 +29,8 @@ Merge candidates that are facets of one story (a rescue told through its bank, i
 Score each story 1–5 on drama (a crisis or bet with a real turn), lesson (one memorable takeaway), debate (a disagreement that exists in the sources, never an invented one) and source strength. Rank by the total, max 20, and put the one-line reason in the table.
 
 If the project has a rules file (for example `working-space/rules/channel-rules.md`), read it and let it set the source hierarchy, claim labels and honesty rules; it overrides the defaults here. Without one, rank sources: primary documents (government, court, company filings) over books and insider interviews over brand pages over magazines. Brand-page-only claims count as single-source.
+
+Name the source strength of each story on a scale: Mạnh, Khá, Trung bình, Yếu (translate the labels if the file is not Vietnamese). A story whose source strength is Khá or lower starts at `⏸ tạm hoãn` instead of `⬜ chưa làm`: the automated workflow skips it until the owner moves it by hand. Only Mạnh starts at `⬜ chưa làm`. This sets the Status of new stories only; a Status the owner already set in an earlier file is kept as is.
 
 Flag every claim that is single-source, disputed, or that you doubt from your own knowledge. A flag says what to check, so the owner can act. Do not repair a doubtful fact from memory; mark it.
 

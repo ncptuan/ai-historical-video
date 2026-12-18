@@ -97,6 +97,32 @@ Lưu ý:
 - Cảnh báo "unauthenticated requests to the HF Hub": tải model từ Hugging Face không có token bị giới hạn tốc độ. Khi chạy hàng tuần nên đặt `HF_TOKEN` (miễn phí) vào Secrets, hoặc lưu model vào cache của Actions hoặc R2.
 - `ffmpeg` Linux (8.0.1) khác Mac (9.1): hình và âm thanh render ra có thể lệch rất nhỏ. Cần so sánh khi render thật.
 
+## Kết quả `align-test` lần 3 trên Linux (2026-12-18): đạt
+
+Căn từ PS-02 chương 02 (37 câu, 163,3 giây âm thanh) bằng `faster-whisper 1.2.1` trên runner 2 lõi, so với `words.json` làm bằng `mlx-whisper` trên Mac. Phiên bản: `av 18.1.1`, `ctranslate2 4.9.3`, `numpy 2.5.5`, `onnxruntime 1.32.0`, `tokenizers 0.23.3`.
+
+| Mục | Kết quả |
+|---|---|
+| Thời gian | 486 giây cho 163,3 giây âm thanh, tức khoảng 3 giây chạy cho mỗi giây âm thanh |
+| Số câu | 37 và 37, trùng |
+| Số từ | Mac 571, Linux 570; khớp chữ 555 từ (97,2%) |
+| Lệch thời điểm bắt đầu từ | trung bình 0,003 giây, trung vị 0 |
+| Lệch thời điểm kết thúc từ | trung bình 0,001 giây, p95 0,02 giây, lớn nhất 0,08 giây |
+| Câu lệch nhiều nhất | `s_011` (4 từ so với 5 từ, khớp 2 từ, lệch thời điểm lớn nhất 0,2 giây) |
+
+Đánh giá: **đạt**.
+- `apply_alignment.py` lấy thời điểm nét mực = thời điểm của từ khoá đầu tiên trừ 0,3 giây (`PAD`). Độ lệch thời điểm (lớn nhất 0,2 giây, thường vài phần nghìn giây) nhỏ hơn đáng kể so với khoảng đệm này. Các từ nghe khác chữ (khoảng 3%) được nội suy giữa hai từ khớp gần nhất, và công cụ đã có báo cáo `interp` cho trường hợp đó.
+- Về thời gian: tốc độ khoảng 3 giây mỗi giây âm thanh. Với PS-02 (ba chương, tổng khoảng 8 phút âm thanh) mất khoảng 25 phút. Chấp nhận được khi chạy buổi tối.
+- Giới hạn của phép thử: chỉ một chương, giọng đọc từng câu (đường `transcribe_words.py`), và so sánh với kết quả Mac chứ không phải đáp án chuẩn. Đường `align_longtake.py` (giọng đọc một lượt của ElevenLabs) chưa thử, nhưng luồng tự động dùng Vbee từng câu nên ít ảnh hưởng.
+- Lần chạy 2 lỗi do `av` không ghim; sau khi ghim `av==18.1.1` thì chạy được.
+
+## Thử nghiệm render trên Linux (chuẩn bị, chưa chạy)
+
+- Workflow tạm [render-test.yml](../../../.github/workflows/render-test.yml): cài môi trường, tải `voice.mp3` PS-02 chương 01 từ R2, xuất ảnh kiểm tra (`build_part.py ... --stills 5,20,40`) và render cả đoạn 1, rồi đưa khung hình và video đoạn lên mục Artifacts.
+- Số đo tham chiếu trên Mac (11 lõi, cùng dữ liệu, chạy trong thư mục tạm, không đụng file của bạn): xuất 3 ảnh mất 2 giây; render cả đoạn 1 (49,7 giây video) mất 30 giây, tổng thời gian CPU khoảng 150 giây; loudness -14 LUFS; video đoạn 10,6 MB.
+- Cách so sánh: tải artifact về, so ảnh bằng [compare_images.py](../../tools/ci/compare_images.py) (độ lệch trung bình, % điểm ảnh lệch, ảnh lệch khuếch đại). Ảnh Mac nằm trong thư mục tạm của phiên làm việc này.
+- Thêm `get` và `put` (một file) vào `r2.sh`.
+
 ## Việc cần làm tiếp
 
 - [x] Tạo file yêu cầu cài đặt ghim phiên bản.

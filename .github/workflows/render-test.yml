@@ -1,0 +1,112 @@
+# Workflow tạm: thử render một đoạn video trên runner Linux và so với bản Mac.
+# Dùng dữ liệu đã có: chapters.json và evidence nằm trong git, voice.mp3 lấy từ R2 (chỉ tải về, không ghi lên R2).
+# KHÔNG gọi Claude. Chạy tay: tab Actions > render-test > Run workflow. Kết quả (khung hình, video đoạn) tải về ở mục Artifacts.
+name: render-test
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Mã tập (voice.mp3 đã có trên R2)"
+        default: "PS-02"
+      section:
+        description: "Số chương"
+        default: "01"
+      seg:
+        description: "Số đoạn (seg) trong chương"
+        default: "1"
+      stills:
+        description: "Các mốc (giây từ đầu đoạn) để xuất ảnh kiểm tra, cách nhau dấu phẩy"
+        default: "5,20,40"
+      full:
+        description: "Render cả đoạn video (đo thời gian)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      EP: ${{ inputs.episode }}
+      SEC: ${{ inputs.section }}
+      SEG: ${{ inputs.seg }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Cài môi trường render
+        run: |
+          start=$(date +%s)
+          sh working-space/tools/ci/setup-env.sh system lemo rclone
+          echo "Cài môi trường: $(( $(date +%s) - start )) giây" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Tải voice.mp3 từ R2
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: |
+          D="working-space/episodes/scenario/$EP/script/section_$SEC"
+          test -f "$D/chapters.json" || { echo "Không có $D/chapters.json trong git"; exit 1; }
+          sh working-space/tools/ci/r2.sh get "$EP/voice/ch$SEC/voice.mp3" "$D/voice.mp3"
+          ls -la "$D/voice.mp3"
+          echo "evidence trong git: $(ls working-space/episodes/evidences/$EP | wc -l) file"
+
+      - name: Xuất ảnh kiểm tra
+        run: |
+          D="working-space/episodes/scenario/$EP/script/section_$SEC"
+          start=$(date +%s)
+          python3 working-space/tools/render/build_part.py "$D" "$SEG" --stills "${{ inputs.stills }}"
+          {
+            echo "### Ảnh kiểm tra (đoạn $SEG, mốc ${{ inputs.stills }})"
+            echo "Xuất ảnh mất $(( $(date +%s) - start )) giây. Máy: $(nproc) lõi, RAM $(free -g | awk '/Mem:/ {print $2}') GB."
+          } | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Render cả đoạn (hình, tiếng, ghép)
+        if: inputs.full
+        run: |
+          D="working-space/episodes/scenario/$EP/script/section_$SEC"
+          start=$(date +%s)
+          python3 working-space/tools/render/build_part.py "$D" "$SEG" 2>&1 | tail -8
+          secs=$(( $(date +%s) - start ))
+          V="$D/video-parts/seg_$(printf %02d "$SEG").mp4"
+          {
+            echo "### Render cả đoạn $SEG"
+            echo "- Thời gian: $secs giây"
+            echo "- Video: $(ffprobe -v error -show_entries format=duration -of csv=p=0 "$V") giây, $(du -h "$V" | cut -f1)"
+            echo "- (Mac 11 lõi: 30 giây cho đoạn 1 của PS-02 chương 01, 49,7 giây video)"
+          } | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Gom kết quả
+        if: always()
+        run: |
+          D="working-space/episodes/scenario/$EP/script/section_$SEC/video-parts"
+          mkdir -p /tmp/out
+          cp -R "$D/seg_$(printf %02d "$SEG")/stills" /tmp/out/stills 2>/dev/null || true
+          cp "$D/seg_$(printf %02d "$SEG").mp4" /tmp/out/ 2>/dev/null || true
+          ls -laR /tmp/out | head -30
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: render-linux
+          path: /tmp/out
+          retention-days: 7
