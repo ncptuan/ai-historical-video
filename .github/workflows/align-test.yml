@@ -36,9 +36,10 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Cài faster-whisper và rclone
+      - name: Cài ffmpeg, faster-whisper và rclone
         run: |
-          sh working-space/tools/ci/setup-env.sh align rclone
+          # system: ffmpeg/ffprobe không có sẵn trên runner (lần chạy đầu thiếu ffprobe nên bước đo thời lượng lỗi)
+          sh working-space/tools/ci/setup-env.sh system align rclone
 
       - name: Tải voice từ R2
         env:
