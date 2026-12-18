@@ -1,2071 +1,3308 @@
 {
-  "episode": "PS-02",
-  "lang_voice": "vi",
-  "chapters": [
+ "episode": "PS-02",
+ "lang_voice": "vi",
+ "chapters": [
+  {
+   "id": "02",
+   "title": "Từ chối 2.000 người, bắt đầu từ số không",
+   "est_seconds": 177.71,
+   "segments": [
     {
-      "id": "02",
-      "title": "Từ chối 2.000 người, bắt đầu từ số không",
-      "est_seconds": 160.8,
-      "segments": [
-        {
-          "from": "02-1",
-          "to": "02-11",
-          "start": 0,
-          "dur": 54.03
-        },
-        {
-          "from": "02-12",
-          "to": "02-22",
-          "start": 54.55,
-          "dur": 50.41
-        },
-        {
-          "from": "02-23",
-          "to": "02-37",
-          "start": 105.48,
-          "dur": 55.31
-        }
-      ],
-      "timing_note": "Thời điểm câu tính từ độ dài thật của voice-parts (ffprobe) + gap 0,522 s. Nét trên ảnh căn bằng mlx-whisper (word timestamps từng câu), bắt đầu 0,3 s trước từ khoá; 'aligned-approx' = whisper nghe tên riêng/số khác chữ nên lấy theo từ whisper cùng vị trí. Nét giấy (R6.1) vẫn ước lượng theo tỉ lệ âm tiết, chưa căn. AUDIO STALE: câu 02-10 và 02-20 đã đổi lời (chủ kênh chọn A2, A3, 2026-12-17) nhưng s_010.mp3 và s_020.mp3 chưa render lại; mọi thời điểm sau 02-10 (cộng độ lệch độ dài câu mới) đều sai cho tới khi render lại hai file, ghép lại voice.mp3 và chạy lại tools/align (transcribe_words.py, apply_alignment.py). Thời điểm nét của hai câu này là ước lượng.",
-      "lines": [
-        {
-          "id": "02-1",
-          "vi": "Một nhà quản lý nhóm đồng hồ thuộc tập đoàn Mannesmann kể rằng, theo lời chính một người mà mình chưa kiểm chứng được, người ấy từng được đề nghị nhận cả một bộ máy gần hai nghìn người.",
-          "tag": "curious",
-          "claims": [
-            "c14",
-            "c11"
-          ],
-          "kind": "fact",
-          "audio": {
-            "file": "voice-parts/s_001.mp3",
-            "start": 0,
-            "dur": 8.779
-          },
-          "evidence": [
-            "e22"
-          ],
-          "label": null,
-          "marks": [
-            {
-              "evidence": "e22",
-              "type": "circle",
-              "target": "knapp 2000",
-              "ink": "black",
-              "keyword": "hai nghìn",
-              "at": "keyword",
-              "timing": "aligned-approx",
-              "keyword_est": 8.08,
-              "start": 7.78,
-              "gloss": "gần hai nghìn người"
-            }
-          ],
-          "density": "thưa",
-          "camera": "in",
-          "sfx": [
-            {
-              "sound": "paper",
-              "at": 0
-            },
-            {
-              "sound": "pen",
-              "at": 7.78
-            }
-          ],
-          "flags": [
-            "căn từ ASR (mlx-whisper)"
-          ],
-          "ink": [
-            {
-              "id": "02-1-ink",
-              "start": 0,
-              "items": [
-                {
-                  "kind": "text",
-                  "t": "Mannesmann",
-                  "ink": "black",
-                  "keyword": "Mannesmann",
-                  "t0": 1.8,
-                  "t1": 3.1,
-                  "timing": "estimated"
-                },
-                {
-                  "kind": "text",
-                  "t": "chưa kiểm chứng",
-                  "ink": "red",
-                  "keyword": "chưa kiểm",
-                  "t0": 4.05,
-                  "t1": 5.35,
-                  "timing": "estimated"
-                }
-              ]
-            }
-          ],
-          "lands": [
-            {
-              "evidence": "e22",
-              "at": 0,
-              "w": null
-            }
-          ],
-          "desk": [
-            "e22"
-          ],
-          "focus": [
-            "e22"
-          ]
-        },
-        {
-          "id": "02-2",
-          "vi": "Người ấy nói không.",
-          "tag": "curious",
-          "claims": [
-            "c14"
-          ],
-          "kind": "fact",
-          "audio": {
-            "file": "voice-parts/s_002.mp3",
-            "start": 9.301,
-            "dur": 1.065
-          },
-          "evidence": [],
-          "label": null,
-          "marks": [],
-          "density": "thưa",
-          "camera": "hold",
-          "sfx": [],
-          "flags": [
-            "câu ngắn 1,06 s, không nét: giữ ảnh đang có"
-          ],
-          "desk": [
-            "e22"
-          ],
-          "focus": []
-        },
-        {
-          "id": "02-3",
-          "vi": "Quyết định ấy đúng hay sai?",
-          "tag": "curious",
-          "claims": [],
-          "kind": "opinion",
-          "audio": {
-            "file": "voice-parts/s_003.mp3",
-            "start": 10.888,
-            "dur": 1.399
-          },
-          "evidence": [],
-          "label": null,
-          "marks": [],
-          "density": "thưa",
-          "camera": "ink",
-          "sfx": [
-            {
-              "sound": "tick",
-              "at": 10.99
-            }
-          ],
-          "flags": [
-            "ý kiến thiếu \"theo mình\": câu hỏi gửi người xem (R5 loại 3), nét đỏ trên giấy; chủ kênh quyết giữ như câu hỏi"
-          ],
-          "ink": [
-            {
-              "id": "02-3-ink",
-              "start": 10.89,
-              "items": [
-                {
-                  "kind": "text",
-                  "t": "đúng hay sai?",
-                  "ink": "red",
-                  "keyword": "đúng",
-                  "t0": 11.14,
-                  "t1": 12.440000000000001,
-                  "timing": "estimated"
-                }
-              ]
-            }
-          ],
-          "desk": [
-            "e22"
-          ],
-          "focus": []
-        },
-        {
-          "id": "02-4",
-          "vi": "Bạn cứ nghĩ trong lúc nghe.",
-          "tag": "curious",
-          "claims": [],
-          "kind": "transition",
-          "audio": {
-            "file": "voice-parts/s_004.mp3",
-            "start": 12.809,
-            "dur": 1.538
-          },
-          "evidence": [],
-          "label": null,
-          "marks": [],
-          "density": "thưa",
-          "camera": "ink",
-          "sfx": [],
-          "flags": [],
-          "desk": [
-            "e22"
-          ],
-          "focus": []
-        },
-        {
-          "id": "02-5",
-          "vi": "Người ấy là Günter Blümlein, một người khác, không phải Walter Lange ở chương trước.",
-          "tag": "steady",
-          "claims": [
-            "c14"
-          ],
-          "kind": "fact",
-          "audio": {
-            "file": "voice-parts/s_005.mp3",
-            "start": 14.869,
-            "dur": 4.873
-          },
-          "evidence": [
-            "e06"
-          ],
-          "label": null,
-          "marks": [
-            {
-              "evidence": "e06",
-              "type": "circle",
-              "target": "người bên trái (Günter Blümlein, theo chú thích của hãng và của trang phỏng vấn)",
-              "region": [
-                0.18,
-                0.37,
-                0.33,
-                0.62
-              ],
-              "label": "Blümlein",
-              "ink": "black",
-              "keyword": "Günter",
-              "at": "keyword",
-              "timing": "aligned-approx",
-              "keyword_est": 15.53,
-              "start": 15.23,
-              "gloss": "Blümlein"
-            },
-            {
-              "evidence": "e06",
-              "type": "circle",
-              "target": "người bên phải (Walter Lange, theo chú thích của hãng và của trang phỏng vấn)",
-              "region": [
-                0.75,
-                0.42,
-                0.9,
-                0.64
-              ],
-              "label": "Lange",
-              "ink": "black",
-              "keyword": "Walter Lange",
-              "at": "keyword",
-              "timing": "aligned-approx",
-              "keyword_est": 18.23,
-              "start": 17.93,
-              "gloss": "Lange"
-            }
-          ],
-          "density": "thưa",
-          "camera": "hold",
-          "sfx": [
-            {
-              "sound": "paper",
-              "at": 14.869
-            },
-            {
-              "sound": "pen",
-              "at": 14.869
-            },
-            {
-              "sound": "pen",
-              "at": 14.869
-            }
-          ],
-          "flags": [
-            "rủi ro bản quyền cao: e06 là ảnh hãng (press kit, không ghi giấy phép); chủ kênh chấp nhận 2026-12-17 (R9.3–9.4). Năm 1991 chỉ từ chú thích của hãng, không thấy trên ảnh; ảnh không chứng minh vốn hay sở hữu",
-            "căn từ ASR (mlx-whisper)"
-          ],
-          "ink": [],
-          "desk": [
-            "e22",
-            "e06"
-          ],
-          "focus": [
-            "e06"
-          ],
-          "lands": [
-            {
-              "evidence": "e06",
-              "at": 14.87,
-              "w": 420
-            }
-          ]
-        },
-        {
-          "id": "02-6",
-          "vi": "Chuyện từ chối này mình chỉ có từ chính Blümlein, trong một cuộc phỏng vấn cuối thập niên chín mươi.",
-          "tag": "steady",
-          "claims": [
-            "c14"
-          ],
-          "kind": "fact",
-          "audio": {
-            "file": "voice-parts/s_006.mp3",
-            "start": 20.264,
-            "dur": 4.848
-          },
-          "evidence": [],
-          "label": null,
-          "marks": [],
-          "density": "thưa",
-          "camera": "hold",
-          "sfx": [],
-          "flags": [],
-          "ink": [
-            {
-              "id": "02-6-ink",
-              "start": 20.264,
-              "items": [
-                {
-                  "kind": "text",
-                  "t": "1 nguồn: phỏng vấn ~1999",
-                  "ink": "red",
-                  "keyword": "chỉ",
-                  "t0": 21.03,
-                  "t1": 22.330000000000002,
-                  "timing": "estimated"
-                }
-              ]
-            }
-          ],
-          "desk": [
-            "e22",
-            "e06"
-          ],
-          "focus": [
-            "e06"
-          ]
-        },
-        {
-          "id": "02-7",
-          "vi": "Bộ máy ấy là GUB, tổng công ty đồng hồ nhà nước ở Glashütte, nơi gộp các hãng cũ lại, trong đó có Lange, từ năm năm mốt.",
-          "tag": "steady",
-          "claims": [
-            "c03",
-            "c14"
-          ],
-          "kind": "fact",
-          "audio": {
-            "file": "voice-parts/s_007.mp3",
-            "start": 25.635,
-            "dur": 7.961
-          },
-          "evidence": [
-            "e01"
-          ],
-          "label": null,
-          "marks": [],
-          "density": "thưa",
-          "camera": "out",
-          "sfx": [
-            {
-              "sound": "paper",
-              "at": 25.64
-            }
-          ],
-          "flags": [
-            "lưu ý: e01 chụp 9.1952 ở hội chợ, một năm sau 1951 (ref ghi năm 1952); thấy biển VEB/GUB, không chứng minh tên Lange biến khỏi mặt số; ảnh 800 px, không pick biển"
-          ],
-          "ink": [
-            {
-              "id": "02-7-ink",
-              "start": 25.64,
-              "items": [
-                {
-                  "kind": "text",
-                  "t": "1951: hãng cũ → GUB",
-                  "ink": "black",
-                  "keyword": "năm năm",
-                  "t0": 32.29,
-                  "t1": 33.59,
-                  "timing": "estimated"
-                }
-              ]
-            }
-          ],
-          "lands": [
-            {
-              "evidence": "e01",
-              "at": 25.64,
-              "w": 420
-            }
-          ],
-          "clear": [
-            {
-              "evidence": "e22",
-              "at": 25.64,
-              "how": "trượt ra mép bàn"
-            },
-            {
-              "evidence": "e06",
-              "at": 25.64,
-              "how": "trượt ra mép bàn"
-            }
-          ],
-          "desk": [
-            "e01"
-          ],
-          "focus": [
-            "e01"
-          ]
-        },
-        {
-          "id": "02-8",
-          "vi": "Năm một nghìn chín trăm tám mươi chín, Blümlein ngồi nói chuyện với ban lãnh đạo GUB về chuyện hợp tác.",
-          "tag": "steady",
-          "claims": [
-            "c23"
-          ],
-          "kind": "fact",
-          "audio": {
-            "file": "voice-parts/s_008.mp3",
-            "start": 34.117,
-            "dur": 5.228
-          },
-          "evidence": [
-            "e15"
-          ],
-          "label": "bối cảnh",
-          "marks": [],
-          "density": "thưa",
-          "camera": "out",
-          "sfx": [
-            {
-              "sound": "paper",
-              "at": 34.12
-            }
-          ],
-          "flags": [
-            "lưu ý: e15 là bức tường Berlin 11.1989 (bối cảnh, mờ chuyển động), không phải cuộc nói chuyện với GUB; nhãn tay \"bối cảnh\" (chủ kênh chốt 2026-12-17)"
-          ],
-          "ink": [
-            {
-              "id": "02-8-ink",
-              "start": 34.12,
-              "items": [
-                {
-                  "kind": "text",
-                  "t": "1989",
-                  "ink": "black",
-                  "keyword": "năm một",
-                  "t0": 34.12,
-                  "t1": 35.42,
-                  "timing": "estimated"
-                }
-              ]
-            }
-          ],
-          "lands": [
-            {
-              "evidence": "e15",
-              "at": 34.12,
-              "w": 420,
-              "same_row": true
-            }
-          ],
-          "desk": [
-            "e01",
-            "e15"
-          ],
-          "focus": [
-            "e01",
-            "e15"
-          ],
-          "labels": {
-            "e15": "bối cảnh"
-          }
-        },
-        {
-          "id": "02-9",
-          "vi": "Theo hồi ký của Walter Lange, hai bên không đi đến đâu, vì ban lãnh đạo khi ấy còn mơ hồ về kinh tế thị trường.",
-          "tag": "steady",
-          "claims": [
-            "c23"
-          ],
-          "kind": "fact",
-          "audio": {
-            "file": "voice-parts/s_009.mp3",
-            "start": 39.867,
-            "dur": 6.301
-          },
-          "evidence": [],
-          "label": null,
-          "marks": [],
-          "density": "thưa",
-          "camera": "out",
-          "sfx": [],
-          "flags": [
-            "thiếu ảnh: hồi ký của Lange (nguồn Hodinkee) không có ảnh trong evidence.md"
-          ],
-          "ink": [
-            {
-              "id": "02-9-ink",
-              "start": 39.87,
-              "items": [
-                {
-                  "kind": "text",
-                  "t": "hồi ký Lange: bất thành",
-                  "ink": "black",
-                  "keyword": "Theo hồi ký",
-                  "t0": 39.87,
-                  "t1": 41.17,
-                  "timing": "estimated"
-                }
-              ]
-            }
-          ],
-          "desk": [
-            "e01",
-            "e15"
-          ],
-          "focus": [
-            "e01",
-            "e15"
-          ]
-        },
-        {
-          "id": "02-10",
-          "vi": "Còn theo Blümlein, hơn nửa năm trước khi nước Đức thống nhất, lãnh đạo liên hợp xí nghiệp nhà nước muốn nhóm của ông nhận luôn cả bộ máy, gần hai nghìn người.",
-          "tag": "steady",
-          "claims": [
-            "c14"
-          ],
-          "kind": "fact",
-          "audio": {
-            "file": "voice-parts/s_010.mp3",
-            "start": 46.69,
-            "dur": 5.557,
-            "stale": true
-          },
-          "evidence": [
-            "e22"
-          ],
-          "label": null,
-          "marks": [
-            {
-              "evidence": "e22",
-              "type": "circle",
-              "target": "knapp 2000",
-              "ink": "black",
-              "keyword": "hai nghìn",
-              "at": "keyword",
-              "timing": "estimated",
-              "keyword_est": 51.53,
-              "start": 51.23,
-              "gloss": "gần hai nghìn người"
-            }
-          ],
-          "density": "thưa",
-          "camera": "in",
-          "sfx": [
-            {
-              "sound": "paper",
-              "at": 46.69
-            },
-            {
-              "sound": "pen",
-              "at": 51.23
-            }
-          ],
-          "flags": [
-            "e22 đã rơi ở câu 1 rồi trượt đi ở câu 7; rơi lại đúng lúc câu nói tới \"gần hai nghìn người\"",
-            "lời mới (A2, chủ kênh chọn): mốc \"hơn nửa năm trước khi nước Đức thống nhất\" và \"liên hợp xí nghiệp\" lấy từ trang phỏng vấn (e22 dòng cuối: \"ein gutes halbes Jahr vor der [Wiedervereinigung]\", \"Kombinatsleiter\"); research c14 chưa có mốc, cần claim mới. s_010.mp3 cần render lại, thời điểm nét câu này là ước lượng cho tới khi căn lại",
-            "ước lượng thời điểm: audio câu này sẽ render lại; căn từ lại sau khi render"
-          ],
-          "lands": [
-            {
-              "evidence": "e22",
-              "at": 46.69,
-              "w": null
-            }
-          ],
-          "clear": [
-            {
-              "evidence": "e01",
-              "at": 46.69,
-              "how": "trượt ra mép bàn"
-            },
-            {
-              "evidence": "e15",
-              "at": 46.69,
-              "how": "trượt ra mép bàn"
-            }
-          ],
-          "desk": [
-            "e22"
-          ],
-          "focus": [
-            "e22"
-          ]
-        },
-        {
-          "id": "02-11",
-          "vi": "Blümlein từ chối.",
-          "tag": "steady",
-          "claims": [
-            "c14"
-          ],
-          "kind": "fact",
-          "audio": {
-            "file": "voice-parts/s_011.mp3",
-            "start": 52.769,
-            "dur": 1.264
-          },
-          "evidence": [],
-          "label": null,
-          "marks": [],
-          "density": "thưa",
-          "camera": "hold",
-          "sfx": [],
-          "flags": [],
-          "ink": [
-            {
-              "id": "02-11-ink",
-              "start": 52.77,
-              "items": [
-                {
-                  "kind": "text",
-                  "t": "Blümlein: ✗ nhận GUB",
-                  "ink": "black",
-                  "keyword": "từ chối",
-                  "t0": 52.77,
-                  "t1": 54.07,
-                  "timing": "estimated"
-                }
-              ]
-            }
-          ],
-          "desk": [
-            "e22"
-          ],
-          "focus": [
-            "e22"
-          ]
-        },
-        {
-          "id": "02-12",
-          "vi": "Lý do, theo Blümlein: thương hiệu Lange chỉ hồi sinh được khi tách khỏi gánh nặng của một doanh nghiệp nhà nước cứng nhắc.",
-          "tag": "firm",
-          "claims": [
-            "c14"
-          ],
-          "kind": "fact",
-          "audio": {
-            "file": "voice-parts/s_012.mp3",
-            "start": 54.555,
-            "dur": 5.903
-          },
-          "evidence": [
-            "e35"
-          ],
-          "label": null,
-          "marks": [
-            {
-              "evidence": "e35",
-              "type": "underline",
-              "target": "Altlasten eines unflexiblen «VEB»",
-              "ink": "black",
-              "keyword": "gánh nặng",
-              "at": "keyword",
-              "timing": "aligned",
-              "keyword_est": 58.56,
-              "start": 58.26,
-              "gloss": "gánh nặng của doanh nghiệp nhà nước cứng nhắc"
-            }
-          ],
-          "density": "thưa",
-          "camera": "in",
-          "sfx": [
-            {
-              "sound": "paper",
-              "at": 54.555
-            },
-            {
-              "sound": "pen",
-              "at": 58.26
-            }
-          ],
-          "flags": [
-            "e35 là lý do Blümlein từ chối (c14): chỉ pick cụm \"Altlasten eines unflexiblen «VEB»\"; nửa dòng đầu crop là đuôi câu hỏi trước, không pick",
-            "căn từ ASR (mlx-whisper)"
-          ],
-          "ink": [],
-          "desk": [
-            "e35"
-          ],
-          "focus": [
-            "e35"
-          ],
-          "lands": [
-            {
-              "evidence": "e35",
-              "at": 54.555,
-              "w": null
-            }
-          ],
-          "clear": [
-            {
-              "evidence": "e22",
-              "at": 54.555,
-              "how": "trượt ra mép bàn"
-            }
-          ]
-        },
-        {
-          "id": "02-13",
-          "vi": "Và Blümlein nói thẳng, nhóm của ông ấy không hối tiếc vì đã không nhận.",
-          "tag": "firm",
-          "claims": [
-            "c14"
-          ],
-          "kind": "fact",
-          "audio": {
-            "file": "voice-parts/s_013.mp3",
-            "start": 60.98,
-            "dur": 3.999
-          },
-          "evidence": [
-            "e23"
-          ],
-          "label": null,
-          "marks": [
-            {
-              "evidence": "e23",
-              "type": "underline",
-              "target": "Wir bedauern also nicht, die GUB damals nicht übernommen zu haben",
-              "ink": "black",
-              "keyword": "không hối tiếc",
-              "at": "keyword",
-              "timing": "aligned",
-              "keyword_est": 63.3,
-              "start": 63.0,
-              "gloss": "không hối tiếc"
-            }
-          ],
-          "density": "thưa",
-          "camera": "in",
-          "sfx": [
-            {
-              "sound": "paper",
-              "at": 60.98
-            },
-            {
-              "sound": "pen",
-              "at": 63.0
-            }
-          ],
-          "flags": [
-            "dòng đầu crop e23 là câu trước, không pick",
-            "căn từ ASR (mlx-whisper)"
-          ],
-          "lands": [
-            {
-              "evidence": "e23",
-              "at": 60.98,
-              "w": null
-            }
-          ],
-          "desk": [
-            "e35",
-            "e23"
-          ],
-          "focus": [
-            "e23"
-          ]
-        },
-        {
-          "id": "02-14",
-          "vi": "Vậy đúng hay sai?",
-          "tag": "curious",
-          "claims": [],
-          "kind": "opinion",
-          "audio": {
-            "file": "voice-parts/s_014.mp3",
-            "start": 65.501,
-            "dur": 1.052
-          },
-          "evidence": [],
-          "label": null,
-          "marks": [],
-          "density": "thưa",
-          "camera": "ink",
-          "sfx": [],
-          "flags": [
-            "ý kiến thiếu \"theo mình\": câu hỏi nhắc lại, 1,05 s; nét đỏ chạy sang câu 15"
-          ],
-          "ink": [
-            {
-              "id": "02-14-ink",
-              "start": 65.501,
-              "items": [
-                {
-                  "kind": "text",
-                  "t": "đúng / sai?",
-                  "ink": "red",
-                  "keyword": "Vậy",
-                  "t0": 65.501,
-                  "t1": 66.801,
-                  "timing": "estimated"
-                }
-              ]
-            }
-          ],
-          "clear": [
-            {
-              "evidence": "e35",
-              "at": 65.501,
-              "how": "trượt ra mép bàn"
-            }
-          ],
-          "desk": [
-            "e23"
-          ],
-          "focus": []
-        },
-        {
-          "id": "02-15",
-          "vi": "Theo mình, nghiêng về đúng: gánh cả bộ máy ấy, cái tên Lange khó mà đứng riêng được.",
-          "tag": "curious",
-          "claims": [],
-          "kind": "opinion",
-          "audio": {
-            "file": "voice-parts/s_015.mp3",
-            "start": 67.075,
-            "dur": 4.957
-          },
-          "evidence": [],
-          "label": null,
-          "marks": [],
-          "density": "thưa",
-          "camera": "ink",
-          "sfx": [],
-          "flags": [],
-          "ink": [
-            {
-              "id": "02-15-ink",
-              "start": 67.08,
-              "items": [
-                {
-                  "kind": "text",
-                  "t": "nghiêng: ĐÚNG",
-                  "ink": "red",
-                  "keyword": "nghiêng",
-                  "t0": 67.18,
-                  "t1": 68.48,
-                  "timing": "estimated"
-                },
-                {
-                  "kind": "text",
-                  "t": "gánh GUB ↛ tên Lange đứng riêng",
-                  "ink": "red",
-                  "keyword": "gánh",
-                  "t0": 68.0,
-                  "t1": 69.3,
-                  "timing": "estimated"
-                }
-              ]
-            }
-          ],
-          "desk": [
-            "e23"
-          ],
-          "focus": []
-        },
-        {
-          "id": "02-16",
-          "vi": "Nhưng nhớ là mình chỉ nghe một phía: người đang giải thích cho quyết định của chính mình.",
-          "tag": "curious",
-          "claims": [],
-          "kind": "opinion",
-          "audio": {
-            "file": "voice-parts/s_016.mp3",
-            "start": 72.554,
-            "dur": 4.13
-          },
-          "evidence": [],
-          "label": null,
-          "marks": [],
-          "density": "thưa",
-          "camera": "ink",
-          "sfx": [],
-          "flags": [
-            "ý kiến thiếu \"theo mình\": câu nêu giới hạn nguồn của chính mình (\"mình chỉ nghe một phía\"), nét đỏ; mở bằng \"Theo mình\" ở câu 15 liền trước"
-          ],
-          "ink": [
-            {
-              "id": "02-16-ink",
-              "start": 72.554,
-              "items": [
-                {
-                  "kind": "text",
-                  "t": "chỉ 1 phía: người tự biện hộ",
-                  "ink": "red",
-                  "keyword": "chỉ nghe",
-                  "t0": 73.02,
-                  "t1": 74.32,
-                  "timing": "estimated"
-                }
-              ]
-            }
-          ],
-          "desk": [
-            "e23"
-          ],
-          "focus": []
-        },
-        {
-          "id": "02-17",
-          "vi": "Còn những người ở nhà máy, mình chưa nghe được lời nào.",
-          "tag": "curious",
-          "claims": [],
-          "kind": "opinion",
-          "audio": {
-            "file": "voice-parts/s_017.mp3",
-            "start": 77.206,
-            "dur": 3.127
-          },
-          "evidence": [],
-          "label": null,
-          "marks": [],
-          "density": "thưa",
-          "camera": "ink",
-          "sfx": [],
-          "flags": [
-            "ý kiến thiếu \"theo mình\": như câu 16 (giới hạn nguồn, đúng theo research)"
-          ],
-          "ink": [
-            {
-              "id": "02-17-ink",
-              "start": 77.21,
-              "items": [
-                {
-                  "kind": "text",
-                  "t": "nhà máy: chưa nghe lời nào",
-                  "ink": "red",
-                  "keyword": "Còn những",
-                  "t0": 77.21,
-                  "t1": 78.51,
-                  "timing": "estimated"
-                }
-              ]
-            }
-          ],
-          "desk": [
-            "e23"
-          ],
-          "focus": []
-        },
-        {
-          "id": "02-18",
-          "vi": "Vậy ai dựng lại hãng?",
-          "tag": "steady",
-          "claims": [],
-          "kind": "transition",
-          "audio": {
-            "file": "voice-parts/s_018.mp3",
-            "start": 80.855,
-            "dur": 1.366
-          },
-          "evidence": [],
-          "label": null,
-          "marks": [],
-          "density": "thưa",
-          "camera": "hold",
-          "sfx": [],
-          "flags": [],
-          "desk": [
-            "e23"
-          ],
-          "focus": []
-        },
-        {
-          "id": "02-19",
-          "vi": "Ngày bảy tháng mười hai năm một nghìn chín trăm chín mươi, Walter Lange, người từng bỏ Glashütte chạy sang miền Tây, đăng ký lại hãng với tên Lange Uhren GmbH.",
-          "tag": "steady",
-          "claims": [
-            "c07",
-            "c34",
-            "c06"
-          ],
-          "kind": "fact",
-          "audio": {
-            "file": "voice-parts/s_019.mp3",
-            "start": 82.743,
-            "dur": 8.989
-          },
-          "evidence": [
-            "e19"
-          ],
-          "label": null,
-          "marks": [
-            {
-              "evidence": "e19",
-              "type": "circle",
-              "target": "7. Dezember 1990",
-              "ink": "black",
-              "keyword": "bảy",
-              "at": "keyword",
-              "timing": "aligned-approx",
-              "keyword_est": 82.9,
-              "start": 82.743,
-              "gloss": "Ngày bảy tháng mười hai năm 1990"
-            },
-            {
-              "evidence": "e19",
-              "type": "underline",
-              "target": "«Lange Uhren GmbH»",
-              "ink": "black",
-              "keyword": "Lange Uhren",
-              "at": "keyword",
-              "timing": "aligned",
-              "keyword_est": 90.16,
-              "start": 89.86,
-              "gloss": "Lange Uhren GmbH"
-            }
-          ],
-          "density": "thưa",
-          "camera": "in",
-          "sfx": [
-            {
-              "sound": "paper",
-              "at": 82.743
-            },
-            {
-              "sound": "pen",
-              "at": 82.743
-            },
-            {
-              "sound": "pen",
-              "at": 89.86
-            }
-          ],
-          "flags": [
-            "hai nét trên e19: ngày (đầu câu) và tên công ty (cuối câu), hai ý lớn; crop e19 thấy cả hai",
-            "căn từ ASR (mlx-whisper)"
-          ],
-          "ink": [
-            {
-              "id": "02-19-ink",
-              "start": 82.743,
-              "items": [
-                {
-                  "kind": "text",
-                  "t": "Lange: Glashütte → miền Tây",
-                  "ink": "black",
-                  "keyword": "từng bỏ",
-                  "t0": 86.64,
-                  "t1": 87.94,
-                  "timing": "estimated"
-                }
-              ]
-            }
-          ],
-          "lands": [
-            {
-              "evidence": "e19",
-              "at": 82.743,
-              "w": null
-            }
-          ],
-          "clear": [
-            {
-              "evidence": "e23",
-              "at": 82.743,
-              "how": "trượt ra mép bàn"
-            }
-          ],
-          "desk": [
-            "e19"
-          ],
-          "focus": [
-            "e19"
-          ]
-        },
-        {
-          "id": "02-20",
-          "vi": "Blümlein nói động lực ban đầu của ông và của Lange là cảm xúc khá yêu nước.",
-          "tag": "warmly",
-          "claims": [
-            "c13"
-          ],
-          "kind": "fact",
-          "audio": {
-            "file": "voice-parts/s_020.mp3",
-            "start": 92.254,
-            "dur": 3.42,
-            "stale": true
-          },
-          "evidence": [
-            "e21"
-          ],
-          "label": null,
-          "marks": [
-            {
-              "evidence": "e21",
-              "type": "underline",
-              "target": "eher patriotisch orientierten Gefühlen",
-              "ink": "black",
-              "keyword": "cảm xúc",
-              "at": "keyword",
-              "timing": "estimated",
-              "keyword_est": 94.53,
-              "start": 94.23,
-              "gloss": "cảm xúc khá yêu nước"
-            }
-          ],
-          "density": "thưa",
-          "camera": "in",
-          "sfx": [
-            {
-              "sound": "paper",
-              "at": 92.254
-            },
-            {
-              "sound": "pen",
-              "at": 94.23
-            }
-          ],
-          "flags": [
-            "e21 chỉ một dòng; chỉ pick cụm đã ghi trong evidence.md",
-            "lời mới (A3, chủ kênh chọn): \"của ông và của Lange\" theo nguồn (\"haben Walter Lange und wir\"); s_020.mp3 cần render lại, thời điểm nét câu này là ước lượng cho tới khi căn lại",
-            "ước lượng thời điểm: audio câu này sẽ render lại; căn từ lại sau khi render"
-          ],
-          "lands": [
-            {
-              "evidence": "e21",
-              "at": 92.254,
-              "w": null
-            }
-          ],
-          "clear": [
-            {
-              "evidence": "e19",
-              "at": 92.254,
-              "how": "trượt ra mép bàn"
-            }
-          ],
-          "desk": [
-            "e21"
-          ],
-          "focus": [
-            "e21"
-          ]
-        },
-        {
-          "id": "02-21",
-          "vi": "Blümlein còn nói thương hiệu như Lange gắn với tinh thần tập thể của cả một vùng.",
-          "tag": "warmly",
-          "claims": [
-            "c13"
-          ],
-          "kind": "fact",
-          "audio": {
-            "file": "voice-parts/s_021.mp3",
-            "start": 96.196,
-            "dur": 4.149
-          },
-          "evidence": [
-            "e36"
-          ],
-          "label": null,
-          "marks": [
-            {
-              "evidence": "e36",
-              "type": "underline",
-              "target": "kollektiven Geist einer Region",
-              "ink": "black",
-              "keyword": "tinh thần tập thể",
-              "at": "keyword",
-              "timing": "aligned",
-              "keyword_est": 98.58,
-              "start": 98.28,
-              "gloss": "tinh thần tập thể của một vùng"
-            }
-          ],
-          "density": "thưa",
-          "camera": "in",
-          "sfx": [
-            {
-              "sound": "paper",
-              "at": 96.196
-            },
-            {
-              "sound": "pen",
-              "at": 98.28
-            }
-          ],
-          "flags": [
-            "e36 là crop 4 dòng từ cùng trang phỏng vấn; chỉ pick cụm \"kollektiven Geist einer Region\"; lời nói về kế hoạch IWC–Lange thập niên 1960 nằm ở các dòng quanh nó, không nói trong câu",
-            "căn từ ASR (mlx-whisper)"
-          ],
-          "ink": [],
-          "desk": [
-            "e21",
-            "e36"
-          ],
-          "focus": [
-            "e36"
-          ],
-          "lands": [
-            {
-              "evidence": "e36",
-              "at": 96.196,
-              "w": null
-            }
-          ]
-        },
-        {
-          "id": "02-22",
-          "vi": "Cả hai ý này đều chỉ có từ Blümlein, chưa có người thứ hai xác nhận.",
-          "tag": "warmly",
-          "claims": [
-            "c13"
-          ],
-          "kind": "fact",
-          "audio": {
-            "file": "voice-parts/s_022.mp3",
-            "start": 100.867,
-            "dur": 4.093
-          },
-          "evidence": [],
-          "label": null,
-          "marks": [],
-          "density": "thưa",
-          "camera": "ink",
-          "sfx": [],
-          "flags": [],
-          "ink": [
-            {
-              "id": "02-22-ink",
-              "start": 100.87,
-              "items": [
-                {
-                  "kind": "text",
-                  "t": "chỉ 1 nguồn: Blümlein",
-                  "ink": "red",
-                  "keyword": "chỉ có",
-                  "t0": 101.7,
-                  "t1": 103.0,
-                  "timing": "estimated"
-                }
-              ]
-            }
-          ],
-          "desk": [
-            "e21",
-            "e36"
-          ],
-          "focus": []
-        },
-        {
-          "id": "02-23",
-          "vi": "Địa chỉ đầu tiên của hãng là nhà riêng của một người bạn học tiểu học của Lange.",
-          "tag": "wry",
-          "claims": [
-            "c08",
-            "c37"
-          ],
-          "kind": "fact",
-          "audio": {
-            "file": "voice-parts/s_023.mp3",
-            "start": 105.483,
-            "dur": 3.901
-          },
-          "evidence": [
-            "e20"
-          ],
-          "label": null,
-          "marks": [
-            {
-              "evidence": "e20",
-              "type": "underline",
-              "target": "Privatanschrift einer Volksschulfreundin",
-              "ink": "black",
-              "keyword": "nhà riêng",
-              "at": "keyword",
-              "timing": "aligned",
-              "keyword_est": 106.88,
-              "start": 106.58,
-              "gloss": "nhà riêng của một người bạn học"
-            }
-          ],
-          "density": "thưa",
-          "camera": "in",
-          "sfx": [
-            {
-              "sound": "paper",
-              "at": 105.483
-            },
-            {
-              "sound": "pen",
-              "at": 106.58
-            }
-          ],
-          "flags": [
-            "dòng đầu crop e20 là đuôi câu trước; không pick địa chỉ Ernst-Thälmann-Straße vì lời không nói",
-            "căn từ ASR (mlx-whisper)"
-          ],
-          "lands": [
-            {
-              "evidence": "e20",
-              "at": 105.483,
-              "w": null
-            }
-          ],
-          "clear": [
-            {
-              "evidence": "e21",
-              "at": 105.483,
-              "how": "trượt ra mép bàn"
-            },
-            {
-              "evidence": "e36",
-              "at": 105.483,
-              "how": "trượt ra mép bàn"
-            }
-          ],
-          "desk": [
-            "e20"
-          ],
-          "focus": [
-            "e20"
-          ]
-        },
-        {
-          "id": "02-24",
-          "vi": "Cả Lange lẫn Blümlein đều kể chi tiết này.",
-          "tag": "wry",
-          "claims": [
-            "c08",
-            "c37"
-          ],
-          "kind": "fact",
-          "audio": {
-            "file": "voice-parts/s_024.mp3",
-            "start": 109.905,
-            "dur": 2.714
-          },
-          "evidence": [],
-          "label": null,
-          "marks": [],
-          "density": "thưa",
-          "camera": "ink",
-          "sfx": [],
-          "flags": [
-            "thiếu ảnh: lời Lange về địa chỉ mượn (trang hãng [18], c37) chưa chụp thành evidence; chỉ có phía Blümlein (e20)"
-          ],
-          "ink": [
-            {
-              "id": "02-24-ink",
-              "start": 109.91,
-              "items": [
-                {
-                  "kind": "text",
-                  "t": "Lange + Blümlein: khớp",
-                  "ink": "black",
-                  "keyword": "Cả Lange",
-                  "t0": 109.91,
-                  "t1": 111.21,
-                  "timing": "estimated"
-                }
-              ]
-            }
-          ],
-          "desk": [
-            "e20"
-          ],
-          "focus": []
-        },
-        {
-          "id": "02-25",
-          "vi": "Một hãng đồng hồ cả trăm năm tuổi, mở lại ở địa chỉ nhà bạn học cũ.",
-          "tag": "wry",
-          "claims": [],
-          "kind": "opinion",
-          "audio": {
-            "file": "voice-parts/s_025.mp3",
-            "start": 113.141,
-            "dur": 4.084
-          },
-          "evidence": [],
-          "label": null,
-          "marks": [],
-          "density": "thưa",
-          "camera": "ink",
-          "sfx": [],
-          "flags": [
-            "ý kiến thiếu \"theo mình\": câu hài [wry] vào tình huống (R7), không vào người; chủ kênh quyết giữ như câu bình"
-          ],
-          "ink": [
-            {
-              "id": "02-25-ink",
-              "start": 113.141,
-              "items": [
-                {
-                  "kind": "text",
-                  "t": "trăm năm → nhà bạn học",
-                  "ink": "red",
-                  "keyword": "Một hãng",
-                  "t0": 113.141,
-                  "t1": 114.441,
-                  "timing": "estimated"
-                }
-              ]
-            }
-          ],
-          "desk": [
-            "e20"
-          ],
-          "focus": []
-        },
-        {
-          "id": "02-26",
-          "vi": "Hãng nói họ bắt đầu từ số không.",
-          "tag": "steady",
-          "claims": [
-            "c21",
-            "c37"
-          ],
-          "kind": "fact",
-          "audio": {
-            "file": "voice-parts/s_026.mp3",
-            "start": 117.747,
-            "dur": 1.956
-          },
-          "evidence": [
-            "e25"
-          ],
-          "label": null,
-          "marks": [],
-          "density": "thưa",
-          "camera": "ink",
-          "sfx": [
-            {
-              "sound": "paper",
-              "at": 117.75
-            }
-          ],
-          "flags": [
-            "bàn thưa có chủ ý: một mình e25, nói \"từ số không\"; không nét trên ảnh vì e25 không có chữ \"từ số không\" (chỉ \"we didn't have much\")"
-          ],
-          "ink": [
-            {
-              "id": "02-26-ink",
-              "start": 117.75,
-              "items": [
-                {
-                  "kind": "text",
-                  "t": "từ số 0",
-                  "ink": "black",
-                  "keyword": "bắt đầu từ số",
-                  "t0": 118.03,
-                  "t1": 119.33,
-                  "timing": "estimated"
-                },
-                {
-                  "kind": "text",
-                  "t": "lời hãng",
-                  "ink": "red",
-                  "keyword": "Hãng nói",
-                  "t0": 117.75,
-                  "t1": 119.05,
-                  "timing": "estimated"
-                }
-              ]
-            }
-          ],
-          "lands": [
-            {
-              "evidence": "e25",
-              "at": 117.75,
-              "w": null
-            }
-          ],
-          "clear": [
-            {
-              "evidence": "e20",
-              "at": 117.75,
-              "how": "trượt ra mép bàn"
-            }
-          ],
-          "desk": [
-            "e25"
-          ],
-          "focus": []
-        },
-        {
-          "id": "02-27",
-          "vi": "Theo lời Lange, lúc ấy không có đồng hồ nào để làm và bán, không nhân viên, không nhà xưởng, không máy móc.",
-          "tag": "steady",
-          "claims": [
-            "c21"
-          ],
-          "kind": "fact",
-          "audio": {
-            "file": "voice-parts/s_027.mp3",
-            "start": 120.225,
-            "dur": 6.149
-          },
-          "evidence": [
-            "e25"
-          ],
-          "label": null,
-          "marks": [
-            {
-              "evidence": "e25",
-              "type": "underline",
-              "target": "we didn't have any watches we could build and sell, we didn't have any employees, any premises or any machinery",
-              "ink": "black",
-              "keyword": "không có đồng hồ",
-              "at": "keyword",
-              "timing": "aligned",
-              "keyword_est": 121.71,
-              "start": 121.41,
-              "gloss": "không có đồng hồ nào"
-            }
-          ],
-          "density": "thưa",
-          "camera": "in",
-          "sfx": [
-            {
-              "sound": "pen",
-              "at": 121.41
-            }
-          ],
-          "flags": [
-            "một nét gạch chạy qua hai dòng (đồng hồ, nhân viên, nhà xưởng, máy móc cùng một danh sách)",
-            "căn từ ASR (mlx-whisper)"
-          ],
-          "desk": [
-            "e25"
-          ],
-          "focus": [
-            "e25"
-          ]
-        },
-        {
-          "id": "02-28",
-          "vi": "Chỉ có một tầm nhìn: những chiếc đồng hồ tốt nhất thế giới.",
-          "tag": "steady",
-          "claims": [
-            "c21"
-          ],
-          "kind": "fact",
-          "audio": {
-            "file": "voice-parts/s_028.mp3",
-            "start": 126.896,
-            "dur": 3.19
-          },
-          "evidence": [
-            "e25"
-          ],
-          "label": null,
-          "marks": [
-            {
-              "evidence": "e25",
-              "type": "underline",
-              "target": "We only had the vision of",
-              "ink": "black",
-              "keyword": "một tầm nhìn",
-              "at": "keyword",
-              "timing": "aligned",
-              "keyword_est": 127.24,
-              "start": 126.94,
-              "gloss": "một tầm nhìn"
-            }
-          ],
-          "density": "thưa",
-          "camera": "in",
-          "sfx": [
-            {
-              "sound": "pen",
-              "at": 126.94
-            }
-          ],
-          "flags": [
-            "crop e25 cắt ở \"vision of\"; \"những chiếc đồng hồ tốt nhất thế giới\" không hiện trên ảnh",
-            "căn từ ASR (mlx-whisper)"
-          ],
-          "desk": [
-            "e25"
-          ],
-          "focus": [
-            "e25"
-          ]
-        },
-        {
-          "id": "02-29",
-          "vi": "Nhưng cũng chính Blümlein nói nhóm đồng hồ ấy góp vốn bằng một đợt tăng vốn lớn, và nắm đa số công ty.",
-          "tag": "curious",
-          "claims": [
-            "c09"
-          ],
-          "kind": "fact",
-          "audio": {
-            "file": "voice-parts/s_029.mp3",
-            "start": 130.608,
-            "dur": 5.574
-          },
-          "evidence": [
-            "e19"
-          ],
-          "label": null,
-          "marks": [
-            {
-              "evidence": "e19",
-              "type": "underline",
-              "target": "substanziellen Kapitalerhöhung",
-              "ink": "black",
-              "keyword": "tăng vốn",
-              "at": "keyword",
-              "timing": "aligned",
-              "keyword_est": 133.91,
-              "start": 133.61,
-              "gloss": "đợt tăng vốn lớn"
-            },
-            {
-              "evidence": "e19",
-              "type": "circle",
-              "target": "mehrheitlich",
-              "ink": "black",
-              "keyword": "đa số",
-              "at": "keyword",
-              "timing": "aligned",
-              "keyword_est": 135.25,
-              "start": 134.95,
-              "gloss": "nắm đa số"
-            }
-          ],
-          "density": "thưa",
-          "camera": "in",
-          "sfx": [
-            {
-              "sound": "paper",
-              "at": 130.61
-            },
-            {
-              "sound": "pen",
-              "at": 133.61
-            },
-            {
-              "sound": "pen",
-              "at": 134.95
-            }
-          ],
-          "flags": [
-            "e19 rơi lần hai (đã rơi ở câu 19), cạnh e25 để hai lời nằm cạnh nhau; e25 chìm, mờ",
-            "căn từ ASR (mlx-whisper)"
-          ],
-          "lands": [
-            {
-              "evidence": "e19",
-              "at": 130.61,
-              "w": null
-            }
-          ],
-          "desk": [
-            "e25",
-            "e19"
-          ],
-          "focus": [
-            "e19"
-          ]
-        },
-        {
-          "id": "02-30",
-          "vi": "Theo mình, nghĩa là hãng có thể không có gì trong tay, mà vẫn có người đứng sau.",
-          "tag": "curious",
-          "claims": [
-            "c21",
-            "c09"
-          ],
-          "kind": "opinion",
-          "audio": {
-            "file": "voice-parts/s_030.mp3",
-            "start": 136.704,
-            "dur": 4.418
-          },
-          "evidence": [
-            "e25",
-            "e19"
-          ],
-          "label": null,
-          "marks": [
-            {
-              "evidence": "e25",
-              "type": "link",
-              "target": "e25 → e19: \"we didn't have any watches…\" nối \"mehrheitlich beteiligte\"",
-              "ink": "red",
-              "keyword": "không có gì",
-              "at": "keyword",
-              "timing": "aligned",
-              "keyword_est": 138.36,
-              "start": 138.06,
-              "gloss": "không có gì trong tay"
-            }
-          ],
-          "density": "thưa",
-          "camera": "out",
-          "sfx": [
-            {
-              "sound": "pen",
-              "at": 138.06
-            }
-          ],
-          "flags": [
-            "nét đỏ link nối hai ảnh là suy diễn của mình (có \"Theo mình\"); không thành sự kiện",
-            "căn từ ASR (mlx-whisper)"
-          ],
-          "desk": [
-            "e25",
-            "e19"
-          ],
-          "focus": [
-            "e25",
-            "e19"
-          ]
-        },
-        {
-          "id": "02-31",
-          "vi": "Đa số là bao nhiêu?",
-          "tag": "curious",
-          "claims": [
-            "c09"
-          ],
-          "kind": "transition",
-          "audio": {
-            "file": "voice-parts/s_031.mp3",
-            "start": 141.644,
-            "dur": 1.262
-          },
-          "evidence": [],
-          "label": null,
-          "marks": [],
-          "density": "thưa",
-          "camera": "ink",
-          "sfx": [],
-          "flags": [
-            "câu chuyển ý mang câu hỏi gieo cho chương 3; nét đỏ trên giấy, không nét trên ảnh"
-          ],
-          "ink": [
-            {
-              "id": "02-31-ink",
-              "start": 141.644,
-              "items": [
-                {
-                  "kind": "text",
-                  "t": "đa số = ?",
-                  "ink": "red",
-                  "keyword": "Đa",
-                  "t0": 141.644,
-                  "t1": 142.94400000000002,
-                  "timing": "estimated"
-                }
-              ]
-            }
-          ],
-          "desk": [
-            "e25",
-            "e19"
-          ],
-          "focus": []
-        },
-        {
-          "id": "02-32",
-          "vi": "Mình chưa tìm được con số nào đáng tin cho thời điểm ấy.",
-          "tag": "curious",
-          "claims": [
-            "c10"
-          ],
-          "kind": "fact",
-          "audio": {
-            "file": "voice-parts/s_032.mp3",
-            "start": 143.428,
-            "dur": 2.86
-          },
-          "evidence": [],
-          "label": null,
-          "marks": [],
-          "density": "thưa",
-          "camera": "ink",
-          "sfx": [],
-          "flags": [
-            "không vẽ con số nào (không bịa số, R6.1.4)"
-          ],
-          "ink": [
-            {
-              "id": "02-32-ink",
-              "start": 143.43,
-              "items": [
-                {
-                  "kind": "text",
-                  "t": "chưa có số đáng tin",
-                  "ink": "red",
-                  "keyword": "chưa",
-                  "t0": 143.43,
-                  "t1": 144.73000000000002,
-                  "timing": "estimated"
-                }
-              ]
-            }
-          ],
-          "desk": [
-            "e25",
-            "e19"
-          ],
-          "focus": []
-        },
-        {
-          "id": "02-33",
-          "vi": "Bạn cứ nhớ câu hỏi này, vì mình sẽ quay lại.",
-          "tag": "curious",
-          "claims": [],
-          "kind": "transition",
-          "audio": {
-            "file": "voice-parts/s_033.mp3",
-            "start": 146.81,
-            "dur": 2.891
-          },
-          "evidence": [],
-          "label": null,
-          "marks": [],
-          "density": "thưa",
-          "camera": "ink",
-          "sfx": [],
-          "flags": [
-            "lời hứa \"mình sẽ quay lại\": chương 3 phải trả (kết quả 90%/10% năm 2000)"
-          ],
-          "ink": [
-            {
-              "id": "02-33-ink",
-              "start": 146.81,
-              "items": [
-                {
-                  "kind": "text",
-                  "t": "nhớ → sẽ quay lại",
-                  "ink": "red",
-                  "keyword": "nhớ",
-                  "t0": 146.89,
-                  "t1": 148.19,
-                  "timing": "estimated"
-                }
-              ]
-            }
-          ],
-          "desk": [
-            "e25",
-            "e19"
-          ],
-          "focus": []
-        },
-        {
-          "id": "02-34",
-          "vi": "Đội đầu tiên rất nhỏ.",
-          "tag": "steady",
-          "claims": [
-            "c15"
-          ],
-          "kind": "transition",
-          "audio": {
-            "file": "voice-parts/s_034.mp3",
-            "start": 150.224,
-            "dur": 1.413
-          },
-          "evidence": [
-            "e24"
-          ],
-          "label": null,
-          "marks": [],
-          "density": "thưa",
-          "camera": "hold",
-          "sfx": [
-            {
-              "sound": "paper",
-              "at": 150.224
-            }
-          ],
-          "flags": [
-            "e24 rơi sớm một câu (đúng hạn mức \"sớm tối đa một câu\") để bàn không trống; dọn e25, e19"
-          ],
-          "lands": [
-            {
-              "evidence": "e24",
-              "at": 150.224,
-              "w": null
-            }
-          ],
-          "clear": [
-            {
-              "evidence": "e25",
-              "at": 150.224,
-              "how": "trượt ra mép bàn"
-            },
-            {
-              "evidence": "e19",
-              "at": 150.224,
-              "how": "trượt ra mép bàn"
-            }
-          ],
-          "desk": [
-            "e24"
-          ],
-          "focus": []
-        },
-        {
-          "id": "02-35",
-          "vi": "Cũng theo Blümlein, chỉ khoảng một chục người.",
-          "tag": "steady",
-          "claims": [
-            "c15"
-          ],
-          "kind": "fact",
-          "audio": {
-            "file": "voice-parts/s_035.mp3",
-            "start": 152.159,
-            "dur": 2.505
-          },
-          "evidence": [
-            "e24"
-          ],
-          "label": null,
-          "marks": [
-            {
-              "evidence": "e24",
-              "type": "circle",
-              "target": "ein gutes Dutzend",
-              "ink": "black",
-              "keyword": "một chục",
-              "at": "keyword",
-              "timing": "aligned",
-              "keyword_est": 153.92,
-              "start": 153.62,
-              "gloss": "một chục người"
-            }
-          ],
-          "density": "thưa",
-          "camera": "in",
-          "sfx": [
-            {
-              "sound": "pen",
-              "at": 153.62
-            }
-          ],
-          "flags": [
-            "không pick \"120\" (lời không nói; outline: 120 đơn lên màn hình hoặc bỏ)",
-            "căn từ ASR (mlx-whisper)"
-          ],
-          "desk": [
-            "e24"
-          ],
-          "focus": [
-            "e24"
-          ]
-        },
-        {
-          "id": "02-36",
-          "vi": "Một chục người, trong tay chưa có chiếc đồng hồ nào để bán.",
-          "tag": "curious",
-          "claims": [
-            "c15",
-            "c21"
-          ],
-          "kind": "fact",
-          "audio": {
-            "file": "voice-parts/s_036.mp3",
-            "start": 155.186,
-            "dur": 3.169
-          },
-          "evidence": [],
-          "label": null,
-          "marks": [],
-          "density": "thưa",
-          "camera": "ink",
-          "sfx": [],
-          "flags": [],
-          "ink": [
-            {
-              "id": "02-36-ink",
-              "start": 155.19,
-              "items": [
-                {
-                  "kind": "text",
-                  "t": "một chục người ↔ 0 đồng hồ",
-                  "ink": "black",
-                  "keyword": "Một chục",
-                  "t0": 155.19,
-                  "t1": 156.49,
-                  "timing": "estimated"
-                }
-              ]
-            }
-          ],
-          "desk": [
-            "e24"
-          ],
-          "focus": []
-        },
-        {
-          "id": "02-37",
-          "vi": "Bao giờ hãng mới có chiếc đầu tiên?",
-          "tag": "curious",
-          "claims": [],
-          "kind": "transition",
-          "audio": {
-            "file": "voice-parts/s_037.mp3",
-            "start": 158.877,
-            "dur": 1.919
-          },
-          "evidence": [],
-          "label": null,
-          "marks": [],
-          "density": "thưa",
-          "camera": "ink",
-          "sfx": [
-            {
-              "sound": "tick",
-              "at": 158.98
-            }
-          ],
-          "flags": [
-            "câu treo sang chương 3"
-          ],
-          "ink": [
-            {
-              "id": "02-37-ink",
-              "start": 158.88,
-              "items": [
-                {
-                  "kind": "text",
-                  "t": "chiếc đầu tiên?",
-                  "ink": "red",
-                  "keyword": "chiếc đầu",
-                  "t0": 159.63,
-                  "t1": 160.93,
-                  "timing": "estimated"
-                }
-              ]
-            }
-          ],
-          "desk": [
-            "e24"
-          ],
-          "focus": []
-        }
-      ]
+     "from": "02-1",
+     "to": "02-11",
+     "start": 0.0,
+     "dur": 62.47
+    },
+    {
+     "from": "02-12",
+     "to": "02-22",
+     "start": 62.87,
+     "dur": 54.81
+    },
+    {
+     "from": "02-23",
+     "to": "02-37",
+     "start": 118.08,
+     "dur": 59.63
     }
-  ]
+   ],
+   "timing_note": "Thời điểm câu tính từ độ dài thật của voice-parts (ffprobe) + gap 0,522 s. Thời điểm nét mực căn bằng mlx-whisper (word timestamps, từng câu), nét bắt đầu 0.3 s trước từ khoá; 'aligned-approx' = whisper nghe từ khoá khác chữ (số, tên riêng) nên lấy theo từ whisper ở cùng vị trí.",
+   "lines": [
+    {
+     "id": "02-1",
+     "vi": "Một nhà quản lý nhóm đồng hồ thuộc tập đoàn Mannesmann kể rằng, theo lời chính một người mà mình chưa kiểm chứng được, người ấy từng được đề nghị nhận cả một bộ máy gần hai nghìn người.",
+     "tag": "curious",
+     "claims": [
+      "c14",
+      "c11"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_001.mp3",
+      "start": 0.0,
+      "dur": 10.51
+     },
+     "evidence": [
+      "e22"
+     ],
+     "label": null,
+     "marks": [
+      {
+       "evidence": "e22",
+       "type": "circle",
+       "target": "knapp 2000",
+       "ink": "black",
+       "keyword": "hai nghìn",
+       "at": "keyword",
+       "timing": "aligned-approx",
+       "keyword_est": 9.64,
+       "start": 9.34,
+       "gloss": "gần hai nghìn người",
+       "box": [
+        [
+         0.77,
+         0.38,
+         0.94,
+         0.64
+        ]
+       ]
+      }
+     ],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 0.0
+      },
+      {
+       "sound": "pen",
+       "at": 2.31,
+       "dur": 0.7,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 5.53,
+       "dur": 1.05,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 9.34
+      }
+     ],
+     "flags": [
+      "căn từ ASR (mlx-whisper)",
+      "nét vẽ: nhóm gA (mực độc lập trên giấy)"
+     ],
+     "lands": [
+      {
+       "evidence": "e22",
+       "at": 0.0,
+       "w": null
+      }
+     ],
+     "desk": [
+      "e22"
+     ],
+     "focus": [
+      "e22"
+     ],
+     "clear": [],
+     "refs": {
+      "e22": "ref: P. Braun, phỏng vấn Blümlein 1999, trích ngắn"
+     },
+     "ink": [
+      {
+       "id": "gA",
+       "start": 0.0,
+       "w": 960,
+       "h": 210,
+       "items": [
+        {
+         "k": "text",
+         "text": "Mannesmann",
+         "x": 0,
+         "y": -50,
+         "s": 70,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 2.31,
+         "t1": 3.01
+        },
+        {
+         "k": "text",
+         "text": "chưa kiểm chứng",
+         "x": 0,
+         "y": 50,
+         "s": 62,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 5.53,
+         "t1": 6.58
+        }
+       ]
+      }
+     ],
+     "frame": [
+      "e22",
+      "gA"
+     ]
+    },
+    {
+     "id": "02-2",
+     "vi": "Người ấy nói không.",
+     "tag": "curious",
+     "claims": [
+      "c14"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_002.mp3",
+      "start": 10.91,
+      "dur": 1.08
+     },
+     "evidence": [],
+     "label": null,
+     "marks": [],
+     "density": "thưa",
+     "camera": "hold",
+     "sfx": [],
+     "flags": [
+      "câu ngắn 1,06 s, không nét: giữ ảnh đang có"
+     ],
+     "desk": [
+      "e22"
+     ],
+     "focus": null,
+     "lands": [],
+     "clear": [],
+     "refs": {}
+    },
+    {
+     "id": "02-3",
+     "vi": "Quyết định ấy đúng hay sai?",
+     "tag": "curious",
+     "claims": [],
+     "kind": "opinion",
+     "audio": {
+      "file": "voice-parts/s_003.mp3",
+      "start": 12.39,
+      "dur": 1.67
+     },
+     "evidence": [],
+     "label": null,
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "tick",
+       "at": 12.49
+      },
+      {
+       "sound": "pen",
+       "at": 12.92,
+       "dur": 0.91,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "ý kiến thiếu \"theo mình\": câu hỏi gửi người xem (R5 loại 3), nét đỏ trên giấy; chủ kênh quyết giữ như câu hỏi",
+      "nét vẽ: nhóm gQ (mực độc lập trên giấy)"
+     ],
+     "desk": [
+      "e22"
+     ],
+     "focus": null,
+     "lands": [],
+     "clear": [
+      {
+       "evidence": "gA",
+       "at": 12.39,
+       "how": "fade",
+       "ink": true
+      }
+     ],
+     "refs": {},
+     "ink": [
+      {
+       "id": "gQ",
+       "start": 12.39,
+       "w": 960,
+       "h": 240,
+       "items": [
+        {
+         "k": "text",
+         "text": "đúng hay sai?",
+         "x": 0,
+         "y": 0,
+         "s": 110,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 12.92,
+         "t1": 13.83
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "02-4",
+     "vi": "Bạn cứ nghĩ trong lúc nghe.",
+     "tag": "curious",
+     "claims": [],
+     "kind": "transition",
+     "audio": {
+      "file": "voice-parts/s_004.mp3",
+      "start": 14.46,
+      "dur": 1.68
+     },
+     "evidence": [],
+     "label": null,
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [],
+     "flags": [],
+     "desk": [
+      "e22"
+     ],
+     "focus": null,
+     "lands": [],
+     "clear": [],
+     "refs": {}
+    },
+    {
+     "id": "02-5",
+     "vi": "Người ấy là Günter Blümlein, một người khác, không phải Walter Lange ở chương trước.",
+     "tag": "steady",
+     "claims": [
+      "c14"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_005.mp3",
+      "start": 16.54,
+      "dur": 5.13
+     },
+     "evidence": [
+      "e06"
+     ],
+     "label": null,
+     "marks": [
+      {
+       "evidence": "e06",
+       "type": "circle",
+       "target": "người bên trái (Günter Blümlein, theo chú thích của hãng và của trang phỏng vấn)",
+       "region": [
+        0.18,
+        0.37,
+        0.33,
+        0.62
+       ],
+       "label": "Blümlein",
+       "ink": "black",
+       "keyword": "Günter",
+       "at": "keyword",
+       "timing": "aligned-approx",
+       "keyword_est": 17.22,
+       "start": 16.92,
+       "gloss": "Blümlein",
+       "box": [
+        [
+         0.07,
+         0.36,
+         0.46,
+         0.85
+        ]
+       ]
+      },
+      {
+       "evidence": "e06",
+       "type": "circle",
+       "target": "người bên phải (Walter Lange, theo chú thích của hãng và của trang phỏng vấn)",
+       "region": [
+        0.75,
+        0.42,
+        0.9,
+        0.64
+       ],
+       "label": "Lange",
+       "ink": "black",
+       "keyword": "Walter Lange",
+       "at": "keyword",
+       "timing": "aligned-approx",
+       "keyword_est": 20.18,
+       "start": 19.88,
+       "gloss": "Lange",
+       "box": [
+        [
+         0.7,
+         0.42,
+         0.99,
+         0.88
+        ]
+       ]
+      }
+     ],
+     "density": "thưa",
+     "camera": "hold",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 16.54
+      },
+      {
+       "sound": "pen",
+       "at": 16.54
+      },
+      {
+       "sound": "pen",
+       "at": 16.54
+      }
+     ],
+     "flags": [
+      "rủi ro bản quyền cao: e06 là ảnh hãng (press kit, không ghi giấy phép); chủ kênh chấp nhận 2026-12-17 (R9.3–9.4). Năm 1991 chỉ từ chú thích của hãng, không thấy trên ảnh; ảnh không chứng minh vốn hay sở hữu",
+      "căn từ ASR (mlx-whisper)"
+     ],
+     "desk": [
+      "e22",
+      "e06"
+     ],
+     "focus": [
+      "e06"
+     ],
+     "lands": [
+      {
+       "evidence": "e06",
+       "at": 16.54,
+       "w": 420
+      }
+     ],
+     "clear": [
+      {
+       "evidence": "gQ",
+       "at": 16.54,
+       "how": "fade",
+       "ink": true
+      }
+     ],
+     "refs": {
+      "e06": "ref: A. Lange & Söhne, ảnh press kit"
+     }
+    },
+    {
+     "id": "02-6",
+     "vi": "Chuyện từ chối này mình chỉ có từ chính Blümlein, trong một cuộc phỏng vấn cuối thập niên chín mươi.",
+     "tag": "steady",
+     "claims": [
+      "c14"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_006.mp3",
+      "start": 22.07,
+      "dur": 6.02
+     },
+     "evidence": [],
+     "label": null,
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 23.32,
+       "dur": 0.56,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 25.98,
+       "dur": 1.89,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "nét vẽ: nhóm gSrc (mực độc lập trên giấy)"
+     ],
+     "desk": [
+      "e22",
+      "e06"
+     ],
+     "focus": [
+      "e06"
+     ],
+     "lands": [],
+     "clear": [],
+     "refs": {},
+     "ink": [
+      {
+       "id": "gSrc",
+       "start": 22.07,
+       "w": 960,
+       "h": 230,
+       "items": [
+        {
+         "k": "text",
+         "text": "1 nguồn:",
+         "x": 0,
+         "y": -45,
+         "s": 70,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 23.32,
+         "t1": 23.88
+        },
+        {
+         "k": "text",
+         "text": "phỏng vấn cuối thập niên 90",
+         "x": 0,
+         "y": 50,
+         "s": 50,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 25.98,
+         "t1": 27.87
+        }
+       ]
+      }
+     ],
+     "frame": [
+      "e06",
+      "gSrc"
+     ]
+    },
+    {
+     "id": "02-7",
+     "vi": "Bộ máy ấy là GUB, tổng công ty đồng hồ nhà nước ở Glashütte, nơi gộp các hãng cũ lại, trong đó có Lange, từ năm năm mốt.",
+     "tag": "steady",
+     "claims": [
+      "c03",
+      "c14"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_007.mp3",
+      "start": 28.5,
+      "dur": 8.84
+     },
+     "evidence": [
+      "e01"
+     ],
+     "label": null,
+     "marks": [],
+     "density": "thưa",
+     "camera": "out",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 28.51
+      },
+      {
+       "sound": "pen",
+       "at": 29.21,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 31.17,
+       "dur": 1.47,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 33.15,
+       "dur": 1.05,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 36.49,
+       "dur": 0.5,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "lưu ý: e01 chụp 9.1952 ở hội chợ, một năm sau 1951 (ref ghi năm 1952); thấy biển VEB/GUB, không chứng minh tên Lange biến khỏi mặt số; ảnh 800 px, không pick biển",
+      "nét vẽ: nhóm gGub (mực độc lập trên giấy)"
+     ],
+     "lands": [
+      {
+       "evidence": "e01",
+       "at": 28.5,
+       "w": 420
+      }
+     ],
+     "clear": [
+      {
+       "evidence": "e22",
+       "at": 28.51,
+       "how": "trượt ra mép bàn"
+      },
+      {
+       "evidence": "e06",
+       "at": 28.51,
+       "how": "trượt ra mép bàn"
+      },
+      {
+       "evidence": "gSrc",
+       "at": 28.5,
+       "how": "fade",
+       "ink": true
+      }
+     ],
+     "desk": [
+      "e01"
+     ],
+     "focus": [
+      "e01"
+     ],
+     "refs": {
+      "e01": "ref: R. Rössing, Deutsche Fotothek, 1952, CC BY-SA 3.0 de"
+     },
+     "ink": [
+      {
+       "id": "gGub",
+       "start": 28.5,
+       "w": 960,
+       "h": 300,
+       "items": [
+        {
+         "k": "text",
+         "text": "GUB",
+         "x": -230,
+         "y": -80,
+         "s": 100,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 29.21,
+         "t1": 29.71
+        },
+        {
+         "k": "text",
+         "text": "tổng công ty nhà nước",
+         "x": 150,
+         "y": -80,
+         "s": 44,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 31.17,
+         "t1": 32.64
+        },
+        {
+         "k": "text",
+         "text": "gộp các hãng cũ",
+         "x": 0,
+         "y": 25,
+         "s": 56,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 33.15,
+         "t1": 34.2
+        },
+        {
+         "k": "text",
+         "text": "1951",
+         "x": 0,
+         "y": 120,
+         "s": 100,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 36.49,
+         "t1": 36.99
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "02-8",
+     "vi": "Năm một nghìn chín trăm tám mươi chín, Blümlein ngồi nói chuyện với ban lãnh đạo GUB về chuyện hợp tác.",
+     "tag": "steady",
+     "claims": [
+      "c23"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_008.mp3",
+      "start": 37.73,
+      "dur": 6.17
+     },
+     "evidence": [
+      "e15"
+     ],
+     "label": "bối cảnh",
+     "marks": [],
+     "density": "thưa",
+     "camera": "out",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 37.73
+      },
+      {
+       "sound": "pen",
+       "at": 37.73,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 41.26,
+       "dur": 1.68,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "lưu ý: e15 là bức tường Berlin 11.1989 (bối cảnh, mờ chuyển động), không phải cuộc nói chuyện với GUB; nhãn tay \"bối cảnh\" (chủ kênh chốt 2026-12-17)",
+      "nét vẽ: nhóm gY89 (mực độc lập trên giấy)"
+     ],
+     "lands": [
+      {
+       "evidence": "e15",
+       "at": 37.73,
+       "w": 420
+      }
+     ],
+     "desk": [
+      "e01",
+      "e15"
+     ],
+     "focus": [
+      "e01",
+      "e15"
+     ],
+     "labels": {
+      "e15": "bối cảnh"
+     },
+     "clear": [
+      {
+       "evidence": "gGub",
+       "at": 37.73,
+       "how": "fade",
+       "ink": true
+      }
+     ],
+     "refs": {
+      "e15": "ref: R. Thiémard, 11.1989, CC BY-SA 2.0"
+     },
+     "ink": [
+      {
+       "id": "gY89",
+       "start": 37.73,
+       "w": 960,
+       "h": 250,
+       "items": [
+        {
+         "k": "text",
+         "text": "1989",
+         "x": 0,
+         "y": -50,
+         "s": 110,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 37.73,
+         "t1": 38.23
+        },
+        {
+         "k": "text",
+         "text": "Blümlein và lãnh đạo GUB",
+         "x": 0,
+         "y": 70,
+         "s": 50,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 41.26,
+         "t1": 42.94
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "02-9",
+     "vi": "Theo hồi ký của Walter Lange, hai bên không đi đến đâu, vì ban lãnh đạo khi ấy còn mơ hồ về kinh tế thị trường.",
+     "tag": "steady",
+     "claims": [
+      "c23"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_009.mp3",
+      "start": 44.31,
+      "dur": 6.96
+     },
+     "evidence": [],
+     "label": null,
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 45.0,
+       "dur": 1.33,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 46.6,
+       "dur": 1.26,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 49.34,
+       "dur": 2.8,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "thiếu ảnh: hồi ký của Lange (nguồn Hodinkee) không có ảnh trong evidence.md",
+      "nét vẽ: nhóm gMem (mực độc lập trên giấy)"
+     ],
+     "desk": [
+      "e01",
+      "e15"
+     ],
+     "focus": [
+      "e01",
+      "e15"
+     ],
+     "lands": [],
+     "clear": [
+      {
+       "evidence": "gY89",
+       "at": 44.31,
+       "how": "fade",
+       "ink": true
+      }
+     ],
+     "refs": {},
+     "ink": [
+      {
+       "id": "gMem",
+       "start": 44.31,
+       "w": 960,
+       "h": 290,
+       "items": [
+        {
+         "k": "text",
+         "text": "hồi ký Walter Lange",
+         "x": 0,
+         "y": -90,
+         "s": 56,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 45.0,
+         "t1": 46.33
+        },
+        {
+         "k": "text",
+         "text": "hai bên: bất thành",
+         "x": 0,
+         "y": 0,
+         "s": 62,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 46.6,
+         "t1": 47.86
+        },
+        {
+         "k": "text",
+         "text": "lãnh đạo còn mơ hồ về kinh tế thị trường",
+         "x": 0,
+         "y": 90,
+         "s": 38,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 49.34,
+         "t1": 52.14
+        }
+       ]
+      }
+     ],
+     "frame": [
+      "e15",
+      "gMem"
+     ]
+    },
+    {
+     "id": "02-10",
+     "vi": "Còn theo Blümlein, hơn nửa năm trước khi nước Đức thống nhất, lãnh đạo liên hợp xí nghiệp nhà nước muốn nhóm của ông nhận luôn cả bộ máy, gần hai nghìn người.",
+     "tag": "steady",
+     "claims": [
+      "c14"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_010.mp3",
+      "start": 51.66,
+      "dur": 9.21
+     },
+     "evidence": [
+      "e22@2"
+     ],
+     "label": null,
+     "marks": [
+      {
+       "evidence": "e22@2",
+       "type": "circle",
+       "target": "knapp 2000",
+       "ink": "black",
+       "keyword": "hai nghìn",
+       "at": "keyword",
+       "timing": "aligned-approx",
+       "keyword_est": 59.96,
+       "start": 59.66,
+       "gloss": "gần hai nghìn người",
+       "box": [
+        [
+         0.77,
+         0.38,
+         0.94,
+         0.64
+        ]
+       ]
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 51.66
+      },
+      {
+       "sound": "pen",
+       "at": 59.66
+      }
+     ],
+     "flags": [
+      "e22 đã rơi ở câu 1 rồi trượt đi ở câu 7; rơi lại đúng lúc câu nói tới \"gần hai nghìn người\"",
+      "lời mới (A2, chủ kênh chọn): mốc \"hơn nửa năm trước khi nước Đức thống nhất\" và \"liên hợp xí nghiệp\" lấy từ trang phỏng vấn (e22 dòng cuối: \"ein gutes halbes Jahr vor der [Wiedervereinigung]\", \"Kombinatsleiter\"); research c14 chưa có mốc, cần claim mới. s_010.mp3 cần render lại, thời điểm nét câu này là ước lượng cho tới khi căn lại",
+      "ước lượng thời điểm: audio câu này sẽ render lại; căn từ lại sau khi render"
+     ],
+     "lands": [
+      {
+       "evidence": "e22@2",
+       "at": 51.66,
+       "w": null
+      }
+     ],
+     "clear": [
+      {
+       "evidence": "e01",
+       "at": 51.66,
+       "how": "trượt ra mép bàn"
+      },
+      {
+       "evidence": "e15",
+       "at": 51.66,
+       "how": "trượt ra mép bàn"
+      },
+      {
+       "evidence": "gMem",
+       "at": 51.66,
+       "how": "fade",
+       "ink": true
+      }
+     ],
+     "desk": [
+      "e22@2"
+     ],
+     "focus": [
+      "e22@2"
+     ],
+     "refs": {
+      "e22@2": "ref: P. Braun, phỏng vấn Blümlein 1999, trích ngắn"
+     }
+    },
+    {
+     "id": "02-11",
+     "vi": "Blümlein từ chối.",
+     "tag": "steady",
+     "claims": [
+      "c14"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_011.mp3",
+      "start": 61.27,
+      "dur": 1.2
+     },
+     "evidence": [],
+     "label": null,
+     "marks": [],
+     "density": "thưa",
+     "camera": "hold",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 61.27,
+       "dur": 0.56,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 61.62,
+       "dur": 0.35,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 61.77,
+       "dur": 0.56,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "nét vẽ: nhóm gNo (mực độc lập trên giấy)"
+     ],
+     "desk": [
+      "e22@2"
+     ],
+     "focus": [
+      "e22@2"
+     ],
+     "lands": [],
+     "clear": [],
+     "refs": {},
+     "ink": [
+      {
+       "id": "gNo",
+       "start": 61.27,
+       "w": 960,
+       "h": 170,
+       "items": [
+        {
+         "k": "text",
+         "text": "Blümlein",
+         "x": -290,
+         "y": 0,
+         "s": 70,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 61.27,
+         "t1": 61.83
+        },
+        {
+         "k": "cross",
+         "c": "black",
+         "r": [
+          -80,
+          -40,
+          -20,
+          20
+         ],
+         "t0": 61.62,
+         "t1": 61.97
+        },
+        {
+         "k": "text",
+         "text": "nhận GUB",
+         "x": 150,
+         "y": 0,
+         "s": 70,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 61.77,
+         "t1": 62.33
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "02-12",
+     "vi": "Lý do, theo Blümlein: thương hiệu Lange chỉ hồi sinh được khi tách khỏi gánh nặng của một doanh nghiệp nhà nước cứng nhắc.",
+     "tag": "firm",
+     "claims": [
+      "c14"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_012.mp3",
+      "start": 62.87,
+      "dur": 6.96
+     },
+     "evidence": [
+      "e35"
+     ],
+     "label": null,
+     "marks": [
+      {
+       "evidence": "e35",
+       "type": "underline",
+       "target": "Altlasten eines unflexiblen «VEB»",
+       "ink": "black",
+       "keyword": "gánh nặng",
+       "at": "keyword",
+       "timing": "aligned",
+       "keyword_est": 67.41,
+       "start": 67.11,
+       "gloss": "gánh nặng của doanh nghiệp nhà nước cứng nhắc",
+       "box": [
+        [
+         0.26,
+         0.47,
+         0.63,
+         0.72
+        ]
+       ]
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 62.87
+      },
+      {
+       "sound": "pen",
+       "at": 67.11
+      }
+     ],
+     "flags": [
+      "e35 là lý do Blümlein từ chối (c14): chỉ pick cụm \"Altlasten eines unflexiblen «VEB»\"; nửa dòng đầu crop là đuôi câu hỏi trước, không pick",
+      "căn từ ASR (mlx-whisper)"
+     ],
+     "desk": [
+      "e35"
+     ],
+     "focus": [
+      "e35"
+     ],
+     "lands": [
+      {
+       "evidence": "e35",
+       "at": 62.87,
+       "w": null
+      }
+     ],
+     "clear": [
+      {
+       "evidence": "e22@2",
+       "at": 62.87,
+       "how": "trượt ra mép bàn"
+      },
+      {
+       "evidence": "gNo",
+       "at": 62.87,
+       "how": "fade",
+       "ink": true
+      }
+     ],
+     "refs": {
+      "e35": "ref: P. Braun, phỏng vấn Blümlein 1999, trích ngắn"
+     }
+    },
+    {
+     "id": "02-13",
+     "vi": "Và Blümlein nói thẳng, nhóm của ông ấy không hối tiếc vì đã không nhận.",
+     "tag": "firm",
+     "claims": [
+      "c14"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_013.mp3",
+      "start": 70.23,
+      "dur": 4.27
+     },
+     "evidence": [
+      "e23"
+     ],
+     "label": null,
+     "marks": [
+      {
+       "evidence": "e23",
+       "type": "underline",
+       "target": "Wir bedauern also nicht, die GUB damals nicht übernommen zu haben",
+       "ink": "black",
+       "keyword": "không hối tiếc",
+       "at": "keyword",
+       "timing": "aligned",
+       "keyword_est": 72.79,
+       "start": 72.49,
+       "gloss": "không hối tiếc",
+       "box": [
+        [
+         0.8,
+         0.17,
+         0.97,
+         0.46
+        ],
+        [
+         0.03,
+         0.58,
+         0.71,
+         0.88
+        ]
+       ]
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 70.23
+      },
+      {
+       "sound": "pen",
+       "at": 72.49
+      }
+     ],
+     "flags": [
+      "dòng đầu crop e23 là câu trước, không pick",
+      "căn từ ASR (mlx-whisper)"
+     ],
+     "lands": [
+      {
+       "evidence": "e23",
+       "at": 70.23,
+       "w": null
+      }
+     ],
+     "desk": [
+      "e35",
+      "e23"
+     ],
+     "focus": [
+      "e23"
+     ],
+     "clear": [],
+     "refs": {
+      "e23": "ref: P. Braun, phỏng vấn Blümlein 1999, trích ngắn"
+     }
+    },
+    {
+     "id": "02-14",
+     "vi": "Vậy đúng hay sai?",
+     "tag": "curious",
+     "claims": [],
+     "kind": "opinion",
+     "audio": {
+      "file": "voice-parts/s_014.mp3",
+      "start": 74.9,
+      "dur": 1.14
+     },
+     "evidence": [],
+     "label": null,
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 74.99,
+       "dur": 0.77,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "ý kiến thiếu \"theo mình\": câu hỏi nhắc lại, 1,05 s; nét đỏ chạy sang câu 15",
+      "nét vẽ: nhóm gV (mực độc lập trên giấy)"
+     ],
+     "clear": [
+      {
+       "evidence": "e35",
+       "at": 74.9,
+       "how": "trượt ra mép bàn"
+      }
+     ],
+     "desk": [
+      "e23"
+     ],
+     "focus": null,
+     "lands": [],
+     "refs": {},
+     "ink": [
+      {
+       "id": "gV",
+       "start": 74.9,
+       "w": 960,
+       "h": 200,
+       "items": [
+        {
+         "k": "text",
+         "text": "đúng / sai?",
+         "x": 0,
+         "y": 0,
+         "s": 100,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 74.99,
+         "t1": 75.76
+        }
+       ]
+      }
+     ],
+     "frame": [
+      "e23",
+      "gV"
+     ]
+    },
+    {
+     "id": "02-15",
+     "vi": "Theo mình, nghiêng về đúng: gánh cả bộ máy ấy, cái tên Lange khó mà đứng riêng được.",
+     "tag": "curious",
+     "claims": [],
+     "kind": "opinion",
+     "audio": {
+      "file": "voice-parts/s_015.mp3",
+      "start": 76.44,
+      "dur": 5.32
+     },
+     "evidence": [],
+     "label": null,
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 76.44,
+       "dur": 0.63,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 77.09,
+       "dur": 1.05,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 78.11,
+       "dur": 1.26,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 79.55,
+       "dur": 0.4,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 79.95,
+       "dur": 1.68,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "nét vẽ: nhóm gOp (mực độc lập trên giấy)"
+     ],
+     "desk": [
+      "e23"
+     ],
+     "focus": null,
+     "lands": [],
+     "clear": [],
+     "refs": {},
+     "ink": [
+      {
+       "id": "gOp",
+       "start": 76.44,
+       "w": 960,
+       "h": 470,
+       "items": [
+        {
+         "k": "text",
+         "text": "theo mình",
+         "x": 0,
+         "y": -190,
+         "s": 54,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 76.44,
+         "t1": 77.07
+        },
+        {
+         "k": "text",
+         "text": "nghiêng về ĐÚNG",
+         "x": 0,
+         "y": -100,
+         "s": 84,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 77.09,
+         "t1": 78.14
+        },
+        {
+         "k": "text",
+         "text": "gánh cả bộ máy GUB",
+         "x": 0,
+         "y": 20,
+         "s": 56,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 78.11,
+         "t1": 79.37
+        },
+        {
+         "k": "arrow",
+         "c": "red",
+         "from": [
+          0,
+          65
+         ],
+         "to": [
+          0,
+          125
+         ],
+         "t0": 79.55,
+         "t1": 79.95
+        },
+        {
+         "k": "text",
+         "text": "tên Lange khó đứng riêng",
+         "x": 0,
+         "y": 190,
+         "s": 56,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 79.95,
+         "t1": 81.63
+        }
+       ]
+      }
+     ],
+     "frame": [
+      "gV",
+      "gOp"
+     ]
+    },
+    {
+     "id": "02-16",
+     "vi": "Nhưng nhớ là mình chỉ nghe một phía: người đang giải thích cho quyết định của chính mình.",
+     "tag": "curious",
+     "claims": [],
+     "kind": "opinion",
+     "audio": {
+      "file": "voice-parts/s_016.mp3",
+      "start": 82.17,
+      "dur": 4.77
+     },
+     "evidence": [],
+     "label": null,
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 83.02,
+       "dur": 1.05,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 84.12,
+       "dur": 1.75,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 86.48,
+       "dur": 0.5,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "ý kiến thiếu \"theo mình\": câu nêu giới hạn nguồn của chính mình (\"mình chỉ nghe một phía\"), nét đỏ; mở bằng \"Theo mình\" ở câu 15 liền trước",
+      "nét vẽ: nhóm gOne (mực độc lập trên giấy)"
+     ],
+     "desk": [
+      "e23"
+     ],
+     "focus": null,
+     "lands": [],
+     "clear": [
+      {
+       "evidence": "gV",
+       "at": 82.17,
+       "how": "fade",
+       "ink": true
+      },
+      {
+       "evidence": "gOp",
+       "at": 82.17,
+       "how": "fade",
+       "ink": true
+      }
+     ],
+     "refs": {},
+     "ink": [
+      {
+       "id": "gOne",
+       "start": 82.17,
+       "w": 960,
+       "h": 270,
+       "items": [
+        {
+         "k": "text",
+         "text": "chỉ nghe 1 phía",
+         "x": 0,
+         "y": -60,
+         "s": 70,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 83.02,
+         "t1": 84.07
+        },
+        {
+         "k": "text",
+         "text": "người tự biện hộ cho mình",
+         "x": 0,
+         "y": 55,
+         "s": 54,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 84.12,
+         "t1": 85.87
+        },
+        {
+         "k": "wave",
+         "c": "red",
+         "from": [
+          -300,
+          90
+         ],
+         "to": [
+          300,
+          90
+         ],
+         "t0": 86.48,
+         "t1": 86.98
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "02-17",
+     "vi": "Còn những người ở nhà máy, mình chưa nghe được lời nào.",
+     "tag": "curious",
+     "claims": [],
+     "kind": "opinion",
+     "audio": {
+      "file": "voice-parts/s_017.mp3",
+      "start": 87.34,
+      "dur": 3.28
+     },
+     "evidence": [],
+     "label": null,
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 88.01,
+       "dur": 1.19,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 89.11,
+       "dur": 1.19,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "ý kiến thiếu \"theo mình\": như câu 16 (giới hạn nguồn, đúng theo research)",
+      "nét vẽ: nhóm gFac (mực độc lập trên giấy)"
+     ],
+     "desk": [
+      "e23"
+     ],
+     "focus": null,
+     "lands": [],
+     "clear": [
+      {
+       "evidence": "gOne",
+       "at": 87.34,
+       "how": "fade",
+       "ink": true
+      }
+     ],
+     "refs": {},
+     "ink": [
+      {
+       "id": "gFac",
+       "start": 87.34,
+       "w": 960,
+       "h": 230,
+       "items": [
+        {
+         "k": "text",
+         "text": "công nhân nhà máy",
+         "x": 0,
+         "y": -45,
+         "s": 62,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 88.01,
+         "t1": 89.2
+        },
+        {
+         "k": "text",
+         "text": "chưa nghe lời nào",
+         "x": 0,
+         "y": 50,
+         "s": 62,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 89.11,
+         "t1": 90.3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "02-18",
+     "vi": "Vậy ai dựng lại hãng?",
+     "tag": "steady",
+     "claims": [],
+     "kind": "transition",
+     "audio": {
+      "file": "voice-parts/s_018.mp3",
+      "start": 91.01,
+      "dur": 1.38
+     },
+     "evidence": [],
+     "label": null,
+     "marks": [],
+     "density": "thưa",
+     "camera": "hold",
+     "sfx": [],
+     "flags": [],
+     "desk": [
+      "e23"
+     ],
+     "focus": null,
+     "lands": [],
+     "clear": [],
+     "refs": {}
+    },
+    {
+     "id": "02-19",
+     "vi": "Ngày bảy tháng mười hai năm một nghìn chín trăm chín mươi, Walter Lange, người từng bỏ Glashütte chạy sang miền Tây, đăng ký lại hãng với tên Lange Uhren GmbH.",
+     "tag": "steady",
+     "claims": [
+      "c07",
+      "c34",
+      "c06"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_019.mp3",
+      "start": 92.79,
+      "dur": 9.15
+     },
+     "evidence": [
+      "e19"
+     ],
+     "label": null,
+     "marks": [
+      {
+       "evidence": "e19",
+       "type": "circle",
+       "target": "7. Dezember 1990",
+       "ink": "black",
+       "keyword": "bảy",
+       "at": "keyword",
+       "timing": "aligned-approx",
+       "keyword_est": 92.95,
+       "start": 93.29,
+       "gloss": "Ngày bảy tháng mười hai năm 1990",
+       "box": [
+        [
+         0.62,
+         0.07,
+         0.84,
+         0.27
+        ]
+       ]
+      },
+      {
+       "evidence": "e19",
+       "type": "underline",
+       "target": "«Lange Uhren GmbH»",
+       "ink": "black",
+       "keyword": "Lange Uhren",
+       "at": "keyword",
+       "timing": "aligned-approx",
+       "keyword_est": 100.59,
+       "start": 100.29,
+       "gloss": "Lange Uhren GmbH",
+       "box": [
+        [
+         0.56,
+         0.3,
+         0.8,
+         0.49
+        ]
+       ]
+      }
+     ],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 92.79
+      },
+      {
+       "sound": "pen",
+       "at": 93.29
+      },
+      {
+       "sound": "pen",
+       "at": 97.16,
+       "dur": 0.63,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 97.86,
+       "dur": 0.45,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 98.36,
+       "dur": 0.56,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 99.0,
+       "dur": 1.12,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 100.29
+      }
+     ],
+     "flags": [
+      "hai nét trên e19: ngày (đầu câu) và tên công ty (cuối câu), hai ý lớn; crop e19 thấy cả hai",
+      "căn từ ASR (mlx-whisper)",
+      "nét vẽ: nhóm gMove (mực độc lập trên giấy)"
+     ],
+     "lands": [
+      {
+       "evidence": "e19",
+       "at": 92.79,
+       "w": null
+      }
+     ],
+     "clear": [
+      {
+       "evidence": "e23",
+       "at": 92.79,
+       "how": "trượt ra mép bàn"
+      },
+      {
+       "evidence": "gFac",
+       "at": 92.79,
+       "how": "fade",
+       "ink": true
+      }
+     ],
+     "desk": [
+      "e19"
+     ],
+     "focus": [
+      "e19"
+     ],
+     "refs": {
+      "e19": "ref: P. Braun, phỏng vấn Blümlein 1999, trích ngắn"
+     },
+     "ink": [
+      {
+       "id": "gMove",
+       "start": 92.79,
+       "w": 960,
+       "h": 250,
+       "items": [
+        {
+         "k": "text",
+         "text": "Glashütte",
+         "x": -260,
+         "y": -40,
+         "s": 60,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 97.16,
+         "t1": 97.79
+        },
+        {
+         "k": "arrow",
+         "c": "black",
+         "from": [
+          -110,
+          -40
+         ],
+         "to": [
+          30,
+          -40
+         ],
+         "t0": 97.86,
+         "t1": 98.31
+        },
+        {
+         "k": "text",
+         "text": "miền Tây",
+         "x": 230,
+         "y": -40,
+         "s": 60,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 98.36,
+         "t1": 98.92
+        },
+        {
+         "k": "text",
+         "text": "đăng ký lại hãng",
+         "x": 0,
+         "y": 70,
+         "s": 56,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 99.0,
+         "t1": 100.12
+        }
+       ]
+      }
+     ],
+     "frame": [
+      "e19",
+      "gMove"
+     ]
+    },
+    {
+     "id": "02-20",
+     "vi": "Blümlein nói động lực ban đầu của ông và của Lange là cảm xúc khá yêu nước.",
+     "tag": "warmly",
+     "claims": [
+      "c13"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_020.mp3",
+      "start": 102.34,
+      "dur": 4.99
+     },
+     "evidence": [
+      "e21"
+     ],
+     "label": null,
+     "marks": [
+      {
+       "evidence": "e21",
+       "type": "underline",
+       "target": "eher patriotisch orientierten Gefühlen",
+       "ink": "black",
+       "keyword": "cảm xúc",
+       "at": "keyword",
+       "timing": "aligned",
+       "keyword_est": 105.98,
+       "start": 105.68,
+       "gloss": "cảm xúc khá yêu nước",
+       "box": [
+        [
+         0.56,
+         0.25,
+         0.7,
+         0.82
+        ]
+       ]
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 102.34
+      },
+      {
+       "sound": "pen",
+       "at": 105.68
+      }
+     ],
+     "flags": [
+      "e21 chỉ một dòng; chỉ pick cụm đã ghi trong evidence.md",
+      "lời mới (A3, chủ kênh chọn): \"của ông và của Lange\" theo nguồn (\"haben Walter Lange und wir\"); s_020.mp3 cần render lại, thời điểm nét câu này là ước lượng cho tới khi căn lại",
+      "ước lượng thời điểm: audio câu này sẽ render lại; căn từ lại sau khi render"
+     ],
+     "lands": [
+      {
+       "evidence": "e21",
+       "at": 102.34,
+       "w": null
+      }
+     ],
+     "clear": [
+      {
+       "evidence": "e19",
+       "at": 102.34,
+       "how": "trượt ra mép bàn"
+      },
+      {
+       "evidence": "gMove",
+       "at": 102.34,
+       "how": "fade",
+       "ink": true
+      }
+     ],
+     "desk": [
+      "e21"
+     ],
+     "focus": [
+      "e21"
+     ],
+     "refs": {
+      "e21": "ref: P. Braun, phỏng vấn Blümlein 1999, trích ngắn"
+     }
+    },
+    {
+     "id": "02-21",
+     "vi": "Blümlein còn nói thương hiệu như Lange gắn với tinh thần tập thể của cả một vùng.",
+     "tag": "warmly",
+     "claims": [
+      "c13"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_021.mp3",
+      "start": 107.73,
+      "dur": 5.06
+     },
+     "evidence": [
+      "e36"
+     ],
+     "label": null,
+     "marks": [
+      {
+       "evidence": "e36",
+       "type": "underline",
+       "target": "kollektiven Geist einer Region",
+       "ink": "black",
+       "keyword": "tinh thần tập thể",
+       "at": "keyword",
+       "timing": "aligned",
+       "keyword_est": 110.73,
+       "start": 110.43,
+       "gloss": "tinh thần tập thể của một vùng",
+       "box": [
+        [
+         0.02,
+         0.5,
+         0.23,
+         0.74
+        ]
+       ]
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 107.73
+      },
+      {
+       "sound": "pen",
+       "at": 110.43
+      }
+     ],
+     "flags": [
+      "e36 là crop 4 dòng từ cùng trang phỏng vấn; chỉ pick cụm \"kollektiven Geist einer Region\"; lời nói về kế hoạch IWC–Lange thập niên 1960 nằm ở các dòng quanh nó, không nói trong câu",
+      "căn từ ASR (mlx-whisper)"
+     ],
+     "desk": [
+      "e21",
+      "e36"
+     ],
+     "focus": [
+      "e36"
+     ],
+     "lands": [
+      {
+       "evidence": "e36",
+       "at": 107.73,
+       "w": null
+      }
+     ],
+     "clear": [],
+     "refs": {
+      "e36": "ref: P. Braun, phỏng vấn Blümlein 1999, trích ngắn"
+     }
+    },
+    {
+     "id": "02-22",
+     "vi": "Cả hai ý này đều chỉ có từ Blümlein, chưa có người thứ hai xác nhận.",
+     "tag": "warmly",
+     "claims": [
+      "c13"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_022.mp3",
+      "start": 113.18,
+      "dur": 4.5
+     },
+     "evidence": [],
+     "label": null,
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 114.11,
+       "dur": 1.26,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 115.61,
+       "dur": 2.1,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "nét vẽ: nhóm gSole (mực độc lập trên giấy)"
+     ],
+     "desk": [
+      "e21",
+      "e36"
+     ],
+     "focus": null,
+     "lands": [],
+     "clear": [],
+     "refs": {},
+     "ink": [
+      {
+       "id": "gSole",
+       "start": 113.18,
+       "w": 960,
+       "h": 270,
+       "items": [
+        {
+         "k": "text",
+         "text": "chỉ có từ Blümlein",
+         "x": 0,
+         "y": -60,
+         "s": 66,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 114.11,
+         "t1": 115.37
+        },
+        {
+         "k": "text",
+         "text": "chưa có người thứ hai xác nhận",
+         "x": 0,
+         "y": 55,
+         "s": 46,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 115.61,
+         "t1": 117.71
+        }
+       ]
+      }
+     ],
+     "frame": [
+      "e36",
+      "gSole"
+     ]
+    },
+    {
+     "id": "02-23",
+     "vi": "Địa chỉ đầu tiên của hãng là nhà riêng của một người bạn học tiểu học của Lange.",
+     "tag": "wry",
+     "claims": [
+      "c08",
+      "c37"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_023.mp3",
+      "start": 118.08,
+      "dur": 4.53
+     },
+     "evidence": [
+      "e20"
+     ],
+     "label": null,
+     "marks": [
+      {
+       "evidence": "e20",
+       "type": "underline",
+       "target": "Privatanschrift einer Volksschulfreundin",
+       "ink": "black",
+       "keyword": "nhà riêng",
+       "at": "keyword",
+       "timing": "aligned",
+       "keyword_est": 119.82,
+       "start": 119.52,
+       "gloss": "nhà riêng của một người bạn học",
+       "box": [
+        [
+         0.2,
+         0.57,
+         0.4,
+         0.86
+        ]
+       ]
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 118.08
+      },
+      {
+       "sound": "pen",
+       "at": 119.52
+      }
+     ],
+     "flags": [
+      "dòng đầu crop e20 là đuôi câu trước; không pick địa chỉ Ernst-Thälmann-Straße vì lời không nói",
+      "căn từ ASR (mlx-whisper)"
+     ],
+     "lands": [
+      {
+       "evidence": "e20",
+       "at": 118.08,
+       "w": null
+      }
+     ],
+     "clear": [
+      {
+       "evidence": "e21",
+       "at": 118.08,
+       "how": "trượt ra mép bàn"
+      },
+      {
+       "evidence": "e36",
+       "at": 118.08,
+       "how": "trượt ra mép bàn"
+      },
+      {
+       "evidence": "gSole",
+       "at": 118.08,
+       "how": "fade",
+       "ink": true
+      }
+     ],
+     "desk": [
+      "e20"
+     ],
+     "focus": [
+      "e20"
+     ],
+     "refs": {
+      "e20": "ref: P. Braun, phỏng vấn Blümlein 1999, trích ngắn"
+     }
+    },
+    {
+     "id": "02-24",
+     "vi": "Cả Lange lẫn Blümlein đều kể chi tiết này.",
+     "tag": "wry",
+     "claims": [
+      "c08",
+      "c37"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_024.mp3",
+      "start": 123.01,
+      "dur": 2.8
+     },
+     "evidence": [],
+     "label": null,
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 123.01,
+       "dur": 1.12,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 124.82,
+       "dur": 0.91,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "thiếu ảnh: lời Lange về địa chỉ mượn (trang hãng [18], c37) chưa chụp thành evidence; chỉ có phía Blümlein (e20)",
+      "nét vẽ: nhóm gMatch (mực độc lập trên giấy)"
+     ],
+     "desk": [
+      "e20"
+     ],
+     "focus": null,
+     "lands": [],
+     "clear": [],
+     "refs": {},
+     "ink": [
+      {
+       "id": "gMatch",
+       "start": 123.01,
+       "w": 960,
+       "h": 210,
+       "items": [
+        {
+         "k": "text",
+         "text": "Lange + Blümlein",
+         "x": 0,
+         "y": -40,
+         "s": 66,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 123.01,
+         "t1": 124.13
+        },
+        {
+         "k": "text",
+         "text": "cùng kể: khớp",
+         "x": 0,
+         "y": 55,
+         "s": 58,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 124.82,
+         "t1": 125.73
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "02-25",
+     "vi": "Một hãng đồng hồ cả trăm năm tuổi, mở lại ở địa chỉ nhà bạn học cũ.",
+     "tag": "wry",
+     "claims": [],
+     "kind": "opinion",
+     "audio": {
+      "file": "voice-parts/s_025.mp3",
+      "start": 126.21,
+      "dur": 4.39
+     },
+     "evidence": [],
+     "label": null,
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 126.24,
+       "dur": 1.26,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 128.12,
+       "dur": 0.4,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 129.24,
+       "dur": 0.98,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "ý kiến thiếu \"theo mình\": câu hài [wry] vào tình huống (R7), không vào người; chủ kênh quyết giữ như câu bình",
+      "nét vẽ: nhóm gOld (mực độc lập trên giấy)"
+     ],
+     "desk": [
+      "e20"
+     ],
+     "focus": null,
+     "lands": [],
+     "clear": [
+      {
+       "evidence": "gMatch",
+       "at": 126.21,
+       "how": "fade",
+       "ink": true
+      }
+     ],
+     "refs": {},
+     "ink": [
+      {
+       "id": "gOld",
+       "start": 126.21,
+       "w": 960,
+       "h": 290,
+       "items": [
+        {
+         "k": "text",
+         "text": "hãng trăm năm tuổi",
+         "x": 0,
+         "y": -80,
+         "s": 58,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 126.24,
+         "t1": 127.5
+        },
+        {
+         "k": "arrow",
+         "c": "black",
+         "from": [
+          0,
+          -35
+         ],
+         "to": [
+          0,
+          25
+         ],
+         "t0": 128.12,
+         "t1": 128.52
+        },
+        {
+         "k": "text",
+         "text": "nhà bạn học cũ",
+         "x": 0,
+         "y": 95,
+         "s": 66,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 129.24,
+         "t1": 130.22
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "02-26",
+     "vi": "Hãng nói họ bắt đầu từ số không.",
+     "tag": "steady",
+     "claims": [
+      "c21",
+      "c37"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_026.mp3",
+      "start": 131.0,
+      "dur": 2.19
+     },
+     "evidence": [
+      "e25"
+     ],
+     "label": null,
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 131.0
+      },
+      {
+       "sound": "pen",
+       "at": 131.0,
+       "dur": 0.56,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 132.17,
+       "dur": 0.5,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "bàn thưa có chủ ý: một mình e25, nói \"từ số không\"; không nét trên ảnh vì e25 không có chữ \"từ số không\" (chỉ \"we didn't have much\")",
+      "nét vẽ: nhóm gZero (mực độc lập trên giấy)"
+     ],
+     "lands": [
+      {
+       "evidence": "e25",
+       "at": 131.0,
+       "w": null
+      }
+     ],
+     "clear": [
+      {
+       "evidence": "e20",
+       "at": 131.0,
+       "how": "trượt ra mép bàn"
+      },
+      {
+       "evidence": "gOld",
+       "at": 131.0,
+       "how": "fade",
+       "ink": true
+      }
+     ],
+     "desk": [
+      "e25"
+     ],
+     "focus": null,
+     "refs": {
+      "e25": "ref: A. Lange & Söhne, trang \"is reborn\", trích ngắn"
+     },
+     "ink": [
+      {
+       "id": "gZero",
+       "start": 131.0,
+       "w": 960,
+       "h": 210,
+       "items": [
+        {
+         "k": "text",
+         "text": "lời hãng",
+         "x": 0,
+         "y": -55,
+         "s": 50,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 131.0,
+         "t1": 131.56
+        },
+        {
+         "k": "text",
+         "text": "từ số 0",
+         "x": 0,
+         "y": 45,
+         "s": 100,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 132.17,
+         "t1": 132.67
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "02-27",
+     "vi": "Theo lời Lange, lúc ấy không có đồng hồ nào để làm và bán, không nhân viên, không nhà xưởng, không máy móc.",
+     "tag": "steady",
+     "claims": [
+      "c21"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_027.mp3",
+      "start": 133.58,
+      "dur": 6.78
+     },
+     "evidence": [
+      "e25"
+     ],
+     "label": null,
+     "marks": [
+      {
+       "evidence": "e25",
+       "type": "underline",
+       "target": "we didn't have any watches we could build and sell, we didn't have any employees, any premises or any machinery",
+       "ink": "black",
+       "keyword": "không có đồng hồ",
+       "at": "keyword",
+       "timing": "aligned",
+       "keyword_est": 135.08,
+       "start": 134.78,
+       "gloss": "không có đồng hồ nào",
+       "box": [
+        [
+         0.04,
+         0.4,
+         0.26,
+         0.62
+        ]
+       ]
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 134.78
+      }
+     ],
+     "flags": [
+      "một nét gạch chạy qua hai dòng (đồng hồ, nhân viên, nhà xưởng, máy móc cùng một danh sách)",
+      "căn từ ASR (mlx-whisper)"
+     ],
+     "desk": [
+      "e25"
+     ],
+     "focus": [
+      "e25"
+     ],
+     "lands": [],
+     "clear": [
+      {
+       "evidence": "gZero",
+       "at": 133.58,
+       "how": "fade",
+       "ink": true
+      }
+     ],
+     "refs": {}
+    },
+    {
+     "id": "02-28",
+     "vi": "Chỉ có một tầm nhìn: những chiếc đồng hồ tốt nhất thế giới.",
+     "tag": "steady",
+     "claims": [
+      "c21"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_028.mp3",
+      "start": 140.76,
+      "dur": 3.57
+     },
+     "evidence": [
+      "e25"
+     ],
+     "label": null,
+     "marks": [
+      {
+       "evidence": "e25",
+       "type": "underline",
+       "target": "We only had the vision of",
+       "ink": "black",
+       "keyword": "một tầm nhìn",
+       "at": "keyword",
+       "timing": "aligned",
+       "keyword_est": 141.18,
+       "start": 140.88,
+       "gloss": "một tầm nhìn",
+       "box": [
+        [
+         0.58,
+         0.7,
+         0.93,
+         0.93
+        ]
+       ]
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 140.88
+      }
+     ],
+     "flags": [
+      "crop e25 cắt ở \"vision of\"; \"những chiếc đồng hồ tốt nhất thế giới\" không hiện trên ảnh",
+      "căn từ ASR (mlx-whisper)"
+     ],
+     "desk": [
+      "e25"
+     ],
+     "focus": [
+      "e25"
+     ],
+     "lands": [],
+     "clear": [],
+     "refs": {}
+    },
+    {
+     "id": "02-29",
+     "vi": "Nhưng cũng chính Blümlein nói nhóm đồng hồ ấy góp vốn bằng một đợt tăng vốn lớn, và nắm đa số công ty.",
+     "tag": "curious",
+     "claims": [
+      "c09"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_029.mp3",
+      "start": 144.73,
+      "dur": 6.86
+     },
+     "evidence": [
+      "e19@2"
+     ],
+     "label": null,
+     "marks": [
+      {
+       "evidence": "e19@2",
+       "type": "underline",
+       "target": "substanziellen Kapitalerhöhung",
+       "ink": "black",
+       "keyword": "tăng vốn",
+       "at": "keyword",
+       "timing": "aligned",
+       "keyword_est": 148.91,
+       "start": 148.61,
+       "gloss": "đợt tăng vốn lớn",
+       "box": [
+        [
+         0.71,
+         0.52,
+         0.92,
+         0.73
+        ]
+       ]
+      },
+      {
+       "evidence": "e19@2",
+       "type": "circle",
+       "target": "mehrheitlich",
+       "ink": "black",
+       "keyword": "đa số",
+       "at": "keyword",
+       "timing": "aligned",
+       "keyword_est": 150.51,
+       "start": 150.21,
+       "gloss": "nắm đa số",
+       "box": [
+        [
+         0.03,
+         0.75,
+         0.2,
+         0.95
+        ]
+       ]
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 144.73
+      },
+      {
+       "sound": "pen",
+       "at": 148.61
+      },
+      {
+       "sound": "pen",
+       "at": 150.21
+      }
+     ],
+     "flags": [
+      "e19 rơi lần hai (đã rơi ở câu 19), cạnh e25 để hai lời nằm cạnh nhau; e25 chìm, mờ",
+      "căn từ ASR (mlx-whisper)"
+     ],
+     "lands": [
+      {
+       "evidence": "e19@2",
+       "at": 144.73,
+       "w": null
+      }
+     ],
+     "desk": [
+      "e25",
+      "e19@2"
+     ],
+     "focus": [
+      "e19@2"
+     ],
+     "clear": [],
+     "refs": {
+      "e19@2": "ref: P. Braun, phỏng vấn Blümlein 1999, trích ngắn"
+     }
+    },
+    {
+     "id": "02-30",
+     "vi": "Theo mình, nghĩa là hãng có thể không có gì trong tay, mà vẫn có người đứng sau.",
+     "tag": "curious",
+     "claims": [
+      "c21",
+      "c09"
+     ],
+     "kind": "opinion",
+     "audio": {
+      "file": "voice-parts/s_030.mp3",
+      "start": 151.99,
+      "dur": 4.95
+     },
+     "evidence": [
+      "e25",
+      "e19@2"
+     ],
+     "label": null,
+     "marks": [
+      {
+       "evidence": "e25",
+       "type": "underline",
+       "target": "e25 → e19: \"we didn't have any watches…\" nối \"mehrheitlich beteiligte\"",
+       "ink": "red",
+       "keyword": "không có gì",
+       "at": "keyword",
+       "timing": "aligned",
+       "keyword_est": 153.79,
+       "start": 153.49,
+       "gloss": "không có gì trong tay",
+       "box": [
+        [
+         0.04,
+         0.7,
+         0.58,
+         0.93
+        ]
+       ]
+      }
+     ],
+     "density": "thưa",
+     "camera": "out",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 153.49
+      }
+     ],
+     "flags": [
+      "nét đỏ link nối hai ảnh là suy diễn của mình (có \"Theo mình\"); không thành sự kiện",
+      "căn từ ASR (mlx-whisper)"
+     ],
+     "desk": [
+      "e25",
+      "e19@2"
+     ],
+     "focus": [
+      "e25",
+      "e19@2"
+     ],
+     "lands": [],
+     "clear": [],
+     "refs": {}
+    },
+    {
+     "id": "02-31",
+     "vi": "Đa số là bao nhiêu?",
+     "tag": "curious",
+     "claims": [
+      "c09"
+     ],
+     "kind": "transition",
+     "audio": {
+      "file": "voice-parts/s_031.mp3",
+      "start": 157.33,
+      "dur": 1.27
+     },
+     "evidence": [],
+     "label": null,
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 157.33,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 157.88,
+       "dur": 0.5,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "câu chuyển ý mang câu hỏi gieo cho chương 3; nét đỏ trên giấy, không nét trên ảnh",
+      "nét vẽ: nhóm gMaj (mực độc lập trên giấy)"
+     ],
+     "desk": [
+      "e25",
+      "e19@2"
+     ],
+     "focus": null,
+     "lands": [],
+     "clear": [],
+     "refs": {},
+     "ink": [
+      {
+       "id": "gMaj",
+       "start": 157.33,
+       "w": 960,
+       "h": 220,
+       "items": [
+        {
+         "k": "text",
+         "text": "đa số",
+         "x": -180,
+         "y": 0,
+         "s": 110,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 157.33,
+         "t1": 157.83
+        },
+        {
+         "k": "text",
+         "text": "= ?",
+         "x": 230,
+         "y": 0,
+         "s": 110,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 157.88,
+         "t1": 158.38
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "02-32",
+     "vi": "Mình chưa tìm được con số nào đáng tin cho thời điểm ấy.",
+     "tag": "curious",
+     "claims": [
+      "c10"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_032.mp3",
+      "start": 159.0,
+      "dur": 3.52
+     },
+     "evidence": [],
+     "label": null,
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 159.0,
+       "dur": 0.98,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 160.61,
+       "dur": 0.56,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 161.21,
+       "dur": 0.5,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "không vẽ con số nào (không bịa số, R6.1.4)",
+      "nét vẽ: nhóm gNoNum (mực độc lập trên giấy)"
+     ],
+     "desk": [
+      "e25",
+      "e19@2"
+     ],
+     "focus": null,
+     "lands": [],
+     "clear": [],
+     "refs": {},
+     "ink": [
+      {
+       "id": "gNoNum",
+       "start": 159.0,
+       "w": 960,
+       "h": 210,
+       "items": [
+        {
+         "k": "text",
+         "text": "chưa có con số",
+         "x": 0,
+         "y": -45,
+         "s": 62,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 159.0,
+         "t1": 159.98
+        },
+        {
+         "k": "text",
+         "text": "đáng tin",
+         "x": 0,
+         "y": 50,
+         "s": 62,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 160.61,
+         "t1": 161.17
+        },
+        {
+         "k": "wave",
+         "c": "red",
+         "from": [
+          -150,
+          85
+         ],
+         "to": [
+          150,
+          85
+         ],
+         "t0": 161.21,
+         "t1": 161.71
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "02-33",
+     "vi": "Bạn cứ nhớ câu hỏi này, vì mình sẽ quay lại.",
+     "tag": "curious",
+     "claims": [],
+     "kind": "transition",
+     "audio": {
+      "file": "voice-parts/s_033.mp3",
+      "start": 162.92,
+      "dur": 3.13
+     },
+     "evidence": [],
+     "label": null,
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 163.17,
+       "dur": 1.05,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 164.49,
+       "dur": 0.4,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 165.19,
+       "dur": 0.77,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "lời hứa \"mình sẽ quay lại\": chương 3 phải trả (kết quả 90%/10% năm 2000)",
+      "nét vẽ: nhóm gRem (mực độc lập trên giấy)"
+     ],
+     "desk": [
+      "e25",
+      "e19@2"
+     ],
+     "focus": null,
+     "lands": [],
+     "clear": [
+      {
+       "evidence": "gMaj",
+       "at": 162.92,
+       "how": "fade",
+       "ink": true
+      },
+      {
+       "evidence": "gNoNum",
+       "at": 162.92,
+       "how": "fade",
+       "ink": true
+      }
+     ],
+     "refs": {},
+     "ink": [
+      {
+       "id": "gRem",
+       "start": 162.92,
+       "w": 960,
+       "h": 290,
+       "items": [
+        {
+         "k": "text",
+         "text": "nhớ câu hỏi này",
+         "x": 0,
+         "y": -70,
+         "s": 66,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 163.17,
+         "t1": 164.22
+        },
+        {
+         "k": "arrow",
+         "c": "red",
+         "from": [
+          0,
+          -25
+         ],
+         "to": [
+          0,
+          35
+         ],
+         "t0": 164.49,
+         "t1": 164.89
+        },
+        {
+         "k": "text",
+         "text": "sẽ quay lại",
+         "x": 0,
+         "y": 100,
+         "s": 66,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 165.19,
+         "t1": 165.96
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "02-34",
+     "vi": "Đội đầu tiên rất nhỏ.",
+     "tag": "steady",
+     "claims": [
+      "c15"
+     ],
+     "kind": "transition",
+     "audio": {
+      "file": "voice-parts/s_034.mp3",
+      "start": 166.45,
+      "dur": 1.43
+     },
+     "evidence": [
+      "e24"
+     ],
+     "label": null,
+     "marks": [],
+     "density": "thưa",
+     "camera": "hold",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 166.45
+      }
+     ],
+     "flags": [
+      "e24 rơi sớm một câu (đúng hạn mức \"sớm tối đa một câu\") để bàn không trống; dọn e25, e19"
+     ],
+     "lands": [
+      {
+       "evidence": "e24",
+       "at": 166.45,
+       "w": null
+      }
+     ],
+     "clear": [
+      {
+       "evidence": "e25",
+       "at": 166.45,
+       "how": "trượt ra mép bàn"
+      },
+      {
+       "evidence": "e19@2",
+       "at": 166.45,
+       "how": "trượt ra mép bàn"
+      },
+      {
+       "evidence": "gRem",
+       "at": 166.45,
+       "how": "fade",
+       "ink": true
+      }
+     ],
+     "desk": [
+      "e24"
+     ],
+     "focus": null,
+     "refs": {
+      "e24": "ref: P. Braun, phỏng vấn Blümlein 1999, trích ngắn"
+     }
+    },
+    {
+     "id": "02-35",
+     "vi": "Cũng theo Blümlein, chỉ khoảng một chục người.",
+     "tag": "steady",
+     "claims": [
+      "c15"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_035.mp3",
+      "start": 168.28,
+      "dur": 2.85
+     },
+     "evidence": [
+      "e24"
+     ],
+     "label": null,
+     "marks": [
+      {
+       "evidence": "e24",
+       "type": "circle",
+       "target": "ein gutes Dutzend",
+       "ink": "black",
+       "keyword": "một chục",
+       "at": "keyword",
+       "timing": "aligned",
+       "keyword_est": 170.22,
+       "start": 169.92,
+       "gloss": "một chục người",
+       "box": [
+        [
+         0.51,
+         0.4,
+         0.76,
+         0.66
+        ]
+       ]
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 169.92
+      }
+     ],
+     "flags": [
+      "không pick \"120\" (lời không nói; outline: 120 đơn lên màn hình hoặc bỏ)",
+      "căn từ ASR (mlx-whisper)"
+     ],
+     "desk": [
+      "e24"
+     ],
+     "focus": [
+      "e24"
+     ],
+     "lands": [],
+     "clear": [],
+     "refs": {}
+    },
+    {
+     "id": "02-36",
+     "vi": "Một chục người, trong tay chưa có chiếc đồng hồ nào để bán.",
+     "tag": "curious",
+     "claims": [
+      "c15",
+      "c21"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_036.mp3",
+      "start": 171.53,
+      "dur": 3.71
+     },
+     "evidence": [],
+     "label": null,
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 171.53,
+       "dur": 0.98,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 173.02,
+       "dur": 1.05,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 174.6,
+       "dur": 0.4,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "nét vẽ: nhóm gTen (mực độc lập trên giấy)"
+     ],
+     "desk": [
+      "e24"
+     ],
+     "focus": null,
+     "lands": [],
+     "clear": [],
+     "refs": {},
+     "ink": [
+      {
+       "id": "gTen",
+       "start": 171.53,
+       "w": 960,
+       "h": 190,
+       "items": [
+        {
+         "k": "text",
+         "text": "một chục người",
+         "x": -235,
+         "y": 0,
+         "s": 56,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 171.53,
+         "t1": 172.51
+        },
+        {
+         "k": "text",
+         "text": "0 chiếc đồng hồ",
+         "x": 245,
+         "y": 0,
+         "s": 56,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 173.02,
+         "t1": 174.07
+        },
+        {
+         "k": "wave",
+         "c": "red",
+         "from": [
+          90,
+          38
+         ],
+         "to": [
+          400,
+          38
+         ],
+         "t0": 174.6,
+         "t1": 175.0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "02-37",
+     "vi": "Bao giờ hãng mới có chiếc đầu tiên?",
+     "tag": "curious",
+     "claims": [],
+     "kind": "transition",
+     "audio": {
+      "file": "voice-parts/s_037.mp3",
+      "start": 175.64,
+      "dur": 2.07
+     },
+     "evidence": [],
+     "label": null,
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "tick",
+       "at": 175.74
+      },
+      {
+       "sound": "pen",
+       "at": 176.71,
+       "dur": 1.05,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "câu treo sang chương 3",
+      "nét vẽ: nhóm gFirst (mực độc lập trên giấy)"
+     ],
+     "desk": [
+      "e24"
+     ],
+     "focus": null,
+     "lands": [],
+     "clear": [],
+     "refs": {},
+     "ink": [
+      {
+       "id": "gFirst",
+       "start": 175.64,
+       "w": 960,
+       "h": 190,
+       "items": [
+        {
+         "k": "text",
+         "text": "chiếc đầu tiên?",
+         "x": 0,
+         "y": 0,
+         "s": 96,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 176.71,
+         "t1": 177.76
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

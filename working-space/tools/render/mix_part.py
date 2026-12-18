@@ -5,8 +5,8 @@ from scipy.signal import butter, sosfilt
 cfg = json.load(open(sys.argv[1])); voice = sys.argv[2]; out = sys.argv[3]
 T0, DUR, SR = cfg['T0'], cfg['DUR'], 44100
 rng = np.random.default_rng(7)
-# Mức SFX giấy/bút so với mức đã chỉnh trước đó (1.0 = cũ). Chủ kênh chốt 2026-12-15: sột soạt chỉ ~55% (0.5–0.6) để không át giọng.
-SFX_LEVEL = 0.55
+# Mức SFX giấy/bút so với mức gốc (1.0 = gốc). Chủ kênh chốt 2026-12-18: sột soạt chỉ ~70% mức 0.55 trước đó = 0.385 (trước đó 2026-12-15 chốt 0.55). Đừng tăng lại.
+SFX_LEVEL = 0.385
 buf = np.zeros((int(round(SR * DUR)), 2))
 def add(x, at, gain=1.0, pan=0.0):
     i = int(round(at * SR)); n = min(len(x), len(buf) - i)

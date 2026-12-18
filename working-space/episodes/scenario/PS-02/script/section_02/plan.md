@@ -10,42 +10,42 @@ Nguồn: `script.vi.txt` (13 dòng, 37 câu theo splitter của `render_voice.py
 | câu | thời điểm | lời (rút gọn) | ảnh | nét mực (đen/đỏ, chỗ pick) | bàn / camera | cờ |
 |---|---|---|---|---|---|---|
 | 02-1 | 0:00.0 | Một nhà quản lý nhóm đồng hồ thuộc tập đoàn Mannesmann kể… | e22 rơi | **đen** circle e22: knapp 2000; đen (giấy): Mannesmann; đỏ (giấy): chưa kiểm chứng | thưa / in |  |
-| 02-2 | 0:09.3 | Người ấy nói không.… | (giữ ảnh đang có) | — | thưa / hold |  |
-| 02-3 | 0:10.9 | Quyết định ấy đúng hay sai?… | (giữ ảnh đang có) | đỏ (giấy): đúng hay sai? | thưa / ink | ý kiến thiếu "theo mình" |
-| 02-4 | 0:12.8 | Bạn cứ nghĩ trong lúc nghe.… | (giữ ảnh đang có) | — | thưa / ink |  |
-| 02-5 | 0:14.9 | Người ấy là Günter Blümlein, một người khác, không phải Wa… | e06 rơi | **đen** circle e06: người bên trái (Günter Blümlein, theo chú thíc… → nhãn tay "Blümlein"; **đen** circle e06: người bên phải (Walter Lange, theo chú thích c… → nhãn tay "Lange" | thưa / hold | rủi ro bản quyền cao |
-| 02-6 | 0:20.3 | Chuyện từ chối này mình chỉ có từ chính Blümlein, trong mộ… | (giữ ảnh đang có) | đỏ (giấy): 1 nguồn: phỏng vấn ~1999 | thưa / hold |  |
-| 02-7 | 0:25.6 | Bộ máy ấy là GUB, tổng công ty đồng hồ nhà nước ở Glashütt… | e01 rơi; dọn e22; dọn e06 | đen (giấy): 1951: hãng cũ → GUB | thưa / out | lưu ý |
-| 02-8 | 0:34.1 | Năm một nghìn chín trăm tám mươi chín, Blümlein ngồi nói c… | e15 rơi, nhãn "bối cảnh" | đen (giấy): 1989 | thưa / out | lưu ý |
-| 02-9 | 0:39.9 | Theo hồi ký của Walter Lange, hai bên không đi đến đâu, vì… | (giữ ảnh đang có) | đen (giấy): hồi ký Lange: bất thành | thưa / out | thiếu ảnh |
-| 02-10 | 0:46.7 | Còn theo Blümlein, hơn nửa năm trước khi nước Đức thống nh… | e22 rơi; dọn e01; dọn e15 | **đen** circle e22: knapp 2000 | thưa / in | lời mới, audio stale, thời điểm ước lượng |
-| 02-11 | 0:52.8 | Blümlein từ chối.… | (giữ ảnh đang có) | đen (giấy): Blümlein: ✗ nhận GUB | thưa / hold |  |
-| 02-12 | 0:54.6 | Lý do, theo Blümlein: thương hiệu Lange chỉ hồi sinh được… | e35 rơi; dọn e22 | **đen** underline e35: Altlasten eines unflexiblen «VEB» | thưa / in |  |
-| 02-13 | 1:01.0 | Và Blümlein nói thẳng, nhóm của ông ấy không hối tiếc vì đ… | e23 rơi | **đen** underline e23: Wir bedauern also nicht, die GUB damals nicht … | thưa / in |  |
-| 02-14 | 1:05.5 | Vậy đúng hay sai?… | dọn e35 | đỏ (giấy): đúng / sai? | thưa / ink | ý kiến thiếu "theo mình" |
-| 02-15 | 1:07.1 | Theo mình, nghiêng về đúng: gánh cả bộ máy ấy, cái tên Lan… | (giữ ảnh đang có) | đỏ (giấy): nghiêng: ĐÚNG; đỏ (giấy): gánh GUB ↛ tên Lange đứng riêng | thưa / ink |  |
-| 02-16 | 1:12.6 | Nhưng nhớ là mình chỉ nghe một phía: người đang giải thích… | (giữ ảnh đang có) | đỏ (giấy): chỉ 1 phía: người tự biện hộ | thưa / ink | ý kiến thiếu "theo mình" |
-| 02-17 | 1:17.2 | Còn những người ở nhà máy, mình chưa nghe được lời nào.… | (giữ ảnh đang có) | đỏ (giấy): nhà máy: chưa nghe lời nào | thưa / ink | ý kiến thiếu "theo mình" |
-| 02-18 | 1:20.9 | Vậy ai dựng lại hãng?… | (giữ ảnh đang có) | — | thưa / hold |  |
-| 02-19 | 1:22.7 | Ngày bảy tháng mười hai năm một nghìn chín trăm chín mươi,… | e19 rơi; dọn e23 | **đen** circle e19: 7. Dezember 1990; **đen** underline e19: «Lange Uhren GmbH»; đen (giấy): Lange: Glashütte → miền Tây | thưa / in |  |
-| 02-20 | 1:32.3 | Blümlein nói động lực ban đầu của ông và của Lange là cảm… | e21 rơi; dọn e19 | **đen** underline e21: eher patriotisch orientierten Gefühlen | thưa / in | lời mới, audio stale, thời điểm ước lượng |
-| 02-21 | 1:36.2 | Blümlein còn nói thương hiệu như Lange gắn với tinh thần t… | e36 rơi | **đen** underline e36: kollektiven Geist einer Region | thưa / in |  |
-| 02-22 | 1:40.9 | Cả hai ý này đều chỉ có từ Blümlein, chưa có người thứ hai… | (giữ ảnh đang có) | đỏ (giấy): chỉ 1 nguồn: Blümlein | thưa / ink |  |
-| 02-23 | 1:45.5 | Địa chỉ đầu tiên của hãng là nhà riêng của một người bạn h… | e20 rơi; dọn e21; dọn e36 | **đen** underline e20: Privatanschrift einer Volksschulfreundin | thưa / in |  |
-| 02-24 | 1:49.9 | Cả Lange lẫn Blümlein đều kể chi tiết này.… | (giữ ảnh đang có) | đen (giấy): Lange + Blümlein: khớp | thưa / ink | thiếu ảnh |
-| 02-25 | 1:53.1 | Một hãng đồng hồ cả trăm năm tuổi, mở lại ở địa chỉ nhà bạ… | (giữ ảnh đang có) | đỏ (giấy): trăm năm → nhà bạn học | thưa / ink | ý kiến thiếu "theo mình" |
-| 02-26 | 1:57.7 | Hãng nói họ bắt đầu từ số không.… | e25 rơi; dọn e20 | đen (giấy): từ số 0; đỏ (giấy): lời hãng | thưa / ink |  |
-| 02-27 | 2:00.2 | Theo lời Lange, lúc ấy không có đồng hồ nào để làm và bán,… | (giữ ảnh đang có) | **đen** underline e25: we didn't have any watches we could build and … | thưa / in |  |
-| 02-28 | 2:06.9 | Chỉ có một tầm nhìn: những chiếc đồng hồ tốt nhất thế giới… | (giữ ảnh đang có) | **đen** underline e25: We only had the vision of | thưa / in |  |
-| 02-29 | 2:10.6 | Nhưng cũng chính Blümlein nói nhóm đồng hồ ấy góp vốn bằng… | e19 rơi | **đen** underline e19: substanziellen Kapitalerhöhung; **đen** circle e19: mehrheitlich | thưa / in |  |
-| 02-30 | 2:16.7 | Theo mình, nghĩa là hãng có thể không có gì trong tay, mà… | (giữ ảnh đang có) | **đỏ** link e25: e25 → e19: "we didn't have any watches…" nối "… | thưa / out |  |
-| 02-31 | 2:21.6 | Đa số là bao nhiêu?… | (giữ ảnh đang có) | đỏ (giấy): đa số = ? | thưa / ink |  |
-| 02-32 | 2:23.4 | Mình chưa tìm được con số nào đáng tin cho thời điểm ấy.… | (giữ ảnh đang có) | đỏ (giấy): chưa có số đáng tin | thưa / ink |  |
-| 02-33 | 2:26.8 | Bạn cứ nhớ câu hỏi này, vì mình sẽ quay lại.… | (giữ ảnh đang có) | đỏ (giấy): nhớ → sẽ quay lại | thưa / ink |  |
-| 02-34 | 2:30.2 | Đội đầu tiên rất nhỏ.… | e24 rơi; dọn e25; dọn e19 | — | thưa / hold |  |
-| 02-35 | 2:32.2 | Cũng theo Blümlein, chỉ khoảng một chục người.… | (giữ ảnh đang có) | **đen** circle e24: ein gutes Dutzend | thưa / in |  |
-| 02-36 | 2:35.2 | Một chục người, trong tay chưa có chiếc đồng hồ nào để bán… | (giữ ảnh đang có) | đen (giấy): một chục người ↔ 0 đồng hồ | thưa / ink |  |
-| 02-37 | 2:38.9 | Bao giờ hãng mới có chiếc đầu tiên?… | (giữ ảnh đang có) | đỏ (giấy): chiếc đầu tiên? | thưa / ink |  |
+| 02-2 | 0:10.9 | Người ấy nói không.… | (giữ ảnh đang có) | — | thưa / hold |  |
+| 02-3 | 0:12.4 | Quyết định ấy đúng hay sai?… | (giữ ảnh đang có) | đỏ (giấy): đúng hay sai? | thưa / ink | ý kiến thiếu "theo mình" |
+| 02-4 | 0:14.5 | Bạn cứ nghĩ trong lúc nghe.… | (giữ ảnh đang có) | — | thưa / ink |  |
+| 02-5 | 0:16.5 | Người ấy là Günter Blümlein, một người khác, không phải Wa… | e06 rơi | **đen** circle e06: người bên trái (Günter Blümlein, theo chú thíc… → nhãn tay "Blümlein"; **đen** circle e06: người bên phải (Walter Lange, theo chú thích c… → nhãn tay "Lange" | thưa / hold | rủi ro bản quyền cao |
+| 02-6 | 0:22.1 | Chuyện từ chối này mình chỉ có từ chính Blümlein, trong mộ… | (giữ ảnh đang có) | đỏ (giấy): 1 nguồn: phỏng vấn ~1999 | thưa / hold |  |
+| 02-7 | 0:28.5 | Bộ máy ấy là GUB, tổng công ty đồng hồ nhà nước ở Glashütt… | e01 rơi; dọn e22; dọn e06 | đen (giấy): 1951: hãng cũ → GUB | thưa / out | lưu ý |
+| 02-8 | 0:37.7 | Năm một nghìn chín trăm tám mươi chín, Blümlein ngồi nói c… | e15 rơi, nhãn "bối cảnh" | đen (giấy): 1989 | thưa / out | lưu ý |
+| 02-9 | 0:44.3 | Theo hồi ký của Walter Lange, hai bên không đi đến đâu, vì… | (giữ ảnh đang có) | đen (giấy): hồi ký Lange: bất thành | thưa / out | thiếu ảnh |
+| 02-10 | 0:51.7 | Còn theo Blümlein, hơn nửa năm trước khi nước Đức thống nh… | e22 rơi; dọn e01; dọn e15 | **đen** circle e22: knapp 2000 | thưa / in | lời mới, audio stale, thời điểm ước lượng |
+| 02-11 | 1:01.3 | Blümlein từ chối.… | (giữ ảnh đang có) | đen (giấy): Blümlein: ✗ nhận GUB | thưa / hold |  |
+| 02-12 | 1:02.9 | Lý do, theo Blümlein: thương hiệu Lange chỉ hồi sinh được… | e35 rơi; dọn e22 | **đen** underline e35: Altlasten eines unflexiblen «VEB» | thưa / in |  |
+| 02-13 | 1:10.2 | Và Blümlein nói thẳng, nhóm của ông ấy không hối tiếc vì đ… | e23 rơi | **đen** underline e23: Wir bedauern also nicht, die GUB damals nicht … | thưa / in |  |
+| 02-14 | 1:14.9 | Vậy đúng hay sai?… | dọn e35 | đỏ (giấy): đúng / sai? | thưa / ink | ý kiến thiếu "theo mình" |
+| 02-15 | 1:16.4 | Theo mình, nghiêng về đúng: gánh cả bộ máy ấy, cái tên Lan… | (giữ ảnh đang có) | đỏ (giấy): nghiêng: ĐÚNG; đỏ (giấy): gánh GUB ↛ tên Lange đứng riêng | thưa / ink |  |
+| 02-16 | 1:22.2 | Nhưng nhớ là mình chỉ nghe một phía: người đang giải thích… | (giữ ảnh đang có) | đỏ (giấy): chỉ 1 phía: người tự biện hộ | thưa / ink | ý kiến thiếu "theo mình" |
+| 02-17 | 1:27.3 | Còn những người ở nhà máy, mình chưa nghe được lời nào.… | (giữ ảnh đang có) | đỏ (giấy): nhà máy: chưa nghe lời nào | thưa / ink | ý kiến thiếu "theo mình" |
+| 02-18 | 1:31.0 | Vậy ai dựng lại hãng?… | (giữ ảnh đang có) | — | thưa / hold |  |
+| 02-19 | 1:32.8 | Ngày bảy tháng mười hai năm một nghìn chín trăm chín mươi,… | e19 rơi; dọn e23 | **đen** circle e19: 7. Dezember 1990; **đen** underline e19: «Lange Uhren GmbH»; đen (giấy): Lange: Glashütte → miền Tây | thưa / in |  |
+| 02-20 | 1:42.3 | Blümlein nói động lực ban đầu của ông và của Lange là cảm… | e21 rơi; dọn e19 | **đen** underline e21: eher patriotisch orientierten Gefühlen | thưa / in | lời mới, audio stale, thời điểm ước lượng |
+| 02-21 | 1:47.7 | Blümlein còn nói thương hiệu như Lange gắn với tinh thần t… | e36 rơi | **đen** underline e36: kollektiven Geist einer Region | thưa / in |  |
+| 02-22 | 1:53.2 | Cả hai ý này đều chỉ có từ Blümlein, chưa có người thứ hai… | (giữ ảnh đang có) | đỏ (giấy): chỉ 1 nguồn: Blümlein | thưa / ink |  |
+| 02-23 | 1:58.1 | Địa chỉ đầu tiên của hãng là nhà riêng của một người bạn h… | e20 rơi; dọn e21; dọn e36 | **đen** underline e20: Privatanschrift einer Volksschulfreundin | thưa / in |  |
+| 02-24 | 2:03.0 | Cả Lange lẫn Blümlein đều kể chi tiết này.… | (giữ ảnh đang có) | đen (giấy): Lange + Blümlein: khớp | thưa / ink | thiếu ảnh |
+| 02-25 | 2:06.2 | Một hãng đồng hồ cả trăm năm tuổi, mở lại ở địa chỉ nhà bạ… | (giữ ảnh đang có) | đỏ (giấy): trăm năm → nhà bạn học | thưa / ink | ý kiến thiếu "theo mình" |
+| 02-26 | 2:11.0 | Hãng nói họ bắt đầu từ số không.… | e25 rơi; dọn e20 | đen (giấy): từ số 0; đỏ (giấy): lời hãng | thưa / ink |  |
+| 02-27 | 2:13.6 | Theo lời Lange, lúc ấy không có đồng hồ nào để làm và bán,… | (giữ ảnh đang có) | **đen** underline e25: we didn't have any watches we could build and … | thưa / in |  |
+| 02-28 | 2:20.8 | Chỉ có một tầm nhìn: những chiếc đồng hồ tốt nhất thế giới… | (giữ ảnh đang có) | **đen** underline e25: We only had the vision of | thưa / in |  |
+| 02-29 | 2:24.7 | Nhưng cũng chính Blümlein nói nhóm đồng hồ ấy góp vốn bằng… | e19 rơi | **đen** underline e19: substanziellen Kapitalerhöhung; **đen** circle e19: mehrheitlich | thưa / in |  |
+| 02-30 | 2:32.0 | Theo mình, nghĩa là hãng có thể không có gì trong tay, mà… | (giữ ảnh đang có) | **đỏ** link e25: e25 → e19: "we didn't have any watches…" nối "… | thưa / out |  |
+| 02-31 | 2:37.3 | Đa số là bao nhiêu?… | (giữ ảnh đang có) | đỏ (giấy): đa số = ? | thưa / ink |  |
+| 02-32 | 2:39.0 | Mình chưa tìm được con số nào đáng tin cho thời điểm ấy.… | (giữ ảnh đang có) | đỏ (giấy): chưa có số đáng tin | thưa / ink |  |
+| 02-33 | 2:42.9 | Bạn cứ nhớ câu hỏi này, vì mình sẽ quay lại.… | (giữ ảnh đang có) | đỏ (giấy): nhớ → sẽ quay lại | thưa / ink |  |
+| 02-34 | 2:46.4 | Đội đầu tiên rất nhỏ.… | e24 rơi; dọn e25; dọn e19 | — | thưa / hold |  |
+| 02-35 | 2:48.3 | Cũng theo Blümlein, chỉ khoảng một chục người.… | (giữ ảnh đang có) | **đen** circle e24: ein gutes Dutzend | thưa / in |  |
+| 02-36 | 2:51.5 | Một chục người, trong tay chưa có chiếc đồng hồ nào để bán… | (giữ ảnh đang có) | đen (giấy): một chục người ↔ 0 đồng hồ | thưa / ink |  |
+| 02-37 | 2:55.6 | Bao giờ hãng mới có chiếc đầu tiên?… | (giữ ảnh đang có) | đỏ (giấy): chiếc đầu tiên? | thưa / ink |  |
 
 Chú thích: "(giấy)" là nét vẽ trên giấy (R6.1), chỉ chữ khoá và quan hệ; render step vẽ bằng `doodles.py`, plan chỉ quyết vẽ gì. Nhóm nét giấy đặt dưới mọi ảnh. Năm/số vẽ lên giấy chỉ lấy từ lời và claim của câu đó (1951 từ c03, 1989 từ c23, 1999 từ nguồn [1] của c07). Câu 30: nét đỏ `link` e25 → e19 là suy diễn của mình, nên đỏ, và câu có "Theo mình". Câu 5: hai nét khoanh trên vùng ảnh e06 (người trái "Blümlein", người phải "Lange"), toạ độ `region` ước lượng theo ảnh gốc, nhận diện theo chú thích của hãng và của trang phỏng vấn; builder cần hỗ trợ mark theo vùng. Chương không có ảnh đồng hồ, nên không có nhãn "cùng mẫu/minh hoạ". Cụm ảnh nhỏ câu 7–9 (e01 và e15, rộng ~420 px, đứng cạnh nhau `same_row`, không bị làm mờ) dùng camera `out` suốt; e15 có nhãn tay "bối cảnh". Khi e22 lên lại ở câu 10, e01 và e15 được dọn để camera `in` không làm hai ảnh ra khỏi khung. e06 (câu 5–6) rộng ~420 px nằm cạnh e22. Câu 12: e35 thay e22 (e22 trượt ra mép bàn lúc e35 rơi), câu 13 e35 + e23, câu 14 dọn e35. Câu 21: e36 rơi cạnh e21 (bàn 2 ảnh), câu 23 dọn cả hai.
 

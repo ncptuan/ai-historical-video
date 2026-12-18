@@ -2,7 +2,7 @@
 # dùng (bằng .venv của lemo): mix_module.py data.json out.wav
 import json, sys, numpy as np, soundfile as sf
 from scipy.signal import butter, sosfilt
-D = json.load(open(sys.argv[1])); out = sys.argv[2]; SR = 44100; SFX_LEVEL = 0.55
+D = json.load(open(sys.argv[1])); out = sys.argv[2]; SR = 44100; SFX_LEVEL = 0.385
 K = D.get('soft', 1.0); rng = np.random.default_rng(7); buf = np.zeros((int(round(SR * D['dur'])), 2))
 def add(x, at, gain=1.0, pan=0.0):
     i = int(round(at * SR)); n = min(len(x), len(buf) - i)
