@@ -1,0 +1,6 @@
+# Căn từ trên Linux, thay cho mlx-whisper (chỉ chạy trên chip Apple). Cài vào ~/.venvs/align.
+# CHƯA kiểm chứng: cần adapter cho transcribe_words.py và align_longtake.py (hiện gọi mlx_whisper), và thử độ chính xác, tốc độ trên CPU.
+# Phiên bản lấy từ ~/lemo-opuscar/.venv trên máy chủ kênh (đã dùng được ở đó). Các gói phụ thuộc khác để pip tự chọn.
+faster-whisper==1.2.1
+ctranslate2==4.9.3
+numpy==2.5.5

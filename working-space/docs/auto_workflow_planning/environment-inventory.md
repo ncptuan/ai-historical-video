@@ -1,0 +1,82 @@
+# Kiểm kê môi trường cần có trên runner
+
+Ngày lập: 2026-12-18. Nguồn: đọc mã trong repo, đọc `~/lemo-opuscar` và hai venv trên máy bạn. Chưa cài hay chạy thử gì trên Linux. Mọi mục "trên Linux" là dự kiến, cần thử.
+
+Thuộc kế hoạch [planning.md](planning.md), giai đoạn 1.
+
+## Phát hiện chính
+
+**Render video phụ thuộc một dự án nằm ngoài repo: `~/lemo-opuscar`.** Các script render ([build_part.py](../../tools/render/build_part.py), `build_module.py`, `build_side.py`, `build_thumbnail.py`) gọi `node core/render/still.mjs` và `video.mjs` trong thư mục đó. Repo này không chứa nó. Runner clone repo sẽ không có nó, nên phải cài riêng.
+
+Về `lemo-opuscar` (đọc trên máy bạn):
+- Là dự án mã nguồn mở của người khác: `https://github.com/lemomo-ai/lemo-opuscar`. Máy bạn đang ở commit `439b98a`, bằng `origin/main`, không có thay đổi cục bộ (`git status` sạch).
+- Đây là bản clone "sparse" (bỏ qua demo, ảnh lớn), do script `setup.sh` của nó tạo ra (`lemo.managed=true`). Mỗi lần chạy `setup.sh`, nó **cập nhật về `main` mới nhất của upstream**. Nếu upstream đổi, render của bạn có thể đổi hoặc hỏng mà bạn không biết. Cần ghim đúng commit trên server.
+- Dùng Node 20 trở lên (máy bạn: v22.11.0), `playwright-core` và `three`. Playwright dùng một trình duyệt không đầu (`chromium_headless_shell`, đã cài ở `~/Library/Caches/ms-playwright`, khoảng 198 MB, bản cho Mac chip Apple). Linux cần bản Linux của trình duyệt này và các thư viện hệ thống đi kèm.
+- Có venv riêng `~/lemo-opuscar/.venv` (khoảng 339 MB). Script trộn tiếng [mix_part.py](../../tools/render/mix_part.py) chạy bằng Python của venv này (dùng `numpy`, `scipy`, `soundfile`). Venv này chứa file nhị phân của Mac (`_cffi_backend...darwin.so`), không chép sang Linux được, phải tạo lại.
+- Giấy phép (đọc `LICENSE`, không phải lời khuyên pháp lý): code dưới MIT; tài liệu dưới CC BY-NC 4.0 nhưng có quyền bổ sung cho phép dùng để làm phim, kể cả phim thương mại; "phim bạn làm là của bạn, kể cả thương mại, không cần ghi công". Phần chất liệu bên thứ ba (font, nhạc, ảnh) theo giấy phép riêng. Nên đọc lại trước khi kiếm tiền từ kênh.
+
+## Bảng thành phần
+
+| Thành phần | Dùng ở đâu | Trên máy bạn | Trên runner Linux (dự kiến) | Việc cần làm |
+|---|---|---|---|---|
+| Python 3.12 | mọi script | 3.12.11 / 3.12.13 | cài 3.12 | ghim phiên bản |
+| `numpy`, `scipy`, `soundfile` | trộn tiếng (`mix_part.py`, `mix_module.py`) | trong `lemo-opuscar/.venv` | cài bằng pip; `soundfile` cần thư viện hệ thống `libsndfile` | viết `requirements.txt` ghim phiên bản |
+| `ffmpeg`, `ffprobe` | gần như mọi bước render và ghép (31 chỗ gọi) | ffmpeg 9.1 (Mac) | bản của Linux có thể khác phiên bản | dùng bản tĩnh ghim phiên bản, thử các filter đang dùng (như `geq` trong `pillarbox.sh`) |
+| Node 20+ | `lemo-opuscar` | v22.11.0 | cài Node 22 | ghim |
+| `lemo-opuscar` | render khung hình, video | commit `439b98a` | clone và ghim đúng commit, `npm ci` | viết script cài, không dùng `setup.sh` cập nhật tự động |
+| Trình duyệt không đầu (Playwright) | `still.mjs`, `video.mjs` | bản Mac chip Apple | `playwright install` bản Linux, kèm thư viện hệ thống (`install-deps`) | thử; ghi nhận render nhanh hay chậm |
+| `mlx-whisper` | căn từ (`transcribe_words.py`, `align_longtake.py`) | trong `~/.venvs/align` (`mlx` 0.32.5, `mlx-whisper` 0.4.3) | **không chạy được** (chỉ cho chip Apple) | thay bằng `faster-whisper` (đã có trong yêu cầu giọng của `lemo-opuscar`, `ctranslate2` có trong venv của nó) |
+| Vbee | `vbee_tts.py` | chỉ dùng thư viện chuẩn (`urllib`) | không cần cài thêm | cần `VBEE_TOKEN`, `VBEE_APP_ID` trong Secrets |
+| `edge_tts` | chỉ khi `--engine edge` | tuỳ chọn | không cần | bỏ qua |
+| Font | trang HTML khi render | `PatrickHand.ttf` nằm trong repo (`tools/render/assets`) và `lemo-opuscar/core/fonts` | phải có đủ font tiếng Việt và ký tự đặc biệt; runner không có sẵn như Mac | kiểm các font mà trang HTML gọi; font hệ thống thiếu thì dùng font đóng gói; so sánh hình ảnh Mac và Linux |
+| Claude Code CLI | mọi bước dùng skill | đã cài | `claude-code-action` tự cài | không |
+| `rclone` | đẩy và tải file R2 | chưa có | cài khi chạy | thêm vào bước cài |
+| `git`, `curl` | cơ bản | có | có sẵn | không |
+
+Các skill `bmad-*` dùng `jinja2`, `yaml`, `tiktoken`: không thuộc đường ống kênh, **không cần cài** trên runner.
+
+Các script kiểm tra của skill kênh (như `check_evidence.py`, `check_outline.py`) chỉ dùng thư viện chuẩn, không cần cài thêm.
+
+## Điểm rủi ro
+
+1. **Hình ảnh Linux có thể khác Mac** (font, làm mượt chữ, trình duyệt). Cần thử: render cùng một chương trên hai nơi, so sánh khung hình.
+2. **Căn từ bằng `faster-whisper` trên CPU** có thể chậm và kết quả mốc từ có thể khác `mlx-whisper`. Ảnh hưởng đến độ khớp nét mực với lời. Cần thử trên một chương: so tốc độ và so `words.json`.
+3. **Render song song** (`--workers 4`) trên runner 2 lõi có thể chậm; có thể phải giảm số worker.
+4. **Ghim phiên bản** (commit của `lemo-opuscar`, ffmpeg, Node, các gói Python) để kết quả không đổi giữa các tuần.
+5. **Chép `lemo-opuscar` sang repo hay clone ngoài?** Nên clone ghim commit thay vì chép vào repo (dự án lớn, có giấy phép riêng). Cần xác nhận phần nào của thư viện thật sự được dùng, để cài gọn (clone sparse, bỏ phần không cần).
+6. **Thu thập evidence (skill `channel-slate-evidence`)** dựa vào công cụ web của Claude, không phải thư viện cài sẵn. Chưa kiểm xem chúng có chạy được trong `claude-code-action` không (ví dụ tìm kiếm web, đọc PDF), và một số trang như Hodinkee chặn tải tự động. Cần thử khi chạy giai đoạn 1.
+
+## Đã làm (2026-12-18)
+
+Các file nằm ở [working-space/tools/ci/](../../tools/ci/):
+
+| File | Nội dung |
+|---|---|
+| `lemo.pin` | Địa chỉ repo và **mã commit ghim** của `lemo-opuscar`: `439b98af08b04400f8fd8a8dd19cd773c0c96532`. Runner clone repo rồi checkout đúng commit này. |
+| `requirements-render.txt` | Python cho trộn tiếng, ghim `numpy 2.5.5`, `scipy 1.18.1`, `soundfile 0.14.0`, `soxr 1.2.0`, `pillow 13.0.0`, `fonttools 4.69.1` (lấy đúng phiên bản trong venv của `lemo-opuscar` trên máy bạn). |
+| `requirements-align-linux.txt` | Căn từ trên Linux: `faster-whisper 1.2.1`, `ctranslate2 4.9.3`, `numpy 2.5.5`. Chưa kiểm chứng. |
+| `setup-env.sh` | Script cài và kiểm tra, các bước `system`, `lemo`, `align`, `rclone`, `check`. |
+
+Kết quả đã chạy thử **trên Mac của bạn** (không phải Linux):
+- `sh -n setup-env.sh`: cú pháp đúng.
+- `sh setup-env.sh check`: đạt (git, node 22.11, ffmpeg 9.1, `lemo-opuscar` đúng commit ghim, `numpy/scipy/soundfile` import được, `mlx-whisper` có, trình duyệt Playwright mở và đóng được). Chỉ thiếu `rclone`.
+- `sh setup-env.sh system lemo align rclone`: không đổi gì trên máy (đã kiểm: `git status` của `lemo-opuscar` sạch, `node_modules` và `.venv` giữ nguyên). Trên Mac script chỉ báo, không cài đè.
+
+**Chưa chạy được trên Linux**, nên các nhánh `Linux` của script (apt, `playwright install --with-deps`, tạo venv, cài `faster-whisper`, cài `rclone`) chưa được thử. Chúng sẽ được thử lần đầu trên một workflow tạm trên GitHub Actions.
+
+Chọn cách cài khác với script của chính `lemo-opuscar` (`setup.sh`) vì `setup.sh` cập nhật về `main` mới nhất mỗi lần chạy, không ghim phiên bản. Script của mình dùng `npm ci` (theo `package-lock.json`) và đúng commit ghim.
+
+Cần chú ý:
+- `git clone --depth 1 --filter=blob:none` rồi `fetch` đúng SHA: cách này phụ thuộc việc GitHub cho phép tải một commit theo mã. GitHub thường cho phép, nhưng chưa thử trên repo này.
+- Phụ thuộc vào kho gốc: nếu tác giả xoá repo hoặc ghi đè lịch sử, commit ghim có thể không tải được nữa. Cách phòng: tạo một bản fork dưới tài khoản của bạn và ghim vào đó (cần bạn quyết định).
+- Ngoài GitHub, bước cài còn tải gói npm, trình duyệt của Playwright và gói pip, nên cần mạng ra ngoài tới các kho đó.
+
+## Việc cần làm tiếp
+
+- [x] Tạo file yêu cầu cài đặt ghim phiên bản.
+- [x] Viết script cài môi trường (ghim commit `lemo-opuscar`).
+- [ ] Quyết định có fork `lemo-opuscar` về tài khoản của bạn để chắc chắn commit ghim không biến mất.
+- [ ] Dùng cache của Actions (khoảng 10 GB mỗi repo, tính riêng với artifact) cho `node_modules`, trình duyệt Playwright và venv, khoá theo hash của `lemo.pin` và các file yêu cầu, để mỗi lượt không phải cài lại từ đầu.
+- [ ] Workflow tạm `env-test.yml`: chạy `setup-env.sh` trên `ubuntu-latest`, ghi lại thời gian cài và kết quả `check`.
+- [ ] Thử nghiệm so sánh Mac và Linux: render một chương, căn từ một chương (cần viết adapter `faster-whisper` cho `transcribe_words.py` và `align_longtake.py`), so khung hình và `words.json`, ghi lại thời gian.
+- [ ] Đọc lại giấy phép `lemo-opuscar` kỹ trước khi kiếm tiền từ kênh, ghi nhận phần cần ghi công (nếu có).

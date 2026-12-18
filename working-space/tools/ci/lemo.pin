@@ -1,0 +1,4 @@
+# Bản ghim của dự án render ngoài repo (lemo-opuscar). Đổi SHA = đổi cách render: phải thử lại trước khi dùng.
+# Ghim ngày 2026-12-18, lấy từ ~/lemo-opuscar trên máy chủ kênh (commit ngày 2026-11-26, bằng origin/main lúc đó).
+LEMO_REPO=https://github.com/lemomo-ai/lemo-opuscar.git
+LEMO_SHA=439b98af08b04400f8fd8a8dd19cd773c0c96532

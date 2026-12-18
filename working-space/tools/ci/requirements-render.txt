@@ -1,0 +1,8 @@
+# Python cho trộn tiếng (mix_part.py, mix_module.py), cài vào <lemo-opuscar>/.venv.
+# Cùng danh sách "core tier" của lemo-opuscar (requirements.txt), ghim đúng phiên bản trên máy chủ kênh ngày 2026-12-18.
+numpy==2.5.5
+scipy==1.18.1
+soundfile==0.14.0
+soxr==1.2.0
+pillow==13.0.0
+fonttools==4.69.1

@@ -102,13 +102,15 @@ Gói Pro: hết quota thì dừng, không cố thử tiếp.
 - [ ] Kiểm thời hạn token, cờ giới hạn chi phí, thông báo lỗi khi hết quota.
 
 ### Giai đoạn 1: Chuẩn bị repo
-- [ ] Sao lưu repo trước khi đổi gì về lịch sử git.
+- [x] Commit và push thay đổi bỏ theo dõi media (chủ repo đã làm, commit `b2c2e60` "clear cache history" và các commit trước). Sao lưu repo vẫn cần làm trước khi dọn lịch sử.
 - [x] `git rm --cached` 824 file đang bị theo dõi nhưng trùng `.gitignore` (video-parts, voice.mp3/video.mp4 ghép, tools/voice/test, `__pycache__`), thêm `__pycache__/`, `*.pyc`, `.DS_Store`, `.env` vào `.gitignore`. Đã đưa vào staging (2026-12-18), **chưa commit**. File trên máy vẫn còn.
 - [x] Tạo `CLAUDE.md` ở gốc repo (quy tắc chung và chế độ chạy không giám sát, biến `AUTO_WORKFLOW=1`). Chưa commit.
 - [x] Chốt (2026-12-18): mọi media đẩy lên R2, khi cần thì tải về làm nguyên liệu. Đã bỏ theo dõi 257 file `voice-parts/*.mp3` (giữ `.txt` và `.json`). Còn theo dõi tạm: `publish/module` (intro, outtro, chờ lên R2 `_shared/`). Thư mục `working-space/films/` (demo cũ) đã xoá khỏi repo và máy (2026-12-18); bản trong lịch sử git sẽ mất khi dọn lịch sử. **Trước khi dọn lịch sử git, phải sao lưu voice của PS-01 và PS-02 (chỉ còn bản trên máy và trong lịch sử git) lên R2 hoặc nơi khác.**
 - [x] `working-space/tools/voice/voices.json` chỉ phục vụ chạy ElevenLabs trên máy bạn, không cần cho server (đường ống dùng Vbee). Bỏ qua.
 - [ ] Dọn lịch sử git theo hướng dẫn riêng: [git-history-cleanup.md](git-history-cleanup.md) (chủ repo tự chạy, làm trước khi bật branch protection).
-- [ ] Kiểm kê toàn bộ phần mềm và thư viện cần có: ffmpeg, Python và thư viện, trình duyệt không đầu nếu có, font, thư viện căn từ. Ghi vào file yêu cầu cài đặt.
+- [x] Kiểm kê phần mềm và thư viện (2026-12-18): xem [environment-inventory.md](environment-inventory.md). Phát hiện render phụ thuộc dự án ngoài repo `~/lemo-opuscar` (Node, trình duyệt không đầu, venv riêng) và `mlx-whisper` chỉ chạy trên Mac.
+- [x] Tạo file yêu cầu ghim phiên bản và script cài môi trường `working-space/tools/ci/setup-env.sh` (ghim commit `lemo-opuscar`). Đã chạy thử trên Mac (không đổi gì máy), **chưa thử trên Linux**. Chi tiết và việc còn lại: [environment-inventory.md](environment-inventory.md).
+- [ ] Quyết định fork `lemo-opuscar` về tài khoản GitHub của chủ kênh để ghim an toàn.
 - [ ] Viết script cài môi trường dùng chung (chạy được trên runner và trên máy bạn).
 - [ ] Thay hoặc thích nghi bước căn từ nếu chọn runner Linux.
 - [ ] Quy ước cấu trúc thư mục tập trong repo, `status.json` và `manifest.json`.
