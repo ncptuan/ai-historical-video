@@ -133,7 +133,7 @@ Gợi ý: dùng R2 cho pipeline vì ổn định, hoặc Drive nếu muốn xem 
 
 ### Chốt kho: Cloudflare R2 (2026-12-18)
 
-Quyết định: dùng Cloudflare R2, tập trung mọi file lớn ra ngoài git, thư mục có cấu trúc rõ ràng. Dung lượng 10 GB miễn phí (chưa tra lại giá và giới hạn thao tác).
+Quyết định: dùng Cloudflare R2, tập trung mọi file lớn ra ngoài git, thư mục có cấu trúc rõ ràng. Giá đã xem trên trang kích hoạt R2 (2026-12-18, chỉ áp dụng cho lớp lưu trữ Standard): lưu trữ miễn phí 10 GB mỗi tháng, phần vượt tính $0,015 mỗi GB mỗi tháng; thao tác Class A (ghi, liệt kê) miễn phí 1 triệu mỗi tháng, vượt tính $4,50 mỗi triệu; thao tác Class B (đọc) miễn phí 10 triệu mỗi tháng, vượt tính $0,36 mỗi triệu; không tính phí tải ra (egress). Ví dụ: lưu 20 GB thì tính 10 GB vượt, khoảng $0,15 mỗi tháng.
 
 **Dung lượng thực tế đã đo trên máy:**
 - PS-01: khoảng 1,1 GB (kịch bản và media) + 46 MB evidence.

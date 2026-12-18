@@ -111,13 +111,18 @@ Gói Pro: hết quota thì dừng, không cố thử tiếp.
 - [x] Kiểm kê phần mềm và thư viện (2026-12-18): xem [environment-inventory.md](environment-inventory.md). Phát hiện render phụ thuộc dự án ngoài repo `~/lemo-opuscar` (Node, trình duyệt không đầu, venv riêng) và `mlx-whisper` chỉ chạy trên Mac.
 - [x] Tạo file yêu cầu ghim phiên bản và script cài môi trường `working-space/tools/ci/setup-env.sh` (ghim commit `lemo-opuscar`). Đã chạy thử trên Mac (không đổi gì máy), **chưa thử trên Linux**. Chi tiết và việc còn lại: [environment-inventory.md](environment-inventory.md).
 - [ ] Quyết định phương án dự phòng cho `lemo-opuscar`: xem [../lemo-opuscar-fork.md](../lemo-opuscar-fork.md). Chủ kênh tự tìm hiểu rồi quyết định.
-- [x] Adapter căn từ `whisper_backend.py` (Mac không đổi, Linux dùng `faster-whisper`) và workflow tạm `env-test.yml` (xem [environment-inventory.md](environment-inventory.md)). Chưa chạy trên Linux.
+- [x] Adapter căn từ `whisper_backend.py` (Mac không đổi, Linux dùng `faster-whisper`) và workflow tạm `env-test.yml` (xem [environment-inventory.md](environment-inventory.md)). Đã chạy `env-test` trên Linux thành công (59 giây cài, 1 phút 47 giây cả lượt), xem kết quả trong [environment-inventory.md](environment-inventory.md). Căn từ và render thật trên Linux vẫn chưa thử.
 - [ ] Viết script cài môi trường dùng chung (chạy được trên runner và trên máy bạn).
 - [ ] Thay hoặc thích nghi bước căn từ nếu chọn runner Linux.
 - [ ] Quy ước cấu trúc thư mục tập trong repo, `status.json` và `manifest.json`.
 
 ### Giai đoạn 2: Hạ tầng
-- [ ] Tạo bucket Cloudflare R2, tạo khoá truy cập giới hạn quyền cho bucket này.
+- Liên kết: bảng điều khiển https://dash.cloudflare.com (mục R2 Object Storage), tài liệu https://developers.cloudflare.com/r2/ , giá https://developers.cloudflare.com/r2/pricing/ . Mình nhớ R2 yêu cầu đăng ký phương thức thanh toán dù chỉ dùng phần miễn phí (chưa kiểm chứng, xem lúc đăng ký).
+- [x] Bucket `ai-historical-video` đã tạo (2026-12-18): lớp Standard, truy cập công khai tắt (đúng ý, file chỉ truy cập bằng khoá).
+- Cách lấy khoá: vào R2 Object Storage (trang tổng quan, không phải trang của bucket), tìm mục API / Manage API Tokens, tạo token Object Read & Write giới hạn bucket này. Lưu `Access Key ID` và `Secret Access Key` (chỉ hiện một lần), và `Account ID`. Khoá để trong GitHub Secrets và trong một file `.env` cục bộ nằm **ngoài** repo; không dán vào chat hay commit.
+- [x] Token R2 đã tạo (Object Read & Write, giới hạn bucket); bốn secret `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, `R2_BUCKET` đã có trong GitHub Secrets (2026-12-18, xác nhận qua ảnh chụp tên secret; không xem giá trị).
+- [x] Viết `working-space/tools/ci/r2.sh` (`check`, `ls`, `du`, `push`, `pull`, `backup-episode`; đọc khoá từ biến môi trường hoặc `~/.config/ai-historical-video/r2.env`, không dùng file cấu hình rclone) và mẫu `r2.env.example`. Đã kiểm cú pháp và kiểm ánh xạ đường dẫn bằng rclone giả (chưa chạy với R2 thật). Workflow tạm `.github/workflows/r2-test.yml` thử khoá trên runner (ghi, đọc lại, xoá một file trong `_canary/`).
+- [ ] Chủ kênh: `brew install rclone`, tạo `~/.config/ai-historical-video/r2.env`, chạy `sh working-space/tools/ci/r2.sh check`, rồi `backup-episode PS-01` và `PS-02` (dry-run trước, `--go` để tải lên thật). Đồng thời chạy workflow `r2-test` trên GitHub., tạo khoá truy cập giới hạn quyền cho bucket này.
 - [ ] Tạo cấu trúc thư mục theo [../weekly-automation.md](../weekly-automation.md) (mục "Chốt kho").
 - [ ] Đưa vào GitHub Secrets: khoá R2, khoá Vbee, token Claude, token bot thông báo. Mình sẽ liệt kê tên chính xác khi viết workflow.
 - [ ] Bật quyền cho Actions tạo PR, bật branch protection cho `main`.

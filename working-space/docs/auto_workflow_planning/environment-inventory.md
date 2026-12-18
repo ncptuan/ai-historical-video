@@ -71,13 +71,39 @@ Cần chú ý:
 - Phụ thuộc vào kho gốc: nếu tác giả xoá repo hoặc ghi đè lịch sử, commit ghim có thể không tải được nữa. Cách phòng: tạo một bản fork dưới tài khoản của bạn và ghim vào đó (cần bạn quyết định).
 - Ngoài GitHub, bước cài còn tải gói npm, trình duyệt của Playwright và gói pip, nên cần mạng ra ngoài tới các kho đó.
 
+## Kết quả chạy `env-test` lần 1 trên runner Linux (2026-12-18)
+
+Chạy tay, commit `a25bd65`, **thành công**. Tổng thời gian 1 phút 47 giây (job 1 phút 37 giây), không dùng cache. Cài môi trường mất 59 giây. Mỗi lần chạy tốn khoảng 2 phút runner Linux.
+
+| Mục | Kết quả |
+|---|---|
+| Hệ điều hành và công cụ | git 2.56.1, node 22.24.0, npm 10.9.9, Python 3.12.16 |
+| `ffmpeg`, `ffprobe` | **8.0.1** (Ubuntu), trên máy Mac là 9.1. Có đủ `geq`, `libmp3lame`, `libx264`, `aac` |
+| `lemo-opuscar` | đúng commit ghim `439b98a` |
+| Trộn tiếng | `numpy 2.5.5`, `scipy 1.18.1`, `soundfile 0.14.0` import được |
+| Căn từ | `faster-whisper 1.2.1` import được; tải và nạp model `large-v3-turbo` mất 24 giây |
+| Trình duyệt Playwright | mở và đóng được |
+| `rclone` | **v1.60.1** (bản cũ từ apt) |
+| Font hệ thống | 361 font; trong 8 họ font tiếng Việt đầu tiên in ra chỉ thấy DejaVu và Free (chưa thấy Noto, do chỉ in 8 dòng đầu) |
+| Máy | 2 lõi CPU, RAM 7 GB, đĩa trống 9,9 GB (đo sau khi cài) |
+
+Điều chưa được chứng minh bởi lần chạy này:
+- **Tốc độ và độ chính xác của căn từ** (mới chỉ nạp model, chưa phiên âm file nào).
+- **Render ra hình đúng như Mac không** (chưa render gì; mới kiểm được trình duyệt mở được). Font mà các trang HTML thật sự dùng cần so sánh riêng.
+- **Mức dùng đĩa khi render thật:** chỉ còn khoảng 9,9 GB trống sau khi cài, trong khi mỗi chương có video-parts vài trăm MB và cần tải thêm voice và evidence về.
+
+Lưu ý:
+- `rclone` 1.60.1 khá cũ (2022). Mình nhớ nó đã hỗ trợ Cloudflare R2 nhưng chưa chắc; nếu không thì cài bản mới từ trang chính thức của `rclone`.
+- Cảnh báo "unauthenticated requests to the HF Hub": tải model từ Hugging Face không có token bị giới hạn tốc độ. Khi chạy hàng tuần nên đặt `HF_TOKEN` (miễn phí) vào Secrets, hoặc lưu model vào cache của Actions hoặc R2.
+- `ffmpeg` Linux (8.0.1) khác Mac (9.1): hình và âm thanh render ra có thể lệch rất nhỏ. Cần so sánh khi render thật.
+
 ## Việc cần làm tiếp
 
 - [x] Tạo file yêu cầu cài đặt ghim phiên bản.
 - [x] Viết script cài môi trường (ghim commit `lemo-opuscar`).
 - [ ] Quyết định phương án dự phòng cho `lemo-opuscar` (giữ nguyên, fork, bản nén ở R2, hay repo riêng): giải thích và khuyến nghị ở [../lemo-opuscar-fork.md](../lemo-opuscar-fork.md). Chủ kênh sẽ tìm hiểu rồi quyết định sau.
 - [ ] Dùng cache của Actions (khoảng 10 GB mỗi repo, tính riêng với artifact) cho `node_modules`, trình duyệt Playwright và venv, khoá theo hash của `lemo.pin` và các file yêu cầu, để mỗi lượt không phải cài lại từ đầu.
-- [x] Workflow tạm [.github/workflows/env-test.yml](../../../.github/workflows/env-test.yml) (2026-12-18, chưa chạy): chạy `setup-env.sh` trên `ubuntu-latest`, ghi thời gian cài, kết quả `check`, kiểm filter ffmpeg (`geq`, `libmp3lame`, `libx264`), font tiếng Việt và nạp thử model `faster-whisper`. Không gọi Claude, không dùng R2, không ghi vào repo. Chạy tay trên tab Actions của GitHub (máy này không có `gh`).
+- [x] Workflow tạm [.github/workflows/env-test.yml](../../../.github/workflows/env-test.yml) (2026-12-18, **đã chạy thành công**, kết quả ở mục trên): chạy `setup-env.sh` trên `ubuntu-latest`, ghi thời gian cài, kết quả `check`, kiểm filter ffmpeg (`geq`, `libmp3lame`, `libx264`), font tiếng Việt và nạp thử model `faster-whisper`. Không gọi Claude, không dùng R2, không ghi vào repo. Chạy tay trên tab Actions của GitHub (máy này không có `gh`).
 - [x] Adapter căn từ: [whisper_backend.py](../../tools/align/whisper_backend.py), nối vào `transcribe_words.py` và `align_longtake.py` (2026-12-18). Mac dùng `mlx-whisper` như cũ; kiểm trên Mac với một câu của PS-02: kết quả giống hệt gọi `mlx_whisper` trực tiếp. Nhánh Linux (`faster-whisper`) chưa chạy.
 - [ ] Thử nghiệm so sánh Mac và Linux: render một chương, căn từ một chương trên Linux, so khung hình và `words.json`, ghi thời gian. Cần đưa các file media đầu vào (voice) lên nơi runner tải được, nên làm sau khi có R2.
 - [ ] Đọc lại giấy phép `lemo-opuscar` kỹ trước khi kiếm tiền từ kênh, ghi nhận phần cần ghi công (nếu có).
