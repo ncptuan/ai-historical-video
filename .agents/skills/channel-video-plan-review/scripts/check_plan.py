@@ -166,7 +166,7 @@ def main() -> int:
             if cid not in trace_claims and cid not in trace:
                 err(f"{lid}: claim {cid} not in script-trace.md")
         for eid in l.get("evidence", []):
-            if eid not in ev:
+            if eid.split("@")[0] not in ev:
                 err(f"{lid}: evidence {eid} not in evidence.md")
 
         # desk bookkeeping
@@ -185,7 +185,7 @@ def main() -> int:
         for x in l.get("lands", []):
             if x["at"] < start - 1e-6 or x["at"] > end:
                 err(f"{lid}: {x['evidence']} lands at {x['at']} outside the sentence")
-            row = ev.get(x["evidence"], {})
+            row = ev.get(x["evidence"].split("@")[0], {})
             if row.get("đúng vật?") in LABELLED and not l.get("label"):
                 err(f"{lid}: {x['evidence']} is {row['đúng vật?']} but the line has no label")
             if row.get("đọc được ở 9:16") == "chưa kiểm" and not any("9:16" in f for f in l.get("flags", [])):
