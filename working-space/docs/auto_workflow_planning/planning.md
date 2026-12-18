@@ -103,7 +103,10 @@ Gói Pro: hết quota thì dừng, không cố thử tiếp.
 
 ### Giai đoạn 1: Chuẩn bị repo
 - [ ] Sao lưu repo trước khi đổi gì về lịch sử git.
-- [ ] `git rm --cached` các media đang bị theo dõi, rồi commit, và hoàn thiện `.gitignore`.
+- [x] `git rm --cached` 824 file đang bị theo dõi nhưng trùng `.gitignore` (video-parts, voice.mp3/video.mp4 ghép, tools/voice/test, `__pycache__`), thêm `__pycache__/`, `*.pyc`, `.DS_Store`, `.env` vào `.gitignore`. Đã đưa vào staging (2026-12-18), **chưa commit**. File trên máy vẫn còn.
+- [x] Tạo `CLAUDE.md` ở gốc repo (quy tắc chung và chế độ chạy không giám sát, biến `AUTO_WORKFLOW=1`). Chưa commit.
+- [x] Chốt (2026-12-18): mọi media đẩy lên R2, khi cần thì tải về làm nguyên liệu. Đã bỏ theo dõi 257 file `voice-parts/*.mp3` (giữ `.txt` và `.json`). Còn theo dõi tạm: `publish/module` (intro, outtro, chờ lên R2 `_shared/`). Thư mục `working-space/films/` (demo cũ) đã xoá khỏi repo và máy (2026-12-18); bản trong lịch sử git sẽ mất khi dọn lịch sử. **Trước khi dọn lịch sử git, phải sao lưu voice của PS-01 và PS-02 (chỉ còn bản trên máy và trong lịch sử git) lên R2 hoặc nơi khác.**
+- [x] `working-space/tools/voice/voices.json` chỉ phục vụ chạy ElevenLabs trên máy bạn, không cần cho server (đường ống dùng Vbee). Bỏ qua.
 - [ ] Dọn lịch sử git theo hướng dẫn riêng: [git-history-cleanup.md](git-history-cleanup.md) (chủ repo tự chạy, làm trước khi bật branch protection).
 - [ ] Kiểm kê toàn bộ phần mềm và thư viện cần có: ffmpeg, Python và thư viện, trình duyệt không đầu nếu có, font, thư viện căn từ. Ghi vào file yêu cầu cài đặt.
 - [ ] Viết script cài môi trường dùng chung (chạy được trên runner và trên máy bạn).

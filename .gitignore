@@ -7,3 +7,11 @@ working-space/publish/media/*/short/*/video.mp4
 working-space/publish/media/*/long/video.mp4
 working-space/tools/voice/test/*
 working-space/episodes/scenario/*/script/*/video-parts/*
+# File sinh ra tự động và file riêng tư
+__pycache__/
+*.pyc
+.DS_Store
+.env
+
+# Giọng đọc từng câu: file lớn, lưu ở R2. Giữ lại .txt và .json (văn bản)
+working-space/episodes/scenario/*/script/*/voice-parts/*.mp3

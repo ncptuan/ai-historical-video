@@ -86,7 +86,6 @@ working-space/
 │       │       └── plan_review.md # channel-video-plan-review
 │       └── LOG.md
 │   # các bước sau (chưa có, vị trí chưa chốt): voice/, chapters/NN/ (trang dựng, mix.py, build.sh, out/), final/, publish/
-├── films/                # demo; demo-so-tay-bang-chung là tham chiếu hình, hoang-sa-demo là cũ
 └── watch-kit/            # DỪNG (mục 9)
 ```
 

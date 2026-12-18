@@ -39,7 +39,7 @@ Viết lại lịch sử là **không hoàn tác được trên remote** sau khi
    - `working-space/episodes/scenario/*/script/*/video-parts/*`
    - `working-space/episodes/scenario/*/script/*/voice.mp3`, `video.mp4`, `video-yt.mp4`, `side.mp4`
    - `working-space/publish/media/*`
-   - `working-space/films/*` (hai bản demo, khoảng 73 MB): loại hay giữ tuỳ bạn.
+   - `working-space/films/*`: thư mục đã xoá khỏi bản hiện tại (2026-12-18), nên loại luôn khỏi lịch sử để giải phóng khoảng 73 MB.
 2. **Giữ lại**: ảnh evidence (59 MB, nhỏ, cần cho tập), và `working-space/publish/module` (intro, outtro, khoảng 29 MB) cho đến khi chúng được đưa lên R2 (thư mục `_shared/`). Xoá khỏi lịch sử sau, hoặc bỏ luôn nếu bạn muốn.
 3. **Cách chọn file**: theo đường dẫn (an toàn, dễ kiểm tra, khuyến nghị) hay theo kích thước (`--strip-blobs-bigger-than 5M`: đơn giản nhưng có thể xoá cả file lớn bạn muốn giữ). Dùng cách theo đường dẫn.
 

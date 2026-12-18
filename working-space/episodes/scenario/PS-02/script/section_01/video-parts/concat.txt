@@ -1,3 +1,0 @@
-file '/Users/tuanngo/Documents/Work/github/ai-historical-video/working-space/episodes/scenario/PS-02/script/section_01/video-parts/seg_01.mix.wav'
-file '/Users/tuanngo/Documents/Work/github/ai-historical-video/working-space/episodes/scenario/PS-02/script/section_01/video-parts/seg_02.mix.wav'
-file '/Users/tuanngo/Documents/Work/github/ai-historical-video/working-space/episodes/scenario/PS-02/script/section_01/video-parts/seg_03.mix.wav'
