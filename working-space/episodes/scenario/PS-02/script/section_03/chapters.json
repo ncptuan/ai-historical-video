@@ -1,0 +1,2496 @@
+{
+ "episode": "PS-02",
+ "lang_voice": "vi",
+ "chapters": [
+  {
+   "id": "03",
+   "title": "Bốn chiếc đồng hồ và người mua",
+   "est_seconds": 136.71,
+   "total_seconds": 136.71,
+   "segments": [
+    {
+     "from": "03-1",
+     "to": "03-9",
+     "start": 0,
+     "dur": 54.4
+    },
+    {
+     "from": "03-10",
+     "to": "03-17",
+     "start": 54.93,
+     "dur": 34.38
+    },
+    {
+     "from": "03-18",
+     "to": "03-26",
+     "start": 89.83,
+     "dur": 46.88
+    }
+   ],
+   "timing_note": "Thời điểm câu = độ dài thật của voice-parts (ffprobe) + khe 0,522 s; câu 1 = s_001 + khe + s_002. Thời điểm nét mực là ƯỚC LƯỢNG theo tỉ lệ ký tự (chưa có words.json); cần căn từ (tools/align) trước khi render.",
+   "lines": [
+    {
+     "id": "03-1",
+     "vi": "Theo lời Walter Lange, người dựng lại hãng đồng hồ A. Lange & Söhne ở Glashütte, năm một nghìn chín trăm chín mươi hãng chưa có chiếc đồng hồ nào để bán.",
+     "tag": "curious",
+     "claims": [
+      "c21",
+      "c37"
+     ],
+     "kind": "fact",
+     "trace_row": "1.1",
+     "audio": {
+      "file": "voice-parts/s_001.mp3",
+      "start": 0,
+      "dur": 9.36,
+      "files": [
+       "voice-parts/s_001.mp3",
+       "voice-parts/s_002.mp3"
+      ],
+      "note": "khe 0.522 s ở 3.29 s (tách nhầm ở \"A.\")"
+     },
+     "evidence": [
+      "e25"
+     ],
+     "label": null,
+     "marks": [
+      {
+       "evidence": "e25",
+       "type": "underline",
+       "target": "We didn't have any watches we could build and sell",
+       "ink": "black",
+       "keyword": "chưa có",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 7.53,
+       "start": 6.78,
+       "gloss": "chưa có chiếc đồng hồ nào để bán",
+       "box": [
+        [
+         0.8,
+         0.12,
+         0.94,
+         0.34
+        ],
+        [
+         0.04,
+         0.42,
+         0.57,
+         0.64
+        ]
+       ]
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 0
+      },
+      {
+       "sound": "pen",
+       "at": 6.78
+      }
+     ],
+     "flags": [
+      "ước lượng thời điểm: chưa có word timing",
+      "lệch số câu: audio câu này gồm hai file s_001 (0–3.29 s) + s_002; renderer tách nhầm ở \"A.\" nên có khe 0.522 s giữa câu (tại 3.29 s); ghép thành một file khi render lại",
+      "theo hãng: lời Lange (c21, c37) đã nói trong lời (\"Theo lời Walter Lange\"); crop e25 ngắt dòng giữa cụm pick nên nét gạch đi hai dòng"
+     ],
+     "lands": [
+      {
+       "evidence": "e25",
+       "at": 0,
+       "w": null
+      }
+     ],
+     "clear": [],
+     "desk": [
+      "e25"
+     ],
+     "focus": [
+      "e25"
+     ],
+     "refs": {
+      "e25": "ref: A. Lange & Söhne, trang \"is reborn\", trích ngắn"
+     }
+    },
+    {
+     "id": "03-2",
+     "vi": "Vậy lúc ra mắt, họ mang gì ra trước khách?",
+     "tag": "curious",
+     "claims": [],
+     "kind": "transition",
+     "trace_row": "1.2",
+     "audio": {
+      "file": "voice-parts/s_003.mp3",
+      "start": 9.88,
+      "dur": 2.45
+     },
+     "evidence": [],
+     "label": null,
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "tick",
+       "at": 10.89
+      }
+     ],
+     "flags": [],
+     "lands": [],
+     "clear": [
+      {
+       "evidence": "e25",
+       "at": 9.88,
+       "how": "trượt ra mép bàn"
+      }
+     ],
+     "desk": [],
+     "focus": null,
+     "refs": {},
+     "ink_plan": [
+      {
+       "id": "gQ1",
+       "draws": "giấy: \"ra mắt: mang gì?\" (đỏ, câu hỏi gửi người xem, hook)",
+       "color": "đỏ",
+       "from": "03-2",
+       "until": "03-2"
+      }
+     ],
+     "ink": [
+      {
+       "id": "gQ1",
+       "start": 9.88,
+       "w": 960,
+       "h": 240,
+       "items": [
+        {
+         "k": "text",
+         "text": "ra mắt: mang gì?",
+         "x": 0,
+         "y": 0,
+         "s": 90,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 10.69,
+         "t1": 11.65
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "03-3",
+     "vi": "Ngày bảy tháng mười hai năm một nghìn chín trăm chín mươi, Walter Lange đăng ký lại hãng.",
+     "tag": "steady",
+     "claims": [
+      "c07"
+     ],
+     "kind": "fact",
+     "trace_row": "2.1 (phần ngày) / 6.1",
+     "audio": {
+      "file": "voice-parts/s_004.mp3",
+      "start": 12.85,
+      "dur": 4.5
+     },
+     "evidence": [
+      "e19"
+     ],
+     "label": null,
+     "marks": [
+      {
+       "evidence": "e19",
+       "type": "circle",
+       "target": "7. Dezember 1990",
+       "ink": "black",
+       "keyword": "tháng mười hai",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 13.31,
+       "start": 12.96,
+       "gloss": "ngày bảy tháng mười hai năm 1990",
+       "box": [
+        [
+         0.69,
+         0.06,
+         0.9,
+         0.27
+        ]
+       ]
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 12.85
+      },
+      {
+       "sound": "pen",
+       "at": 12.96
+      }
+     ],
+     "flags": [
+      "ước lượng thời điểm",
+      "e19 chữ Đức: người xem chỉ cần thấy ngày; pick đúng \"7. Dezember 1990\""
+     ],
+     "lands": [
+      {
+       "evidence": "e19",
+       "at": 12.85,
+       "w": null
+      }
+     ],
+     "clear": [],
+     "desk": [
+      "e19"
+     ],
+     "focus": [
+      "e19"
+     ],
+     "refs": {
+      "e19": "ref: P. Braun, phỏng vấn Blümlein 1999, trích ngắn"
+     },
+     "ink_clear": [
+      {
+       "id": "gQ1",
+       "at": 12.85,
+       "how": "fade"
+      }
+     ]
+    },
+    {
+     "id": "03-4",
+     "vi": "Gần bốn năm sau, ngày hai mươi bốn tháng mười năm một nghìn chín trăm chín mươi bốn, hãng ra mắt bốn mẫu đầu tiên, cùng Günter Blümlein.",
+     "tag": "steady",
+     "claims": [
+      "c16"
+     ],
+     "kind": "fact",
+     "trace_row": "2.1 (ngày ra mắt, bốn mẫu)",
+     "audio": {
+      "file": "voice-parts/s_005.mp3",
+      "start": 17.87,
+      "dur": 7.18
+     },
+     "evidence": [
+      "e10",
+      "e07"
+     ],
+     "label": null,
+     "marks": [
+      {
+       "evidence": "e07",
+       "type": "circle",
+       "target": "người đàn ông cận cảnh (Günter Blümlein, theo chú thích của hãng)",
+       "ink": "black",
+       "keyword": "Günter",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 24.21,
+       "start": 23.71,
+       "gloss": "Blümlein",
+       "box": [
+        [
+         0.28,
+         0.17,
+         0.51,
+         0.52
+        ]
+       ]
+      }
+     ],
+     "density": "vừa",
+     "camera": "out",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 17.87
+      },
+      {
+       "sound": "paper",
+       "at": 23.51
+      },
+      {
+       "sound": "pen",
+       "at": 23.71
+      }
+     ],
+     "flags": [
+      "rủi ro bản quyền cao: e10, e07 là ảnh hãng (press kit, không ghi giấy phép); chủ kênh chấp nhận cho e06 ở chương 2 (R9.3–9.4), chưa có quyết định cho e07, e10",
+      "nhận diện Blümlein ở e07 chỉ theo chú thích của hãng, không thấy trên ảnh; e10 có ba người đứng giữa các áp phích, hãng không nêu tên: không khoanh",
+      "ước lượng thời điểm",
+      "gần bốn năm: 7.12.1990 → 24.10.1994 = 3 năm 10 tháng, khớp"
+     ],
+     "lands": [
+      {
+       "evidence": "e10",
+       "at": 17.87,
+       "w": null
+      },
+      {
+       "evidence": "e07",
+       "at": 23.51,
+       "w": 420
+      }
+     ],
+     "clear": [],
+     "desk": [
+      "e19",
+      "e10",
+      "e07"
+     ],
+     "focus": [
+      "e10",
+      "e07"
+     ],
+     "refs": {
+      "e10": "ref: A. Lange & Söhne, ảnh press kit",
+      "e07": "ref: A. Lange & Söhne, ảnh press kit"
+     }
+    },
+    {
+     "id": "03-5",
+     "vi": "Nhóm thương hiệu đồng hồ của Blümlein đã bỏ vốn vào hãng của Lange.",
+     "tag": "steady",
+     "claims": [
+      "c09"
+     ],
+     "kind": "fact",
+     "trace_row": "2.2",
+     "audio": {
+      "file": "voice-parts/s_006.mp3",
+      "start": 25.58,
+      "dur": 3.74
+     },
+     "evidence": [
+      "e19"
+     ],
+     "label": null,
+     "marks": [
+      {
+       "evidence": "e19",
+       "type": "underline",
+       "target": "im Zuge einer substanziellen Kapitalerhöhung",
+       "ink": "black",
+       "keyword": "bỏ vốn",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 27.87,
+       "start": 27.12,
+       "gloss": "bỏ vốn (tăng vốn đáng kể)",
+       "box": [
+        [
+         0.37,
+         0.56,
+         0.92,
+         0.76
+        ]
+       ]
+      }
+     ],
+     "density": "vừa",
+     "camera": "out",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 27.12
+      }
+     ],
+     "flags": [
+      "ước lượng thời điểm",
+      "e19 rơi từ câu 3 rồi chìm ở câu 4; nét ở câu 5 đưa e19 trở lại sắc nét (focus)",
+      "e19 không có con số vốn; lời không nói số (đúng c09)"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e19",
+      "e10",
+      "e07"
+     ],
+     "focus": [
+      "e19"
+     ],
+     "refs": {}
+    },
+    {
+     "id": "03-6",
+     "vi": "Bốn mẫu ấy là Lange 1, Tourbillon Pour le Mérite, Saxonia và Arkade.",
+     "tag": "clear",
+     "claims": [
+      "c16"
+     ],
+     "kind": "fact",
+     "trace_row": "3.1",
+     "audio": {
+      "file": "voice-parts/s_007.mp3",
+      "start": 29.84,
+      "dur": 5.04
+     },
+     "evidence": [
+      "e12",
+      "e14",
+      "e13",
+      "e10"
+     ],
+     "label": "cùng mẫu, không phải chiếc trong vụ này",
+     "marks": [
+      {
+       "evidence": "e10",
+       "type": "circle",
+       "target": "áp phích thứ hai từ trái (Arkade: mặt chữ nhật; thứ tự theo chú thích của hãng)",
+       "ink": "black",
+       "keyword": "Arkade",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 34.36,
+       "start": 33.71,
+       "gloss": "Arkade",
+       "box": [
+        [
+         0.35,
+         0.29,
+         0.47,
+         0.58
+        ]
+       ]
+      }
+     ],
+     "density": "vừa",
+     "camera": "out",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 30.43
+      },
+      {
+       "sound": "paper",
+       "at": 31.09
+      },
+      {
+       "sound": "paper",
+       "at": 33.1
+      },
+      {
+       "sound": "pen",
+       "at": 33.71
+      }
+     ],
+     "flags": [
+      "rủi ro bản quyền cao: e12 (Dr. Crott/Fratello), e13 (đại lý), e14 (SJX, có watermark): không ghi giấy phép",
+      "Arkade không có ảnh riêng (evidence.md): khoanh áp phích Arkade trên e10 (toạ độ ước lượng); camera out nên nét nhỏ, xem lại khi render",
+      "ba ảnh nhỏ rộng 320 (không phải 380) để ba ảnh nằm cùng một hàng trong khung 1080",
+      "thứ tự tên trong lời (Lange 1, Tourbillon, Saxonia, Arkade) khác thứ tự áp phích trên e10 (Lange 1, Arkade, Saxonia, Tourbillon): không nối từng tên với từng áp phích",
+      "ước lượng thời điểm: bốn tên trong ~5 s",
+      "nghe lại \"Pour le Mérite\" (đọc tiếng Pháp), \"Saxonia\", \"Arkade\""
+     ],
+     "lands": [
+      {
+       "evidence": "e12",
+       "at": 30.43,
+       "w": 320,
+       "dx": -340,
+       "same_row": true
+      },
+      {
+       "evidence": "e14",
+       "at": 31.09,
+       "w": 320,
+       "dx": 0,
+       "same_row": true
+      },
+      {
+       "evidence": "e13",
+       "at": 33.1,
+       "w": 320,
+       "dx": 340,
+       "same_row": true
+      }
+     ],
+     "clear": [
+      {
+       "evidence": "e07",
+       "at": 29.84,
+       "how": "trượt ra mép bàn"
+      },
+      {
+       "evidence": "e19",
+       "at": 29.84,
+       "how": "trượt ra mép bàn"
+      }
+     ],
+     "desk": [
+      "e10",
+      "e12",
+      "e14",
+      "e13"
+     ],
+     "focus": [
+      "e10"
+     ],
+     "refs": {
+      "e12": "ref: Dr. Crott Auctioneers, qua Fratello",
+      "e14": "ref: WatchesBySJX, 2015",
+      "e13": "ref: European Watch Co., tin bán"
+     },
+     "label_for": [
+      "e12",
+      "e14",
+      "e13"
+     ],
+     "labels": {
+      "e12": "cùng mẫu, không phải chiếc trong vụ này",
+      "e14": "cùng mẫu, không phải chiếc trong vụ này",
+      "e13": "cùng mẫu, không phải chiếc trong vụ này"
+     }
+    },
+    {
+     "id": "03-7",
+     "vi": "Theo hãng, ba trong bốn mẫu có ô hiển thị ngày cỡ lớn, và họ nộp bằng sáng chế cho chi tiết này từ năm chín mươi hai.",
+     "tag": "steady",
+     "claims": [
+      "c28"
+     ],
+     "kind": "fact",
+     "trace_row": "4.1",
+     "audio": {
+      "file": "voice-parts/s_008.mp3",
+      "start": 35.4,
+      "dur": 6.37
+     },
+     "evidence": [
+      "e10"
+     ],
+     "label": null,
+     "marks": [
+      {
+       "evidence": "e10",
+       "type": "circle",
+       "target": "ba ô ngày cỡ lớn trên áp phích Lange 1, Arkade, Saxonia (Tourbillon không có)",
+       "ink": "black",
+       "keyword": "ô hiển thị ngày",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 37.09,
+       "start": 36.14,
+       "gloss": "ô ngày cỡ lớn (ba áp phích)",
+       "box": [
+        [
+         0.1,
+         0.31,
+         0.16,
+         0.39
+        ],
+        [
+         0.375,
+         0.34,
+         0.43,
+         0.4
+        ],
+        [
+         0.645,
+         0.33,
+         0.7,
+         0.385
+        ]
+       ]
+      }
+     ],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 36.14
+      }
+     ],
+     "flags": [
+      "nét trên ảnh `ảnh` (không phải chữ): chỉ khoanh ô ngày thấy được, toạ độ ước lượng",
+      "thiếu ảnh: không có giấy tờ bằng sáng chế trong evidence.md; năm 1992 chỉ ở nét giấy",
+      "ước lượng thời điểm",
+      "theo hãng: nói trong lời (c28) và nhắc bằng nét giấy đỏ"
+     ],
+     "lands": [],
+     "clear": [
+      {
+       "evidence": "e12",
+       "at": 35.4,
+       "how": "trượt ra mép bàn"
+      },
+      {
+       "evidence": "e14",
+       "at": 35.4,
+       "how": "trượt ra mép bàn"
+      },
+      {
+       "evidence": "e13",
+       "at": 35.4,
+       "how": "trượt ra mép bàn"
+      }
+     ],
+     "desk": [
+      "e10"
+     ],
+     "focus": [
+      "e10"
+     ],
+     "refs": {},
+     "ink_plan": [
+      {
+       "id": "gPat",
+       "draws": "giấy dưới e10: \"theo hãng\" (đỏ, rào đón) và \"bằng sáng chế: 1992\" (đen, năm 1992 từ c28)",
+       "color": "đen + đỏ",
+       "from": "03-7",
+       "until": "03-7"
+      }
+     ],
+     "ink": [
+      {
+       "id": "gPat",
+       "start": 35.4,
+       "w": 960,
+       "h": 250,
+       "items": [
+        {
+         "k": "text",
+         "text": "theo hãng",
+         "x": 0,
+         "y": -48,
+         "s": 60,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 35.25,
+         "t1": 35.85
+        },
+        {
+         "k": "text",
+         "text": "bằng sáng chế: 1992",
+         "x": 0,
+         "y": 48,
+         "s": 78,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 40.71,
+         "t1": 41.85
+        }
+       ]
+      }
+     ],
+     "frame": [
+      "e10",
+      "gPat"
+     ]
+    },
+    {
+     "id": "03-8",
+     "vi": "Theo lời Blümlein năm chín mươi chín, hãng khởi đầu với vài trăm chiếc, và giờ mỗi năm làm khoảng ba nghìn chiếc.",
+     "tag": "steady",
+     "claims": [
+      "c26"
+     ],
+     "kind": "fact",
+     "trace_row": "5.1, 5.2",
+     "audio": {
+      "file": "voice-parts/s_009.mp3",
+      "start": 42.29,
+      "dur": 5.62
+     },
+     "evidence": [],
+     "label": null,
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [],
+     "flags": [
+      "thiếu ảnh: lời Blümlein 1999 về số chiếc (c26) chưa chụp thành evidence; e09 (xưởng lắp ráp 1994) không được trace gán và evidence.md ghi không dùng suy ra sản xuất",
+      "bàn trống (S8–S10, 15,7 s), có nét giấy phủ",
+      "ước lượng thời điểm"
+     ],
+     "lands": [],
+     "clear": [
+      {
+       "evidence": "e10",
+       "at": 42.29,
+       "how": "trượt ra mép bàn"
+      }
+     ],
+     "desk": [],
+     "focus": null,
+     "refs": {},
+     "ink_plan": [
+      {
+       "id": "gProd",
+       "draws": "giấy: \"lời Blümlein 1999\" (đỏ), \"đầu: vài trăm chiếc\" → \"nay: ~3.000 chiếc/năm\" (đen, số theo c26, không vẽ 7.500)",
+       "color": "đen + đỏ",
+       "from": "03-8",
+       "until": "03-8"
+      }
+     ],
+     "ink": [
+      {
+       "id": "gProd",
+       "start": 42.29,
+       "w": 960,
+       "h": 330,
+       "items": [
+        {
+         "k": "text",
+         "text": "lời Blümlein 1999",
+         "x": 0,
+         "y": -92,
+         "s": 56,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 42.44,
+         "t1": 43.46
+        },
+        {
+         "k": "text",
+         "text": "đầu: vài trăm chiếc",
+         "x": 0,
+         "y": 0,
+         "s": 70,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 44.78,
+         "t1": 45.92
+        },
+        {
+         "k": "text",
+         "text": "nay: ~3.000 chiếc/năm",
+         "x": 0,
+         "y": 92,
+         "s": 70,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 46.86,
+         "t1": 48.12
+        }
+       ]
+      }
+     ],
+     "ink_clear": [
+      {
+       "id": "gPat",
+       "at": 42.29,
+       "how": "fade"
+      }
+     ]
+    },
+    {
+     "id": "03-9",
+     "vi": "Theo mình, bốn năm từ con số không, theo lời Lange, đến bốn mẫu đầu tiên là phần đẹp của câu chuyện.",
+     "tag": "warmly",
+     "claims": [
+      "c21",
+      "c16"
+     ],
+     "kind": "opinion",
+     "trace_row": "6.2",
+     "audio": {
+      "file": "voice-parts/s_010.mp3",
+      "start": 48.43,
+      "dur": 5.97
+     },
+     "evidence": [],
+     "label": null,
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [],
+     "flags": [
+      "bàn trống (S8–S10)",
+      "ước lượng thời điểm",
+      "ý kiến có \"theo mình\"; \"bốn mẫu\", không \"bốn chiếc\" (script-check 6.1 đã sửa)"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [],
+     "focus": null,
+     "refs": {},
+     "ink_plan": [
+      {
+       "id": "gBeau",
+       "draws": "giấy: \"4 năm\" rồi mốc \"1990: 0\" ──> \"1994: 4 mẫu\", rồi \"phần đẹp\" (đỏ, ý kiến; không số liệu mới)",
+       "color": "đỏ",
+       "from": "03-9",
+       "until": "03-9"
+      }
+     ],
+     "ink": [
+      {
+       "id": "gBeau",
+       "start": 48.43,
+       "w": 960,
+       "h": 330,
+       "items": [
+        {
+         "k": "text",
+         "text": "4 năm",
+         "x": 0,
+         "y": -108,
+         "s": 56,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 48.79,
+         "t1": 49.39
+        },
+        {
+         "k": "text",
+         "text": "1990: 0",
+         "x": 0,
+         "y": -36,
+         "s": 84,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 49.44,
+         "t1": 50.04
+        },
+        {
+         "k": "text",
+         "text": "1994: 4 mẫu",
+         "x": 0,
+         "y": 36,
+         "s": 84,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 51.47,
+         "t1": 52.13
+        },
+        {
+         "k": "text",
+         "text": "phần đẹp",
+         "x": 0,
+         "y": 108,
+         "s": 64,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 52.67,
+         "t1": 53.27
+        }
+       ]
+      }
+     ],
+     "ink_clear": [
+      {
+       "id": "gProd",
+       "at": 48.43,
+       "how": "fade"
+      }
+     ]
+    },
+    {
+     "id": "03-10",
+     "vi": "Nhưng còn một câu hỏi lớn hơn: hãng này thuộc về ai?",
+     "tag": "serious",
+     "claims": [],
+     "kind": "transition",
+     "trace_row": "7.1",
+     "audio": {
+      "file": "voice-parts/s_011.mp3",
+      "start": 54.93,
+      "dur": 3.06
+     },
+     "evidence": [],
+     "label": null,
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "tick",
+       "at": 57.18
+      }
+     ],
+     "flags": [
+      "bàn trống (S8–S10)",
+      "ước lượng thời điểm"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [],
+     "focus": null,
+     "refs": {},
+     "ink_plan": [
+      {
+       "id": "gThuoc",
+       "draws": "giấy: \"hãng thuộc về ai?\" (đỏ, câu hỏi dẫn sợi dây)",
+       "color": "đỏ",
+       "from": "03-10",
+       "until": "03-10"
+      }
+     ],
+     "ink": [
+      {
+       "id": "gThuoc",
+       "start": 54.93,
+       "w": 960,
+       "h": 260,
+       "items": [
+        {
+         "k": "text",
+         "text": "hãng thuộc về ai?",
+         "x": 0,
+         "y": 0,
+         "s": 96,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 56.98,
+         "t1": 58.0
+        }
+       ]
+      }
+     ],
+     "ink_clear": [
+      {
+       "id": "gBeau",
+       "at": 54.93,
+       "how": "fade"
+      }
+     ]
+    },
+    {
+     "id": "03-11",
+     "vi": "Sau đó, theo lời Blümlein, nhóm của ông nắm đa số.",
+     "tag": "steady",
+     "claims": [
+      "c09"
+     ],
+     "kind": "fact",
+     "trace_row": "8.1",
+     "audio": {
+      "file": "voice-parts/s_012.mp3",
+      "start": 58.51,
+      "dur": 3.6
+     },
+     "evidence": [
+      "e19@2"
+     ],
+     "label": null,
+     "marks": [
+      {
+       "evidence": "e19@2",
+       "type": "circle",
+       "target": "mehrheitlich",
+       "ink": "black",
+       "keyword": "đa số",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 61.68,
+       "start": 60.73,
+       "gloss": "đa số",
+       "box": [
+        [
+         0.02,
+         0.77,
+         0.22,
+         0.95
+        ]
+       ]
+      }
+     ],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 58.51
+      },
+      {
+       "sound": "pen",
+       "at": 60.73
+      }
+     ],
+     "flags": [
+      "e19 rơi lần hai (đã rơi ở câu 3) nên dùng id e19@2",
+      "trả lời của chương 3 cho câu 33 chương 2 (\"đa số là bao nhiêu?\") nằm ở S16–S17 (90% / 10%); lời chương này không nói đó là câu trả lời: chỉ có nét giấy đỏ (xem Cần người xem)",
+      "ước lượng thời điểm"
+     ],
+     "lands": [
+      {
+       "evidence": "e19@2",
+       "at": 58.51,
+       "w": null
+      }
+     ],
+     "clear": [],
+     "desk": [
+      "e19@2"
+     ],
+     "focus": [
+      "e19@2"
+     ],
+     "refs": {
+      "e19@2": "ref: P. Braun, phỏng vấn Blümlein 1999, trích ngắn"
+     },
+     "ink_plan": [
+      {
+       "id": "gMaj",
+       "draws": "giấy dưới e19@2: \"đa số = ?\" (đỏ, gieo câu trả lời ở S16–S17; trả câu hỏi \"đa số là bao nhiêu?\" của chương 2)",
+       "color": "đỏ",
+       "from": "03-11",
+       "until": "03-11"
+      }
+     ],
+     "ink": [
+      {
+       "id": "gMaj",
+       "start": 58.51,
+       "w": 960,
+       "h": 230,
+       "items": [
+        {
+         "k": "text",
+         "text": "đa số = ?",
+         "x": 0,
+         "y": 0,
+         "s": 96,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 61.38,
+         "t1": 61.98
+        }
+       ]
+      }
+     ],
+     "ink_clear": [
+      {
+       "id": "gThuoc",
+       "at": 58.51,
+       "how": "fade"
+      }
+     ],
+     "frame": [
+      "e19@2",
+      "gMaj"
+     ]
+    },
+    {
+     "id": "03-12",
+     "vi": "Nhóm ấy thuộc tập đoàn Mannesmann.",
+     "tag": "steady",
+     "claims": [
+      "c11",
+      "c32"
+     ],
+     "kind": "fact",
+     "trace_row": "8.2",
+     "audio": {
+      "file": "voice-parts/s_013.mp3",
+      "start": 62.63,
+      "dur": 2.08
+     },
+     "evidence": [
+      "e17"
+     ],
+     "label": null,
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 62.63
+      }
+     ],
+     "flags": [
+      "e17 (toà Mannesmann ở Düsseldorf, cảnh 2015) là ảnh minh hoạ tên; không có chữ để pick, không chứng minh sở hữu (evidence.md)",
+      "c11 chưa kiểm chứng (Blümlein đứng đầu nhóm) không được nói trong lời; c32 chắc chắn",
+      "ước lượng thời điểm"
+     ],
+     "lands": [
+      {
+       "evidence": "e17",
+       "at": 62.63,
+       "w": null
+      }
+     ],
+     "clear": [
+      {
+       "evidence": "e19@2",
+       "at": 62.63,
+       "how": "trượt ra mép bàn"
+      }
+     ],
+     "desk": [
+      "e17"
+     ],
+     "focus": null,
+     "refs": {
+      "e17": "ref: Kameister, 2015, CC BY-SA 4.0"
+     },
+     "ink_plan": [
+      {
+       "id": "gMan",
+       "draws": "giấy dưới e17: \"nhóm\" ──> \"Mannesmann\" (đen)",
+       "color": "đen",
+       "from": "03-12",
+       "until": "03-12"
+      }
+     ],
+     "ink": [
+      {
+       "id": "gMan",
+       "start": 62.63,
+       "w": 960,
+       "h": 240,
+       "items": [
+        {
+         "k": "text",
+         "text": "nhóm",
+         "x": 0,
+         "y": -46,
+         "s": 70,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 62.48,
+         "t1": 63.08
+        },
+        {
+         "k": "text",
+         "text": "Mannesmann",
+         "x": 0,
+         "y": 46,
+         "s": 84,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 63.74,
+         "t1": 64.34
+        }
+       ]
+      }
+     ],
+     "ink_clear": [
+      {
+       "id": "gMaj",
+       "at": 62.63,
+       "how": "fade"
+      }
+     ],
+     "frame": [
+      "e17",
+      "gMan"
+     ]
+    },
+    {
+     "id": "03-13",
+     "vi": "Rồi đến năm hai nghìn.",
+     "tag": "steady",
+     "claims": [
+      "c32"
+     ],
+     "kind": "fact",
+     "trace_row": "9.1",
+     "audio": {
+      "file": "voice-parts/s_014.mp3",
+      "start": 65.23,
+      "dur": 1.37
+     },
+     "evidence": [],
+     "label": null,
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [],
+     "flags": [
+      "câu ngắn 1,37 s: chỉ một mốc năm"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e17"
+     ],
+     "focus": null,
+     "refs": {},
+     "ink_plan": [
+      {
+       "id": "g2000",
+       "draws": "giấy: mốc \"2000\" (đen, năm từ c32)",
+       "color": "đen",
+       "from": "03-13",
+       "until": "03-13"
+      }
+     ],
+     "ink": [
+      {
+       "id": "g2000",
+       "start": 65.23,
+       "w": 960,
+       "h": 200,
+       "items": [
+        {
+         "k": "text",
+         "text": "2000",
+         "x": 0,
+         "y": 0,
+         "s": 110,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 65.43,
+         "t1": 66.03
+        }
+       ]
+      }
+     ],
+     "frame": [
+      "e17",
+      "g2000"
+     ]
+    },
+    {
+     "id": "03-14",
+     "vi": "Tập đoàn Vodafone mua Mannesmann, và Mannesmann quyết định bán nhóm đồng hồ của mình.",
+     "tag": "steady",
+     "claims": [
+      "c32"
+     ],
+     "kind": "fact",
+     "trace_row": "9.2",
+     "audio": {
+      "file": "voice-parts/s_015.mp3",
+      "start": 67.12,
+      "dur": 4.91
+     },
+     "evidence": [],
+     "label": null,
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [],
+     "flags": [
+      "thiếu ảnh: không có ảnh Vodafone (evidence.md ghi chưa có); e17 giữ trên bàn"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e17"
+     ],
+     "focus": null,
+     "refs": {},
+     "ink_plan": [
+      {
+       "id": "gVod",
+       "draws": "giấy: \"Vodafone\" ──mua──> \"Mannesmann\", rồi \"Mannesmann: bán nhóm đồng hồ\" (đen)",
+       "color": "đen",
+       "from": "03-14",
+       "until": "03-14"
+      }
+     ],
+     "ink": [
+      {
+       "id": "gVod",
+       "start": 67.12,
+       "w": 960,
+       "h": 300,
+       "items": [
+        {
+         "k": "text",
+         "text": "Vodafone",
+         "x": 0,
+         "y": -58,
+         "s": 80,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 67.34,
+         "t1": 67.94
+        },
+        {
+         "k": "text",
+         "text": "Mannesmann: bán nhóm đồng hồ",
+         "x": 0,
+         "y": 58,
+         "s": 60,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 70.23,
+         "t1": 71.91
+        }
+       ]
+      }
+     ],
+     "frame": [
+      "e17",
+      "gVod"
+     ]
+    },
+    {
+     "id": "03-15",
+     "vi": "Người mua là Richemont, một tập đoàn hàng xa xỉ.",
+     "tag": "steady",
+     "claims": [
+      "c32",
+      "c18"
+     ],
+     "kind": "fact",
+     "trace_row": "10.1 (e26 gán ở 10.2)",
+     "audio": {
+      "file": "voice-parts/s_016.mp3",
+      "start": 72.56,
+      "dur": 3.23
+     },
+     "evidence": [
+      "e26"
+     ],
+     "label": null,
+     "marks": [
+      {
+       "evidence": "e26",
+       "type": "underline",
+       "target": "luxury goods",
+       "ink": "black",
+       "keyword": "hàng xa xỉ",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 75.05,
+       "start": 74.3,
+       "gloss": "hàng xa xỉ",
+       "box": [
+        [
+         0.61,
+         0.57,
+         0.82,
+         0.67
+        ]
+       ]
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 72.93
+      },
+      {
+       "sound": "pen",
+       "at": 74.3
+      }
+     ],
+     "flags": [
+      "e26 rơi sớm một câu so với trace (trace gán e26 cho 10.2, ở đây dùng cho \"tập đoàn hàng xa xỉ\"); trong phạm vi cho phép (một câu)",
+      "ước lượng thời điểm"
+     ],
+     "lands": [
+      {
+       "evidence": "e26",
+       "at": 72.93,
+       "w": null
+      }
+     ],
+     "clear": [
+      {
+       "evidence": "e17",
+       "at": 72.56,
+       "how": "trượt ra mép bàn"
+      }
+     ],
+     "desk": [
+      "e26"
+     ],
+     "focus": [
+      "e26"
+     ],
+     "refs": {
+      "e26": "ref: Richemont, trang \"History\""
+     },
+     "ink_clear": [
+      {
+       "id": "gMan",
+       "at": 72.56,
+       "how": "fade"
+      },
+      {
+       "id": "g2000",
+       "at": 72.56,
+       "how": "fade"
+      },
+      {
+       "id": "gVod",
+       "at": 72.56,
+       "how": "fade"
+      }
+     ]
+    },
+    {
+     "id": "03-16",
+     "vi": "Ngày hai mươi mốt tháng bảy, Richemont thông báo mua cả nhóm ấy: IWC, Jaeger-LeCoultre, và chín mươi phần trăm hãng Lange.",
+     "tag": "steady",
+     "claims": [
+      "c32"
+     ],
+     "kind": "fact",
+     "trace_row": "10.2",
+     "audio": {
+      "file": "voice-parts/s_017.mp3",
+      "start": 76.31,
+      "dur": 7.77
+     },
+     "evidence": [
+      "e26"
+     ],
+     "label": null,
+     "marks": [
+      {
+       "evidence": "e26",
+       "type": "underline",
+       "target": "A. Lange & Söhne, IWC Schaffhausen and Jaeger-LeCoultre",
+       "ink": "black",
+       "keyword": "IWC",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 80.45,
+       "start": 79.5,
+       "gloss": "ba hãng được mua",
+       "box": [
+        [
+         0.45,
+         0.14,
+         0.74,
+         0.26
+        ],
+        [
+         0.09,
+         0.27,
+         0.82,
+         0.38
+        ],
+        [
+         0.09,
+         0.4,
+         0.5,
+         0.51
+        ]
+       ]
+      }
+     ],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 79.5
+      }
+     ],
+     "flags": [
+      "e26 chỉ có năm 2000 và tên ba hãng; ngày 21.7 và 90% chỉ ở nét giấy (c32, thông cáo [14])",
+      "IWC, Jaeger-LeCoultre không có ảnh riêng (e18 IWC có trong evidence.md nhưng trace không gán); hỏi chủ kênh nếu muốn thêm",
+      "ước lượng thời điểm",
+      "nghe lại \"Jaeger-LeCoultre\", \"IWC\", \"Richemont\""
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e26"
+     ],
+     "focus": [
+      "e26"
+     ],
+     "refs": {},
+     "ink_plan": [
+      {
+       "id": "gDeal",
+       "draws": "giấy dưới e26: \"21.7.2000\" (đen) và \"Lange: 90%\" (đen, số lớn: trả câu \"đa số là bao nhiêu?\"; 90% là của nhóm thuộc Mannesmann (LMH), không nói giá)",
+       "color": "đen",
+       "from": "03-16",
+       "until": "03-16"
+      }
+     ],
+     "ink": [
+      {
+       "id": "gDeal",
+       "start": 76.31,
+       "w": 960,
+       "h": 300,
+       "items": [
+        {
+         "k": "text",
+         "text": "21.7.2000",
+         "x": 0,
+         "y": -58,
+         "s": 80,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 76.33,
+         "t1": 76.93
+        },
+        {
+         "k": "text",
+         "text": "Lange: 90%",
+         "x": 0,
+         "y": 58,
+         "s": 96,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 81.81,
+         "t1": 82.41
+        }
+       ]
+      }
+     ],
+     "frame": [
+      "e26",
+      "gDeal"
+     ]
+    },
+    {
+     "id": "03-17",
+     "vi": "Mười phần trăm còn lại, theo chính thông cáo của Richemont, do gia đình Lange giữ.",
+     "tag": "firm",
+     "claims": [
+      "c41"
+     ],
+     "kind": "fact",
+     "trace_row": "11.1",
+     "audio": {
+      "file": "voice-parts/s_018.mp3",
+      "start": 84.6,
+      "dur": 4.71
+     },
+     "evidence": [],
+     "label": null,
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [],
+     "flags": [
+      "thiếu ảnh: thông cáo Richemont 21.7.2000 (c41) chưa có trong evidence; e26 là trang History và không chứa câu \"gia đình giữ 10%\" nên rời bàn trước câu này",
+      "trả lời câu hỏi \"đa số là bao nhiêu?\" của chương 2: 90% (S16) + 10% (S17)"
+     ],
+     "lands": [],
+     "clear": [
+      {
+       "evidence": "e26",
+       "at": 84.6,
+       "how": "trượt ra mép bàn"
+      }
+     ],
+     "desk": [],
+     "focus": null,
+     "refs": {},
+     "ink_plan": [
+      {
+       "id": "gFam",
+       "draws": "giấy dưới gDeal: \"10%\" ──> \"gia đình Lange\" (đen) và \"thông cáo Richemont\" (đỏ, nguồn nói trong lời)",
+       "color": "đen + đỏ",
+       "from": "03-17",
+       "until": "03-17"
+      }
+     ],
+     "ink": [
+      {
+       "id": "gFam",
+       "start": 84.6,
+       "w": 960,
+       "h": 320,
+       "items": [
+        {
+         "k": "text",
+         "text": "10%",
+         "x": 0,
+         "y": -89,
+         "s": 100,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 84.45,
+         "t1": 85.05
+        },
+        {
+         "k": "text",
+         "text": "thông cáo Richemont",
+         "x": 0,
+         "y": 0,
+         "s": 56,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 86.31,
+         "t1": 87.45
+        },
+        {
+         "k": "text",
+         "text": "gia đình Lange",
+         "x": 0,
+         "y": 89,
+         "s": 84,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 87.92,
+         "t1": 88.76
+        }
+       ]
+      }
+     ],
+     "frame": [
+      "gDeal",
+      "gFam"
+     ]
+    },
+    {
+     "id": "03-18",
+     "vi": "Có một chi tiết đáng nhớ: cũng năm hai nghìn, theo lời Walter Lange, hãng mua lại chính toà nhà xưa của mình từ thành phố Glashütte.",
+     "tag": "steady",
+     "claims": [
+      "c36"
+     ],
+     "kind": "fact",
+     "trace_row": "12.1",
+     "audio": {
+      "file": "voice-parts/s_019.mp3",
+      "start": 89.83,
+      "dur": 7.19
+     },
+     "evidence": [
+      "e29"
+     ],
+     "label": null,
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 95.72
+      }
+     ],
+     "flags": [
+      "e29 nói về năm 2001 (về lại toà nhà), không nói việc mua năm 2000: rơi ở cuối câu 18 như lead-in cho câu 19 (trace gán e29 cho 12.1)",
+      "thiếu ảnh cho việc mua toà nhà năm 2000 (lời Lange, c36)",
+      "ước lượng thời điểm"
+     ],
+     "lands": [
+      {
+       "evidence": "e29",
+       "at": 95.72,
+       "w": null
+      }
+     ],
+     "clear": [],
+     "desk": [
+      "e29"
+     ],
+     "focus": null,
+     "refs": {
+      "e29": "ref: A. Lange & Söhne, trang \"is reborn\", trích ngắn"
+     },
+     "ink_plan": [
+      {
+       "id": "gBldg",
+       "draws": "giấy: \"theo lời Lange\" (đỏ), \"2000: mua lại toà nhà\" ──> \"từ thành phố Glashütte\" (đen, c36)",
+       "color": "đen + đỏ",
+       "from": "03-18",
+       "until": "03-18"
+      }
+     ],
+     "ink": [
+      {
+       "id": "gBldg",
+       "start": 89.83,
+       "w": 960,
+       "h": 330,
+       "items": [
+        {
+         "k": "text",
+         "text": "theo lời Lange",
+         "x": 0,
+         "y": -92,
+         "s": 54,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 92.04,
+         "t1": 92.88
+        },
+        {
+         "k": "text",
+         "text": "2000: mua lại toà nhà",
+         "x": 0,
+         "y": 0,
+         "s": 66,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 93.56,
+         "t1": 94.82
+        },
+        {
+         "k": "text",
+         "text": "từ thành phố Glashütte",
+         "x": 0,
+         "y": 92,
+         "s": 56,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 95.63,
+         "t1": 96.95
+        }
+       ]
+      }
+     ],
+     "ink_clear": [
+      {
+       "id": "gDeal",
+       "at": 89.83,
+       "how": "fade"
+      },
+      {
+       "id": "gFam",
+       "at": 89.83,
+       "how": "fade"
+      }
+     ],
+     "frame": [
+      "e29",
+      "gBldg"
+     ]
+    },
+    {
+     "id": "03-19",
+     "vi": "Một năm sau, hãng dọn về toà nhà đó.",
+     "tag": "steady",
+     "claims": [
+      "c36"
+     ],
+     "kind": "fact",
+     "trace_row": "12.2",
+     "audio": {
+      "file": "voice-parts/s_020.mp3",
+      "start": 97.55,
+      "dur": 2.48
+     },
+     "evidence": [
+      "e29",
+      "e03"
+     ],
+     "label": "Glashütte hôm nay (ảnh 2018)",
+     "marks": [
+      {
+       "evidence": "e29",
+       "type": "underline",
+       "target": "7 December 2001 … returns to the historical building",
+       "ink": "black",
+       "keyword": "dọn về",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 98.79,
+       "start": 98.44,
+       "gloss": "7.12.2001: về lại toà nhà (một năm sau năm 2000)",
+       "box": [
+        [
+         0.88,
+         0.1,
+         0.95,
+         0.34
+        ],
+        [
+         0.04,
+         0.4,
+         0.94,
+         0.66
+        ]
+       ]
+      }
+     ],
+     "density": "thưa",
+     "camera": "out",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 98.44
+      },
+      {
+       "sound": "paper",
+       "at": 98.77
+      }
+     ],
+     "flags": [
+      "e03 là cảnh 2018, không chứng minh là toà nhà ấy (evidence.md; trace 12.2 cho phép dùng); nhãn tay \"Glashütte hôm nay (ảnh 2018)\" để người xem không tưởng là toà nhà năm 2001: chủ kênh duyệt",
+      "e29 gọi \"historical building\" nhưng lời nói \"toà nhà đó\" (toà nhà xưa mua lại năm 2000): c36 theo hãng/lời Lange; không dùng e29 để gọi e03 là toà nhà ấy",
+      "từ khoá của nét e29 là \"dọn về\" (không phải \"Một năm sau\" ở đầu câu, vì nét không được bắt đầu trước câu)",
+      "ước lượng thời điểm"
+     ],
+     "lands": [
+      {
+       "evidence": "e03",
+       "at": 98.77,
+       "w": null
+      }
+     ],
+     "clear": [],
+     "desk": [
+      "e29",
+      "e03"
+     ],
+     "focus": [
+      "e29"
+     ],
+     "refs": {
+      "e03": "ref: 1971markus, 2018, CC BY-SA 4.0"
+     },
+     "label_for": [
+      "e03"
+     ],
+     "labels": {
+      "e03": "Glashütte hôm nay (ảnh 2018)"
+     },
+     "ink_clear": [
+      {
+       "id": "gBldg",
+       "at": 97.55,
+       "how": "fade"
+      }
+     ]
+    },
+    {
+     "id": "03-20",
+     "vi": "Năm hai nghìn không trăm linh ba, theo trang lịch sử của chính Richemont, họ mua nốt mười phần trăm còn lại.",
+     "tag": "steady",
+     "claims": [
+      "c19",
+      "c33"
+     ],
+     "kind": "fact",
+     "trace_row": "13.1",
+     "audio": {
+      "file": "voice-parts/s_021.mp3",
+      "start": 100.55,
+      "dur": 5.49
+     },
+     "evidence": [
+      "e27"
+     ],
+     "label": null,
+     "marks": [
+      {
+       "evidence": "e27",
+       "type": "circle",
+       "target": "2003",
+       "ink": "black",
+       "keyword": "linh ba",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 101.82,
+       "start": 101.32,
+       "gloss": "năm 2003",
+       "box": [
+        [
+         0.08,
+         0.04,
+         0.17,
+         0.12
+        ]
+       ]
+      },
+      {
+       "evidence": "e27",
+       "type": "underline",
+       "target": "the remaining 10% interest in A. Lange & Söhne",
+       "ink": "black",
+       "keyword": "mười phần trăm",
+       "at": "keyword",
+       "timing": "estimated",
+       "keyword_est": 104.87,
+       "start": 104.12,
+       "gloss": "mua nốt 10%",
+       "box": [
+        [
+         0.62,
+         0.78,
+         0.85,
+         0.87
+        ],
+        [
+         0.09,
+         0.89,
+         0.64,
+         0.97
+        ]
+       ]
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 100.55
+      },
+      {
+       "sound": "pen",
+       "at": 101.32
+      },
+      {
+       "sound": "pen",
+       "at": 104.12
+      }
+     ],
+     "flags": [
+      "theo hãng: \"theo trang lịch sử của chính Richemont\" đã nói trong lời (c19)",
+      "ước lượng thời điểm"
+     ],
+     "lands": [
+      {
+       "evidence": "e27",
+       "at": 100.55,
+       "w": null
+      }
+     ],
+     "clear": [
+      {
+       "evidence": "e29",
+       "at": 100.55,
+       "how": "trượt ra mép bàn"
+      },
+      {
+       "evidence": "e03",
+       "at": 100.55,
+       "how": "trượt ra mép bàn"
+      }
+     ],
+     "desk": [
+      "e27"
+     ],
+     "focus": [
+      "e27"
+     ],
+     "refs": {
+      "e27": "ref: Richemont, trang \"History\""
+     }
+    },
+    {
+     "id": "03-21",
+     "vi": "Họ không nói mua từ ai.",
+     "tag": "steady",
+     "claims": [
+      "c19"
+     ],
+     "kind": "fact",
+     "trace_row": "13.2",
+     "audio": {
+      "file": "voice-parts/s_022.mp3",
+      "start": 106.56,
+      "dur": 1.54
+     },
+     "evidence": [],
+     "label": null,
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [],
+     "flags": [
+      "câu ngắn 1,54 s; e27 không có chữ \"không nói bên bán\" để pick (đúng: nguồn không nêu)"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e27"
+     ],
+     "focus": null,
+     "refs": {},
+     "ink_plan": [
+      {
+       "id": "gWho1",
+       "draws": "giấy dưới e27: \"mua từ ai?\" (đỏ, chỗ trống tư liệu R5 loại 2)",
+       "color": "đỏ",
+       "from": "03-21",
+       "until": "03-21"
+      }
+     ],
+     "ink": [
+      {
+       "id": "gWho1",
+       "start": 106.56,
+       "w": 960,
+       "h": 220,
+       "items": [
+        {
+         "k": "text",
+         "text": "mua từ ai?",
+         "x": 0,
+         "y": 0,
+         "s": 100,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 107.4,
+         "t1": 108.0
+        }
+       ]
+      }
+     ],
+     "frame": [
+      "e27",
+      "gWho1"
+     ]
+    },
+    {
+     "id": "03-22",
+     "vi": "Mình đoán là gia đình, nhưng đó chỉ là đoán.",
+     "tag": "steady",
+     "claims": [
+      "c41",
+      "c19"
+     ],
+     "kind": "fact",
+     "trace_row": "13.3",
+     "audio": {
+      "file": "voice-parts/s_023.mp3",
+      "start": 108.62,
+      "dur": 2.75
+     },
+     "evidence": [],
+     "label": null,
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [],
+     "flags": [
+      "kind theo trace = fact (c41, c19 \"nhiều khả năng\") nhưng lời là phỏng đoán (\"mình đoán… chỉ là đoán\"): nét giấy đỏ (R6.1.2, lời rào đón); không có nét trên ảnh"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e27"
+     ],
+     "focus": null,
+     "refs": {},
+     "ink_plan": [
+      {
+       "id": "gWho2",
+       "draws": "giấy dưới gWho1: \"gia đình?\" rồi \"chỉ là đoán\" (đỏ, lời rào đón)",
+       "color": "đỏ",
+       "from": "03-22",
+       "until": "03-22"
+      }
+     ],
+     "ink": [
+      {
+       "id": "gWho2",
+       "start": 108.62,
+       "w": 960,
+       "h": 260,
+       "items": [
+        {
+         "k": "text",
+         "text": "gia đình?",
+         "x": 0,
+         "y": -50,
+         "s": 84,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 109.13,
+         "t1": 109.73
+        },
+        {
+         "k": "text",
+         "text": "chỉ là đoán",
+         "x": 0,
+         "y": 50,
+         "s": 60,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 110.32,
+         "t1": 110.98
+        }
+       ]
+      }
+     ],
+     "frame": [
+      "e27",
+      "gWho2"
+     ]
+    },
+    {
+     "id": "03-23",
+     "vi": "Theo mình, tóm lại: tên của Lange, phần lớn vốn của nhóm Blümlein, rồi cuối cùng là cả hãng thuộc Richemont.",
+     "tag": "curious",
+     "claims": [
+      "c09",
+      "c41",
+      "c19"
+     ],
+     "kind": "opinion",
+     "trace_row": "14.1–14.4",
+     "audio": {
+      "file": "voice-parts/s_024.mp3",
+      "start": 111.89,
+      "dur": 6.6
+     },
+     "evidence": [],
+     "label": null,
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [],
+     "flags": [
+      "ý kiến có \"theo mình\"",
+      "bàn trống (S23–S26, 24,8 s), có chủ ý: phần ý kiến chỉ bằng nét đỏ trên giấy",
+      "ước lượng thời điểm"
+     ],
+     "lands": [],
+     "clear": [
+      {
+       "evidence": "e27",
+       "at": 111.89,
+       "how": "trượt ra mép bàn"
+      }
+     ],
+     "desk": [],
+     "focus": null,
+     "refs": {},
+     "ink_plan": [
+      {
+       "id": "gSum",
+       "draws": "giấy: chuỗi 3 bậc \"tên: Lange\" ──> \"phần lớn vốn: nhóm Blümlein\" ──> \"cả hãng: Richemont\" (đỏ, ý kiến; \"phần lớn\", không nói tỉ lệ)",
+       "color": "đỏ",
+       "from": "03-23",
+       "until": "03-23"
+      }
+     ],
+     "ink": [
+      {
+       "id": "gSum",
+       "start": 111.89,
+       "w": 960,
+       "h": 360,
+       "items": [
+        {
+         "k": "text",
+         "text": "tên: Lange",
+         "x": 0,
+         "y": -100,
+         "s": 80,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 112.81,
+         "t1": 113.41
+        },
+        {
+         "k": "text",
+         "text": "phần lớn vốn: nhóm Blümlein",
+         "x": 0,
+         "y": 0,
+         "s": 62,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 113.73,
+         "t1": 115.35
+        },
+        {
+         "k": "text",
+         "text": "cả hãng: Richemont",
+         "x": 0,
+         "y": 100,
+         "s": 80,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 116.72,
+         "t1": 117.8
+        }
+       ]
+      }
+     ],
+     "ink_clear": [
+      {
+       "id": "gWho1",
+       "at": 111.89,
+       "how": "fade"
+      },
+      {
+       "id": "gWho2",
+       "at": 111.89,
+       "how": "fade"
+      }
+     ]
+    },
+    {
+     "id": "03-24",
+     "vi": "Vậy tái sinh này còn là của gia đình không, khi hãng đứng sau tập đoàn này rồi tập đoàn khác?",
+     "tag": "tense",
+     "claims": [],
+     "kind": "opinion",
+     "trace_row": "15.1",
+     "audio": {
+      "file": "voice-parts/s_025.mp3",
+      "start": 119.02,
+      "dur": 4.74
+     },
+     "evidence": [],
+     "label": null,
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "tick",
+       "at": 119.79
+      }
+     ],
+     "flags": [
+      "ý kiến thiếu \"theo mình\": câu hỏi gửi người xem (R5 loại 4), nét đỏ; như chương 2, chủ kênh chấp nhận kiểu câu này",
+      "bàn trống (S23–S26)"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [],
+     "focus": null,
+     "refs": {},
+     "ink_plan": [
+      {
+       "id": "gAsk",
+       "draws": "giấy: \"còn của gia đình?\" (đỏ, to) rồi \"tập đoàn\" ──> \"tập đoàn\" (nhỏ; câu hỏi kết sợi dây, R5 loại 4)",
+       "color": "đỏ",
+       "from": "03-24",
+       "until": "03-24"
+      }
+     ],
+     "ink": [
+      {
+       "id": "gAsk",
+       "start": 119.02,
+       "w": 960,
+       "h": 330,
+       "items": [
+        {
+         "k": "text",
+         "text": "còn của gia đình?",
+         "x": 0,
+         "y": -63,
+         "s": 100,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 119.59,
+         "t1": 120.61
+        },
+        {
+         "k": "text",
+         "text": "tập đoàn → tập đoàn",
+         "x": 0,
+         "y": 63,
+         "s": 60,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 121.88,
+         "t1": 123.02
+        }
+       ]
+      }
+     ],
+     "ink_clear": [
+      {
+       "id": "gSum",
+       "at": 119.02,
+       "how": "fade"
+      }
+     ]
+    },
+    {
+     "id": "03-25",
+     "vi": "Theo mình, nghiêng về thế này: tên và tinh thần là của gia đình, còn quyền sở hữu thì không.",
+     "tag": "quiet",
+     "claims": [],
+     "kind": "opinion",
+     "trace_row": "16.1",
+     "audio": {
+      "file": "voice-parts/s_026.mp3",
+      "start": 124.28,
+      "dur": 5.21
+     },
+     "evidence": [],
+     "label": null,
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [],
+     "flags": [
+      "ý kiến có \"theo mình\"",
+      "bàn trống (S23–S26)"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [],
+     "focus": null,
+     "refs": {},
+     "ink_plan": [
+      {
+       "id": "gView",
+       "draws": "giấy: \"tên + tinh thần: của gia đình\" và \"quyền sở hữu: không\" gạch chéo (cross) (đỏ, phương án A đã chốt)",
+       "color": "đỏ",
+       "from": "03-25",
+       "until": "03-25"
+      }
+     ],
+     "ink": [
+      {
+       "id": "gView",
+       "start": 124.28,
+       "w": 960,
+       "h": 330,
+       "items": [
+        {
+         "k": "text",
+         "text": "tên + tinh thần: của gia đình",
+         "x": 0,
+         "y": -63,
+         "s": 60,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 125.74,
+         "t1": 127.48
+        },
+        {
+         "k": "text",
+         "text": "quyền sở hữu: không",
+         "x": 0,
+         "y": 63,
+         "s": 70,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 127.89,
+         "t1": 129.03
+        }
+       ]
+      }
+     ],
+     "ink_clear": [
+      {
+       "id": "gAsk",
+       "at": 124.28,
+       "how": "fade"
+      }
+     ]
+    },
+    {
+     "id": "03-26",
+     "vi": "Mình chưa biết Walter Lange giữ bao nhiêu trong những năm đầu, nên đây chỉ là nghiêng về, và bạn hoàn toàn có thể nghiêng về phía khác.",
+     "tag": "quiet",
+     "claims": [
+      "c10",
+      "c19"
+     ],
+     "kind": "opinion",
+     "trace_row": "16.2–16.4",
+     "audio": {
+      "file": "voice-parts/s_027.mp3",
+      "start": 130.01,
+      "dur": 6.7
+     },
+     "evidence": [],
+     "label": null,
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [],
+     "flags": [
+      "ý kiến thiếu \"theo mình\": giới hạn nguồn của chính người kể; \"theo mình\" ở câu 25 liền trước (như chương 2)",
+      "bàn trống (S23–S26)",
+      "không có câu treo sang chương sau: chương kết tập (outline)",
+      "nét giấy \"Walter Lange giữ bao nhiêu?\" bắt đầu muộn hơn từ khoá \"Walter Lange\" do nét trước chưa xong: căn lại khi có word timing"
+     ],
+     "lands": [],
+     "clear": [],
+     "desk": [],
+     "focus": null,
+     "refs": {},
+     "ink_plan": [
+      {
+       "id": "gLim",
+       "draws": "giấy: \"chưa biết\" + \"Walter Lange giữ bao nhiêu?\" (đỏ, giới hạn nguồn) và \"bạn: nghiêng phía khác\" (đỏ)",
+       "color": "đỏ",
+       "from": "03-26",
+       "until": "03-26"
+      }
+     ],
+     "ink": [
+      {
+       "id": "gLim",
+       "start": 130.01,
+       "w": 960,
+       "h": 330,
+       "items": [
+        {
+         "k": "text",
+         "text": "chưa biết",
+         "x": 0,
+         "y": -92,
+         "s": 96,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 129.96,
+         "t1": 130.56
+        },
+        {
+         "k": "text",
+         "text": "Walter Lange giữ bao nhiêu?",
+         "x": 0,
+         "y": 0,
+         "s": 64,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 130.61,
+         "t1": 132.23
+        },
+        {
+         "k": "text",
+         "text": "bạn: nghiêng phía khác",
+         "x": 0,
+         "y": 92,
+         "s": 60,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 135.37,
+         "t1": 136.69
+        }
+       ]
+      }
+     ],
+     "ink_clear": [
+      {
+       "id": "gView",
+       "at": 130.01,
+       "how": "fade"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -3,7 +3,7 @@ Narrator: [steady] Ngày bảy tháng mười hai năm một nghìn chín trăm 
 Narrator: [clear] Bốn mẫu ấy là Lange 1, Tourbillon Pour le Mérite, Saxonia và Arkade.
 Narrator: [steady] Theo hãng, ba trong bốn mẫu có ô hiển thị ngày cỡ lớn, và họ nộp bằng sáng chế cho chi tiết này từ năm chín mươi hai.
 Narrator: [steady] Theo lời Blümlein năm chín mươi chín, hãng khởi đầu với vài trăm chiếc, và giờ mỗi năm làm khoảng ba nghìn chiếc.
-Narrator: [warmly] Theo mình, bốn năm từ con số không, theo lời Lange, đến bốn mẫu đầu tiên là phần đẹp của câu chuyện.
+Narrator: [warmly] Theo mình, bốn năm từ con số không, đến bốn mẫu đầu tiên là phần đẹp của câu chuyện.
 Narrator: [serious] Nhưng còn một câu hỏi lớn hơn: hãng này thuộc về ai?
 Narrator: [steady] Sau đó, theo lời Blümlein, nhóm của ông nắm đa số. Nhóm ấy thuộc tập đoàn Mannesmann.
 Narrator: [steady] Rồi đến năm hai nghìn. Tập đoàn Vodafone mua Mannesmann, và Mannesmann quyết định bán nhóm đồng hồ của mình.
