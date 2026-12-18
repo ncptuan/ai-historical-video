@@ -1,12 +1,13 @@
 # Voice: tạo giọng đọc cho kịch bản
 
 `render_voice.py` đọc một file kịch bản (`script.vi.txt`) và xuất ra một file mp3 giọng đọc.
-Có ba engine (edge, azure: gen từng câu; elevenlabs: mặc định gen cả chương một lượt, xem mục ElevenLabs):
+Có bốn engine (edge, azure, vbee: gen từng câu; elevenlabs: mặc định gen cả chương một lượt, xem mục ElevenLabs):
 
 | Engine | Chi phí | Ghi chú |
 |---|---|---|
 | `edge` (khuyên dùng để thử) | Miễn phí | Giọng `vi-VN-HoaiMyNeural`, đọc tên tiếng Anh khá tốt. Dùng endpoint không chính thức của Microsoft, **chưa rõ quyền dùng thương mại**. |
 | `elevenlabs` (mặc định) | Trả phí | Cần API key và voice ID. Hiểu tag cảm xúc ở model v3. |
+| `vbee` | Trả phí (credit) | Giọng Việt, có giọng cộng đồng như NoNa Phạm. Xem mục Vbee. |
 
 Muốn chuyển sang Azure AI Speech (bản chính thức, có giấy phép rõ ràng) thì xem
 [docs/voice-azure-migration.md](../../docs/voice-azure-migration.md).
@@ -86,6 +87,79 @@ Mặc định là `--model eleven_v3` (giữ tag cảm xúc, stability 0.5, có 
 **Sửa một câu sau khi đã có bản một lượt:** v3 không cho gen nối vào giữa, nên sửa chữ thì gen lại cả chương (cache nhận ra chữ đổi). Nghe lại trước khi dựng lại hình; mốc câu đổi nên phải chạy lại `retime.py` và `apply_alignment.py` (xem skill `channel-video-render`).
 
 **Cả hai flow cho ra cùng một bố cục** trong thư mục chương: `voice.mp3`, `voice-parts/s_NNN.mp3`, và khi là bản một lượt thêm `part_01.mp3` + `timing.json`. Các bước sau (kế hoạch dựng, dựng hình) không cần biết giọng nào.
+
+## Chạy với Vbee (giọng NoNa Phạm)
+
+Vbee chạy từng câu, qua API async (Batch). Gói tài khoản hiện tại **không có API realtime**
+(lỗi `This feature is not supported in user package`), nên luôn thêm `--vbee-mode async`.
+
+### Cài một lần
+
+1. Tạo ứng dụng ở https://studio.vbee.vn/apps (Tích hợp API, Tạo ứng dụng). Lấy **App ID** và **access token** (token có hạn, chọn lúc tạo; hết hạn thì tạo lại).
+2. Ghi vào `working-space/tools/voice/.env` (file đã nằm trong `.gitignore`, không bị commit):
+
+```
+VBEE_TOKEN=<access token>
+VBEE_APP_ID=<app id>
+```
+
+Hoặc `export VBEE_TOKEN=... VBEE_APP_ID=...` trong terminal (chỉ có hiệu lực trong terminal đó).
+3. Cần `ffmpeg` (`brew install ffmpeg`). Không cần cài thêm thư viện Python.
+
+### Thử một câu
+
+Chạy từ thư mục gốc của repo:
+
+```bash
+python3 working-space/tools/voice/vbee_tts.py "Xin chào, đây là giọng Vbee." \
+  --mode async --voice 477828f933db4cb8875404730b3ca987_vc --out /tmp/t.mp3
+open /tmp/t.mp3
+```
+
+### Render một chương
+
+```bash
+python3 working-space/tools/voice/render_voice.py \
+  working-space/episodes/scenario/PS-XX/script/section_XX/script.vi.txt \
+  --engine vbee --vbee-mode async \
+  --vbee-voice 477828f933db4cb8875404730b3ca987_vc \
+  --speed 0.75 --pause 0.4 \
+  --out working-space/episodes/scenario/PS-XX/script/section_XX/voice.mp3
+```
+
+Kết quả: `voice.mp3` và `voice-parts/s_NNN.mp3` (mỗi câu một file, cùng bố cục với edge/azure). Chạy lại mà chữ, giọng,
+tốc độ không đổi thì in `cached`, không tốn credit. Sửa một câu thì chỉ câu đó được gen lại.
+
+**Cẩn thận:** thư mục `voice-parts` đang có file của engine khác (ví dụ ElevenLabs) sẽ bị ghi đè dần. Muốn nghe thử
+trước, đặt `--out /tmp/vbee-test/voice.mp3` để kết quả ra thư mục tạm.
+
+### Tùy chọn
+
+| Tùy chọn | Ý nghĩa |
+|---|---|
+| `--vbee-voice <mã>` | Mã giọng. Mặc định `hn_female_ngochuyen_full_48k-fhg` (HN Ngọc Huyền). |
+| `--speed 1.0` | Tốc độ đọc, 0.25 đến 1.9. |
+| `--pause 0.4` | Khoảng lặng giữa các câu (giây). |
+| `--vbee-mode async` | Dùng Batch API. `auto` (mặc định) thử realtime trước, mỗi câu thừa một lần lỗi; `sync` chỉ realtime (gói hiện tại không chạy). |
+
+Vbee không trả mốc từng từ. Phiên âm tên riêng (ví dụ `Ma-nơ-xờ-man`) vẫn lấy từ `pronounce.json`; tag như `[serious]` bị bỏ.
+
+### Đổi giọng
+
+- Giọng của Vbee: `python3 working-space/tools/voice/vbee_tts.py --list-voices` (thêm `--ownership COMMUNITY` hoặc `PERSONAL` để xem giọng cộng đồng hoặc giọng của riêng bạn).
+- Giọng cộng đồng (như NoNa Phạm): vào thư viện giọng của Vbee, bấm "Sao chép mã giọng" rồi dùng mã đó cho `--vbee-voice`.
+- Chi phí: credit = số ký tự x hệ số giọng (x1 giọng thường, x2 "nâng cao", x3 Pro). Xem số dư trong Studio.
+
+### Lỗi thường gặp
+
+| Lỗi | Cách xử lý |
+|---|---|
+| `Set VBEE_TOKEN and VBEE_APP_ID` | Chưa export hoặc chưa ghi vào `.env`. |
+| `Vbee 401` | Token hết hạn hoặc sai App ID. Tạo lại token ở Studio. |
+| `Vbee 400 ... not supported in user package` | Đang gọi realtime. Thêm `--vbee-mode async`. |
+| `Vbee 400 ... voice` hoặc hết credit | Sai mã giọng, hoặc số dư không đủ. |
+| `Vbee async: request ... not done after 300s` | Vbee chậm. Chạy lại, các câu đã xong sẽ được lấy từ cache. |
+| `webhookUrl` bị từ chối | Đặt `VBEE_WEBHOOK_URL` bằng một URL thật (mặc định dùng `https://example.com/vbee-callback`, chỉ để thỏa yêu cầu của API, kết quả vẫn lấy bằng cách hỏi lại). |
 
 ## Định dạng kịch bản
 

@@ -7,7 +7,7 @@ voices.json / chunk / stitch layout, but one voice and the plain TTS endpoint.
 Script format: plain text. Paragraphs are separated by a blank line and are never
 split mid-paragraph. Lines starting with '#' are ignored.
 
-Usage (--engine edge|azure|elevenlabs all write voice-parts/s_NNN.mp3 + gap.mp3 + one voice.mp3; edge is free; needs `pip install edge-tts` and ffmpeg):
+Usage (--engine edge|azure|vbee|elevenlabs all write voice-parts/s_NNN.mp3 + gap.mp3 + one voice.mp3; edge is free; needs `pip install edge-tts` and ffmpeg):
     cp .env.example .env              # put ELEVENLABS_API_KEY in .env
     cp voices.example.json voices.json
     python3 render_voice.py path/to/script.vi.txt [--out path/to/voice.mp3]
@@ -279,7 +279,7 @@ def render_edge(args: argparse.Namespace) -> None:
     paras = parse_paragraphs(args.script.read_text(), keep_tags=eleven and "v3" in args.model, pronounce=load_pronounce(args.pronounce))
     sentences = split_sentences_tagged(paras) if eleven else split_sentences(paras)
     el = eleven_setup(args) if eleven else None
-    rate_hz, bitrate = (44100, "128k") if eleven else (24000, "48k")
+    rate_hz, bitrate = (44100, "128k") if args.engine in ("elevenlabs", "vbee") else (24000, "48k")
     out = args.out or (HERE / "out" / f"{args.script.stem}.mp3")
     part_dir = out.parent / f"{out.stem}-parts"
     part_dir.mkdir(parents=True, exist_ok=True)
@@ -295,6 +295,8 @@ def render_edge(args: argparse.Namespace) -> None:
         # so switching engine never reuses the other engine's audio.
         if eleven:
             key = f"elevenlabs|{args.model}|{el['voice_id']}|{el['settings']}\n{text}"
+        elif args.engine == "vbee":
+            key = f"vbee|{args.vbee_voice}|{args.speed}\n{text}"
         else:
           key = (text if (args.pitch, args.volume) == ("+0Hz", "+0%") else f"edge|{args.pitch}|{args.volume}|{args.rate}\n{text}") if args.engine == "edge" else f"azure|{args.edge_voice}|{args.rate}\n{text}"
         # Resume: reuse a finished sentence if its text has not changed.
@@ -307,6 +309,9 @@ def render_edge(args: argparse.Namespace) -> None:
             if rid:
                 el["ids"].append(rid)
             raw.write_bytes(audio)
+        elif args.engine == "vbee":
+            from vbee_tts import vbee_render
+            raw.write_bytes(vbee_render(text, args.vbee_voice, args.speed, mode=args.vbee_mode))
         else:
             render_fn = azure_render if args.engine == "azure" else edge_render
             raw.write_bytes(render_fn(text, args.edge_voice, args.rate, **({"pitch": args.pitch, "volume": args.volume} if args.engine == "edge" else {})))
@@ -383,11 +388,14 @@ def main() -> None:
     ap.add_argument("--seed", type=int, default=None, help="elevenlabs longtake: re-roll a take with a bad pronunciation")
     ap.add_argument("--similarity", type=float, default=0.9)
     ap.add_argument("--style", type=float, default=0.0)
-    ap.add_argument("--engine", choices=["elevenlabs", "edge", "azure"], default="elevenlabs",
+    ap.add_argument("--engine", choices=["elevenlabs", "edge", "azure", "vbee"], default="elevenlabs",
                     help="edge = free Microsoft Edge TTS (unofficial endpoint; licence for commercial use unclear); "
                          "azure = official Azure AI Speech (needs AZURE_SPEECH_KEY/REGION in .env)")
     ap.add_argument("--edge-voice", "--azure-voice", dest="edge_voice", default=EDGE_VOICE,
                     help="edge/azure voice name, e.g. vi-VN-NamMinhNeural")
+    ap.add_argument("--vbee-voice", default="hn_female_ngochuyen_full_48k-fhg", help="vbee voiceCode (realtime: 5 female voices; see vbee_tts.py --list-voices)")
+    ap.add_argument("--vbee-mode", choices=["auto", "sync", "async"], default="auto", help="vbee: realtime (<=300 chars), Batch API, or auto (realtime, else Batch)")
+    ap.add_argument("--speed", type=float, default=1.0, help="vbee speaking speed, 0.25-1.9")
     ap.add_argument("--pitch", default="+0Hz", help="edge: pitch, e.g. +8Hz (higher = brighter) or -5Hz")
     ap.add_argument("--volume", default="+0%", help="edge: volume, e.g. +10%%")
     ap.add_argument("--rate", default="+0%", help="edge/azure speaking rate, e.g. -10%%")
