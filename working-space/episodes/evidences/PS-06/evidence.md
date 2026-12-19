@@ -26,6 +26,10 @@ Claim chưa có hình: c02, c03–c08 (lời Hayek, Spinedi, Sellita 2011), c13�
 - Chưa có ảnh người cho Peter Stas, Alain Spinedi, Andreas Heinemann, Patrik Ducrey.
 - Chưa có ảnh toà nhà ETA Grenchen, Sellita (La Chaux-de-Fonds), Nivarox-FAR.
 - Không tìm được ảnh bộ máy ETA hay Sellita có chữ nhà sản xuất đọc được trong ảnh.
-- Chưa mở: thông cáo Swatch 18.12.2019 [6] (swatchgroup.com timeout, theo research); thông cáo COMCO 15.7.2020 và thông cáo admin.ch 2013 [2].
+- Làm lại lần 2 (2026-12-19), thử từng mục "chưa mở" bằng fetch_source.py:
+  - swissinfo 15.7.2020 [8]: mở được (status 200), có lời Heinemann và câu "ETA remained dominant…" khớp c20, c21. Ảnh đầu bài là ảnh Keystone (có bản quyền), không thu.
+  - Reuters qua Yahoo [9]: mở được (status 200). Không có ảnh tự do, không thu.
+  - Thông cáo Swatch 18.12.2019 [6]: vẫn **chưa mở** (swatchgroup.com timeout cả trang bài lẫn trang chỉ mục `/services/archive/2019`).
+  - Thông cáo admin.ch 2013 [2]: vẫn **chưa mở** (403 ở admin.ch/de/nsb?id=50702 và news.admin.ch; trang chỉ mục `weko.admin.ch/de/medienmitteilungen` trả 404). Nội dung 2013 đã có từ quyết định gốc [10].
+  - Thông cáo COMCO 15.7.2020: không tìm được đường dẫn hiện hành; nội dung đã có từ quyết định gốc [12] và [8][9].
 - Một số tìm kiếm Commons ("Nivarox", "Sellita") không trả kết quả hợp lệ hoặc không có ảnh liên quan.
-- Chưa mở lại swissinfo/Reuters trong bước này; ảnh báo chí không thu.

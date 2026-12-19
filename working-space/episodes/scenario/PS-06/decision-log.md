@@ -35,3 +35,10 @@
 | Trang quyết định COMCO: chụp cả trang hay cắt câu | (a) cả trang; (b) cắt đúng câu | (b) | R4.4: chữ phải đọc được ở 9:16. |
 | Ảnh Hayek 2015 | (a) bỏ vì không đúng năm; (b) giữ, ghi năm chụp | (b) | Ảnh người có giấy phép tự do; ghi năm chụp trong `ghi chú`. |
 | Ảnh quảng cáo/hãng có logo ETA | (a) lấy ảnh rủi ro cao; (b) bỏ, ghi thiếu | (b) | Không có giấy phép tự do; ghi vào danh sách thiếu. |
+
+## Thu evidence, làm lại lần 2 (2026-12-19)
+
+| Vấn đề | Phương án | Đã chọn | Lý do |
+|---|---|---|---|
+| Dòng "Chưa mở lại swissinfo/Reuters" của lần trước | (a) giữ; (b) mở lại | (b), **thay thế** dòng cũ | Đã mở [8] swissinfo và [9] Reuters (200 OK). Không thu ảnh vì ảnh Keystone/Reuters có bản quyền. |
+| Thông cáo Swatch 18.12.2019 và admin.ch 2013 vẫn không mở | (a) dùng bản tóm tắt; (b) ghi chưa mở | (b) | Timeout/403/404 sau khi thử cả đường dẫn gốc lẫn trang chỉ mục. Nội dung cần dùng đã có từ quyết định COMCO gốc. |
