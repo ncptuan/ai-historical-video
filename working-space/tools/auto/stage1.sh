@@ -103,7 +103,8 @@ for s in $steps; do
   else
     OUT="${RUNNER_TEMP:-/tmp}/step-$s.out"
     echo "== $s ==" >> "$LOG"
-    DRY_RUN=$DRY python3 $A/run_step.py --stage $STAGE --step "$s" --episode "$ID" > "$OUT" 2>&1; src=$?
+    redo=0; case ",${REDO_STEPS:-}," in *",$s,"*) redo=1 ;; esac
+    DRY_RUN=$DRY REDO=$redo python3 $A/run_step.py --stage $STAGE --step "$s" --episode "$ID" > "$OUT" 2>&1; src=$?
     cat "$OUT" >> "$LOG"
     res=$(grep '^RESULT ' "$OUT" | tail -1)
     if [ $src -ne 0 ]; then
@@ -116,6 +117,7 @@ for s in $steps; do
     fi
     python3 $A/status.py step-done "$ST" --stage $STAGE --step "$s" && push_status
     summary "- $s: xong ${res:+($res)}"
+    den=$(grep '^PERMISSION_DENIALS ' "$OUT" | tail -1); [ -n "$den" ] && summary "  - **Bị từ chối quyền:** ${den#PERMISSION_DENIALS }"
   fi
   if [ -n "${STOP_AFTER:-}" ] && [ "$s" = "$STOP_AFTER" ]; then PARTIAL=1; summary "- dừng sau bước $s theo yêu cầu (STOP_AFTER)"; break; fi
 done

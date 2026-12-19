@@ -77,7 +77,9 @@
       "Bash(cp *)",
       "Bash(find *)",
       "Bash(sort *)",
-      "Bash(grep *)"
+      "Bash(grep *)",
+      "Bash(uv *)",
+      "Bash(python3 -I *)"
     ],
     "disallowed_tools": [
       "Bash(git push*)",

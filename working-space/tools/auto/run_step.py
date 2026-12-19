@@ -44,17 +44,26 @@ def classify(text):
 
 
 def build_prompt(episode, step):
-    return (
+    text = (
         f"AUTO_WORKFLOW=1: chạy không giám sát, không có người trả lời. Theo mục 'Chế độ chạy không giám sát' trong CLAUDE.md.\n"
         f"Dùng skill `{step['skill']}` cho tập {episode}. Làm trọn bước này rồi dừng, không làm sang bước khác.\n"
         f"Gặp lựa chọn về nội dung thì chọn phương án bạn khuyến nghị và ghi vào "
         f"working-space/episodes/scenario/{episode}/decision-log.md (vấn đề, phương án, đã chọn, lý do). "
         f"Chỗ nguồn lệch hoặc chưa kiểm chứng thì ghi rõ trong báo cáo, theo working-space/rules/channel-rules.md.\n"
-        f"Mở nguồn: PDF hoặc trang mà công cụ web không đọc ra chữ thì tải bằng `uv run .agents/skills/channel-slate-review/scripts/fetch_source.py <url> <thư-mục>` "
-        f"(lưu vào /tmp, không lưu vào dự án). Đường dẫn của cơ quan nhà nước trả 404 thì mở trang chỉ mục của chính cơ quan đó để lấy đường dẫn hiện hành, "
+        f"Mở nguồn: PDF hoặc trang mà công cụ web không đọc ra chữ thì tải bằng `python3 .agents/skills/channel-slate-review/scripts/fetch_source.py <url> <thư-mục>` "
+        f"(chạy thẳng bằng python3, không dùng uv; lưu vào /tmp, không lưu vào dự án). Đường dẫn của cơ quan nhà nước trả 404 thì mở trang chỉ mục của chính cơ quan đó để lấy đường dẫn hiện hành, "
         f"đừng dùng đường dẫn lấy từ kết quả tìm kiếm. Chỉ ghi 'chưa mở' sau khi đã thử cả hai cách. "
-        f"Cuối bước, chạy script kiểm tra mà skill yêu cầu (uv run ...); nếu không chạy được thì ghi rõ trong báo cáo, đừng bỏ qua."
+        f"Cuối bước, chạy script kiểm tra mà skill yêu cầu bằng `python3 <đường dẫn script> <file>` (thay cho `uv run`); nếu không chạy được thì ghi rõ trong báo cáo, đừng bỏ qua."
     )
+    if os.environ.get("REDO") == "1":
+        text += (
+            "\n\nĐÂY LÀ LẦN LÀM LẠI bước này, vì kết quả lần trước còn thiếu. Việc đầu tiên: đọc kết quả lần trước, lấy danh sách các mục "
+            "ghi 'chưa mở' / 'chưa kiểm' / 'tóm tắt', và thử mở TỪNG mục theo cách ở trên (tải bằng fetch_source.py, hoặc tìm đường dẫn hiện hành "
+            "từ trang chỉ mục của nơi công bố). Chỉ thay trích dẫn tóm tắt bằng nguyên văn mà không mở tài liệu còn thiếu thì chưa đạt. "
+            "Rồi viết lại claim theo tài liệu mới mở được. Nhật ký quyết định: nếu một quyết định cũ không còn đúng (ví dụ 'không mở được toàn văn') "
+            "thì thêm dòng ghi rõ nó đã được thay thế và vì sao."
+        )
+    return text
 
 
 def real_run(root, episode, step, stage):
@@ -86,6 +95,10 @@ def real_run(root, episode, step, stage):
         is_err = is_err or bool(j.get("is_error"))
         text = (j.get("result") or "") + "\n" + text
         print((j.get("result") or "")[:4000])
+        den = j.get("permission_denials") or []
+        if den:
+            print("PERMISSION_DENIALS " + json.dumps(
+                [{"tool": d.get("tool_name"), "input": str(d.get("tool_input"))[:160]} for d in den], ensure_ascii=False)[:1500])
     except (ValueError, TypeError):
         text = (out or "") + "\n" + text
     if is_err or rc != 0:
