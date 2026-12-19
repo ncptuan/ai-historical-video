@@ -54,7 +54,7 @@ jobs:
       - name: Preflight
         env:
           STAGE: "1"
-          CHECK_CLAUDE: ${{ inputs.dry_run && '' || '1' }}
+          CHECK_CLAUDE: ${{ !inputs.dry_run && '1' || '0' }}   # không dùng 'x && "" || y': chuỗi rỗng là sai nên luôn ra y
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
           R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
