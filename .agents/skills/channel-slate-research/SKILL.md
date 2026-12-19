@@ -17,6 +17,12 @@ The file decides whether the story can be told, but a viewer also has to underst
 - **Every figure the prose uses has a claim id.** A number that appears only in a paragraph cannot be traced by the script or the honesty check; give it a row in the claims table.
 - **A dispute is opened with a third document** before it is labelled `tranh cãi` (the rule below already asks this when two numbers disagree), and the outcome of that attempt is written next to it.
 
+## Opening sources
+
+- **Open a PDF or page with `uv run .agents/skills/channel-slate-review/scripts/fetch_source.py <url> <out-dir>`**; it saves the bytes and extracts the text (PDF through `pdftotext`). A PDF the web-reading tool cannot read ("compressed", empty) is not a closed source: download it this way before writing it under "Việc chưa mở".
+- **A 404 on an official document is not the end.** Links from search results often point at an old site layout. Open the publisher's own index or decisions page (for a regulator, its "decisions" or "press releases" list), read the current link from there, and fetch that. Write a document under "Việc chưa mở" only after this was tried, and say in the entry which index page you tried.
+- A page that answers 403 to a script is a real block: say so, and look for the same document on a second site (a regulator's press release, a court database, a news agency quoting it).
+
 ## The slate
 
 The default slate is `working-space/channel_planning/phrase_01_planning.md`. When the user names another planning file, use that file. An id that is not a row there ends the run: name the id and the file you searched, and write nothing.

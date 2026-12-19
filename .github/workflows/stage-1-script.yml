@@ -41,6 +41,9 @@ jobs:
       - name: Cài công cụ (ffmpeg, rclone)
         run: sh working-space/tools/ci/setup-env.sh system rclone
 
+      - name: Cài uv (các skill dùng `uv run` cho script kiểm tra và tải nguồn)
+        uses: astral-sh/setup-uv@v5
+
       - name: Cài Claude Code (chế độ thật)
         if: ${{ !inputs.dry_run }}
         run: npm install -g @anthropic-ai/claude-code

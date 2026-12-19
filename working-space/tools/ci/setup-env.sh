@@ -34,7 +34,7 @@ step_system() {
   if [ "$OS" != Linux ]; then warn "Không phải Linux, bỏ qua. Cần có sẵn ffmpeg (brew install ffmpeg)."; return 0; fi
   $SUDO apt-get update -qq
   # fonts-noto-*: font dự phòng cho tiếng Việt và emoji khi trang HTML dùng font hệ thống. Có cần hay không phải so sánh hình Mac và Linux.
-  $SUDO apt-get install -y -qq ffmpeg libsndfile1 python3-venv git curl fonts-noto-core fonts-noto-color-emoji
+  $SUDO apt-get install -y -qq ffmpeg libsndfile1 python3-venv git curl fonts-noto-core fonts-noto-color-emoji poppler-utils
 }
 
 step_lemo() {

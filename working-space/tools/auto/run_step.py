@@ -49,7 +49,11 @@ def build_prompt(episode, step):
         f"Dùng skill `{step['skill']}` cho tập {episode}. Làm trọn bước này rồi dừng, không làm sang bước khác.\n"
         f"Gặp lựa chọn về nội dung thì chọn phương án bạn khuyến nghị và ghi vào "
         f"working-space/episodes/scenario/{episode}/decision-log.md (vấn đề, phương án, đã chọn, lý do). "
-        f"Chỗ nguồn lệch hoặc chưa kiểm chứng thì ghi rõ trong báo cáo, theo working-space/rules/channel-rules.md."
+        f"Chỗ nguồn lệch hoặc chưa kiểm chứng thì ghi rõ trong báo cáo, theo working-space/rules/channel-rules.md.\n"
+        f"Mở nguồn: PDF hoặc trang mà công cụ web không đọc ra chữ thì tải bằng `uv run .agents/skills/channel-slate-review/scripts/fetch_source.py <url> <thư-mục>` "
+        f"(lưu vào /tmp, không lưu vào dự án). Đường dẫn của cơ quan nhà nước trả 404 thì mở trang chỉ mục của chính cơ quan đó để lấy đường dẫn hiện hành, "
+        f"đừng dùng đường dẫn lấy từ kết quả tìm kiếm. Chỉ ghi 'chưa mở' sau khi đã thử cả hai cách. "
+        f"Cuối bước, chạy script kiểm tra mà skill yêu cầu (uv run ...); nếu không chạy được thì ghi rõ trong báo cáo, đừng bỏ qua."
     )
 
 
@@ -63,7 +67,7 @@ def real_run(root, episode, step, stage):
            "--model", cfg.get("model", "claude-sonnet-5-5"), "--effort", cfg.get("effort", "medium"),
            "--max-turns", str(step.get("max_turns", c["default_max_turns"])),
            "--permission-mode", "acceptEdits", "--output-format", "json",
-           "--allowedTools", *c["allowed_tools"], "--disallowedTools", *c["disallowed_tools"]]
+           "--add-dir", *c.get("add_dirs", []), "--allowedTools", *c["allowed_tools"], "--disallowedTools", *c["disallowed_tools"]]
     env = {k: v for k, v in os.environ.items() if not STRIP_ENV.match(k)}
     env["AUTO_WORKFLOW"] = "1"
     t0 = time.time()

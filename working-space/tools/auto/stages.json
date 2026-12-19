@@ -69,7 +69,15 @@
       "Bash(curl *)",
       "Bash(git status*)",
       "Bash(git diff*)",
-      "Bash(git log*)"
+      "Bash(git log*)",
+      "Bash(uv run *)",
+      "Bash(pdftotext *)",
+      "Bash(pdfinfo *)",
+      "Bash(file *)",
+      "Bash(cp *)",
+      "Bash(find *)",
+      "Bash(sort *)",
+      "Bash(grep *)"
     ],
     "disallowed_tools": [
       "Bash(git push*)",
@@ -79,6 +87,9 @@
       "Bash(rm -rf*)",
       "Bash(sudo*)",
       "Bash(gh *)"
+    ],
+    "add_dirs": [
+      "/tmp"
     ]
   }
 }

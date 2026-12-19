@@ -200,3 +200,20 @@ Chủ kênh muốn chạy **Sonnet 5.5, effort medium** (2026-12-19). Server kh�
 - [ ] (đã làm một phần) chạy thật một bước `research` trên PS-06 (`dry_run` tắt, `stop_after=research`). Tốn token gói Pro. Cần ghi lại: số lượt, chi phí, thời gian, file sinh ra nằm ở đâu (research skill ghi `working-space/channel_planning/deep-research/<ID>.md`), có hỏi giữa chừng không.
 - [x] Bước `evidence`: ảnh bằng chứng (png/jpg) **đang được theo dõi trong git** (PS-02: 108 file, 13 MB, ở `working-space/episodes/evidences/<ID>/`), không bị `.gitignore` chặn. Quyết định: cứ commit ảnh vào PR (chủ kênh còn xem được ảnh ngay trong PR), không cần R2 cho evidence. `stage1.sh` đã thêm đường dẫn này vào `git add`. Xem lại nếu repo phình to.
 - [x] Quét 9 skill còn lại: không skill nào có câu bảo hỏi chủ kênh hay chờ trả lời (quét bằng từ khoá, không đọc kỹ từng dòng). Kiểm chứng thật vẫn là chạy từng bước.
+
+### Kết quả `research` thật trên PS-06 và chẩn đoán "không mở được tài liệu" (2026-12-19)
+
+- Số liệu bước `research` (Sonnet 5.5, medium): **36 lượt, 198 giây, `cost_usd` 0,66** (đó là giá quy đổi theo API, không phải tiền bạn trả khi dùng gói Pro). Hứa hẹn: cả giai đoạn 1 nằm trong tầm một cửa sổ 5 giờ, nhưng cần đo thêm các bước sau.
+- Chủ kênh để ý: một số tài liệu không mở được, và file chỉ 121 dòng (PS-01/PS-02 khoảng 200–250).
+- **Không phải máy chủ bị chặn kết nối.** Trong file, Claude mở được swissinfo, Reuters/Yahoo, `newsd.admin.ch`. Các PDF quyết định COMCO ở `weko.admin.ch` trả 404. Đối chứng từ Mac: cùng URL cũng 404 (14 byte). Nguyên nhân: Claude lấy địa chỉ kiểu cũ (`/dam/weko/fr/dokumente/2021/...`) từ kết quả tìm kiếm, địa chỉ này đã chết.
+- **Tài liệu có công khai.** Trang `https://www.weko.admin.ch/en/decisions-2` liệt kê đúng 3 quyết định (21.10.2013, 16.12.2019, 13.7.2020) với địa chỉ mới dạng `/dam/en/sd-web/<mã>/...pdf`; tải từ Mac được 200 (PDF 1–2 MB). Tức là kết luận "chưa mở được toàn văn quyết định COMCO" trong PS-06.md là **do cách tìm, không do tài liệu mật**.
+- Hai giới hạn thật khác: `admin.ch/de/nsb?id=...` trả 403 (chặn tự động, cả từ Mac); `swatchgroup.com` không kết nối được bằng curl từ Mac. PDF `newsd.admin.ch/.../62163.pdf` Claude báo "nén, không đọc ra chữ": công cụ đọc web của Claude không đọc được loại PDF này.
+- Cách sửa dự kiến (chưa làm, chờ chủ kênh đồng ý vì đụng skill): (1) thêm vào chỉ dẫn: khi một đường dẫn PDF của cơ quan nhà nước trả 404, mở trang chỉ mục của chính cơ quan đó để tìm đường dẫn hiện hành, không dùng đường dẫn từ kết quả tìm kiếm; (2) cài `poppler-utils` và cho phép `pdftotext` để đọc PDF.
+- Workflow thử `net-test.yml` (không tốn token): tải cùng danh sách địa chỉ từ runner và đếm chữ `pdftotext` rút ra được, để so runner với máy chủ kênh. Kết quả chờ chạy.
+
+**Đã sửa theo chẩn đoán trên (2026-12-19, chủ kênh yêu cầu thêm hết):**
+- Skill `channel-slate-research`: thêm mục "Opening sources" (tải PDF bằng `fetch_source.py`; gặp 404 ở tài liệu nhà nước thì mở trang chỉ mục của chính cơ quan đó lấy đường dẫn hiện hành; 403 là chặn thật thì tìm bản thứ hai). Skill `channel-script-planning`: một dòng trỏ tới mục đó. Đây là thay đổi ảnh hưởng cả khi chạy trên máy chủ kênh.
+- Lời nhắc của server (`run_step.py`): cùng hướng dẫn, và bắt chạy script kiểm tra cuối bước, không chạy được thì ghi rõ.
+- Công cụ: các skill gọi `uv run` cho mọi script kiểm tra và tải nguồn, nhưng runner chưa có `uv`, và `Bash(uv run *)` chưa được cho phép. Đã thêm `astral-sh/setup-uv@v5` vào workflow, `poppler-utils` (pdftotext) vào `setup-env.sh`, và cho phép `uv run`, `pdftotext`, `pdfinfo`, `file`, `cp`, `find`, `sort`, `grep`; thêm `--add-dir /tmp` để Claude lưu file tải về ngoài dự án.
+- Kiểm tra trên Mac: `fetch_source.py` tải quyết định COMCO 16.12.2019 (200, 281 KB) và rút ra 153.878 chữ; `check_research.py` chạy trên PS-06.md do server sinh ra: "ok: 25 claims". Chưa biết server đã chạy script kiểm tra đó hay chưa (log không ghi).
+- Chưa kiểm chứng: `uv` + `pdftotext` hoạt động trên runner thật. Việc thử: chạy lại `research` cho PS-06 (nhánh cũ có file research; skill sẽ bổ sung thay vì viết lại) và so với bản 121 dòng.
