@@ -53,7 +53,8 @@ def build_prompt(episode, step):
         f"Mở nguồn: PDF hoặc trang mà công cụ web không đọc ra chữ thì tải bằng `python3 .agents/skills/channel-slate-review/scripts/fetch_source.py <url> <thư-mục>` "
         f"(chạy thẳng bằng python3, không dùng uv; lưu vào /tmp, không lưu vào dự án). Đường dẫn của cơ quan nhà nước trả 404 thì mở trang chỉ mục của chính cơ quan đó để lấy đường dẫn hiện hành, "
         f"đừng dùng đường dẫn lấy từ kết quả tìm kiếm. Chỉ ghi 'chưa mở' sau khi đã thử cả hai cách. "
-        f"Cuối bước, chạy script kiểm tra mà skill yêu cầu bằng `python3 <đường dẫn script> <file>` (thay cho `uv run`); nếu không chạy được thì ghi rõ trong báo cáo, đừng bỏ qua."
+        f"Script kiểm tra mà skill nhắc (check_*.py, `uv run ...`) sẽ do HỆ THỐNG chạy sau khi bạn xong: bạn KHÔNG cần chạy nó và đừng dừng việc vì nó. "
+        f"Hãy làm trọn phần nội dung của bước. Đừng kết luận 'chưa xong' chỉ vì chưa chạy được script kiểm tra."
     )
     if os.environ.get("REDO") == "1":
         text += (

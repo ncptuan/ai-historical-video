@@ -1,12 +1,13 @@
 {
-  "_note": "Các bước của từng giai đoạn, theo thứ tự. skill là tên skill trong .claude/skills/. Giai đoạn 2, 3 sẽ điền khi nối Claude thật.",
+  "_note": "Các bước của từng giai đoạn, theo thứ tự. skill là tên skill trong .claude/skills/. Giai đoạn 2, 3 sẽ điền khi nối Claude thật. Mục check (nếu có) là lệnh kiểm tra do HỆ THỐNG chạy sau bước ({ID} thay bằng ID tập); Claude không cần chạy script kiểm tra.",
   "1": {
     "branch_suffix": "stage-1-script",
     "done_status": "✍️ có kịch bản",
     "steps": [
       {
         "name": "research",
-        "skill": "channel-slate-research"
+        "skill": "channel-slate-research",
+        "check": "python3 .agents/skills/channel-slate-research/scripts/check_research.py working-space/channel_planning/deep-research/{ID}.md"
       },
       {
         "name": "research-review",

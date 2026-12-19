@@ -120,6 +120,19 @@ for s in $steps; do
       save_wip
       die "bước $s lỗi (mã $src, loại $kind, $out). Xem log trên R2 $PREFIX/logs/."
     fi
+    # Lệnh kiểm tra do hệ thống chạy (nếu bước có khai "check" trong stages.json)
+    chk=$(python3 -c 'import json,sys;print(next((x.get("check","") for x in json.load(open("'$A'/stages.json"))["1"]["steps"] if x["name"]==sys.argv[1]),""))' "$s")
+    if [ -n "$chk" ] && [ "$DRY" != 1 ]; then
+      chk=${chk//\{ID\}/$ID}
+      chkout=$(bash -c "$chk" 2>&1); crc=$?
+      echo "== kiểm tra $s ==" >> "$LOG"; echo "$chkout" >> "$LOG"
+      if [ $crc -ne 0 ]; then
+        out=$(python3 $A/status.py fail "$ST" --stage $STAGE --kind other --message "kiểm tra $s không đạt: $(printf '%s' "$chkout" | tail -c 300)")
+        push_status; save_wip
+        die "kiểm tra sau bước $s KHÔNG ĐẠT ($out): $(printf '%s' "$chkout" | tail -n 5 | tr '\n' ' ')"
+      fi
+      summary "  - kiểm tra $s: đạt ($(printf '%s' "$chkout" | tail -n 1))"
+    fi
     python3 $A/status.py step-done "$ST" --stage $STAGE --step "$s" && push_status
     summary "- $s: xong ${res:+($res)}"
     # Báo cáo của Claude cho bước này (để chủ kênh đọc ngay trong Summary, khỏi mở log trên R2)
