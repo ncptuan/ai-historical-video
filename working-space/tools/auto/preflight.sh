@@ -41,13 +41,14 @@ if has R2_ACCOUNT_ID && has R2_ACCESS_KEY_ID && has R2_SECRET_ACCESS_KEY && has 
   if sh working-space/tools/ci/r2.sh check >/dev/null 2>&1; then ok "R2 ghi/đọc/xoá được"; else bad "R2 không ghi/đọc được (chạy: sh working-space/tools/ci/r2.sh check)"; fi
 fi
 
-# 5. Quyền tạo PR (chỉ khi chạy trên GitHub)
+# 5. Quyền ghi lên GitHub (chỉ khi chạy trên GitHub): đẩy một nhánh tạm rồi xoá ngay.
+#    Không đụng main. Việc tạo PR không thử được nếu không tạo PR thật, nên chỉ kiểm quyền đẩy nhánh.
 if [ -n "${GITHUB_ACTIONS:-}" ]; then
-  if command -v gh >/dev/null && has GH_TOKEN; then
-    can=$(gh api "repos/$GITHUB_REPOSITORY" --jq '.permissions.push' 2>/dev/null || echo "?")
-    [ "$can" = true ] && ok "token có quyền push" || bad "token không có quyền push (kiểm permissions: trong workflow)"
+  canary="preflight-canary-${GITHUB_RUN_ID:-0}"
+  if git push -q origin "HEAD:refs/heads/$canary" 2>/dev/null; then
+    if git push -q origin --delete "$canary" 2>/dev/null; then ok "đẩy và xoá được nhánh tạm trên GitHub"; else bad "đẩy được nhưng không xoá được nhánh $canary (xoá tay)"; fi
   else
-    skip "kiểm quyền PR (thiếu gh hoặc GH_TOKEN)"
+    bad "không đẩy được nhánh lên GitHub (kiểm permissions: contents: write trong workflow)"
   fi
 fi
 

@@ -132,5 +132,22 @@ Mỗi hãng: các mốc sản phẩm, bằng chứng thành công, cờ.
 ## Lần thử lại các trang hãng bị chặn (2026-12-18)
 Tìm kiếm tìm ra địa chỉ chính xác của các trang hãng (Rolex `about-rolex/history/1926-1945` và `behind-the-crown/mastering-waterproofness`; Tudor `inside-tudor/history/...`; Vacheron `maison/timeline.html`; IWC `journal/rightful-place-genta-ingenieur-1832`). Mở thử: **HTTP 403 ở cả 11 trang HTML** (Rolex, Tudor, Vacheron, IWC, TAG Heuer). Công cụ đọc web từ chối truy cập archive.org, nên không dùng được bản lưu. Chỉ **PDF của Tudor** tải và đọc được (xem trên). Phần tóm tắt từ công cụ tìm kiếm (ví dụ "IWC nói 598 chiếc, nhưng một trang IWC khác nói hơn 1000 chiếc") **không tính là đã mở trang**, nhưng là manh mối đáng kiểm: hai trang chính của IWC có thể tự mâu thuẫn về số lượng Ingenieur SL.
 
+## Đọc trang hãng bằng Claude in Chrome (2026-12-19)
+Đã bật Claude in Chrome. Một agent Haiku mở 9 trang trong tab mới của Chrome thật và lưu chữ nguyên văn vào thư mục `sources/` (mỗi file có URL, ngày lấy, trạng thái). Mình tự đối chiếu lại các file. Đều là nguồn hãng nên nhãn tối đa là `theo hãng`.
+
+| Trang | Trạng thái | Đọc được gì |
+|---|---|---|
+| Vacheron `historiques-222` | OK | "Launched in 1977, the original 222…"; "released for its 222nd anniversary" → **222 năm 1977: theo hãng** |
+| Vacheron `timeline` | OK | 1755: hợp đồng học việc đầu tiên của Jean-Marc Vacheron; hãng tự nhận "oldest watch manufacturer with an uninterrupted watchmaking history" → **lời hãng**, vẫn là điểm tranh cãi. Timeline ghi 1996 là Saltarello; **không thấy Overseas** |
+| IWC `specials/gerald-genta` | OK | "Ingenieur SL, Ref 1832, was launched in 1976"; "Only a little more than 1000 pieces were produced during the following years." Con số 598 **không có** ở trang này |
+| IWC `journal/rightful-place…1832` | PARTIAL | Chỉ lấy được một khối quảng cáo, không phải bài. **Chưa kiểm 598 chiếc** (con số này chỉ có trong tóm tắt tìm kiếm) |
+| Tudor `tudor-and-marine-nationale` | OK | Quan hệ với Hải quân Pháp "dates back to the beginning of 1956" (G.E.R.S. Toulon nhận Oyster Prince Submariner để thử); ref. 7924 năm 1958; 7928 năm 1959; 7016 năm 1969; **1974: 7016 là mẫu đầu có khắc "TUDOR M.N."** |
+| Tudor `submariners-1954-1968` | OK | Oyster Prince Submariner ref. 7922 ra năm 1954. Không nhắc Hải quân Mỹ |
+| Rolex `mastering-waterproofness` | OK | Trang về kiểm tra chống nước (thêm 25% độ sâu), **không có Oyster 1926 hay Gleitze** |
+| Rolex `history/1926-1945` | PARTIAL | Chỉ lấy được một đoạn (Malcolm Campbell 1935). **Chưa kiểm Oyster 1926** |
+| TAG Heuer `history-1985-2004` | BLOCKED | Chỉ có thông báo chống bot. Không lách. **Chưa kiểm 1985/LVMH** |
+
+Hệ quả: Tudor, Vacheron (222) nâng lên `theo hãng`. Rolex Oyster 1926, IWC 598 chiếc, TAG 1985 vẫn **chưa kiểm**.
+
 ## Chưa mở được (báo cáo trung thực)
 rolex.com, tudorwatch.com, vacheron-constantin.com, iwc.com (một phần), watchtime.com, hypebeast.com, bloomberg.com, Business Wire, Smithsonian, FHS (Liên đoàn đồng hồ Thuỵ Sĩ), MoMA, Hodinkee (không thử). Mọi mốc dựa vào các trang này là `chưa kiểm chứng`.

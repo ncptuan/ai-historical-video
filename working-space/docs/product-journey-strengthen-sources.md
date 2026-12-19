@@ -51,3 +51,10 @@
 | C. Lưu tay | Chủ kênh lưu trang thành PDF vào thư mục research | Chậm, chỉ dùng cho vài trang còn lại |
 
 Quy tắc: chỉ đọc trang công khai, ít request, không giả danh hay lách captcha; trang nào vẫn chặn thì ghi "chưa kiểm" như hiện nay.
+
+## Kết quả sau khi bật Claude in Chrome (2026-12-19)
+
+- Dùng **một agent Haiku**, một tab, đi lần lượt từng URL, lưu chữ nguyên văn (`get_page_text`) vào `_bmad-output/research-watch-product-journeys/sources/`. Không xuất PDF vì phải qua hộp thoại in; chữ thô dễ trích dẫn hơn. Chi phí thấp, và Sonnet chỉ đọc lại file khi cần.
+- Kết quả 9 trang: 6 đọc được trọn (Vacheron 2, IWC 1, Tudor 2, Rolex 1 trang không chứa mốc cần tìm), 2 lấy được một phần (Rolex 1926–1945, IWC journal), 1 bị chống bot (TAG Heuer, không lách).
+- Bài học: `get_page_text` đôi khi chỉ lấy một khối của trang (nhất là trang nạp động như Rolex, IWC). Lần sau cho agent cuộn trang hoặc đọc theo từng phần (`read_page`) và báo rõ khi chỉ lấy được một đoạn.
+- Quy tắc giữ nguyên: agent không lách captcha hay chống bot; trang nào chặn thì ghi BLOCKED.

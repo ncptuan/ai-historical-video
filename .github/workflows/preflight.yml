@@ -23,7 +23,8 @@ on:
         default: false
 
 permissions:
-  contents: read
+  contents: write        # để thử đẩy nhánh tạm, giống các workflow giai đoạn
+  pull-requests: write
 
 defaults:
   run:
@@ -58,7 +59,6 @@ jobs:
           VBEE_TOKEN: ${{ secrets.VBEE_TOKEN }}
           VBEE_APP_ID: ${{ secrets.VBEE_APP_ID }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          GH_TOKEN: ${{ github.token }}
         run: |
           set +e
           bash working-space/tools/auto/preflight.sh 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
