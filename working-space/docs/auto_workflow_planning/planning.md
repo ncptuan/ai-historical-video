@@ -278,3 +278,4 @@ Chủ kênh muốn chạy **Sonnet 5.5, effort medium** (2026-12-19). Server kh�
 ## Cập nhật 2026-12-19: evidence làm lại vẫn 5 ảnh
 - Lần làm lại: 29 lượt, 238 s, $0.28. Claude chỉ mở lại các nguồn "chưa mở" (lời nhắc REDO tập trung vào đó), không dùng `web_shot.py`, bỏ bài swissinfo/Reuters vì "có bản quyền", dừng sớm. Mức Medium cộng với skill chỉ nêu nguyên tắc nên nó chọn việc ít nhất.
 - Sửa: bước có thể mang khoá `extra` trong `stages.json` (lời nhắc riêng, luôn gắn vào prompt, kể cả khi làm lại). Bước `evidence` có quy trình 6 bước bắt buộc (mọi claim phải có hàng evidence hoặc ghi "đã thử gì"; cắt từng câu của nguồn chính thức; chụp trang web bằng `web_shot.py`; tìm ảnh Commons ít nhất 2 từ khoá; mục `## Phủ claim`), và `max_turns` 120 (mặc định 60).
+- Chặn nhập sai: `stop_after` sai tên trước đây không dừng và chạy hết các bước (tốn quota); giờ báo lỗi ngay. `redo_step`, `mark_done`, `episode_id` đã được kiểm tra từ trước.

@@ -86,6 +86,12 @@ overlay_tools() {
 overlay_tools
 python3 $A/status.py start "$ST" --stage $STAGE --branch "$BRANCH" && push_status
 
+# stop_after sai tên thì vòng lặp sẽ không bao giờ dừng và chạy hết mọi bước (tốn quota): chặn từ đầu.
+if [ -n "${STOP_AFTER:-}" ]; then
+  valid_stop=$(python3 -c 'import json;print(" ".join(s["name"] for s in json.load(open("'$A'/stages.json"))["1"]["steps"]))')
+  case " $valid_stop " in *" $STOP_AFTER "*) ;; *) die "stop_after: không có bước '$STOP_AFTER'. Các bước: $valid_stop" ;; esac
+fi
+
 # Làm lại bước theo yêu cầu: đánh dấu chưa xong để vòng lặp bên dưới chạy lại. Chỉ bước nêu tên, không đụng bước khác.
 if [ -n "${REDO_STEPS:-}" ]; then
   valid=$(python3 -c 'import json;print(" ".join(s["name"] for s in json.load(open("'$A'/stages.json"))["1"]["steps"]))')
