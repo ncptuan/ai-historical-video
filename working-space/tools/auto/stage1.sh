@@ -19,6 +19,9 @@ STAGE=1
 summary() { echo "$*" | tee -a "${GITHUB_STEP_SUMMARY:-/dev/null}"; }
 die()     { summary "**Dừng:** $*"; exit 1; }
 
+# Commit của main mà workflow này đang chạy. Công cụ, skill và luật luôn lấy từ commit này (xem overlay_tools).
+MAIN_SHA=$(git rev-parse HEAD)
+
 # ---- 1. Chọn tập
 sel_args=()
 if [ "$DRY" = 1 ]; then
@@ -69,6 +72,17 @@ if git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null 2>&1; then
 else
   git checkout -q -b "$BRANCH" || die "không tạo được nhánh $BRANCH"
 fi
+# Nhánh giai đoạn có thể tạo từ một bản main CŨ. Phủ lại công cụ, skill, luật kênh từ bản main đang chạy để các sửa đổi mới có hiệu lực;
+# chỉ nội dung (nghiên cứu, kịch bản...) lấy từ nhánh. Các file phủ không bị commit (chỉ thêm đường dẫn nội dung).
+overlay_tools() {
+  local p keep=()
+  for p in .agents .claude CLAUDE.md working-space/tools working-space/rules working-space/docs/channel-spec.md; do
+    git cat-file -e "$MAIN_SHA:$p" 2>/dev/null && keep+=("$p")
+  done
+  git checkout "$MAIN_SHA" -- "${keep[@]}" || die "không phủ được công cụ từ main ($MAIN_SHA)"
+  git reset -q -- "${keep[@]}"   # bỏ khỏi index: chỉ để trên đĩa, không commit
+}
+overlay_tools
 python3 $A/status.py start "$ST" --stage $STAGE --branch "$BRANCH" && push_status
 
 # Làm lại bước theo yêu cầu: đánh dấu chưa xong để vòng lặp bên dưới chạy lại. Chỉ bước nêu tên, không đụng bước khác.
