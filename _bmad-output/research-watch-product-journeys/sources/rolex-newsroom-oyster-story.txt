@@ -1,0 +1,25 @@
+URL: https://newsroom.rolex.com/watches/oyster-story/oyster-story
+Fetched: 2026-12-19 via Claude in Chrome
+Status: PARTIAL (the page's main story body was only available as truncated fragments; get_page_text returned an unrelated "New Watches 2026" article block)
+---
+
+[screenshot, verbatim, lead paragraph of the OYSTER STORY feature]
+OYSTER STORY
+100 YEARS OF ACHIEVEMENTS
+In the beginning, there was the Oyster. A revolutionary waterproof case, the culmination of a century of watchmaking innovation. A watch that symbolizes modernity and human achievement. One hundred years after its creation, the Oyster continues its constant revolution.
+
+---
+
+[read_page, verbatim, truncated fragments of the feature body]
+"The invention of the Oyster in 1926 was a major breakthrough in watchmaking. This completely waterproof..." (TRUNCATED)
+"In 1926, Hans Wilsdorf presented his latest creation: the Oyster. A watch destined to completely tra..." (TRUNCATED)
+"From the original innovation – the Oyster case – a line of ..." (TRUNCATED)
+Image captions: "First Oyster, 1926"; "Oyster Story - Press release"; "Oyster Story - Brochure".
+
+---
+
+[get_page_text, verbatim, a different article block on the same page]
+NEW WATCHES 2026
+4/14/2026
+
+Materials science, dial-making artistry and horological performance: the watches presented this year enshrine technical excellence, immortalize dreams come true and shape the watchmaking emotions of tomorrow. Through these timepieces, the brand ushers in a new era of achievement and innovation, stamped with an even more exacting Superlative Chronometer certification symbolized, as ever, by the green seal.

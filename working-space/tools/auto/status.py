@@ -15,7 +15,8 @@ Bộ ngắt mạch:
 Dùng:
   status.py init FILE --episode PS-03 [--planning-file F]
   status.py show FILE
-  status.py start FILE --stage 1            đặt running, từ chối nếu blocked
+  status.py start FILE --stage 1 [--branch B]   đặt running (nhớ nhánh), từ chối nếu blocked
+  status.py get FILE --stage 1 --field branch   in một trường của giai đoạn
   status.py step-done FILE --stage 1 --step research
   status.py step-pending FILE --stage 1 --step research   (để dựng lại một bước)
   status.py is-done FILE --stage 1 --step research        mã 0 nếu đã xong, 1 nếu chưa
@@ -129,7 +130,7 @@ def can_run(st, s):
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("cmd", choices=["init", "show", "start", "step-done", "step-pending", "is-done",
-                                    "fail", "review", "finish", "can-run", "unblock"])
+                                    "fail", "review", "finish", "can-run", "unblock", "get"])
     ap.add_argument("file")
     ap.add_argument("--episode")
     ap.add_argument("--planning-file")
@@ -139,6 +140,7 @@ def main(argv=None):
     ap.add_argument("--message", default="")
     ap.add_argument("--branch")
     ap.add_argument("--pr")
+    ap.add_argument("--field")
     a = ap.parse_args(argv)
 
     if a.cmd == "init":
@@ -158,12 +160,18 @@ def main(argv=None):
             if not ok:
                 print(f"blocked: {stage(st, a.stage)['last_error']}", file=sys.stderr)
             return 0 if ok else EXIT_BLOCKED
+        if a.cmd == "get":
+            v = stage(st, a.stage).get(a.field or "state")
+            print("" if v is None else v)
+            return 0
         if a.cmd == "is-done":
             if not a.step:
                 ap.error("is-done cần --step")
             return 0 if is_done(st, a.stage, a.step) else 1
         if a.cmd == "start":
-            start(st, a.stage)
+            g = start(st, a.stage)
+            if a.branch:
+                g["branch"] = a.branch
         elif a.cmd in ("step-done", "step-pending"):
             if not a.step:
                 ap.error(f"{a.cmd} cần --step")

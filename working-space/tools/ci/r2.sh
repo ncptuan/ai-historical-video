@@ -14,6 +14,7 @@
 #   sh r2.sh pull <tiền_tố> <thư_mục_máy>   tải về
 #   sh r2.sh get <đường_dẫn_trên_R2> <file_máy>   tải về MỘT file
 #   sh r2.sh put <file_máy> <đường_dẫn_trên_R2>   tải lên MỘT file
+#   sh r2.sh exists <đường_dẫn_trên_R2>   mã 0 có, 1 không có, 2 lỗi
 #   sh r2.sh backup-episode <ID> [--go] [--with-parts]
 #       sao lưu một tập lên R2 theo cấu trúc: <ID>/evidence, <ID>/voice/chNN, <ID>/video/chNN, <ID>/publish.
 #       Mặc định chỉ HIỆN việc sẽ làm (dry-run). Thêm --go để tải lên thật.
@@ -67,6 +68,12 @@ case "$cmd" in
     [ $# -eq 2 ] || { echo "Dùng: r2.sh pull <tiền_tố> <thư_mục_máy>" >&2; exit 1; }
     # shellcheck disable=SC2086
     rclone copy $RC_OPTS "$B/$1" "$2" ;;
+  exists)
+    # mã 0 nếu có file, 1 nếu không có, 2 nếu lỗi mạng/khoá (để không nhầm "không có" với "không hỏi được")
+    [ $# -eq 1 ] || { echo "Dùng: r2.sh exists <đường_dẫn_trên_R2>" >&2; exit 2; }
+    d=$(dirname "$1"); f=$(basename "$1")
+    out=$(rclone lsf --files-only --include "$f" "$B/$d" 2>/dev/null) || { rc=$?; [ "$rc" = 3 ] && exit 1; exit 2; }
+    [ -n "$out" ] && exit 0 || exit 1 ;;
   get)
     [ $# -eq 2 ] || { echo "Dùng: r2.sh get <đường_dẫn_trên_R2> <file_máy>" >&2; exit 1; }
     mkdir -p "$(dirname "$2")"

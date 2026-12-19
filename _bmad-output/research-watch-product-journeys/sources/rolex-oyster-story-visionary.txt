@@ -1,0 +1,40 @@
+URL: https://www.rolex.com/oyster-story/visionary-undertaking
+Fetched: 2026-12-19 via Claude in Chrome
+Status: PARTIAL (the first two paragraphs of Chapter I were returned in full; the other sections and the carousel/sub-story bodies were only available as truncated accessibility-tree fragments)
+---
+
+[get_page_text, verbatim]
+The challenge of waterproofness
+
+In 1926, the invention of the Oyster marked a major breakthrough in watchmaking. This watch case, which would later give its name to a wristwatch, was made totally waterproof and dustproof thanks to a system of screwing down the bezel, case back and winding crown against the middle case.
+
+Hans Wilsdorf explained the choice of the name 'Oyster' for his waterproof watch as follows: "The fact that, like an oyster, it can remain an unlimited time under water without detriment to its parts, gave me the idea of christening it the 'Rolex Oyster', the name under which it has become famous throughout the world."
+
+The challenge of waterproofness
+Building an impenetrable defence
+Read the story
+The challenge of waterproofness
+A promise of reliability
+Read the story
+
+---
+
+[read_page, verbatim, truncated fragments]
+Hero: "The Oyster" / "A revolutionary watch" (chapter title)
+Chapter I - "The challenge of precision": "An ongoing scientific quest, chronometric precision became a necessity at the turn of the 20th centu"   (TRUNCATED)
+  "In 1910, a Rolex watch obtained a certificate for chronometric precision from the Official Watch Rat"   (TRUNCATED)
+Chapter I - "The challenge of energy": "With the introduction of the Perpetual rotor in 1931, Rolex freed wearers from the need to manually "   (TRUNCATED)
+  "By devising this self-winding system with a free rotor, Hans Wilsdorf overcame a third fundamental c"   (TRUNCATED)
+Chapter I - "The Oyster Perpetual" heritage: "It set the standard for the precise, reliable wristwatch. It became the archetype of the modern watc"   (TRUNCATED)
+  "Today, chronometric precision remains an ultimate goal. Today, the majority of watches are waterproo"   (TRUNCATED)
+  "Rolex has never ceased to innovate and push back the limits of what is considered possible in horolo"   (TRUNCATED)
+
+Timeline captions (slide alt text, full text as exposed):
+- "1926 – The first waterproof wristwatch by Rolex: the Oyster."
+- "“Like an oyster, it can remain an unlimited time under water without detriment to its parts.” Hans W..." (TRUNCATED)
+- "1927 – A front-page advert heralds the cross-channel feat of celebrated swimmer Mercedes Gleitze, ef..." (TRUNCATED)
+- "1927 – An advertisement for the Oyster in the Daily Mail stating: “The Rolex wrist watch: the world’s best by ..." (TRUNCATED)
+- "1931 – The Oyster Perpetual with a yellow gold case, featuring the Rolex Perpetual rotor."
+- "1964 – The Oyster was often displayed inside a fish tank or bowl to demonstrate its waterproof quali..." (TRUNCATED)
+- "1964 – Rolex “Swinging” advertisement highlighting the self-winding feature of the Rolex Datejust."
+- "Rolex Founder Hans Wilsdorf at his desk in Geneva, Switzerland."

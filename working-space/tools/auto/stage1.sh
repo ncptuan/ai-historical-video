@@ -1,0 +1,121 @@
+#!/usr/bin/env bash
+# Giai đoạn 1 (kịch bản): chọn tập, tạo nhánh, chạy từng bước, đẩy lên R2, mở PR.
+# Chạy trong workflow .github/workflows/stage-1-script.yml; cần khoá R2, GH_TOKEN, git đã có quyền đẩy.
+#
+# Biến môi trường:
+#   DRY_RUN=1       dùng bảng giả tests/auto/fixtures/dryrun_planning.md (tập PS-99), các bước AI ghi file giả,
+#                   trạng thái lưu ở R2 _dryrun/PS-99/, nhánh dryrun-ps-99/..., PR có tiền tố [DRY-RUN].
+#   PLANNING_FILE   bảng planning cần đọc (mặc định theo auto-workflow.config.json)
+#   EPISODE_ID      ép chạy một tập (bỏ qua ⏸ và kiểm tra nhánh đang mở)
+#   RUN_ID          mã lần chạy (mặc định $GITHUB_RUN_ID)
+set -uo pipefail
+cd "$(dirname "$0")/../../.."
+A=working-space/tools/auto
+DRY=${DRY_RUN:-0}
+RUN_ID=${RUN_ID:-${GITHUB_RUN_ID:-local}}
+STAGE=1
+summary() { echo "$*" | tee -a "${GITHUB_STEP_SUMMARY:-/dev/null}"; }
+die()     { summary "**Dừng:** $*"; exit 1; }
+
+# ---- 1. Chọn tập
+sel_args=()
+if [ "$DRY" = 1 ]; then
+  sel_args+=(--planning-file tests/auto/fixtures/dryrun_planning.md --episode PS-99)
+else
+  [ -n "${PLANNING_FILE:-}" ] && sel_args+=(--planning-file "$PLANNING_FILE")
+  if [ -n "${EPISODE_ID:-}" ]; then sel_args+=(--episode "$EPISODE_ID"); else sel_args+=(--check-open); fi
+fi
+sel=$(python3 $A/select_episode.py "${sel_args[@]}"); rc=$?
+case $rc in
+  0) ;;
+  3) die "không còn tập nào ở trạng thái ⬜ (hết tập hoặc đều ⏸). Thêm tập vào bảng hoặc chạy tay với episode_id." ;;
+  4) die "đang có nhánh giai đoạn mở dở: $sel. Merge hoặc đóng PR đó trước." ;;
+  *) die "chọn tập lỗi (mã $rc): $sel" ;;
+esac
+ID=$(printf '%s' "$sel" | python3 -c 'import json,sys; print(json.load(sys.stdin)["id"])')
+PLAN=$(printf '%s' "$sel" | python3 -c 'import json,sys; print(json.load(sys.stdin)["planning_file"])')
+TITLE=$(printf '%s' "$sel" | python3 -c 'import json,sys; print(json.load(sys.stdin)["title"])')
+SUFFIX=$(python3 -c 'import json;print(json.load(open("'$A'/stages.json"))["1"]["branch_suffix"])')
+DONE_STATUS=$(python3 -c 'import json;print(json.load(open("'$A'/stages.json"))["1"]["done_status"])')
+lower=$(printf '%s' "$ID" | tr 'A-Z' 'a-z')
+if [ "$DRY" = 1 ]; then BRANCH="dryrun-$lower/$SUFFIX"; PREFIX="_dryrun/$ID"; PRTAG="[DRY-RUN] "
+else BRANCH="$lower/$SUFFIX"; PREFIX="$ID"; PRTAG=""; fi
+summary "## Giai đoạn 1: $ID — $TITLE"
+summary "- nhánh \`$BRANCH\`, R2 \`$PREFIX/\`, DRY_RUN=$DRY"
+
+# ---- 2. Trạng thái trên R2 (phân biệt "chưa có" với "không hỏi được")
+ST="${RUNNER_TEMP:-/tmp}/status-$ID.json"
+sh working-space/tools/ci/r2.sh exists "$PREFIX/status.json"; ex=$?
+case $ex in
+  0) sh working-space/tools/ci/r2.sh get "$PREFIX/status.json" "$ST" >/dev/null 2>&1 || die "không tải được status.json" ;;
+  1) python3 $A/status.py init "$ST" --episode "$ID" --planning-file "$PLAN" ;;
+  *) die "không hỏi được R2 (lỗi mạng hoặc khoá). Không tạo status mới để tránh ghi đè." ;;
+esac
+push_status() { sh working-space/tools/ci/r2.sh put "$ST" "$PREFIX/status.json" >/dev/null 2>&1 || die "không ghi được status.json lên R2"; }
+python3 $A/status.py can-run "$ST" --stage $STAGE || die "giai đoạn 1 của $ID đang blocked (xem status.json). Gỡ bằng status.py unblock rồi chạy lại."
+
+# ---- 3. Nhánh. Nhánh đã có: chỉ chạy tiếp nếu đó đúng là nhánh dở dang của chính giai đoạn này (status ghi nhớ), không thì dừng.
+if git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null 2>&1; then
+  mine=$(python3 $A/status.py get "$ST" --stage $STAGE --field branch)
+  stt=$(python3 $A/status.py get "$ST" --stage $STAGE --field state)
+  if [ "$mine" = "$BRANCH" ] && [ "$stt" != awaiting_review ] && [ "$stt" != done ]; then
+    summary "- chạy tiếp trên nhánh dở dang \`$BRANCH\`"
+    git fetch -q --depth 50 origin "$BRANCH" && git checkout -q -B "$BRANCH" "origin/$BRANCH" || die "không lấy được nhánh $BRANCH"
+  else
+    die "nhánh $BRANCH đã tồn tại trên GitHub (trạng thái $stt). Merge hoặc xoá nó trước; workflow không ghi đè."
+  fi
+else
+  git checkout -q -b "$BRANCH" || die "không tạo được nhánh $BRANCH"
+fi
+python3 $A/status.py start "$ST" --stage $STAGE --branch "$BRANCH" && push_status
+
+# Lưu phần đã làm lên nhánh khi dừng giữa chừng, để chạy tiếp không mất file của các bước đã xong.
+git config user.name  "github-actions[bot]"
+git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+save_wip() {
+  git add -- "working-space/episodes/scenario/$ID" 2>/dev/null || true
+  git diff --cached --quiet || git commit -q -m "${PRTAG}$ID giai đoạn 1: dở dang (run $RUN_ID)"
+  git push -q origin "$BRANCH" 2>/dev/null || summary "(cảnh báo: không đẩy được phần dở dang lên $BRANCH)"
+}
+
+# ---- 4. Các bước AI, bỏ qua bước đã xong
+steps=$(python3 -c 'import json;print(" ".join(s["name"] for s in json.load(open("'$A'/stages.json"))["1"]["steps"]))')
+LOG="${RUNNER_TEMP:-/tmp}/stage1-$RUN_ID.log"
+: > "$LOG"
+for s in $steps; do
+  if python3 $A/status.py is-done "$ST" --stage $STAGE --step "$s"; then summary "- $s: đã xong từ trước, bỏ qua"; continue; fi
+  echo "== $s ==" >> "$LOG"
+  DRY_RUN=$DRY python3 $A/run_step.py --stage $STAGE --step "$s" --episode "$ID" >> "$LOG" 2>&1; src=$?
+  if [ $src -ne 0 ]; then
+    kind=other; grep -qiE 'quota|rate limit|usage limit' "$LOG" && kind=quota
+    grep -qiE 'unauthori[sz]ed|invalid.*token|authentication' "$LOG" && kind=auth
+    res=$(python3 $A/status.py fail "$ST" --stage $STAGE --kind "$kind" --message "bước $s mã $src: $(tail -c 300 "$LOG")")
+    push_status
+    sh working-space/tools/ci/r2.sh put "$LOG" "$PREFIX/logs/stage1-$RUN_ID.log" >/dev/null 2>&1 || true
+    save_wip
+    die "bước $s lỗi (mã $src, loại $kind, $res). Xem log trên R2 $PREFIX/logs/."
+  fi
+  python3 $A/status.py step-done "$ST" --stage $STAGE --step "$s" && push_status
+  summary "- $s: xong"
+done
+
+# ---- 5. Cập nhật cột Status trong bảng, commit, đẩy nhánh, mở PR
+python3 $A/set_status.py "$PLAN" "$ID" "$DONE_STATUS" || die "không đổi được cột Status của $ID trong $PLAN"
+git add -- "$PLAN" "working-space/episodes/scenario/$ID" 2>/dev/null || true
+if git diff --cached --quiet; then die "không có thay đổi nào để commit"; fi
+git commit -q -m "${PRTAG}$ID giai đoạn 1: kịch bản (run $RUN_ID)" || die "commit lỗi"
+git push -q origin "$BRANCH" || die "không đẩy được nhánh $BRANCH"
+
+body="Giai đoạn 1 (kịch bản) của **$ID — $TITLE**.
+
+- Merge PR này = duyệt kịch bản; giai đoạn 2 (video) bắt đầu sau đó.
+- Chưa ưng: sửa thẳng trên nhánh \`$BRANCH\`, hoặc viết \`owner-review.md\` (verdict: changes) rồi chạy workflow revise.
+- Quyết định tự chọn của Claude ở \`working-space/episodes/scenario/$ID/decision-log.md\`.
+- Log và trạng thái: R2 \`$PREFIX/\`.
+${PRTAG:+
+**Đây là chạy thử (DRY-RUN): file là file giả. Đóng PR và xoá nhánh, đừng merge.**}"
+url=$(gh pr create --base main --head "$BRANCH" --title "${PRTAG}$ID: kịch bản (giai đoạn 1)" --body "$body") || die "không tạo được PR (kiểm quyền tạo PR của Actions)"
+
+python3 $A/status.py review "$ST" --stage $STAGE --branch "$BRANCH" --pr "$url" && push_status
+sh working-space/tools/ci/r2.sh put "$LOG" "$PREFIX/logs/stage1-$RUN_ID.log" >/dev/null 2>&1 || true
+summary "**Xong.** PR: $url"

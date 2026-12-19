@@ -1,0 +1,32 @@
+URL: https://www.rolex.com/en-us/about-rolex/history/1926-1945
+Fetched: 2026-12-19 via Claude in Chrome
+Status: PARTIAL (article cards load as truncated text; the 1926 and 1927 article bodies were only available as ~100-character fragments in the page's accessibility tree; get_page_text returned only the 1935 Sir Malcolm Campbell block)
+---
+
+[get_page_text, verbatim]
+1935
+
+Sir Malcolm Campbell
+
+In the 1930s, Rolex and one of the fastest drivers in the world, Sir Malcolm Campbell, became united by the quest for speed. On 4 September 1935, at the wheel of Bluebird – and wearing a Rolex watch – this “king of speed” set a land speed record of over 300 miles per hour (approximately 485 km/h) at Bonneville Salt Flats in Utah. Sir Malcolm broke the world speed record nine times between 1924 and 1935, including five times at Daytona Beach in Florida.
+
+---
+
+[read_page, verbatim, truncated by the page's accessibility tree at ~100 characters]
+1926 - "The first waterproof wristwatch" heading. Body: "In 1926, the creation by Rolex of the first waterproof and dustproof wristwatch marked a major step "   (TRUNCATED)
+
+1927 - "Cross-Channel challenge" heading. Body: "It is one thing to claim a watch is waterproof. It is quite another to prove it. In 1927 a Rolex Oys"   (TRUNCATED)
+
+1927 - "The Testimonee concept". Body: "To celebrate the crossing of the channel, Rolex published a full-page ad on the front page of the pr"   (TRUNCATED)
+
+1931 - "Perpetual movement". Body: "In 1931, Rolex invented and patented the world's first self-winding mechanism with a Perpetual rotor"   (TRUNCATED)
+
+1933 - "Flying over Everest". Body: "The first expedition to fly over Everest was equipped with Rolex Oysters. The members of the crew we"   (TRUNCATED)
+
+1935 - "A living laboratory". Body: "Rolex recognized the formidable opportunity to test, fine tune and showcase the technical performanc"   (TRUNCATED)
+
+1935 - "A letter to Rolex". Body: "“I have now been using my Rolex Watch for a while, and it is keeping perfect time under somewhat str"   (TRUNCATED)
+
+1945 - "The first Datejust". Body: "The year 1945 saw the birth of the Datejust, the first self winding wrist chronometer to indicate th"   (TRUNCATED)
+
+Image alt text (not body): "The first waterproof wristwatch"; "cross channel challenge"; "The Testimonee concept"; "Daily Mail" (caption label).

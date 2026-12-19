@@ -1,0 +1,63 @@
+# Giai đoạn 1: chọn tập, chạy các bước kịch bản, mở PR. Chạy tay: Actions > stage-1-script > Run workflow.
+# dry_run=true: bảng giả (PS-99), file giả, không gọi Claude, không tốn token. Giai đoạn thật chưa nối Claude.
+# Lịch chạy hằng tuần sẽ thêm sau khi chạy giả ổn.
+name: stage-1-script
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Chạy thử với dữ liệu giả (không gọi Claude)"
+        type: boolean
+        default: true
+      planning_file:
+        description: "Bảng planning (để trống = theo auto-workflow.config.json)"
+        default: ""
+      episode_id:
+        description: "Ép chạy một tập, ví dụ PS-03 (để trống = tự chọn)"
+        default: ""
+
+permissions:
+  contents: write
+  pull-requests: write
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  stage1:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Cài công cụ (ffmpeg, rclone)
+        run: sh working-space/tools/ci/setup-env.sh system rclone
+
+      - name: Preflight
+        env:
+          STAGE: "1"
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: |
+          set +e
+          bash working-space/tools/auto/preflight.sh 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
+          exit "${PIPESTATUS[0]}"
+
+      - name: Giai đoạn 1
+        env:
+          DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+          PLANNING_FILE: ${{ inputs.planning_file }}
+          EPISODE_ID: ${{ inputs.episode_id }}
+          GH_TOKEN: ${{ github.token }}
+          AUTO_WORKFLOW: "1"
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: bash working-space/tools/auto/stage1.sh

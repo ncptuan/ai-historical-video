@@ -149,5 +149,37 @@ Tìm kiếm tìm ra địa chỉ chính xác của các trang hãng (Rolex `abou
 
 Hệ quả: Tudor, Vacheron (222) nâng lên `theo hãng`. Rolex Oyster 1926, IWC 598 chiếc, TAG 1985 vẫn **chưa kiểm**.
 
+## Vòng bằng chứng 2 (2026-12-19): ghi đè các dòng cũ khi có lệch
+
+File gốc nằm ở `sources/`. Chỉ mốc có trang đã mở mới tính; snippet không tính.
+
+**Audemars Piguet Royal Oak (PS-34)**
+- Giá 1972: **3.650 CHF** ở hai nơi: bài Sotheby's 22/4/2022 ("initially priced at 3,650 Swiss Francs… more expensive than a gold Patek Philippe dress watch and over ten times the cost of a Rolex Submariner") và lời Martin Wehrli trên AP Chronicles ("at a price of 3,650 Swiss francs"). Cùng trang AP ghi thêm "In 1972, the Royal Oak sold CHF 3,300" mà chưa giải thích. 3.740 (WatchProSite) và Antiquorum (404) chưa kiểm.
+- Bán: AP "sales reached 490 units as early as 1972"; bảng sản xuất 5402: 491 (1972), 543 (1973); Sotheby's "inaugural run of 1,000 pieces took three years". Sản xuất ≠ bán nên chưa mâu thuẫn rõ.
+- Genta: phác thảo "overnight", đêm 10–11/4/1970; nguồn gốc là cuộc phỏng vấn ghi âm Genta trả lời AP, AP tự ghi "recollections can become somewhat hazy". Nhãn: theo hãng.
+- Cảnh báo quy trình: hai agent từng mở hai trang Sotheby's khác nhau (một bài, một trang lô) và báo cáo mâu thuẫn; phải ghi đúng URL khi trích.
+
+**Apple Watch (PS-52)**
+- Phán quyết Tòa phúc thẩm Liên bang 24-1285: "Decided: March 19, 2026"; "On October 26, 2023, the Commission issued its final determination"; "limited exclusion order… barring importation"; kết "AFFIRMED". **Chắc chắn** (văn bản đã đọc).
+- Apple 10-K FY2025: Wearables, Home and Accessories 35.686 triệu USD (2025), 37.005 (2024), 39.845 (2023); Watch nằm trong nhóm này, không tách riêng. **Chắc chắn** về việc Apple không công bố riêng số Watch.
+- Strategy Analytics 30,7 triệu vs 21,1 triệu: chỉ có bản MacRumors; Business Wire 403; phương pháp chưa biết. FH 2019: chưa có số đơn vị (trang 404).
+
+**Swatch (PS-42)**
+- Swissinfo 2003: ra mắt ở Zurich 1/3/1983, 12 mẫu giá 39–50 CHF; "one million were sold within 12 months"; ≈3,5 triệu đến cuối 1984. **Sửa lại dòng cũ:** "mục tiêu 1 triệu" lấy từ Wikipedia không được Swissinfo xác nhận; Swissinfo nói đã bán 1 triệu trong 12 tháng. Nguồn khác (snippet): 1,1 triệu, hoặc 400.000 nửa năm đầu.
+- Báo cáo nửa năm 2022: câu "The phenomenal success of the MoonSwatch for the Swatch brand as well as Omega underscores the strength of the Group's…" (câu bị cắt). Không thấy "+50%" của Hayek trong trang đã đọc.
+
+**Seiko (PS-28)** (nguồn: Bảo tàng Seiko, trang Seiko, báo cáo IR 2025 — tất cả là nguồn hãng)
+- Astron: 25/12/1969, 450.000 yên (vỏ vàng 18K), "±0.2 seconds daily (monthly within ±5 seconds)" → dùng **±5 giây/tháng**, đừng nói "mỗi ngày". Bảo tàng Seiko: IEEE Milestone 2004 (Seiko Epson, nhóm Nakamura), JSME di sản cơ khí 7/8/2014; trang IEEE/JSME/Smithsonian chưa mở được.
+- Olympic 1964: Seiko "formally appointed as the official timer". Cùng bảo tàng viết phát triển đồng hồ bấm giờ quartz "had been underway since the Tokyo Olympic Games", nên "quartz ở Tokyo 1964" chưa chắc.
+- GS: 44GS "first Grand Seiko model manufactured by Daini Seikosha"; 45GS 36.000 vph. Năm 1967/1968 của hai mẫu này chưa nằm trong câu trích đã mở. **45KS (1968–1974, "last of the 36,000 A/h movements from Daini") và 56KS xuất hiện ở một trang sưu tầm; 44KS không tìm thấy.**
+- 2017: thông cáo 23/3/2017 "presenting Grand Seiko as an entirely separate brand". Credor 1974 và tách 2019: chỉ trang di sản Seiko Mỹ; niên biểu tập đoàn không ghi Credor.
+- King Seiko: 1961; thông cáo 25/1/2022: 5 mẫu, cảm hứng KSK 1965, Cal. 6R31 dự trữ 70 giờ.
+- Báo cáo IR Seiko 2025: chiến lược Global Brands từ 2017; "Grand Seiko has experienced a dramatic sales increase in overseas markets, especially the United States, during the past decade." Chưa có số tuyệt đối cho Grand Seiko, Astron hay Seiko 5 trong phần đã đọc.
+
+**Rolex và IWC (vòng 2, Chrome, đã đối chiếu file)**
+- **Rolex Oyster 1926: theo hãng, đã xác nhận.** Trang Oyster Story: "In 1926, the invention of the Oyster marked a major breakthrough in watchmaking"; chú thích mốc "1926 – The first waterproof wristwatch by Rolex: the Oyster." Trang lịch sử 1926–1945: "In 1926, the creation by Rolex of the first waterproof and dustproof wristwatch…" (bị cắt). Đây là lời hãng ("first" là danh hiệu của Rolex; trang tự nhắc 1922 Submarine ở bản tìm kiếm, chưa mở).
+- **Gleitze 1927:** chỉ có chú thích bị cắt "A front-page advert heralds the cross-channel feat of celebrated swimmer Mercedes Gleitze". Thân bài 1927 bị cắt ở "In 1927 a Rolex Oys". Rolex nạp trang động nên công cụ chỉ thấy khoảng 100 ký tự mỗi thân bài; cần cách chụp khác (script trong trang hoặc lưu tay).
+- **IWC Ingenieur SL: các trang IWC tự mâu thuẫn.** Trang 50 năm: "only 598 pieces were manufactured between 1976 and 1982". Thông cáo báo chí: "between 1976 and 1983 only 598 pieces were made". Trang specials/gerald-genta: "Only a little more than 1000 pieces were produced during the following years." Bài journal: nạp lười, **không thấy 598**. Hai bản kỷ niệm 2026 giới hạn 1.150 chiếc mỗi bản. → Kể là "theo hãng, con số lệch: 598 (1976–1982/83) hoặc hơn 1.000".
+
 ## Chưa mở được (báo cáo trung thực)
 rolex.com, tudorwatch.com, vacheron-constantin.com, iwc.com (một phần), watchtime.com, hypebeast.com, bloomberg.com, Business Wire, Smithsonian, FHS (Liên đoàn đồng hồ Thuỵ Sĩ), MoMA, Hodinkee (không thử). Mọi mốc dựa vào các trang này là `chưa kiểm chứng`.

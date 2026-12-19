@@ -1,0 +1,20 @@
+URL: https://www.iwc.com/us-en/journal/rightful-place-genta-ingenieur-1832
+Fetched: 2026-12-19 via Claude in Chrome
+Status: PARTIAL (cookie banner handled by clicking "Allow Technical Cookies" once; the article body is loaded lazily and only truncated fragments were exposed; get_page_text returned only a "World of Watches" teaser block; the production figure 598 was NOT seen on this page)
+---
+
+[header, verbatim from page heading and standfirst]
+A RIGHTFUL PLACE FOR THE INGENIEUR SL REF. 1832
+WATCH COLLECTOR TERRY RUSSELL SHARES HIS THOUGHTS ON THE LEGENDARY IWC INGENIEUR SL AUTOMATIC REF. 1832 FROM ...
+By Terry Russell
+
+---
+
+[read_page, verbatim, truncated fragments]
+"As an IWC collector, it has long frustrated me that the 1832 Ingenieur lived its short life as a mos..." (TRUNCATED)
+"Few watch companies can boast multiple industry icons at su..." (TRUNCATED)
+"For those models that came later, we must add the Ingenieur to the list. Released in 1955 to address..." (TRUNCATED)
+"The 1832 Ingenieur would be the first of several new steel watches in a new "SL" line intended to mo..." (TRUNCATED)
+"“[...] the 1832 "Jumbo" would become a sought-after model, greatly increasing in value, and defining y..." (TRUNCATED)
+Heading (hidden block): "THE "JUMBO" INGENIEUR AUTOMATIC 1832"
+Teaser (get_page_text): "IWC Calendars - Why Not Complicate Things? The brains behind the design & construction of IWC Schaffhausen watches discuss the new Portugieser Eternal Calendar, pushing boundaries & the unique IWC way of calendars."

@@ -1,0 +1,19 @@
+{
+  "_note": "Các bước của từng giai đoạn, theo thứ tự. skill là tên skill trong .claude/skills/. Giai đoạn 2, 3 sẽ điền khi nối Claude thật.",
+  "1": {
+    "branch_suffix": "stage-1-script",
+    "done_status": "✍️ có kịch bản",
+    "steps": [
+      {"name": "research",        "skill": "channel-slate-research"},
+      {"name": "research-review", "skill": "channel-slate-review"},
+      {"name": "evidence",        "skill": "channel-slate-evidence"},
+      {"name": "evidence-review", "skill": "channel-evidence-review"},
+      {"name": "outline",         "skill": "channel-script-planning"},
+      {"name": "outline-review",  "skill": "channel-script-planning-review"},
+      {"name": "write",           "skill": "channel-script-write"},
+      {"name": "viewer-review",   "skill": "channel-script-viewer-review"},
+      {"name": "honesty-check",   "skill": "channel-script-honesty-check"},
+      {"name": "apply-review",    "skill": "channel-script-apply-review"}
+    ]
+  }
+}
