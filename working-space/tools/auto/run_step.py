@@ -56,6 +56,8 @@ def build_prompt(episode, step):
         f"Script kiểm tra mà skill nhắc (check_*.py, `uv run ...`) sẽ do HỆ THỐNG chạy sau khi bạn xong: bạn KHÔNG cần chạy nó và đừng dừng việc vì nó. "
         f"Hãy làm trọn phần nội dung của bước. Đừng kết luận 'chưa xong' chỉ vì chưa chạy được script kiểm tra."
     )
+    if step.get("extra"):
+        text += "\n\n" + step["extra"]
     if os.environ.get("REDO") == "1":
         text += (
             "\n\nĐÂY LÀ LẦN LÀM LẠI bước này, vì kết quả lần trước còn thiếu. Việc đầu tiên: đọc kết quả lần trước, lấy danh sách các mục "

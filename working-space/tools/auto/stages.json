@@ -15,7 +15,9 @@
       },
       {
         "name": "evidence",
-        "skill": "channel-slate-evidence"
+        "skill": "channel-slate-evidence",
+        "max_turns": 120,
+        "extra": "QUY TRÌNH BẮT BUỘC cho bước evidence (làm theo thứ tự, không dừng sớm):\n1. Đọc file research, lập danh sách MỌI claim (c01…) và nguồn của từng claim.\n2. Nguồn chính thức (quyết định, phán quyết, hồ sơ): tải bằng fetch_source.py, rồi cắt TỪNG câu hoặc bảng mà một claim dựa vào thành ảnh PNG đọc được ở 9:16 (pdftotext để tìm trang, pdftoppm -r 200 -f N -l N để ra ảnh, cắt vùng cần). Không dừng ở một ảnh cho mỗi tài liệu.\n3. Nguồn là trang web đã mở được (báo, thông cáo, trang hãng): chạy `uv run working-space/tools/evidence/web_shot.py <url> <tên>.png --find \"<4–12 từ chép đúng>\"` để chụp câu mà claim dựa vào. Cắt một câu ngắn của bài có bản quyền được lưu ở rủi ro `trung bình` (skill cho phép); đó là trích dẫn, không phải ảnh của bài. Chỉ ảnh/hình minh hoạ có bản quyền mới bỏ.\n4. Mỗi người, nơi chốn, vật được claim nêu tên: tìm ảnh giấy phép tự do trên Wikimedia Commons (API commons.wikimedia.org/w/api.php qua curl hoặc WebSearch), thử ít nhất 2 từ khoá khác nhau trước khi ghi 'không có'.\n5. Cuối evidence.md thêm mục `## Phủ claim`: bảng mỗi claim một dòng, cột `hàng evidence` (id e..) HOẶC `đã thử` (nguồn, cách, kết quả). Claim nào không có cả hai thì chưa xong: quay lại làm. Chỉ dừng khi mọi claim có một trong hai.\n6. Mở lại ảnh đã lưu bằng Read để đọc câu pick trước khi ghi `đọc được ở 9:16` là `có`."
       },
       {
         "name": "evidence-review",

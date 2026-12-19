@@ -274,3 +274,7 @@ Chủ kênh muốn chạy **Sonnet 5.5, effort medium** (2026-12-19). Server kh�
 - **C.** `stages.json` cho phép thêm `pdftoppm`, `pdftocairo`, `bash /tmp/*`, `rm`, `sed`, `mv` (`rm -rf` vẫn cấm).
 - Chạy lại: `redo_step=evidence`, `stop_after=evidence`.
 - Lỗi preflight 7b lần đầu: trang example.com không còn chữ "Example Domain" trong thân trang (chỉ ở thẻ title), nên `--find` trả mã 3. Đã đổi sang câu "This domain is for use in documentation"; preflight giờ in 15 dòng lỗi cuối; `web_shot.py` tự cài Chromium của Playwright nếu không có Chrome.
+
+## Cập nhật 2026-12-19: evidence làm lại vẫn 5 ảnh
+- Lần làm lại: 29 lượt, 238 s, $0.28. Claude chỉ mở lại các nguồn "chưa mở" (lời nhắc REDO tập trung vào đó), không dùng `web_shot.py`, bỏ bài swissinfo/Reuters vì "có bản quyền", dừng sớm. Mức Medium cộng với skill chỉ nêu nguyên tắc nên nó chọn việc ít nhất.
+- Sửa: bước có thể mang khoá `extra` trong `stages.json` (lời nhắc riêng, luôn gắn vào prompt, kể cả khi làm lại). Bước `evidence` có quy trình 6 bước bắt buộc (mọi claim phải có hàng evidence hoặc ghi "đã thử gì"; cắt từng câu của nguồn chính thức; chụp trang web bằng `web_shot.py`; tìm ảnh Commons ít nhất 2 từ khoá; mục `## Phủ claim`), và `max_turns` 120 (mặc định 60).
