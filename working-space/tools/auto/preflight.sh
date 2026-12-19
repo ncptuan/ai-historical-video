@@ -72,7 +72,10 @@ fi
 # 7. Claude: một câu ngắn
 if [ "${CHECK_CLAUDE:-}" = 1 ]; then
   if has CLAUDE_CODE_OAUTH_TOKEN && command -v claude >/dev/null; then
-    out=$(timeout 120 claude -p "Trả lời đúng một từ: OK" --max-turns 1 2>&1); rc=$?
+    cfg=$(python3 -c 'import json;c=json.load(open("working-space/channel_planning/auto-workflow.config.json")).get("claude",{});print(c.get("model","claude-sonnet-5-5"),c.get("effort","medium"))')
+    CLAUDE_MODEL=${CLAUDE_MODEL:-${cfg% *}}; CLAUDE_EFFORT=${CLAUDE_EFFORT:-${cfg#* }}
+    out=$(timeout 120 claude -p "Trả lời đúng một từ: OK" --model "$CLAUDE_MODEL" --effort "$CLAUDE_EFFORT" --max-turns 1 2>&1); rc=$?
+    [ $rc -eq 0 ] && echo "     (model $CLAUDE_MODEL, effort $CLAUDE_EFFORT)"
     if [ $rc -eq 0 ]; then ok "Claude trả lời được"; else
       bad "Claude lỗi (mã $rc): $(printf '%s' "$out" | head -c 200)"
     fi

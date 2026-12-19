@@ -176,3 +176,16 @@ Gói Pro: hết quota thì dừng, không cố thử tiếp.
 - Đi tuần tự: 0 → 1 → 2 → 3 → 4 → 5 → 6 → 7. Giai đoạn 3 xong thì đường ống đã kiểm chứng mà chưa tốn token.
 - Rủi ro lớn nhất: bước căn từ và render trên runner (giai đoạn 5), và kích thước repo (giai đoạn 1). Nên chốt cả hai từ sớm.
 - Nếu chọn self-hosted runner trên Mac, nhiều việc ở giai đoạn 1 và 5 sẽ nhẹ đi, nhưng phải giữ Mac bật vào đêm thứ 2 và lúc bạn duyệt.
+
+
+## Cấu hình agent trên server (model, mức suy nghĩ)
+
+Chủ kênh muốn chạy **Sonnet 5.5, effort medium** (2026-12-19). Server không có "agent cấu hình sẵn" riêng: mỗi bước chạy là một lệnh `claude -p` (Claude Code dạng dòng lệnh), và model/effort đặt bằng cờ của lệnh đó.
+
+- `--model claude-sonnet-5-5` (dùng tên đầy đủ, không dùng bí danh `sonnet` vì bí danh trỏ tới "bản mới nhất" và có thể đổi dưới chân mình).
+- `--effort medium` (cờ có trong `claude --help` bản 2.1.126; mức: low, medium, high, xhigh, max).
+- Giới hạn: `--max-turns N` (preflight đã dùng được), `--max-budget-usd` (có trong help; chưa kiểm chứng có áp dụng khi đăng nhập bằng gói Pro).
+- Quyền công cụ: `--allowedTools` / `--disallowedTools` (chỉ cho phép đọc, ghi file, tìm web, git trong nhánh; chặn lệnh phá huỷ).
+- Một nơi duy nhất: `working-space/channel_planning/auto-workflow.config.json`, mục `claude.model` và `claude.effort`. Preflight đã đọc từ đó. Đổi model là sửa một dòng, không sửa workflow.
+- Luật cho agent: `CLAUDE.md` (mục `AUTO_WORKFLOW=1`) và các skill `channel-*` trong repo, đọc tự động vì workflow checkout repo.
+- Chưa kiểm chứng: preflight lần sau (có model/effort) sẽ cho biết tên model và cờ effort có được chấp nhận trên runner không.

@@ -2,5 +2,9 @@
   "_note": "Danh sách file planning mà luồng tự động đọc, theo thứ tự ưu tiên. Hết dòng ⬜ ở file đầu thì sang file sau. Thêm phrase_02 ở cuối khi tạo.",
   "planning_files": [
     "working-space/channel_planning/phrase_01_planning.md"
-  ]
+  ],
+  "claude": {
+    "model": "claude-sonnet-5-5",
+    "effort": "medium"
+  }
 }
