@@ -97,6 +97,9 @@ save_wip() {
 steps=$(python3 -c 'import json;print(" ".join(s["name"] for s in json.load(open("'$A'/stages.json"))["1"]["steps"]))')
 LOG="${RUNNER_TEMP:-/tmp}/stage1-$RUN_ID.log"
 : > "$LOG"
+# Luôn tải log lên R2 khi kết thúc, dù thành công, lỗi hay "không có gì mới".
+upload_log() { [ -s "$LOG" ] && sh working-space/tools/ci/r2.sh put "$LOG" "$PREFIX/logs/stage1-$RUN_ID.log" >/dev/null 2>&1; return 0; }
+trap upload_log EXIT
 PARTIAL=0
 for s in $steps; do
   if python3 $A/status.py is-done "$ST" --stage $STAGE --step "$s"; then summary "- $s: đã xong từ trước, bỏ qua"
@@ -117,6 +120,10 @@ for s in $steps; do
     fi
     python3 $A/status.py step-done "$ST" --stage $STAGE --step "$s" && push_status
     summary "- $s: xong ${res:+($res)}"
+    # Báo cáo của Claude cho bước này (để chủ kênh đọc ngay trong Summary, khỏi mở log trên R2)
+    if [ "$DRY" != 1 ] && [ -n "${GITHUB_STEP_SUMMARY:-}" ]; then
+      { echo "<details><summary>Báo cáo của Claude: $s</summary>"; echo; echo '```'; grep -v '^RESULT \|^PERMISSION_DENIALS ' "$OUT" | head -c 6000; echo '```'; echo "</details>"; } >> "$GITHUB_STEP_SUMMARY"
+    fi
     den=$(grep '^PERMISSION_DENIALS ' "$OUT" | tail -1); [ -n "$den" ] && summary "  - **Bị từ chối quyền:** ${den#PERMISSION_DENIALS }"
   fi
   if [ -n "${STOP_AFTER:-}" ] && [ "$s" = "$STOP_AFTER" ]; then PARTIAL=1; summary "- dừng sau bước $s theo yêu cầu (STOP_AFTER)"; break; fi
