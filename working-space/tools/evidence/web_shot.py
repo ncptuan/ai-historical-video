@@ -29,12 +29,19 @@ def norm(s):
 
 
 def launch(p):
-    for kw in ({"channel": "chrome"}, {"channel": "chromium"}, {}):
-        try:
-            return p.chromium.launch(headless=True, **kw)
-        except Exception:
-            continue
-    raise RuntimeError("không mở được trình duyệt (cần Google Chrome hoặc Chromium)")
+    errs = []
+    for attempt in range(2):
+        for kw in ({"channel": "chrome"}, {"channel": "chromium"}, {}):
+            try:
+                return p.chromium.launch(headless=True, **kw)
+            except Exception as e:
+                errs.append(f"{kw or 'bundled'}: {str(e).splitlines()[0]}")
+        if attempt == 0:
+            # không có Chrome sẵn: tải bản Chromium của Playwright rồi thử lại
+            import subprocess
+            subprocess.run([sys.executable, "-m", "playwright", "install", "chromium"],
+                           stdout=sys.stderr, stderr=sys.stderr, timeout=300)
+    raise RuntimeError("không mở được trình duyệt: " + " | ".join(errs))
 
 
 def main():

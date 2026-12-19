@@ -273,3 +273,4 @@ Chủ kênh muốn chạy **Sonnet 5.5, effort medium** (2026-12-19). Server kh�
 - **B.** Skill `channel-slate-evidence` có mục "Coverage": đi từng claim; nguồn chính thức thì cắt từng bảng/câu, trang web mở được thì chụp bằng web_shot, người/địa điểm tìm ảnh Commons, nguồn timeout thử lại một lần bằng đường khác trước khi ghi "thiếu".
 - **C.** `stages.json` cho phép thêm `pdftoppm`, `pdftocairo`, `bash /tmp/*`, `rm`, `sed`, `mv` (`rm -rf` vẫn cấm).
 - Chạy lại: `redo_step=evidence`, `stop_after=evidence`.
+- Lỗi preflight 7b lần đầu: trang example.com không còn chữ "Example Domain" trong thân trang (chỉ ở thẻ title), nên `--find` trả mã 3. Đã đổi sang câu "This domain is for use in documentation"; preflight giờ in 15 dòng lỗi cuối; `web_shot.py` tự cài Chromium của Playwright nếu không có Chrome.
