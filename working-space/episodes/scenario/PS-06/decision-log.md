@@ -19,3 +19,10 @@
 | Thông cáo Swatch 18.12.2019 vẫn không mở được | (a) dùng số "1 triệu, gấp đôi ETA" từ bản tóm tắt; (b) bỏ số, hạ c23 | (b) | swatchgroup.com timeout 3 lần; số này lệch với số COMCO (sản lượng), nên không dùng. |
 | Claim "Swatch vẫn phải cung assortiments" (báo chí) | (a) giữ chắc chắn; (b) ghi giới hạn | (b) | Quyết định 2020 chỉ xét bộ máy ETA, assortiments ngoài phạm vi; chưa mở thủ tục Nivarox 2022. |
 | Dòng "Trích dẫn tóm tắt ở c01, c06, c07, c25 ... mở lại [3]" | giữ | giữ | Còn đúng; thêm: c05, c08, c16–c19 đã thay nguyên văn từ [4][5][7]. |
+
+## Review research (channel-slate-review, 2026-12-19)
+
+| Vấn đề | Phương án | Đã chọn | Lý do |
+|---|---|---|---|
+| Thêm claim Nivarox (cam kết 5 năm đến 2018; 2022 chỉ Ban thư ký đóng thẩm tra) | (a) bỏ vì ngoài phạm vi 2013–2020; (b) thêm c35–c36 | (b) | Có số và trích gốc, giúp script không nói quá về assortiments sau 2020. |
+| Ô kiểm chứng của slate còn ghi "cần mở lệnh COMCO" | (a) giữ; (b) cập nhật | (b) | Đã mở đủ 3 quyết định. |
