@@ -66,6 +66,25 @@ def build_prompt(episode, step):
     return text
 
 
+def tool_errors(events):
+    """Các lệnh của Claude bị lỗi: 'lệnh -> đầu ra lỗi' (rút gọn), theo thứ tự xảy ra."""
+    cmds, res = {}, []
+    for e in events:
+        msg = e.get("message") or {}
+        for b in (msg.get("content") if isinstance(msg.get("content"), list) else []):
+            if not isinstance(b, dict):
+                continue
+            if b.get("type") == "tool_use":
+                inp = b.get("input") or {}
+                cmds[b.get("id")] = (inp.get("command") or inp.get("url") or inp.get("file_path") or inp.get("query") or str(inp))[:140]
+            elif b.get("type") == "tool_result" and b.get("is_error"):
+                c = b.get("content")
+                if isinstance(c, list):
+                    c = " ".join(x.get("text", "") for x in c if isinstance(x, dict))
+                res.append(f"{cmds.get(b.get('tool_use_id'), '?')} -> {str(c)[:200]}".replace("\n", " "))
+    return res
+
+
 def real_run(root, episode, step, stage):
     with open(os.path.join(HERE, "stages.json"), encoding="utf-8") as f:
         sj = json.load(f)
@@ -75,10 +94,11 @@ def real_run(root, episode, step, stage):
     cmd = ["claude", "-p", build_prompt(episode, step),
            "--model", cfg.get("model", "claude-sonnet-5-5"), "--effort", cfg.get("effort", "medium"),
            "--max-turns", str(step.get("max_turns", c["default_max_turns"])),
-           "--permission-mode", "acceptEdits", "--output-format", "json",
+           "--permission-mode", "acceptEdits", "--output-format", "stream-json", "--verbose",
            "--add-dir", *c.get("add_dirs", []), "--allowedTools", *c["allowed_tools"], "--disallowedTools", *c["disallowed_tools"]]
     env = {k: v for k, v in os.environ.items() if not STRIP_ENV.match(k)}
     env["AUTO_WORKFLOW"] = "1"
+    env.setdefault("UV_CACHE_DIR", "/tmp/uv-cache")   # uv ghi cache ngoài thư mục dự án sẽ bị hỏi quyền trong chế độ không giám sát
     t0 = time.time()
     try:
         p = subprocess.run(cmd, cwd=root, env=env, capture_output=True, text=True, timeout=step.get("timeout_s", 3000))
@@ -89,8 +109,21 @@ def real_run(root, episode, step, stage):
         return 1
     secs = int(time.time() - t0)
     turns, cost, is_err, text = 0, 0.0, rc != 0, (err or "")
-    try:
-        j = json.loads(out)
+    events, j = [], {}
+    for ln in (out or "").splitlines():
+        try:
+            e = json.loads(ln)
+        except ValueError:
+            continue
+        events.append(e)
+        if e.get("type") == "result":
+            j = e
+    tp = os.environ.get("TRANSCRIPT")
+    if tp:  # toàn bộ quá trình (từng lệnh và kết quả) để kiểm tra sau
+        with open(tp, "w", encoding="utf-8") as f:
+            for e in events:
+                f.write(json.dumps(e, ensure_ascii=False) + "\n")
+    if j:
         turns, cost = j.get("num_turns", 0), j.get("total_cost_usd", 0) or 0
         is_err = is_err or bool(j.get("is_error"))
         text = (j.get("result") or "") + "\n" + text
@@ -99,8 +132,10 @@ def real_run(root, episode, step, stage):
         if den:
             print("PERMISSION_DENIALS " + json.dumps(
                 [{"tool": d.get("tool_name"), "input": str(d.get("tool_input"))[:160]} for d in den], ensure_ascii=False)[:1500])
-    except (ValueError, TypeError):
+    else:
         text = (out or "") + "\n" + text
+    for line in tool_errors(events)[:8]:
+        print("TOOL_ERROR " + line)
     if is_err or rc != 0:
         kind = classify(text[-2000:])
         print(text[-1500:], file=sys.stderr)

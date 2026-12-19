@@ -107,8 +107,10 @@ for s in $steps; do
     OUT="${RUNNER_TEMP:-/tmp}/step-$s.out"
     echo "== $s ==" >> "$LOG"
     redo=0; case ",${REDO_STEPS:-}," in *",$s,"*) redo=1 ;; esac
+    export TRANSCRIPT="${RUNNER_TEMP:-/tmp}/transcript-$s.jsonl"
     DRY_RUN=$DRY REDO=$redo python3 $A/run_step.py --stage $STAGE --step "$s" --episode "$ID" > "$OUT" 2>&1; src=$?
     cat "$OUT" >> "$LOG"
+    [ -s "$TRANSCRIPT" ] && sh working-space/tools/ci/r2.sh put "$TRANSCRIPT" "$PREFIX/logs/transcript-$s-$RUN_ID.jsonl" >/dev/null 2>&1
     res=$(grep '^RESULT ' "$OUT" | tail -1)
     if [ $src -ne 0 ]; then
       kind=$(printf '%s' "$res" | sed -n 's/.*kind=\([a-z]*\).*/\1/p'); kind=${kind:-other}
@@ -122,8 +124,10 @@ for s in $steps; do
     summary "- $s: xong ${res:+($res)}"
     # Báo cáo của Claude cho bước này (để chủ kênh đọc ngay trong Summary, khỏi mở log trên R2)
     if [ "$DRY" != 1 ] && [ -n "${GITHUB_STEP_SUMMARY:-}" ]; then
-      { echo "<details><summary>Báo cáo của Claude: $s</summary>"; echo; echo '```'; grep -v '^RESULT \|^PERMISSION_DENIALS ' "$OUT" | head -c 6000; echo '```'; echo "</details>"; } >> "$GITHUB_STEP_SUMMARY"
+      { echo "<details><summary>Báo cáo của Claude: $s</summary>"; echo; echo '```'; grep -v '^RESULT \|^PERMISSION_DENIALS \|^TOOL_ERROR ' "$OUT" | head -c 6000; echo '```'; echo "</details>"; } >> "$GITHUB_STEP_SUMMARY"
     fi
+    errs=$(grep '^TOOL_ERROR ' "$OUT" | head -8)
+    if [ -n "$errs" ]; then { echo "<details><summary>Lệnh của Claude bị lỗi ($s)</summary>"; echo; echo '```'; echo "${errs//TOOL_ERROR /}"; echo '```'; echo "</details>"; } | tee -a "${GITHUB_STEP_SUMMARY:-/dev/null}" >/dev/null; fi
     den=$(grep '^PERMISSION_DENIALS ' "$OUT" | tail -1); [ -n "$den" ] && summary "  - **Bị từ chối quyền:** ${den#PERMISSION_DENIALS }"
   fi
   if [ -n "${STOP_AFTER:-}" ] && [ "$s" = "$STOP_AFTER" ]; then PARTIAL=1; summary "- dừng sau bước $s theo yêu cầu (STOP_AFTER)"; break; fi
