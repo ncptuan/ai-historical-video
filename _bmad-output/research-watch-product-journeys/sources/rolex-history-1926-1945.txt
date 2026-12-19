@@ -1,0 +1,9 @@
+URL: https://www.rolex.com/en-us/about-rolex/history/1926-1945
+Fetched: 2026-12-19 via Claude in Chrome
+Status: PARTIAL (get_page_text returned only the main article element; the page title was "Rolex History - 1926-1945 | Rolex® (US)")
+---
+1935
+
+Sir Malcolm Campbell
+
+In the 1930s, Rolex and one of the fastest drivers in the world, Sir Malcolm Campbell, became united by the quest for speed. On 4 September 1935, at the wheel of Bluebird – and wearing a Rolex watch – this “king of speed” set a land speed record of over 300 miles per hour (approximately 485 km/h) at Bonneville Salt Flats in Utah. Sir Malcolm broke the world speed record nine times between 1924 and 1935, including five times at Daytona Beach in Florida.

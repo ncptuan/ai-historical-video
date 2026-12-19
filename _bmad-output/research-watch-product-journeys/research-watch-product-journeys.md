@@ -98,7 +98,7 @@ Mỗi hãng: các mốc sản phẩm, bằng chứng thành công, cờ.
 
 **Cartier (PS-35)**: Santos: Sotheby's 1904, Wikipedia cũng ghi 1911 ở một chỗ. Tank: thiết kế 1917, "giới thiệu 1918", sản xuất 1919 [wiki]. Câu chuyện xe tăng Renault là lời hãng lặp lại. Pasha 1985 chỉ trong danh sách Genta. Santos 2018 không tìm thấy.
 
-**Tudor (PS-38)**: nhãn hiệu 1926; Oyster Prince Submariner 1954; Hải quân Pháp từ 1956 (Outlook India), chính thức 1961; US Navy 1964 [wiki]. Rút khỏi Mỹ "đầu những năm 2000" (2004 chỉ snippet), trở lại 2013 (A Blog to Watch). Black Bay 2012 "bán chạy" (SJX 2012), không có số.
+**Tudor (PS-38)** — *cập nhật 2026-12-18:* đã đọc được PDF lịch sử do Tudor phát (media.tudorwatch.com, `T25-Tudor-History_en.pdf`, trích chữ bằng pdftotext). Theo hãng: nhãn hiệu đăng ký 1926 cho Hans Wilsdorf; Oyster Prince Submariner đầu tiên 1954; cung cấp cho Hải quân Pháp (nhà cung cấp chính thức) từ thập niên 1950 đến giữa thập niên 1980; cũng trang bị Submariner cho Hải quân Mỹ; Black Bay và Pelagos 2012. **PDF không nói gì về chuyện rút khỏi hoặc trở lại thị trường Mỹ**, nên mốc 2004/2013 vẫn chỉ có nguồn ngoài. Đây là nguồn hãng ('theo hãng'), chưa độc lập. Các ý dưới là kết quả lần kiểm đầu: nhãn hiệu 1926; Oyster Prince Submariner 1954; Hải quân Pháp từ 1956 (Outlook India), chính thức 1961; US Navy 1964 [wiki]. Rút khỏi Mỹ "đầu những năm 2000" (2004 chỉ snippet), trở lại 2013 (A Blog to Watch). Black Bay 2012 "bán chạy" (SJX 2012), không có số.
 
 **Timex (PS-41)**: Swayze từ 1956 (Wikipedia). Tên Timex: lệch (1941 vs 1944 vs 1950). Ironman 1986. **Thị phần Mỹ lệch:** 1/3 năm 1962 (Time and Tide) vs gần một nửa cuối thập niên 1960 (Funding Universe). Không có số liệu chính phủ.
 
@@ -128,6 +128,9 @@ Mỗi hãng: các mốc sản phẩm, bằng chứng thành công, cờ.
 **Rolex (PS-31)**: Oyster 1926 chưa kiểm (rolex.com 403; Sotheby's chỉ snippet). Perpetual 1931, Datejust 1945, Submariner 1953 [wiki]; GMT-Master lệch 1954/1955 ngay trong Wikipedia; Daytona 1963 không tìm thấy. **≈1,24 triệu chiếc 2023, 1,176 triệu 2024 (LuxeConsult/Morgan Stanley qua Wikipedia, chưa mở).** Gleitze bơi eo biển 7/10/1927 [wiki].
 
 **Apple Watch (PS-52)**: công bố 9/9/2014, giao hàng từ 24/4/2015 (Apple Newsroom). Strategy Analytics: ≈30,7 triệu chiếc 2019 vs ngành đồng hồ Thuỵ Sĩ ≈21,1 triệu (MacRumors trích; **ước tính**, Apple không công bố). 21,1 triệu của Strategy khác số xuất khẩu FH, chưa kiểm FH. ITC: kết luận 26/10/2023 (không phải 12/2023), Tòa phúc thẩm Liên bang 19/3/2026 giữ nguyên (CAFC 24-1285). Kênh: đồng hồ thông minh có nằm trong phạm vi "chỉ đồng hồ" (R1.3) không là quyết định của chủ kênh.
+
+## Lần thử lại các trang hãng bị chặn (2026-12-18)
+Tìm kiếm tìm ra địa chỉ chính xác của các trang hãng (Rolex `about-rolex/history/1926-1945` và `behind-the-crown/mastering-waterproofness`; Tudor `inside-tudor/history/...`; Vacheron `maison/timeline.html`; IWC `journal/rightful-place-genta-ingenieur-1832`). Mở thử: **HTTP 403 ở cả 11 trang HTML** (Rolex, Tudor, Vacheron, IWC, TAG Heuer). Công cụ đọc web từ chối truy cập archive.org, nên không dùng được bản lưu. Chỉ **PDF của Tudor** tải và đọc được (xem trên). Phần tóm tắt từ công cụ tìm kiếm (ví dụ "IWC nói 598 chiếc, nhưng một trang IWC khác nói hơn 1000 chiếc") **không tính là đã mở trang**, nhưng là manh mối đáng kiểm: hai trang chính của IWC có thể tự mâu thuẫn về số lượng Ingenieur SL.
 
 ## Chưa mở được (báo cáo trung thực)
 rolex.com, tudorwatch.com, vacheron-constantin.com, iwc.com (một phần), watchtime.com, hypebeast.com, bloomberg.com, Business Wire, Smithsonian, FHS (Liên đoàn đồng hồ Thuỵ Sĩ), MoMA, Hodinkee (không thử). Mọi mốc dựa vào các trang này là `chưa kiểm chứng`.

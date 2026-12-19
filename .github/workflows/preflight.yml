@@ -1,0 +1,65 @@
+# Kiểm tra trước khi chạy một giai đoạn. Không tốn token Claude (trừ khi bật check_claude, rất ít).
+# Chạy tay: tab Actions > preflight > Run workflow.
+name: preflight
+
+on:
+  workflow_dispatch:
+    inputs:
+      stage:
+        description: "Giai đoạn kiểm (1, 2, 3)"
+        default: "1"
+        type: choice
+        options: ["1", "2", "3"]
+      episode_id:
+        description: "ID tập (bắt buộc với giai đoạn 2, 3)"
+        default: ""
+      check_vbee:
+        description: "Gọi Vbee thật với 10 ký tự"
+        type: boolean
+        default: false
+      check_claude:
+        description: "Gọi Claude một câu ngắn"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Cài công cụ (ffmpeg, rclone)
+        run: sh working-space/tools/ci/setup-env.sh system rclone
+
+      - name: Cài Claude Code (chỉ khi cần kiểm Claude)
+        if: ${{ inputs.check_claude }}
+        run: npm install -g @anthropic-ai/claude-code
+
+      - name: Preflight
+        env:
+          STAGE: ${{ inputs.stage }}
+          EPISODE: ${{ inputs.episode_id }}
+          CHECK_VBEE: ${{ inputs.check_vbee && '1' || '' }}
+          CHECK_CLAUDE: ${{ inputs.check_claude && '1' || '' }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+          VBEE_TOKEN: ${{ secrets.VBEE_TOKEN }}
+          VBEE_APP_ID: ${{ secrets.VBEE_APP_ID }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set +e
+          bash working-space/tools/auto/preflight.sh 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
+          exit "${PIPESTATUS[0]}"

@@ -1,0 +1,111 @@
+#!/usr/bin/env bash
+# Kiểm tra trước khi chạy một giai đoạn, KHÔNG tốn token Claude (trừ khi bật CHECK_CLAUDE=1, tốn rất ít).
+# Gặp mục lỗi thì dừng toàn bộ (mã thoát 1). Mục bỏ qua được in rõ là "bỏ qua".
+#
+# Biến môi trường:
+#   STAGE            1|2|3 (mặc định 1). Giai đoạn 2, 3 kiểm thêm file của giai đoạn trước.
+#   EPISODE          ID tập (cần cho giai đoạn 2, 3).
+#   CHECK_VBEE=1     gọi Vbee async với 10 ký tự (cần VBEE_TOKEN, VBEE_APP_ID). Bắt buộc ở giai đoạn 2.
+#   CHECK_CLAUDE=1   gọi Claude một câu ngắn để phát hiện hết quota / sai token (cần CLAUDE_CODE_OAUTH_TOKEN).
+#   MIN_FREE_GB      dung lượng đĩa trống tối thiểu (mặc định 6).
+#   R2_*             khoá R2, xem working-space/tools/ci/r2.sh.
+# Không in khoá ra log.
+set -u
+cd "$(dirname "$0")/../../.."
+STAGE=${STAGE:-1}
+MIN_FREE_GB=${MIN_FREE_GB:-6}
+fail=0
+ok()   { echo "ok   $*"; }
+bad()  { echo "LỖI $*"; fail=1; }
+skip() { echo "bỏ qua $*"; }
+has()  { eval "[ -n \"\${$1:-}\" ]"; }
+
+echo "== Preflight giai đoạn $STAGE ${EPISODE:+(tập $EPISODE)} =="
+
+# 1. Công cụ
+for c in git python3 node ffmpeg ffprobe rclone; do
+  command -v "$c" >/dev/null && ok "có $c" || { [ "$c" = node ] && [ "$STAGE" = 1 ] && skip "node (không cần ở giai đoạn 1)" || bad "thiếu $c"; }
+done
+
+# 2. Đĩa trống
+free_gb=$(df -Pk . | awk 'NR==2{printf "%d", $4/1024/1024}')
+[ "$free_gb" -ge "$MIN_FREE_GB" ] && ok "đĩa trống ${free_gb} GB" || bad "đĩa trống ${free_gb} GB, cần >= ${MIN_FREE_GB} GB"
+
+# 3. Secret có mặt (chỉ kiểm có hay không, không in giá trị)
+for v in R2_ACCOUNT_ID R2_ACCESS_KEY_ID R2_SECRET_ACCESS_KEY R2_BUCKET; do
+  has "$v" && ok "có $v" || bad "thiếu $v"
+done
+
+# 4. R2 ghi, đọc lại, xoá
+if has R2_ACCOUNT_ID && has R2_ACCESS_KEY_ID && has R2_SECRET_ACCESS_KEY && has R2_BUCKET && command -v rclone >/dev/null; then
+  if sh working-space/tools/ci/r2.sh check >/dev/null 2>&1; then ok "R2 ghi/đọc/xoá được"; else bad "R2 không ghi/đọc được (chạy: sh working-space/tools/ci/r2.sh check)"; fi
+fi
+
+# 5. Quyền tạo PR (chỉ khi chạy trên GitHub)
+if [ -n "${GITHUB_ACTIONS:-}" ]; then
+  if command -v gh >/dev/null && has GH_TOKEN; then
+    can=$(gh api "repos/$GITHUB_REPOSITORY" --jq '.permissions.push' 2>/dev/null || echo "?")
+    [ "$can" = true ] && ok "token có quyền push" || bad "token không có quyền push (kiểm permissions: trong workflow)"
+  else
+    skip "kiểm quyền PR (thiếu gh hoặc GH_TOKEN)"
+  fi
+fi
+
+# 6. Vbee: 10 ký tự, async, có giới hạn thời gian
+if [ "$STAGE" = 2 ] || [ "${CHECK_VBEE:-}" = 1 ]; then
+  if has VBEE_TOKEN && has VBEE_APP_ID; then
+    tmp=$(mktemp -d)
+    if timeout 240 python3 working-space/tools/voice/vbee_tts.py "Xin chào bạn" --mode async --out "$tmp/t.mp3" >/dev/null 2>&1 && [ -s "$tmp/t.mp3" ]; then
+      ok "Vbee async tạo được giọng"
+    else
+      bad "Vbee async lỗi hoặc quá 240 giây (token/app id sai, hết gói, hoặc dịch vụ chậm)"
+    fi
+    rm -rf "$tmp"
+  else
+    [ "$STAGE" = 2 ] && bad "thiếu VBEE_TOKEN/VBEE_APP_ID (bắt buộc ở giai đoạn 2)" || skip "Vbee (thiếu VBEE_TOKEN/VBEE_APP_ID)"
+  fi
+else
+  skip "Vbee (không phải giai đoạn 2, CHECK_VBEE chưa bật)"
+fi
+
+# 7. Claude: một câu ngắn
+if [ "${CHECK_CLAUDE:-}" = 1 ]; then
+  if has CLAUDE_CODE_OAUTH_TOKEN && command -v claude >/dev/null; then
+    out=$(timeout 120 claude -p "Trả lời đúng một từ: OK" --max-turns 1 2>&1); rc=$?
+    if [ $rc -eq 0 ]; then ok "Claude trả lời được"; else
+      bad "Claude lỗi (mã $rc): $(printf '%s' "$out" | head -c 200)"
+    fi
+  else
+    bad "CHECK_CLAUDE=1 nhưng thiếu CLAUDE_CODE_OAUTH_TOKEN hoặc lệnh claude"
+  fi
+else
+  skip "Claude (CHECK_CLAUDE chưa bật)"
+fi
+
+# 8. File của giai đoạn trước (theo status.json trên R2)
+if [ "$STAGE" != 1 ]; then
+  if [ -z "${EPISODE:-}" ]; then bad "giai đoạn $STAGE cần EPISODE"
+  elif [ "$fail" = 0 ]; then
+    tmp=$(mktemp -d)
+    if sh working-space/tools/ci/r2.sh get "$EPISODE/status.json" "$tmp/status.json" >/dev/null 2>&1; then
+      prev=$((STAGE-1))
+      python3 - "$tmp/status.json" "$prev" "$STAGE" <<'PY' || fail=1
+import json, sys
+st = json.load(open(sys.argv[1]))["stages"]
+prev, cur = sys.argv[2], sys.argv[3]
+if st[prev]["state"] != "done":
+    print(f"LỖI giai đoạn {prev} chưa xong (trạng thái: {st[prev]['state']})"); sys.exit(1)
+if st[cur]["state"] == "blocked":
+    print(f"LỖI giai đoạn {cur} đang blocked: {st[cur]['last_error']}"); sys.exit(1)
+print(f"ok   giai đoạn {prev} đã xong, giai đoạn {cur} chạy được")
+PY
+    else
+      bad "không tải được $EPISODE/status.json từ R2"
+    fi
+    rm -rf "$tmp"
+  fi
+fi
+
+echo
+[ "$fail" = 0 ] && echo "PREFLIGHT ĐẠT" || echo "PREFLIGHT KHÔNG ĐẠT"
+exit "$fail"

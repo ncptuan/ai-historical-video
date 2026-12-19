@@ -116,12 +116,32 @@ Căn từ PS-02 chương 02 (37 câu, 163,3 giây âm thanh) bằng `faster-whis
 - Giới hạn của phép thử: chỉ một chương, giọng đọc từng câu (đường `transcribe_words.py`), và so sánh với kết quả Mac chứ không phải đáp án chuẩn. Đường `align_longtake.py` (giọng đọc một lượt của ElevenLabs) chưa thử, nhưng luồng tự động dùng Vbee từng câu nên ít ảnh hưởng.
 - Lần chạy 2 lỗi do `av` không ghim; sau khi ghim `av==18.1.1` thì chạy được.
 
-## Thử nghiệm render trên Linux (chuẩn bị, chưa chạy)
+## Kết quả `render-test` trên Linux (2026-12-18): đạt về chất lượng, chậm hơn Mac khoảng 9 lần
 
-- Workflow tạm [render-test.yml](../../../.github/workflows/render-test.yml): cài môi trường, tải `voice.mp3` PS-02 chương 01 từ R2, xuất ảnh kiểm tra (`build_part.py ... --stills 5,20,40`) và render cả đoạn 1, rồi đưa khung hình và video đoạn lên mục Artifacts.
-- Số đo tham chiếu trên Mac (11 lõi, cùng dữ liệu, chạy trong thư mục tạm, không đụng file của bạn): xuất 3 ảnh mất 2 giây; render cả đoạn 1 (49,7 giây video) mất 30 giây, tổng thời gian CPU khoảng 150 giây; loudness -14 LUFS; video đoạn 10,6 MB.
-- Cách so sánh: tải artifact về, so ảnh bằng [compare_images.py](../../tools/ci/compare_images.py) (độ lệch trung bình, % điểm ảnh lệch, ảnh lệch khuếch đại). Ảnh Mac nằm trong thư mục tạm của phiên làm việc này.
-- Thêm `get` và `put` (một file) vào `r2.sh`.
+Render đoạn 1 của PS-02 chương 01 (49,7 giây video, 1.080x1.920, 30 khung hình/giây) trên runner Linux 2 lõi, RAM 7 GB. So với bản render trên Mac của cùng dữ liệu (Mac chạy trong thư mục tạm, không đụng file của chủ kênh).
+
+| Mục | Mac (11 lõi) | Linux (2 lõi) |
+|---|---|---|
+| Cài môi trường | | 53 giây |
+| Xuất 3 ảnh kiểm tra | 2 giây | 2 giây |
+| Render cả đoạn (hình, tiếng, ghép) | 30 giây | **264 giây** (gấp khoảng 8,8 lần) |
+| Số khung hình / thời lượng | 1.491 / 49,70 giây | 1.491 / 49,70 giây |
+| Âm lượng | -14,0 LUFS, đỉnh -5,2 dBFS | -14,0 LUFS, đỉnh -5,2 dBFS |
+| Dung lượng video đoạn | 10,6 MB | 11,3 MB |
+| Tổng thời gian job | | 5 phút 34 giây (cả lượt 5 phút 42 giây) |
+
+So sánh hình:
+- Ảnh kiểm tra (3 ảnh): độ lệch trung bình khoảng 1/255; chỉ 0,4–0,7% điểm ảnh lệch hơn 16 mức và 0,07–0,27% lệch hơn 48 mức. Ảnh lệch khuếch đại cho thấy sai khác chỉ nằm ở **viền chữ** (làm mượt cạnh chữ khác nhau giữa hai trình duyệt), bố cục, font, ảnh evidence và nét mực đều đúng chỗ. Xem trực quan ảnh Linux: chữ tiếng Việt viết tay, tài liệu, nét gạch, mũi tên đúng.
+- Khung hình lấy từ video (giây 8, 25, 45): độ lệch trung bình 1,2–2,2/255. Khung ở giây 8 lệch nhiều hơn (2,3% điểm ảnh lệch hơn 16), có thể do chuyển động camera hay nét mực lệch một khung; chưa xem kỹ.
+- Âm thanh: RMS của phần khác biệt chỉ bằng khoảng 0,45% RMS tín hiệu (khoảng -47 dB). Gần như giống hệt.
+
+Kết luận: **chất lượng chấp nhận được**, runner Linux dùng được cho render. Cái giá là thời gian:
+- Khoảng 5,3 giây render cho mỗi giây video. PS-02 có khoảng 8 phút video (3 chương), render mất khoảng 44 phút, cộng căn từ khoảng 25 phút, cộng cài và các bước khác: giai đoạn video khoảng 1 đến 1,5 giờ. Nằm dưới giới hạn 6 giờ mỗi job; tiền runner khoảng $0,006 mỗi phút (khoảng $0,5 mỗi tuần), nằm trong khoản miễn phí hàng tháng.
+- Có thể rút ngắn bằng cách chia các đoạn (seg) thành nhiều job chạy song song, nhưng chưa cần.
+
+Chưa thử:
+- Các phần render khác: video giới thiệu và kết (`build_module`, `build_side`), thumbnail (`build_thumbnail.py`), ghép video dài và short (`channel-publish-*`, dùng ffmpeg, cả bộ lọc `geq` của `pillarbox.sh`). Sẽ thử trong giai đoạn 3 của luồng.
+- Một đoạn dài hơn, hoặc nhiều đoạn liên tiếp (chạy lâu có gặp vấn đề bộ nhớ hay đĩa không; runner chỉ còn khoảng 9,9 GB trống).
 
 ## Việc cần làm tiếp
 

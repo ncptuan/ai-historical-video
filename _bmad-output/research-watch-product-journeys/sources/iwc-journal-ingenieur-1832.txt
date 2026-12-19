@@ -1,0 +1,11 @@
+URL: https://www.iwc.com/us-en/journal/rightful-place-genta-ingenieur-1832
+Fetched: 2026-12-19 via Claude in Chrome
+Status: PARTIAL (page title "IWC JOURNAL: Rightful Place for Genta's Ingenieur SL Ref. 1832 | IWC Schaffhausen" loaded, but get_page_text returned only an unrelated promo block from the article element; the article body about Ingenieur SL Ref. 1832 was not extracted)
+---
+WORLD OF WATCHES
+
+IWC Calendars - Why Not Complicate Things?
+
+The brains behind the design & construction of IWC Schaffhausen watches discuss the new Portugieser Eternal Calendar, pushing boundaries & the unique IWC way of calendars.
+
+DISCOVER MORE
