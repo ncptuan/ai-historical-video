@@ -74,7 +74,7 @@ python3 $A/status.py start "$ST" --stage $STAGE --branch "$BRANCH" && push_statu
 git config user.name  "github-actions[bot]"
 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 save_wip() {
-  git add -- "working-space/channel_planning" "working-space/episodes/scenario/$ID" 2>/dev/null || true
+  git add -- "working-space/channel_planning" "working-space/episodes/scenario/$ID" "working-space/episodes/evidences/$ID" 2>/dev/null || true
   git diff --cached --quiet || git commit -q -m "${PRTAG}$ID giai đoạn 1: dở dang (run $RUN_ID)"
   git push -q origin "$BRANCH" 2>/dev/null || summary "(cảnh báo: không đẩy được phần dở dang lên $BRANCH)"
 }
@@ -108,7 +108,7 @@ done
 
 # ---- 5. Cập nhật cột Status trong bảng, commit, đẩy nhánh, mở PR
 [ "$PARTIAL" = 1 ] || python3 $A/set_status.py "$PLAN" "$ID" "$DONE_STATUS" || die "không đổi được cột Status của $ID trong $PLAN"
-git add -- "$PLAN" "working-space/channel_planning" "working-space/episodes/scenario/$ID" 2>/dev/null || true
+git add -- "$PLAN" "working-space/channel_planning" "working-space/episodes/scenario/$ID" "working-space/episodes/evidences/$ID" 2>/dev/null || true
 if git diff --cached --quiet; then die "không có thay đổi nào để commit"; fi
 git commit -q -m "${PRTAG}$ID giai đoạn 1: kịch bản (run $RUN_ID)" || die "commit lỗi"
 git push -q origin "$BRANCH" || die "không đẩy được nhánh $BRANCH"
