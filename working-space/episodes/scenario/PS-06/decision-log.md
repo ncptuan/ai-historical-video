@@ -42,3 +42,14 @@
 |---|---|---|---|
 | Dòng "Chưa mở lại swissinfo/Reuters" của lần trước | (a) giữ; (b) mở lại | (b), **thay thế** dòng cũ | Đã mở [8] swissinfo và [9] Reuters (200 OK). Không thu ảnh vì ảnh Keystone/Reuters có bản quyền. |
 | Thông cáo Swatch 18.12.2019 và admin.ch 2013 vẫn không mở | (a) dùng bản tóm tắt; (b) ghi chưa mở | (b) | Timeout/403/404 sau khi thử cả đường dẫn gốc lẫn trang chỉ mục. Nội dung cần dùng đã có từ quyết định COMCO gốc. |
+
+## Thu evidence, làm lại lần 3 (2026-12-19)
+
+| Vấn đề | Phương án | Đã chọn | Lý do |
+|---|---|---|---|
+| **Thay thế** dòng "Thông cáo Swatch 18.12.2019 vẫn không mở" (lần 2) | (a) giữ "chưa mở"; (b) thử bản lưu Wayback Machine | (b) | Mở được bản lưu 30.11.2020 của đúng trang swatchgroup.com (200 OK). Đọc được c23 ("six times between 25.9.2018 and 27.8.2019"), c19 và số "1 triệu, gấp đôi ETA" (lời Swatch). c23 hạ xuống `theo hãng`, chưa đối chiếu hồ sơ COMCO. |
+| Thu thêm các vết cắt từ quyết định 2013, 2019, 2020 và báo cáo Nivarox 2022 | (a) chỉ giữ e01, e02; (b) cắt từng câu mỗi claim dựa vào | (b) | Yêu cầu của bước: mỗi claim có hàng evidence hoặc ghi đã thử. |
+| Ảnh chụp trang báo bị lớp mờ làm xám | (a) bỏ; (b) chỉnh sáng cả ảnh, ghi trong `ghi chú` | (b) | Chữ không đổi, chỉ nền; ghi rõ để người duyệt biết. |
+| Ảnh Wayback chữ nhỏ (e42) | (a) ghi `có`; (b) ghi `chưa kiểm` | (b) | Ảnh rộng 2200 px, chưa chắc đọc được ở 9:16. |
+| Ảnh người (Heinemann, Stas, Spinedi, Ducrey), Sellita, Nivarox | (a) dùng ảnh bản quyền; (b) ghi không có | (b) | Tìm Commons bằng ≥2 từ khoá, không có ảnh đúng. Đã có ảnh nhà máy ETA Grenchen (e30, CC BY-SA 3.0). |
+| Thông cáo admin.ch 25.10.2013 vẫn không mở | (a) dùng bản tóm tắt; (b) ghi chưa mở, dùng Dispositiv 2013 (e18) | (b) | 403/404 sau khi thử thêm đường dẫn admin.ch/gov và trang chỉ mục; c10 đã có văn bản gốc. |
