@@ -39,6 +39,16 @@ When the folder already has images, add what this run found. Keep a row that sti
 
 Sources named in the research that did not open, and people or places in the claims that have no usable picture, are listed before the run ends. A missing list reads as if nothing was missing.
 
+## Coverage
+
+Go claim by claim through the research file before you stop. For each claim, one of two things must be true when the run ends: it has a row, or the list of what is missing says which source was tried and why it failed.
+
+- A claim whose source is an official text (decision, ruling, filing, press page) gets a `chữ` row cropped from that text. Do not stop at one crop per document; a table, a figure or a dated sentence that a claim rests on is its own row.
+- A claim whose source is a web page that opened gets a `chữ` row too: `uv run "<repo>/working-space/tools/evidence/web_shot.py" <url> <out.png> --find "<4–12 words copied exactly>"`. It crops that sentence with its paragraph. Open the PNG afterwards and read it. Exit 3 means the sentence is not on the page as written: copy a shorter piece. Exit 1 means the page did not open: say so in the missing list.
+- A person, a place or an object the claims name gets a free-licence photo search (Wikimedia Commons first), unless the research says no such picture can exist.
+- A source that timed out is tried again once, and by another route (an archive copy, the publisher's index page) before it goes in the missing list.
+- A picture that would only decorate (no claim, no object the script names) is not worth a row. Few rows is fine when the missing list is honest and complete; few rows because the run gave up early is not.
+
 ## Before you finish
 
 Run `uv run "<directory of this file>/scripts/check_evidence.py" <evidence.md>`. It checks the columns, the purpose, the risk, the pick sentence on a `chữ` row, and that each file sits beside the markdown. The run is finished when the script exits 0. Then tell the owner the path, which claims have no picture, and which sources did not open.

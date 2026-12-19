@@ -86,6 +86,16 @@ else
   skip "Claude (CHECK_CLAUDE chưa bật)"
 fi
 
+# 7b. Công cụ chụp trang web cho evidence (chỉ khi chạy thật)
+if [ "${CHECK_CLAUDE:-}" = 1 ] && [ "$STAGE" = 1 ]; then
+  shot=$(mktemp -d)/s.png
+  if uv run working-space/tools/evidence/web_shot.py "https://example.com" "$shot" --find "Example Domain" >/dev/null 2>&1 && [ -s "$shot" ]; then
+    ok "chụp được trang web (web_shot.py, Chrome)"
+  else
+    bad "web_shot.py không chụp được trang (thiếu Chrome hoặc playwright?)"
+  fi
+fi
+
 # 8. File của giai đoạn trước (theo status.json trên R2)
 if [ "$STAGE" != 1 ]; then
   if [ -z "${EPISODE:-}" ]; then bad "giai đoạn $STAGE cần EPISODE"

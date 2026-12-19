@@ -249,3 +249,27 @@ Chủ kênh muốn chạy **Sonnet 5.5, effort medium** (2026-12-19). Server kh�
 - Lỗi của mình: `tool_errors()` giả định mọi sự kiện có `message` là dict, nhưng sự kiện `system` có `message` là chuỗi -> sập sau khi Claude đã xong. Đã sửa, và bọc try/except để phần chẩn đoán không bao giờ làm hỏng một bước đã xong. Thử trên transcript thật: đọc được 13 lệnh lỗi.
 - Hệ quả: bước bị tính 1 lần lỗi (retry-allowed), nhưng kết quả đã được đẩy lên nhánh (commit "dở dang" 8cc7519). Thêm ô `mark_done` (biến `MARK_DONE`): đánh dấu bước đã xong mà KHÔNG chạy lại, vẫn chạy lệnh kiểm tra của bước, xoá bộ đếm lỗi. Dùng khi kết quả đã nằm trên nhánh. Thử chạy giả: lỗi giả lập -> mark_done -> chạy tiếp; tên sai -> từ chối.
 - Việc còn lại về bảo mật (chưa làm): `actions/checkout` mặc định lưu token GitHub vào `.git/config`, Claude có công cụ đọc file nên về lý thuyết đọc được. Nên đặt `persist-credentials: false` và đưa token vào lệnh `git push` riêng trong `stage1.sh`.
+
+
+
+## Cập nhật 2026-12-19: PS-06 research-review chạy thật
+
+- Kết quả: `RESULT kind=ok turns=37 cost_usd=0.72 secs=144`. `check_research.py` ok, 36 claim (thêm c35, c36). Commit `6c4f748` trên nhánh `ps-06/stage-1-script`, tạo `deep-research/PS-06/factcheck-review.md`.
+- Không phải lỗi. Mục "Lệnh của Claude bị lỗi" chỉ là các lệnh ghép (`cd; mkdir; python3`, biến `$F`, heredoc) bị bộ kiểm an toàn của Claude Code chặn. Claude tự đổi sang lệnh đơn giản hơn và hoàn thành.
+- Chưa mở được: thông cáo Swatch 18.12.2019 (timeout), admin.ch 2013 (403), thông cáo COMCO 15.7.2020, phần lập luận đầy đủ quyết định 2013. Việc chủ kênh quyết: có nói assortiments sau 2020 hay không (khuyến nghị chỉ nêu cam kết đến 2018 và việc đóng thẩm tra 2022).
+- Chi phí đo được (tương đương API, không phải hoá đơn Pro): research 90 lượt / 623 s / $1.48; research-review 37 lượt / 144 s / $0.72.
+- Lần dán nhầm một kịch bản podcast tiếng Anh vào chat: không liên quan, bỏ qua.
+
+## Cập nhật 2026-12-19: PS-06 evidence chỉ có 5 ảnh (PS-02 có 43 file, PS-01 có 67)
+
+- `RESULT kind=ok turns=51 cost_usd=0.62 secs=164`. Thu được e01–e02 (cắt chữ từ PDF COMCO), e03–e05 (ảnh Wikimedia). Commit `75ab522`.
+- Nguyên nhân (chẩn đoán):
+  1. **Không có công cụ chụp trang web trên runner.** PS-02 có 22 file `chữ` chụp màn hình từ trang web (Richemont, armbanduhren-online, A. Lange). Trên runner Claude chỉ cắt được PDF, nên mọi claim dựa vào báo chí hoặc trang hãng (c03–c08, c13–c17, c19, c22, c24, c25, c33–c36) đều "chưa có hình".
+  2. **Skill không đặt mức phủ tối thiểu.** Claude tự dừng sau 51 lượt, không thử lại swatchgroup.com, "không thu ảnh báo chí", và chưa cắt bảng thị phần c28–c29 dù đã có sẵn PDF.
+  3. **Lệnh bị chặn:** Claude tự viết `/tmp/tools/render.sh`, `search.py`, rồi chạy bằng `bash` nên bị từ chối. Mất vài lượt.
+- Đề xuất: (a) thêm công cụ chụp trang web bằng Chromium headless của Playwright (đã có trong `setup-env.sh lemo`), (b) thêm vào skill yêu cầu mức phủ: mọi claim có nguồn mở được thì thử lấy hình/trích dẫn trước khi ghi "thiếu", (c) cho phép `pdftoppm`, `bash /tmp/*`.
+### Đã làm (A, B, C)
+- **A.** `working-space/tools/evidence/web_shot.py` (chạy bằng `uv run`, dùng Chrome có sẵn qua Playwright, không tải trình duyệt). `--find "câu"` cắt câu cùng đoạn văn chứa nó; thoát 0 chụp được, 1 trang không mở, 3 không thấy câu. Đã thử trên Mac (Wikipedia). Preflight thêm bước 7b chụp thử example.com khi chạy thật giai đoạn 1.
+- **B.** Skill `channel-slate-evidence` có mục "Coverage": đi từng claim; nguồn chính thức thì cắt từng bảng/câu, trang web mở được thì chụp bằng web_shot, người/địa điểm tìm ảnh Commons, nguồn timeout thử lại một lần bằng đường khác trước khi ghi "thiếu".
+- **C.** `stages.json` cho phép thêm `pdftoppm`, `pdftocairo`, `bash /tmp/*`, `rm`, `sed`, `mv` (`rm -rf` vẫn cấm).
+- Chạy lại: `redo_step=evidence`, `stop_after=evidence`.

@@ -84,7 +84,13 @@
       "Bash(cd *)",
       "Bash(awk *)",
       "Bash(tr *)",
-      "Bash(echo *)"
+      "Bash(echo *)",
+      "Bash(pdftoppm *)",
+      "Bash(pdftocairo *)",
+      "Bash(bash /tmp/*)",
+      "Bash(rm *)",
+      "Bash(sed *)",
+      "Bash(mv *)"
     ],
     "disallowed_tools": [
       "Bash(git push*)",
