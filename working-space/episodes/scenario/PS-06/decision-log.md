@@ -54,3 +54,23 @@
 | Ảnh người (Heinemann, Stas, Spinedi, Ducrey), Sellita, Nivarox | (a) dùng ảnh bản quyền; (b) ghi không có | (b) | Tìm Commons bằng ≥2 từ khoá, không có ảnh đúng. Đã có ảnh nhà máy ETA Grenchen (e30, CC BY-SA 3.0). |
 | Thông cáo admin.ch 25.10.2013 vẫn không mở | (a) dùng bản tóm tắt; (b) ghi chưa mở, dùng Dispositiv 2013 (e18) | (b) | 403/404 sau khi thử thêm đường dẫn admin.ch/gov và trang chỉ mục; c10 đã có văn bản gốc. |
 | Evidence PS-06: c14, c15, c25 chưa có tấm nào; có thu thêm không | (a) thu thêm từ swissinfo 2016 và admin.ch 2013; (b) giữ bảng, ghi thiếu vào báo cáo | (b) | Đã mở lại e20, e29, e42, chữ đọc được và claim đúng. Thông cáo admin.ch 2013 trả 403 với script nên c14 không có nguồn mở được để cắt. c15 và c25 đã có câu gần nghĩa ở e29, e31, e23 nên không chặn kịch bản. e42 giữ `chưa kiểm` ở 9:16 vì ảnh rộng 2200 px, chữ nhỏ khi thu về 1080 px; nên cắt lại hẹp hơn. |
+
+## Lập outline (channel-script-planning, 2026-12-19)
+
+| Vấn đề | Phương án | Đã chọn | Lý do |
+|---|---|---|---|
+| Số chương | (a) 2; (b) 3, cắt ở 7.2013 và 12.2019; (c) 4+ | (b) | Mỗi mốc khép một nhịp và mở câu hỏi mới (R12). |
+| Skill dừng sau Bước 1 chờ duyệt | (a) dừng; (b) làm tiếp theo khuyến nghị | (b) | Chạy không giám sát; chủ kênh duyệt qua PR. |
+| Bước 2: tìm nguồn thứ hai mới | (a) tìm; (b) chỉ đối chiếu research đã mở quyết định gốc | (b), ghi rõ chưa làm | Không đổi claim nào; việc còn lại ghi trong outline. |
+| c23 lệch giữa bảng claim (`theo hãng`) và phần "chưa mở" (`chưa kiểm chứng`) | (a) sửa research; (b) ghi vào outline | (b) | Không có tài liệu mới mở lần này để đổi nhãn. |
+| Sợi dây xuyên tập | (a) loại 3 quyền ngừng bán; (b) loại 1 nguồn lệch | (a) | R5 ưu tiên loại 3. |
+| Ảnh đồng hồ | (a) lấy ảnh kém; (b) ghi thiếu | (b) | R12.7: không thay bằng ảnh tệ hơn. |
+
+## Duyệt outline (channel-script-planning-review, 2026-12-19)
+
+| Vấn đề | Phương án | Đã chọn | Lý do |
+|---|---|---|---|
+| c23 "sáu lần liên hệ COMCO" không được hồ sơ [11] xác nhận | (a) dùng như lời hãng; (b) bỏ khỏi lời đọc | (b) | COMCO mô tả chậm trễ khác, Swatch phản bác; một câu một phía không làm cầu nối gì cho truyện. Research ghi rõ. |
+| Lý do COMCO chặn 7.2013: swissinfo hay quyết định gốc | (a) swissinfo; (b) [10] Rz 476–477 | (b) | Tài liệu gốc, đã mở lần này; ngày đúng là 8.7.2013. |
+| c02 (60%) và c24 ở chương 2 | (a) giữ; (b) bỏ | (b) | Quá nhiều số để nghe; c02 là đại lượng khác c28. |
+| Kết luận "theo mình" ở chương 3 nghiêng về phía COMCO | (a) hỏi chủ kênh; (b) khuyến nghị, ghi giới hạn | (b) | Chạy không giám sát; chủ kênh đổi qua PR. |
