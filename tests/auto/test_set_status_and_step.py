@@ -47,9 +47,18 @@ class RunStepTests(unittest.TestCase):
             log = open(os.path.join(base, "decision-log.md"), encoding="utf-8").read()
             self.assertEqual(log.count("(DRY-RUN)"), 2)
 
-    def test_real_mode_not_wired_exits_6(self):
-        os.environ.pop("DRY_RUN", None)
-        self.assertEqual(RS.main(["--stage", "1", "--step", "research", "--episode", "PS-99", "--root", "/nonexistent"]), 6)
+    def test_classify_errors(self):
+        self.assertEqual(RS.classify("Claude AI usage limit reached|1760000000"), "quota")
+        self.assertEqual(RS.classify("API Error: 429 rate limit"), "quota")
+        self.assertEqual(RS.classify("Invalid API key · Please run /login"), "auth")
+        self.assertEqual(RS.classify("fetch failed: ECONNRESET"), "transient")
+        self.assertEqual(RS.classify("không rõ"), "other")
+
+    def test_strip_env_removes_secrets_keeps_oauth(self):
+        for k in ("R2_BUCKET", "R2_SECRET_ACCESS_KEY", "VBEE_TOKEN", "GH_TOKEN", "GITHUB_TOKEN", "ACTIONS_RUNTIME_TOKEN"):
+            self.assertTrue(RS.STRIP_ENV.match(k), k)
+        for k in ("CLAUDE_CODE_OAUTH_TOKEN", "PATH", "HOME"):
+            self.assertFalse(RS.STRIP_ENV.match(k), k)
 
     def test_unknown_step(self):
         self.assertEqual(RS.main(["--stage", "1", "--step", "nope", "--episode", "X"]), 2)

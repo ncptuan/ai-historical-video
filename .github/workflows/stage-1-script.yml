@@ -1,5 +1,6 @@
 # Giai đoạn 1: chọn tập, chạy các bước kịch bản, mở PR. Chạy tay: Actions > stage-1-script > Run workflow.
-# dry_run=true: bảng giả (PS-99), file giả, không gọi Claude, không tốn token. Giai đoạn thật chưa nối Claude.
+# dry_run=true: bảng giả (PS-99), file giả, không gọi Claude, không tốn token.
+# dry_run=false: gọi Claude thật (Sonnet 5.5, medium), TỐN TOKEN gói Pro. Dùng stop_after để thử từng bước.
 # Lịch chạy hằng tuần sẽ thêm sau khi chạy giả ổn.
 name: stage-1-script
 
@@ -15,6 +16,9 @@ on:
         default: ""
       episode_id:
         description: "Ép chạy một tập, ví dụ PS-03 (để trống = tự chọn)"
+        default: ""
+      stop_after:
+        description: "Dừng sau bước này (ví dụ research) rồi mở PR một phần; để trống = chạy đủ"
         default: ""
 
 permissions:
@@ -37,9 +41,15 @@ jobs:
       - name: Cài công cụ (ffmpeg, rclone)
         run: sh working-space/tools/ci/setup-env.sh system rclone
 
+      - name: Cài Claude Code (chế độ thật)
+        if: ${{ !inputs.dry_run }}
+        run: npm install -g @anthropic-ai/claude-code
+
       - name: Preflight
         env:
           STAGE: "1"
+          CHECK_CLAUDE: ${{ inputs.dry_run && '' || '1' }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
           R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
@@ -54,8 +64,10 @@ jobs:
           DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
           PLANNING_FILE: ${{ inputs.planning_file }}
           EPISODE_ID: ${{ inputs.episode_id }}
+          STOP_AFTER: ${{ inputs.stop_after }}
           GH_TOKEN: ${{ github.token }}
           AUTO_WORKFLOW: "1"
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
           R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}

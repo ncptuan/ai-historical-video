@@ -3,15 +3,20 @@
 
   DRY_RUN=1: ghi file giả vào working-space/episodes/scenario/<ID>/auto-dryrun/<bước>.md và một dòng
              vào decision-log.md, không gọi Claude, không tốn token.
-  Thật:      chưa nối (giai đoạn 4 của kế hoạch). Thoát mã 6 để workflow dừng rõ ràng, không im lặng bỏ qua.
+  Thật:      gọi `claude -p` với model/effort trong auto-workflow.config.json, giới hạn lượt và công cụ trong
+             stages.json. Khoá R2/Vbee/GitHub được GỠ khỏi môi trường của Claude. In dòng cuối
+             `RESULT kind=<ok|quota|auth|transient|other> turns=N cost_usd=X secs=S`.
 
 Dùng: run_step.py --stage 1 --step research --episode PS-03
-Mã thoát: 0 xong, 2 bước không tồn tại, 6 chế độ thật chưa nối.
+Mã thoát: 0 xong, 1 lỗi (xem RESULT kind=), 2 bước không tồn tại.
 """
 import argparse
 import json
 import os
+import re
+import subprocess
 import sys
+import time
 from datetime import datetime, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -20,6 +25,72 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 def load_steps(stage):
     with open(os.path.join(HERE, "stages.json"), encoding="utf-8") as f:
         return json.load(f)[stage]["steps"]
+
+
+STRIP_ENV = re.compile(r"^(R2_|VBEE_|GH_|GITHUB_TOKEN|ACTIONS_|AWS_|RCLONE_)")
+QUOTA = re.compile(r"usage limit|rate limit|quota|credit balance|limit reached|too many requests|429|overloaded", re.I)
+AUTH = re.compile(r"unauthori[sz]ed|invalid (api key|token|credentials)|authentication|oauth token|please run /login|401", re.I)
+TRANSIENT = re.compile(r"timed? ?out|econnreset|enotfound|network|socket|temporar|503|502|504|connection (reset|refused)", re.I)
+
+
+def classify(text):
+    if QUOTA.search(text):
+        return "quota"
+    if AUTH.search(text):
+        return "auth"
+    if TRANSIENT.search(text):
+        return "transient"
+    return "other"
+
+
+def build_prompt(episode, step):
+    return (
+        f"AUTO_WORKFLOW=1: chạy không giám sát, không có người trả lời. Theo mục 'Chế độ chạy không giám sát' trong CLAUDE.md.\n"
+        f"Dùng skill `{step['skill']}` cho tập {episode}. Làm trọn bước này rồi dừng, không làm sang bước khác.\n"
+        f"Gặp lựa chọn về nội dung thì chọn phương án bạn khuyến nghị và ghi vào "
+        f"working-space/episodes/scenario/{episode}/decision-log.md (vấn đề, phương án, đã chọn, lý do). "
+        f"Chỗ nguồn lệch hoặc chưa kiểm chứng thì ghi rõ trong báo cáo, theo working-space/rules/channel-rules.md."
+    )
+
+
+def real_run(root, episode, step, stage):
+    with open(os.path.join(HERE, "stages.json"), encoding="utf-8") as f:
+        sj = json.load(f)
+    with open(os.path.join(root, "working-space/channel_planning/auto-workflow.config.json"), encoding="utf-8") as f:
+        cfg = json.load(f).get("claude", {})
+    c = sj["_claude"]
+    cmd = ["claude", "-p", build_prompt(episode, step),
+           "--model", cfg.get("model", "claude-sonnet-5-5"), "--effort", cfg.get("effort", "medium"),
+           "--max-turns", str(step.get("max_turns", c["default_max_turns"])),
+           "--permission-mode", "acceptEdits", "--output-format", "json",
+           "--allowedTools", *c["allowed_tools"], "--disallowedTools", *c["disallowed_tools"]]
+    env = {k: v for k, v in os.environ.items() if not STRIP_ENV.match(k)}
+    env["AUTO_WORKFLOW"] = "1"
+    t0 = time.time()
+    try:
+        p = subprocess.run(cmd, cwd=root, env=env, capture_output=True, text=True, timeout=step.get("timeout_s", 3000))
+        out, err, rc = p.stdout, p.stderr, p.returncode
+    except subprocess.TimeoutExpired:
+        print("RESULT kind=transient turns=0 cost_usd=0 secs=%d" % (time.time() - t0))
+        print("x  Quá thời gian chờ của bước", file=sys.stderr)
+        return 1
+    secs = int(time.time() - t0)
+    turns, cost, is_err, text = 0, 0.0, rc != 0, (err or "")
+    try:
+        j = json.loads(out)
+        turns, cost = j.get("num_turns", 0), j.get("total_cost_usd", 0) or 0
+        is_err = is_err or bool(j.get("is_error"))
+        text = (j.get("result") or "") + "\n" + text
+        print((j.get("result") or "")[:4000])
+    except (ValueError, TypeError):
+        text = (out or "") + "\n" + text
+    if is_err or rc != 0:
+        kind = classify(text[-2000:])
+        print(text[-1500:], file=sys.stderr)
+        print(f"RESULT kind={kind} turns={turns} cost_usd={cost} secs={secs}")
+        return 1
+    print(f"RESULT kind=ok turns={turns} cost_usd={cost} secs={secs}")
+    return 0
 
 
 def dry_run(root, episode, step):
@@ -55,8 +126,7 @@ def main(argv=None):
             return 1
         dry_run(a.root, a.episode, steps[a.step])
         return 0
-    print("x  Chế độ thật chưa nối Claude (giai đoạn 4). Chạy với dry_run=true.", file=sys.stderr)
-    return 6
+    return real_run(a.root, a.episode, steps[a.step], a.stage)
 
 
 if __name__ == "__main__":

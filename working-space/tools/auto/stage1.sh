@@ -7,6 +7,7 @@
 #                   trạng thái lưu ở R2 _dryrun/PS-99/, nhánh dryrun-ps-99/..., PR có tiền tố [DRY-RUN].
 #   PLANNING_FILE   bảng planning cần đọc (mặc định theo auto-workflow.config.json)
 #   EPISODE_ID      ép chạy một tập (bỏ qua ⏸ và kiểm tra nhánh đang mở)
+#   STOP_AFTER      dừng sau bước này (ví dụ research) rồi mở PR "một phần"; dùng để thử một bước thật
 #   RUN_ID          mã lần chạy (mặc định $GITHUB_RUN_ID)
 set -uo pipefail
 cd "$(dirname "$0")/../../.."
@@ -73,7 +74,7 @@ python3 $A/status.py start "$ST" --stage $STAGE --branch "$BRANCH" && push_statu
 git config user.name  "github-actions[bot]"
 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 save_wip() {
-  git add -- "working-space/episodes/scenario/$ID" 2>/dev/null || true
+  git add -- "working-space/channel_planning" "working-space/episodes/scenario/$ID" 2>/dev/null || true
   git diff --cached --quiet || git commit -q -m "${PRTAG}$ID giai đoạn 1: dở dang (run $RUN_ID)"
   git push -q origin "$BRANCH" 2>/dev/null || summary "(cảnh báo: không đẩy được phần dở dang lên $BRANCH)"
 }
@@ -82,26 +83,32 @@ save_wip() {
 steps=$(python3 -c 'import json;print(" ".join(s["name"] for s in json.load(open("'$A'/stages.json"))["1"]["steps"]))')
 LOG="${RUNNER_TEMP:-/tmp}/stage1-$RUN_ID.log"
 : > "$LOG"
+PARTIAL=0
 for s in $steps; do
-  if python3 $A/status.py is-done "$ST" --stage $STAGE --step "$s"; then summary "- $s: đã xong từ trước, bỏ qua"; continue; fi
-  echo "== $s ==" >> "$LOG"
-  DRY_RUN=$DRY python3 $A/run_step.py --stage $STAGE --step "$s" --episode "$ID" >> "$LOG" 2>&1; src=$?
-  if [ $src -ne 0 ]; then
-    kind=other; grep -qiE 'quota|rate limit|usage limit' "$LOG" && kind=quota
-    grep -qiE 'unauthori[sz]ed|invalid.*token|authentication' "$LOG" && kind=auth
-    res=$(python3 $A/status.py fail "$ST" --stage $STAGE --kind "$kind" --message "bước $s mã $src: $(tail -c 300 "$LOG")")
-    push_status
-    sh working-space/tools/ci/r2.sh put "$LOG" "$PREFIX/logs/stage1-$RUN_ID.log" >/dev/null 2>&1 || true
-    save_wip
-    die "bước $s lỗi (mã $src, loại $kind, $res). Xem log trên R2 $PREFIX/logs/."
+  if python3 $A/status.py is-done "$ST" --stage $STAGE --step "$s"; then summary "- $s: đã xong từ trước, bỏ qua"
+  else
+    OUT="${RUNNER_TEMP:-/tmp}/step-$s.out"
+    echo "== $s ==" >> "$LOG"
+    DRY_RUN=$DRY python3 $A/run_step.py --stage $STAGE --step "$s" --episode "$ID" > "$OUT" 2>&1; src=$?
+    cat "$OUT" >> "$LOG"
+    res=$(grep '^RESULT ' "$OUT" | tail -1)
+    if [ $src -ne 0 ]; then
+      kind=$(printf '%s' "$res" | sed -n 's/.*kind=\([a-z]*\).*/\1/p'); kind=${kind:-other}
+      out=$(python3 $A/status.py fail "$ST" --stage $STAGE --kind "$kind" --message "bước $s mã $src: $(tail -c 300 "$OUT")")
+      push_status
+      sh working-space/tools/ci/r2.sh put "$LOG" "$PREFIX/logs/stage1-$RUN_ID.log" >/dev/null 2>&1 || true
+      save_wip
+      die "bước $s lỗi (mã $src, loại $kind, $out). Xem log trên R2 $PREFIX/logs/."
+    fi
+    python3 $A/status.py step-done "$ST" --stage $STAGE --step "$s" && push_status
+    summary "- $s: xong ${res:+($res)}"
   fi
-  python3 $A/status.py step-done "$ST" --stage $STAGE --step "$s" && push_status
-  summary "- $s: xong"
+  if [ -n "${STOP_AFTER:-}" ] && [ "$s" = "$STOP_AFTER" ]; then PARTIAL=1; summary "- dừng sau bước $s theo yêu cầu (STOP_AFTER)"; break; fi
 done
 
 # ---- 5. Cập nhật cột Status trong bảng, commit, đẩy nhánh, mở PR
-python3 $A/set_status.py "$PLAN" "$ID" "$DONE_STATUS" || die "không đổi được cột Status của $ID trong $PLAN"
-git add -- "$PLAN" "working-space/episodes/scenario/$ID" 2>/dev/null || true
+[ "$PARTIAL" = 1 ] || python3 $A/set_status.py "$PLAN" "$ID" "$DONE_STATUS" || die "không đổi được cột Status của $ID trong $PLAN"
+git add -- "$PLAN" "working-space/channel_planning" "working-space/episodes/scenario/$ID" 2>/dev/null || true
 if git diff --cached --quiet; then die "không có thay đổi nào để commit"; fi
 git commit -q -m "${PRTAG}$ID giai đoạn 1: kịch bản (run $RUN_ID)" || die "commit lỗi"
 git push -q origin "$BRANCH" || die "không đẩy được nhánh $BRANCH"
@@ -114,8 +121,10 @@ body="Giai đoạn 1 (kịch bản) của **$ID — $TITLE**.
 - Log và trạng thái: R2 \`$PREFIX/\`.
 ${PRTAG:+
 **Đây là chạy thử (DRY-RUN): file là file giả. Đóng PR và xoá nhánh, đừng merge.**}"
-url=$(gh pr create --base main --head "$BRANCH" --title "${PRTAG}$ID: kịch bản (giai đoạn 1)" --body "$body") || die "không tạo được PR (kiểm quyền tạo PR của Actions)"
+PARTTAG=""; [ "$PARTIAL" = 1 ] && PARTTAG="(một phần: tới bước $STOP_AFTER) "
+url=$(gh pr view "$BRANCH" --json url --jq .url 2>/dev/null) || url=$(gh pr create --base main --head "$BRANCH" --title "${PRTAG}${PARTTAG}$ID: kịch bản (giai đoạn 1)" --body "$body") || die "không tạo được PR (kiểm quyền tạo PR của Actions)"
 
-python3 $A/status.py review "$ST" --stage $STAGE --branch "$BRANCH" --pr "$url" && push_status
+if [ "$PARTIAL" = 1 ]; then python3 $A/status.py start "$ST" --stage $STAGE --branch "$BRANCH"; else python3 $A/status.py review "$ST" --stage $STAGE --branch "$BRANCH" --pr "$url"; fi
+push_status
 sh working-space/tools/ci/r2.sh put "$LOG" "$PREFIX/logs/stage1-$RUN_ID.log" >/dev/null 2>&1 || true
 summary "**Xong.** PR: $url"

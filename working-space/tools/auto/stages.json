@@ -4,16 +4,81 @@
     "branch_suffix": "stage-1-script",
     "done_status": "✍️ có kịch bản",
     "steps": [
-      {"name": "research",        "skill": "channel-slate-research"},
-      {"name": "research-review", "skill": "channel-slate-review"},
-      {"name": "evidence",        "skill": "channel-slate-evidence"},
-      {"name": "evidence-review", "skill": "channel-evidence-review"},
-      {"name": "outline",         "skill": "channel-script-planning"},
-      {"name": "outline-review",  "skill": "channel-script-planning-review"},
-      {"name": "write",           "skill": "channel-script-write"},
-      {"name": "viewer-review",   "skill": "channel-script-viewer-review"},
-      {"name": "honesty-check",   "skill": "channel-script-honesty-check"},
-      {"name": "apply-review",    "skill": "channel-script-apply-review"}
+      {
+        "name": "research",
+        "skill": "channel-slate-research"
+      },
+      {
+        "name": "research-review",
+        "skill": "channel-slate-review"
+      },
+      {
+        "name": "evidence",
+        "skill": "channel-slate-evidence"
+      },
+      {
+        "name": "evidence-review",
+        "skill": "channel-evidence-review"
+      },
+      {
+        "name": "outline",
+        "skill": "channel-script-planning"
+      },
+      {
+        "name": "outline-review",
+        "skill": "channel-script-planning-review"
+      },
+      {
+        "name": "write",
+        "skill": "channel-script-write"
+      },
+      {
+        "name": "viewer-review",
+        "skill": "channel-script-viewer-review"
+      },
+      {
+        "name": "honesty-check",
+        "skill": "channel-script-honesty-check"
+      },
+      {
+        "name": "apply-review",
+        "skill": "channel-script-apply-review"
+      }
+    ]
+  },
+  "_claude": {
+    "note": "Cờ cho lệnh claude -p ở chế độ thật. Model và effort lấy từ auto-workflow.config.json.",
+    "default_max_turns": 60,
+    "allowed_tools": [
+      "Read",
+      "Write",
+      "Edit",
+      "Glob",
+      "Grep",
+      "WebSearch",
+      "WebFetch",
+      "Skill",
+      "Bash(python3 *)",
+      "Bash(ls *)",
+      "Bash(mkdir *)",
+      "Bash(cat *)",
+      "Bash(head *)",
+      "Bash(tail *)",
+      "Bash(wc *)",
+      "Bash(date *)",
+      "Bash(curl *)",
+      "Bash(git status*)",
+      "Bash(git diff*)",
+      "Bash(git log*)"
+    ],
+    "disallowed_tools": [
+      "Bash(git push*)",
+      "Bash(git reset*)",
+      "Bash(git checkout*)",
+      "Bash(git branch*)",
+      "Bash(rm -rf*)",
+      "Bash(sudo*)",
+      "Bash(gh *)"
     ]
   }
 }

@@ -189,3 +189,13 @@ Chủ kênh muốn chạy **Sonnet 5.5, effort medium** (2026-12-19). Server kh�
 - Một nơi duy nhất: `working-space/channel_planning/auto-workflow.config.json`, mục `claude.model` và `claude.effort`. Preflight đã đọc từ đó. Đổi model là sửa một dòng, không sửa workflow.
 - Luật cho agent: `CLAUDE.md` (mục `AUTO_WORKFLOW=1`) và các skill `channel-*` trong repo, đọc tự động vì workflow checkout repo.
 - Chưa kiểm chứng: preflight lần sau (có model/effort) sẽ cho biết tên model và cờ effort có được chấp nhận trên runner không.
+
+### Giai đoạn 4 (đang làm): nối Claude thật cho giai đoạn 1
+
+- [x] Preflight với `check_claude` đạt trên GitHub (2026-12-19), dòng in ra: model `claude-sonnet-5-5`, effort `medium`. Vậy tên model và cờ `--effort` được runner chấp nhận.
+- [x] Chạy giả giai đoạn 1 trên GitHub đạt: bot tạo được PR `[DRY-RUN] PS-99` (chủ kênh xác nhận bằng ảnh).
+- [x] `run_step.py` chế độ thật (chưa chạy): `claude -p` với `--model`, `--effort`, `--max-turns` (mặc định 60, đặt riêng từng bước bằng `max_turns` trong `stages.json`), `--permission-mode acceptEdits`, `--allowedTools` / `--disallowedTools` (danh sách trong `stages.json`, mục `_claude`), `--output-format json` để lấy số lượt và chi phí. Khoá R2, Vbee, GitHub **bị gỡ khỏi môi trường của Claude** (chỉ còn `CLAUDE_CODE_OAUTH_TOKEN`). Phân loại lỗi (quota / auth / transient / other) bằng mẫu chữ trong đầu ra; mẫu này đoán, **chưa gặp lỗi thật nên chưa kiểm chứng**. In dòng `RESULT kind=... turns=... cost_usd=... secs=...` để workflow ghi vào summary.
+- [x] `stage1.sh`: đọc loại lỗi từ dòng `RESULT` của riêng bước đó (trước đây quét cả log, dễ nhầm khi nội dung nghiên cứu có chữ "authentication"). Thêm `STOP_AFTER` / ô `stop_after` ở workflow: dừng sau một bước, mở PR "một phần", trạng thái giữ nguyên để chạy tiếp được. Đã thử ở chạy giả: dừng sau `outline`, rồi chạy tiếp 5 bước còn lại, cột Status chỉ đổi khi đủ bước.
+- [ ] **Chạy thật một bước** `research` trên PS-06 (`dry_run` tắt, `stop_after=research`). Tốn token gói Pro. Cần ghi lại: số lượt, chi phí, thời gian, file sinh ra nằm ở đâu (research skill ghi `working-space/channel_planning/deep-research/<ID>.md`), có hỏi giữa chừng không.
+- [ ] Bước `evidence` cần giải quyết ảnh: ảnh tải về không được commit (media), cần đẩy lên R2 `<ID>/evidence` và tải lại ở bước sau; chưa viết.
+- [ ] Kiểm tra từng skill có chạy không giám sát được không (có skill nào hỏi người dùng không).
