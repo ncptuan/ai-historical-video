@@ -7,6 +7,7 @@
 #                   trạng thái lưu ở R2 _dryrun/PS-99/, nhánh dryrun-ps-99/..., PR có tiền tố [DRY-RUN].
 #   PLANNING_FILE   bảng planning cần đọc (mặc định theo auto-workflow.config.json)
 #   EPISODE_ID      ép chạy một tập (bỏ qua ⏸ và kiểm tra nhánh đang mở)
+#   REDO_STEPS      các bước cần làm lại, cách nhau bằng dấu phẩy (ví dụ research,evidence): đánh dấu chưa xong rồi chạy lại
 #   STOP_AFTER      dừng sau bước này (ví dụ research) rồi mở PR "một phần"; dùng để thử một bước thật
 #   RUN_ID          mã lần chạy (mặc định $GITHUB_RUN_ID)
 set -uo pipefail
@@ -70,11 +71,24 @@ else
 fi
 python3 $A/status.py start "$ST" --stage $STAGE --branch "$BRANCH" && push_status
 
+# Làm lại bước theo yêu cầu: đánh dấu chưa xong để vòng lặp bên dưới chạy lại. Chỉ bước nêu tên, không đụng bước khác.
+if [ -n "${REDO_STEPS:-}" ]; then
+  valid=$(python3 -c 'import json;print(" ".join(s["name"] for s in json.load(open("'$A'/stages.json"))["1"]["steps"]))')
+  for r in $(printf '%s' "$REDO_STEPS" | tr ',' ' '); do
+    case " $valid " in *" $r "*) ;; *) die "redo_step: không có bước '$r'. Các bước: $valid" ;; esac
+    python3 $A/status.py step-pending "$ST" --stage $STAGE --step "$r"
+    summary "- làm lại bước $r theo yêu cầu"
+  done
+  push_status
+fi
+
 # Lưu phần đã làm lên nhánh khi dừng giữa chừng, để chạy tiếp không mất file của các bước đã xong.
 git config user.name  "github-actions[bot]"
 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+# Chỉ thêm đường dẫn đã tồn tại (git add dừng cả lệnh nếu một đường dẫn không có).
+add_paths() { for p in "$@"; do [ -e "$p" ] && git add -- "$p"; done; return 0; }
 save_wip() {
-  git add -- "working-space/channel_planning" "working-space/episodes/scenario/$ID" "working-space/episodes/evidences/$ID" 2>/dev/null || true
+  add_paths "working-space/channel_planning" "working-space/episodes/scenario/$ID" "working-space/episodes/evidences/$ID"
   git diff --cached --quiet || git commit -q -m "${PRTAG}$ID giai đoạn 1: dở dang (run $RUN_ID)"
   git push -q origin "$BRANCH" 2>/dev/null || summary "(cảnh báo: không đẩy được phần dở dang lên $BRANCH)"
 }
@@ -108,8 +122,11 @@ done
 
 # ---- 5. Cập nhật cột Status trong bảng, commit, đẩy nhánh, mở PR
 [ "$PARTIAL" = 1 ] || python3 $A/set_status.py "$PLAN" "$ID" "$DONE_STATUS" || die "không đổi được cột Status của $ID trong $PLAN"
-git add -- "$PLAN" "working-space/channel_planning" "working-space/episodes/scenario/$ID" "working-space/episodes/evidences/$ID" 2>/dev/null || true
-if git diff --cached --quiet; then die "không có thay đổi nào để commit"; fi
+add_paths "$PLAN" "working-space/channel_planning" "working-space/episodes/scenario/$ID" "working-space/episodes/evidences/$ID"
+if git diff --cached --quiet; then
+  if [ "$PARTIAL" = 1 ]; then summary "**Không có gì mới để commit** (các bước đã xong từ trước). Muốn làm lại một bước thì điền redo_step."; exit 0; fi
+  die "không có thay đổi nào để commit"
+fi
 git commit -q -m "${PRTAG}$ID giai đoạn 1: kịch bản (run $RUN_ID)" || die "commit lỗi"
 git push -q origin "$BRANCH" || die "không đẩy được nhánh $BRANCH"
 

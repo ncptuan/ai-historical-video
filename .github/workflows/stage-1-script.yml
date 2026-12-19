@@ -17,6 +17,9 @@ on:
       episode_id:
         description: "Ép chạy một tập, ví dụ PS-03 (để trống = tự chọn)"
         default: ""
+      redo_step:
+        description: "Làm lại bước đã xong, ví dụ research (nhiều bước: research,evidence). Để trống = không làm lại"
+        default: ""
       stop_after:
         description: "Dừng sau bước này (ví dụ research) rồi mở PR một phần; để trống = chạy đủ"
         default: ""
@@ -68,6 +71,7 @@ jobs:
           PLANNING_FILE: ${{ inputs.planning_file }}
           EPISODE_ID: ${{ inputs.episode_id }}
           STOP_AFTER: ${{ inputs.stop_after }}
+          REDO_STEPS: ${{ inputs.redo_step }}
           GH_TOKEN: ${{ github.token }}
           AUTO_WORKFLOW: "1"
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
