@@ -20,6 +20,9 @@ on:
       redo_step:
         description: "Làm lại bước đã xong, ví dụ research (nhiều bước: research,evidence). Để trống = không làm lại"
         default: ""
+      mark_done:
+        description: "Đánh dấu bước ĐÃ XONG mà không chạy lại, ví dụ research (dùng khi kết quả đã nằm trên nhánh)"
+        default: ""
       stop_after:
         description: "Dừng sau bước này (ví dụ research) rồi mở PR một phần; để trống = chạy đủ"
         default: ""
@@ -72,6 +75,7 @@ jobs:
           EPISODE_ID: ${{ inputs.episode_id }}
           STOP_AFTER: ${{ inputs.stop_after }}
           REDO_STEPS: ${{ inputs.redo_step }}
+          MARK_DONE: ${{ inputs.mark_done }}
           GH_TOKEN: ${{ github.token }}
           AUTO_WORKFLOW: "1"
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}

@@ -71,7 +71,9 @@ def tool_errors(events):
     """Các lệnh của Claude bị lỗi: 'lệnh -> đầu ra lỗi' (rút gọn), theo thứ tự xảy ra."""
     cmds, res = {}, []
     for e in events:
-        msg = e.get("message") or {}
+        msg = e.get("message")
+        if not isinstance(msg, dict):      # sự kiện hệ thống có thể mang message dạng chuỗi
+            continue
         for b in (msg.get("content") if isinstance(msg.get("content"), list) else []):
             if not isinstance(b, dict):
                 continue
@@ -135,8 +137,11 @@ def real_run(root, episode, step, stage):
                 [{"tool": d.get("tool_name"), "input": str(d.get("tool_input"))[:160]} for d in den], ensure_ascii=False)[:1500])
     else:
         text = (out or "") + "\n" + text
-    for line in tool_errors(events)[:8]:
-        print("TOOL_ERROR " + line)
+    try:
+        for line in tool_errors(events)[:8]:
+            print("TOOL_ERROR " + line)
+    except Exception as ex:                # chẩn đoán không bao giờ được làm hỏng một bước đã xong
+        print(f"(không đọc được lỗi lệnh từ transcript: {ex})", file=sys.stderr)
     if is_err or rc != 0:
         kind = classify(text[-2000:])
         print(text[-1500:], file=sys.stderr)
@@ -176,6 +181,7 @@ def main(argv=None):
         # Móc kiểm thử bộ ngắt mạch: DRY_FAIL_STEP=<bước> làm bước đó lỗi với thông báo hết quota giả.
         if os.environ.get("DRY_FAIL_STEP") == a.step:
             print("Claude usage limit reached (giả lập)", file=sys.stderr)
+            print("RESULT kind=quota turns=0 cost_usd=0 secs=0")
             return 1
         dry_run(a.root, a.episode, steps[a.step])
         return 0

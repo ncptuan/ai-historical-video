@@ -80,7 +80,11 @@
       "Bash(sort *)",
       "Bash(grep *)",
       "Bash(uv *)",
-      "Bash(python3 -I *)"
+      "Bash(python3 -I *)",
+      "Bash(cd *)",
+      "Bash(awk *)",
+      "Bash(tr *)",
+      "Bash(echo *)"
     ],
     "disallowed_tools": [
       "Bash(git push*)",

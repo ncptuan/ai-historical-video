@@ -8,6 +8,7 @@
 #   PLANNING_FILE   bảng planning cần đọc (mặc định theo auto-workflow.config.json)
 #   EPISODE_ID      ép chạy một tập (bỏ qua ⏸ và kiểm tra nhánh đang mở)
 #   REDO_STEPS      các bước cần làm lại, cách nhau bằng dấu phẩy (ví dụ research,evidence): đánh dấu chưa xong rồi chạy lại
+#   MARK_DONE       các bước đánh dấu ĐÃ XONG mà không chạy lại (kết quả đã nằm trên nhánh); vẫn chạy lệnh kiểm tra của bước
 #   STOP_AFTER      dừng sau bước này (ví dụ research) rồi mở PR "một phần"; dùng để thử một bước thật
 #   RUN_ID          mã lần chạy (mặc định $GITHUB_RUN_ID)
 set -uo pipefail
@@ -114,6 +115,34 @@ LOG="${RUNNER_TEMP:-/tmp}/stage1-$RUN_ID.log"
 # Luôn tải log lên R2 khi kết thúc, dù thành công, lỗi hay "không có gì mới".
 upload_log() { [ -s "$LOG" ] && sh working-space/tools/ci/r2.sh put "$LOG" "$PREFIX/logs/stage1-$RUN_ID.log" >/dev/null 2>&1; return 0; }
 trap upload_log EXIT
+run_check() {   # $1 = tên bước. Mã 0 nếu bước không có kiểm tra hoặc kiểm tra đạt.
+  local chk
+  chk=$(python3 -c 'import json,sys;print(next((x.get("check","") for x in json.load(open("'$A'/stages.json"))["1"]["steps"] if x["name"]==sys.argv[1]),""))' "$1")
+  [ -n "$chk" ] && [ "$DRY" != 1 ] || return 0
+  chk=${chk//\{ID\}/$ID}
+  chkout=$(bash -c "$chk" 2>&1); crc=$?
+  echo "== kiểm tra $1 ==" >> "$LOG"; echo "$chkout" >> "$LOG"
+  if [ $crc -ne 0 ]; then
+    out=$(python3 $A/status.py fail "$ST" --stage $STAGE --kind other --message "kiểm tra $1 không đạt: $(printf '%s' "$chkout" | tail -c 300)")
+    push_status; save_wip
+    die "kiểm tra sau bước $1 KHÔNG ĐẠT ($out): $(printf '%s' "$chkout" | tail -n 5 | tr '\n' ' ')"
+  fi
+  summary "  - kiểm tra $1: đạt ($(printf '%s' "$chkout" | tail -n 1))"
+}
+
+# Đánh dấu xong không chạy lại: dùng khi kết quả của bước đã nằm trên nhánh (ví dụ bước xong nhưng khâu xử lý sau đó lỗi).
+if [ -n "${MARK_DONE:-}" ]; then
+  for m in $(printf '%s' "$MARK_DONE" | tr ',' ' '); do
+    case " $steps " in *" $m "*) ;; *) die "mark_done: không có bước '$m'. Các bước: $steps" ;; esac
+    run_check "$m"
+    python3 $A/status.py step-done "$ST" --stage $STAGE --step "$m"
+    summary "- bước $m: đánh dấu đã xong theo yêu cầu (không chạy lại)"
+  done
+  python3 $A/status.py unblock "$ST" --stage $STAGE      # xoá bộ đếm lỗi
+  python3 $A/status.py start "$ST" --stage $STAGE --branch "$BRANCH"
+  push_status
+fi
+
 PARTIAL=0
 for s in $steps; do
   if python3 $A/status.py is-done "$ST" --stage $STAGE --step "$s"; then summary "- $s: đã xong từ trước, bỏ qua"
@@ -134,19 +163,7 @@ for s in $steps; do
       save_wip
       die "bước $s lỗi (mã $src, loại $kind, $out). Xem log trên R2 $PREFIX/logs/."
     fi
-    # Lệnh kiểm tra do hệ thống chạy (nếu bước có khai "check" trong stages.json)
-    chk=$(python3 -c 'import json,sys;print(next((x.get("check","") for x in json.load(open("'$A'/stages.json"))["1"]["steps"] if x["name"]==sys.argv[1]),""))' "$s")
-    if [ -n "$chk" ] && [ "$DRY" != 1 ]; then
-      chk=${chk//\{ID\}/$ID}
-      chkout=$(bash -c "$chk" 2>&1); crc=$?
-      echo "== kiểm tra $s ==" >> "$LOG"; echo "$chkout" >> "$LOG"
-      if [ $crc -ne 0 ]; then
-        out=$(python3 $A/status.py fail "$ST" --stage $STAGE --kind other --message "kiểm tra $s không đạt: $(printf '%s' "$chkout" | tail -c 300)")
-        push_status; save_wip
-        die "kiểm tra sau bước $s KHÔNG ĐẠT ($out): $(printf '%s' "$chkout" | tail -n 5 | tr '\n' ' ')"
-      fi
-      summary "  - kiểm tra $s: đạt ($(printf '%s' "$chkout" | tail -n 1))"
-    fi
+    run_check "$s"
     python3 $A/status.py step-done "$ST" --stage $STAGE --step "$s" && push_status
     summary "- $s: xong ${res:+($res)}"
     # Báo cáo của Claude cho bước này (để chủ kênh đọc ngay trong Summary, khỏi mở log trên R2)
