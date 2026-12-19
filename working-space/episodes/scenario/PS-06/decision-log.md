@@ -26,3 +26,12 @@
 |---|---|---|---|
 | Thêm claim Nivarox (cam kết 5 năm đến 2018; 2022 chỉ Ban thư ký đóng thẩm tra) | (a) bỏ vì ngoài phạm vi 2013–2020; (b) thêm c35–c36 | (b) | Có số và trích gốc, giúp script không nói quá về assortiments sau 2020. |
 | Ô kiểm chứng của slate còn ghi "cần mở lệnh COMCO" | (a) giữ; (b) cập nhật | (b) | Đã mở đủ 3 quyết định. |
+
+## Thu evidence (channel-slate-evidence, 2026-12-19)
+
+| Vấn đề | Phương án | Đã chọn | Lý do |
+|---|---|---|---|
+| Ảnh bộ máy "ETA 2824" chỉ có tên model trong chú thích người đăng | (a) gắn claim c01; (b) để trống `claim`, ghi chú | (b) | Tên model không thấy trong ảnh (chỉ STOWA); chú thích người đăng không phải claim. |
+| Trang quyết định COMCO: chụp cả trang hay cắt câu | (a) cả trang; (b) cắt đúng câu | (b) | R4.4: chữ phải đọc được ở 9:16. |
+| Ảnh Hayek 2015 | (a) bỏ vì không đúng năm; (b) giữ, ghi năm chụp | (b) | Ảnh người có giấy phép tự do; ghi năm chụp trong `ghi chú`. |
+| Ảnh quảng cáo/hãng có logo ETA | (a) lấy ảnh rủi ro cao; (b) bỏ, ghi thiếu | (b) | Không có giấy phép tự do; ghi vào danh sách thiếu. |
