@@ -299,3 +299,8 @@ Chủ kênh muốn chạy **Sonnet 5.5, effort medium** (2026-12-19). Server kh�
 - Đã kiểm: 4 test mới (`tests/auto/test_owner_review.py`) và chạy dry-run trọn vòng trên bản sao có remote giả: PR ở `awaiting_review`, thêm file review, chạy lại -> làm lại từ `outline` đến `apply-review`, file được cất. Chưa thử với Claude thật.
 
 - 2026-12-20: chạy full giai đoạn 1: bước `write` max_turns 120; khi PR đã có (PR một phần), stage1.sh cập nhật tiêu đề và mô tả (gh pr edit). Các bước write, viewer-review, honesty-check, apply-review CHƯA từng chạy với Claude thật.
+- 2026-12-20: mô tả các ô redo_step, mark_done, stop_after trong workflow liệt kê đủ 10 bước theo thứ tự. Nguồn gốc danh sách: working-space/tools/auto/stages.json.
+
+## Cập nhật 2026-12-20: bổ sung auto-reports cho 6 bước đầu của PS-06
+- Tính năng lưu `auto-reports/` ra đời sau khi 6 bước đầu đã chạy, nên PR #2 chỉ có báo cáo từ `write`. Đã dựng lại 6 file (research, research-review, evidence, evidence-review, outline, outline-review) từ sự kiện `result` cuối của transcript trên R2 (`PS-06/logs/transcript-<bước>-<run>.jsonl`). Mỗi file ghi rõ "dựng lại từ transcript".
+- Số đo thực tế (quy đổi API): research 90 lượt/$1.48/623 s; research-review 37/$0.72/144 s; evidence (làm lại có quy trình mới) 188 lượt/$2.18/956 s; evidence-review 16/$0.23/39 s; outline 13/$0.50/96 s; outline-review 20/$0.42/86 s.
