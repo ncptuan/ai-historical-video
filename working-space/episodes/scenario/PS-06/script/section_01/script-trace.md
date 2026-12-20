@@ -42,3 +42,10 @@
 ## Kiểm máy
 - số chữ: 618 (gồm "Narrator: [tag]"); số dòng: 12; ước tính phút: ~4,0
 - Cắt khỏi lời: c25 (đã bỏ theo bảng sẵn sàng), c02, c24.
+
+## Sửa theo chỉ dẫn chủ kênh (2026-12-20)
+
+| dòng | claim | kind | ghi chú |
+|---|---|---|---|
+| 7 (mở rộng) | c40 | fact | Sellita vừa là đối thủ vừa là khách ETA; "theo Ban thư ký COMCO"; "Sellita nói" |
+| 8–11 (ba lý do thay "ba chuyện") | c37, c38, c39, c06 | fact | số 70% (2014), 20% (2020) từ c37; "đề nghị", chưa thi hành; 85–95% nói là mức đang áp dụng |

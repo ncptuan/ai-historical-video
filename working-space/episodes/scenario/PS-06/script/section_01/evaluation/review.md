@@ -4,47 +4,65 @@
 
 | Vòng | Ngày | Script | Tổng | Hook | Rõ | Nhịp | Bài học | Giọng | Phần nhìn | Hỏng hiểu mở | Cứng mở | Đã đóng | Cần nguyên liệu | Cần ảnh | Ghi chú |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 2026-12-20 | không tính được hash (shasum bị chặn) · 618 chữ (wc, gồm tag) | 7 | 8 | 7 | 6 | 7 | 7 | 5 | 1 | 3 | 0 | 0 | 3 | Vòng đầu. Hook tốt, nhưng giữa chương dồn mốc năm và con số. |
+| 1 | 2026-12-20 | không rõ · 618 chữ (wc, gồm tag) | 7 | 8 | 7 | 6 | 7 | 7 | 5 | 1 | 3 | 0 | 0 | 3 | Vòng đầu. Hook tốt, nhưng giữa chương dồn mốc năm và con số. |
+| 2 | 2026-12-20 | dce61f62 · 818 chữ (wc, gồm tag; khoảng 780 chữ lời) | 7 | 8 | 6 | 6 | 7 | 7 | 6 | 3 | 2 | 3 | 0 | 4 | Lỗi cũ đóng hết, nhưng chương dài thêm 200 chữ và ba chỗ mới dồn số hoặc mốc, nên giữ 7. |
+| 3 | 2026-12-20 | db7da261 · 835 chữ (wc, gồm tag; khoảng 800 chữ lời) | 8 | 8 | 7 | 6 | 7 | 7 | 6 | 0 | 3 | 3 | 0 | 4 | Ba lỗi hỏng hiểu vòng 2 đóng (mốc tháng sáu, dòng Sellita, lộ trình 70/20); chương vẫn sát trần chữ. Vòng xác nhận sau apply-review. |
 
-Không có `evaluation/script-check.md`; không có review cũ. Không mở research, factcheck, outline, rules.
+Không có `script-check.md` mới hơn bản đã có; các hedge "theo hãng", "theo Ban thư ký COMCO", "Sellita nói", "Mình nói là đề nghị" là bắt buộc, không tính lỗi. Không mở research, factcheck, outline, rules.
 
 ## Tóm tắt như đã nghe
 
-1. Hãng nắm bộ máy của phần lớn đồng hồ Thụy Sĩ (Swatch/ETA) đòi ngừng bán cho hãng khác; cơ quan cạnh tranh COMCO phải quyết.
-2. COMCO cho giảm dần từng bước, các hãng nhỏ phản đối, rồi năm 2013 COMCO bác thoả thuận đầu của Swatch và trả về thương lượng.
-3. Người nghe được hỏi: một hãng có quyền chỉ bán cho người mình chọn không?
+1. Hãng nắm bộ máy của phần lớn đồng hồ Thụy Sĩ (Swatch/ETA) định ngừng bán cho hãng khác; Nick Hayek nói "không làm siêu thị"; COMCO phải quyết.
+2. COMCO cho giảm dần chứ chưa cho ngừng; các hãng độc lập và Sellita phản đối, kháng cáo bị bác; năm 2013 COMCO không duyệt thoả thuận đầu của Swatch, nêu ba lý do.
+3. Câu hỏi mở: một hãng có quyền chỉ bán cho người mình chọn không? Người kể hứa nói nghiêng về phía nào ở cuối tập.
 
 ## Điểm
 
-- Tổng: **7**. Còn 1 [Hỏng hiểu]. Sửa lỗi 1 và 2 thì lên 8.
-- Hook: **8**. Câu mở "Nếu một hãng nắm bộ máy của phần lớn đồng hồ Thụy Sĩ bỗng nói từ nay mình thôi không bán nữa, thì chuyện gì xảy ra?" nói rõ ai, cái gì bị đe doạ.
-- Rõ: **7**.
-- Nhịp: **6**. Dòng 4–6 chồng ngày, tỷ lệ phần trăm (15, 30, 85–95, một phần tư) nên nghe không kịp.
-- Bài học và tranh luận: **7**. Câu hỏi "quyền chọn khách" nằm ở dòng 10–11, và có hứa trả lời ở cuối tập.
+- Tổng: **8**. Còn 0 [Hỏng hiểu]; hook 8, bài học 7. Chỉ còn [Cứng], nên các vòng review sau sẽ không nâng điểm thêm.
+- Hook: **8**. Câu mở "Nếu một hãng nắm bộ máy của phần lớn đồng hồ Thụy Sĩ bỗng nói từ nay mình thôi không bán nữa, thì chuyện gì xảy ra?" nêu ai và cái gì bị đe doạ.
+- Rõ: **7**. Đi theo được cả chuỗi tháng sáu 2011 → cuối 2011 → hai năm sau; dòng 8 và 10 còn dày.
+- Nhịp: **6**. Khoảng 800 chữ lời, ở đúng trần; dòng 5–10 là sáu dòng liền toàn mốc và phần trăm, không có chỗ thở. Cắt được ở ranh giới câu.
+- Bài học và tranh luận: **7**. Dòng 14–15 hỏi quyền chọn khách, có "theo mình", hứa trả ở cuối tập (chương 3 đã trả). Câu người nghe nhắc lại được: "Quyền chọn khách có thật, nhưng hãng là nguồn của cả ngành thì kéo theo nghĩa vụ."
 - Giọng: **7**.
-- Phần nhìn: **5** (không tính vào tổng).
+- Phần nhìn: **6** (không tính vào tổng).
+
+## Sổ lỗi vòng 2
+
+- Cũ 1 (dòng 9 năm số, bốn mốc): **đã sửa**. Dòng 10 nay còn 70% (2014), 20% (2020) và mức đang áp dụng 85–95%; mẫu số ba năm bỏ khỏi lời.
+- Cũ 2 (dòng 7 sáu ý): **đã sửa**. Dòng 7 tách riêng một ý; "bán lại không sửa" đã bỏ.
+- Cũ 3 (thứ tự thời gian): **đã sửa**. Dòng 5 nói một lần "ra quyết định đầu tiên"; dòng 9 mở bằng "Hai năm sau, Swatch đưa ra một thoả thuận…" nên "thoả thuận đó" có chỗ bám.
+- Cũ 4 ("thống lĩnh/lạm dụng"): đã sửa từ vòng 2, nay giữ nguyên (dòng 13).
+- Cũ 5 (chương sát trần): **còn nguyên**, xem lỗi 3.
 
 ## Lỗi cần sửa (nặng trước)
 
-1. **[Hỏng hiểu]** Dòng 5–6: "bộ máy giảm mười lăm phần trăm, còn với các hãng làm bộ máy như Sellita … mức giảm lên tới ba mươi" rồi ngay sau là "giảm nguồn cung năm sau xuống còn tám mươi lăm đến chín mươi lăm phần trăm mức năm hai nghìn không trăm mười". Người nghe không biết 15%, 30% và 85–95% là ba con số khác nhau hay cùng một thứ. Có đoạn "giảm" lẫn "xuống còn" trong cùng hai câu. Thay: bỏ con số 30, giữ một mốc cho mỗi câu. Ví dụ "COMCO cho Swatch giảm dần chứ chưa cho ngừng. Cuối năm đó, mức được phép giao còn khoảng chín mươi phần trăm so với năm hai nghìn không trăm mười."
-2. **[Cứng]** Dòng 3–4: "Kế hoạch ban đầu của Swatch rất gọn: ngừng giao bộ máy ETA đến hết năm … và ngừng giao bộ phận điều chỉnh của hãng con Nivarox đến hết năm …" Có tên Nivarox và "bộ phận điều chỉnh" chưa được giải thích mà người xem chưa cần. Thay: "Swatch định ngừng bán hẳn trong hai ba năm. Linh kiện nhỏ của hãng con Nivarox cũng vậy; mình sẽ quay lại chuyện này ở cuối tập."
-3. **[Cứng]** Dòng 8: "Theo quyết định gốc, có ba lý do: …" là câu đọc như biên bản. Thay: "COMCO nói ba chuyện: lộ trình cắt gắt quá, Sellita bị đối xử chưa công bằng, và cắt linh kiện nhỏ thì còn sớm."
-4. **[Cứng]** Dòng 2: "Theo báo swissinfo năm hai nghìn không trăm mười một…" Giữ phần hedge (cần có), chỉ nói ngắn hơn: "Theo một tờ báo Thụy Sĩ năm hai nghìn không trăm mười một…".
+Không còn [Hỏng hiểu].
 
-Đã đóng: không có (vòng đầu).
+1. **[Cứng] · mới (do bản sửa thêm vào)** Dòng 8: "Sellita là đối thủ lớn nhất của ETA… cũng là khách của ETA. Theo Ban thư ký COMCO, họ mua một lượng lớn… Sellita nói họ phải mua vì chưa kịp tự làm đủ. Theo mình, ETA giảm giao là đánh thẳng vào Sellita. Đơn kháng cáo của chín hãng… bị Toà bác. Sellita tính sản lượng… tụt một phần tư." Sáu câu, hai "theo", một ý kiến chen giữa chuỗi sự kiện; nghe được nhưng nặng. Thay: tách thành hai dòng, đặt ý kiến "Theo mình, ETA giảm giao là đánh thẳng vào Sellita" ở cuối dòng thứ nhất, và dòng thứ hai chỉ kể kháng cáo bị bác và Sellita tụt một phần tư.
+2. **[Cứng] · mới** Dòng 13 và 14 nói cùng một ý hai lần: "dùng vị thế đó để ép người khác" ở dòng 13, rồi "rút tay đột ngột là dùng vị thế để ép người khác" ở dòng 14. Thay: dòng 14 chỉ giữ câu hỏi và lời Swatch ("Swatch nói họ không phải là siêu thị. Còn các hãng độc lập thì nói cả ngành đang dựa vào ETA."), bỏ vế "ép người khác" thứ hai.
+3. **[Cứng] · còn nguyên** Cả chương khoảng 800 chữ lời, ở đúng trần. Không đòi nén thêm vì chủ kênh đã chọn nói đủ ba lý do. Nếu cắt, ưu tiên ý Louis Erard (dòng 6) hoặc Sellita tụt 25%, không cắt hai phía ở dòng 14–15.
+
+Đã đóng: 3 (cũ 1, 2, 3 của vòng 2).
+
+Ghi để honesty-check: dòng 2 "bộ máy ETA nằm trong khoảng tám mươi phần trăm thương hiệu" đọc hơi lệch ("nằm trong" thương hiệu); không phải lỗi hiểu, cần honesty-check nếu muốn diễn đạt lại.
 
 ## Cần nguyên liệu
 
-Không có. Chương 618 chữ, nằm trong khoảng 420–800. Có hai nhân vật (Hayek, giám đốc Louis Erard) nhưng ngắn; không phải thiếu nguyên liệu.
+Không có. Chương nằm sát trần chữ (không phải thiếu). Có người để bám: Hayek, giám đốc Louis Erard.
 
-## Cần ảnh / minh hoạ (chuyển `channel-evidence-review`; phần nhìn 5)
+## Cần ảnh / minh hoạ (chuyển `channel-evidence-review`; phần nhìn 6)
 
-- Dòng 2: "Bộ máy là phần chạy bên trong chiếc đồng hồ cơ." `e03` (STOWA, chỉ là minh hoạ) có, nhưng không chứng minh ETA. Cần nhãn "minh hoạ"; câu không được nói như đó là ETA. Giới hạn phần nhìn ở 7.
-- Dòng 3, 7: nói Nick Hayek và giám đốc Louis Erard. Có `e04` (Hayek chụp 2015, không cùng thời điểm); không có ảnh người của Louis Erard hay Sellita. Chặn phần nhìn ở 6 cho đến khi có.
-- Dòng 4–9: cả một đoạn dài về số liệu và quyết định không có ảnh đồng hồ; trace nói "câu nào về bộ máy đều không có ảnh đồng hồ". Có các tấm chữ (e24, e27, e09), nên chỉ tính là "khung đứng yên" nếu dựng không dùng chúng.
+`script-trace.md` của chương chưa cập nhật: cột ảnh vẫn ghi "câu nào về bộ máy đều không có ảnh đồng hồ", số dòng trong trace là của bản cũ (12 dòng, script nay 16), trong khi `evidence.md` có e56–e66. Phần nhìn chấm theo những gì evidence có; cần dựng lại trace theo bản mới.
+
+- Dòng 2 "Bộ máy là phần chạy bên trong chiếc đồng hồ cơ": có e03, e63, e65, nhưng đều là minh hoạ; câu không nói như đó là bộ máy của hãng nào. Giới hạn phần nhìn 7 cho đến khi trace gán ảnh.
+- Dòng 3 Nick Hayek: e04 chụp 2015, e32 là chữ lời Hayek; chấp nhận nếu dựng ghi rõ năm chụp.
+- Dòng 6, 8 Louis Erard, Frédérique Constant, Sellita: có e59 (Louis Erard, rủi ro `cao`, giấy phép chưa xác minh), e62 (nhà máy Frédérique Constant), e25 (chữ); không có ảnh Sellita. Giới hạn 6 đến khi e59 xác minh hoặc bỏ.
+- Dòng 9–13 (COMCO, thoả thuận, ba lý do): có e60, e61 (nơi COMCO), e45–e47 (chữ); đủ nếu dựng dùng chúng, không thì khung đứng yên sáu dòng liền.
 - "Ears only": không dòng nào cần hình mới để hiểu.
 
 ## Cái đang chạy tốt, đừng cắt
 
-- Câu mở giả định (dòng 1) và đoạn hai phía ở dòng 10: cả hai nêu câu hỏi rõ.
-- "Theo mình, câu hỏi này không có đáp án sạch" (dòng 11): đánh dấu rõ ý kiến người kể, và hứa trả lời cuối tập.
+- Câu mở giả định (dòng 1).
+- Dòng 4: "mình sẽ quay lại chuyện này ở cuối tập" gieo Nivarox cho chương 3.
+- Dòng 14–15: câu hỏi hai phía và "Theo mình, câu hỏi này không có đáp án sạch", ý kiến đánh dấu rõ, hứa trả ở cuối tập.
+- Dòng 11: "Mình nói là đề nghị, vì bản này chưa bao giờ được thi hành": hedge nói bằng lời người kể.

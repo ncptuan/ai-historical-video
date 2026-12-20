@@ -43,3 +43,9 @@
 ## Kiểm máy
 - số chữ: 530 (gồm "Narrator: [tag]"); số dòng: 11; ước tính phút: ~3,5
 - Bỏ khỏi lời: c02, c24, 1,5 triệu bộ máy (c16), số trung gian 2013/2017 của thị phần.
+
+## Sửa theo chỉ dẫn chủ kênh (2026-12-20)
+
+- 5.1: "đối thủ làm việc" thay bằng "vị trí ETA và Sellita đổi chỗ" (c28); 5.2: nói rõ hai việc xảy ra cùng thời gian.
+- 7.1: Swatch xin gì (c15, Rz 9: tự do bán phần hạn ngạch không ai đặt). 7.2: 24.10.2016 là ngày quyết định, 27.10 là ngày báo đưa tin.
+- 8.1: c16, c17 (lời hãng). 10.x: giải thích chi phí giữ năng lực là ý người viết, không thêm số.

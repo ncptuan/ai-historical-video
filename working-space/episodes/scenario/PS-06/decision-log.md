@@ -1,5 +1,15 @@
 # Nhật ký quyết định PS-06
 
+## Review người xem vòng 2 (channel-script-viewer-review, 2026-12-20)
+
+Chỉ dẫn chủ kênh: cập nhật theo khuyến nghị để tập đạt trên 8 rồi chấm lại; thiếu ảnh hay thông tin phải nêu lý do và cách khắc phục. Bước này chỉ chấm, không sửa kịch bản (skill cấm); việc sửa thuộc bước áp review.
+
+| Vấn đề | Phương án | Đã chọn | Lý do |
+|---|---|---|---|
+| Nâng điểm cho đạt trên 8? | (a) nâng theo chỉ dẫn; (b) chấm theo thang | (b) | Ch1 7 (3 [Hỏng hiểu]: mốc thời gian dòng 5–8, dòng 7, dòng 9), ch2 8, ch3 8. **Thay thế** điểm 7/7/7 của vòng 1 |
+| Cột ảnh trong script-trace chưa ánh xạ e56–e66 | (a) tự sửa trace; (b) ghi vào "Cần ảnh" | (b) | Skill cấm sửa trace và evidence; chuyển channel-evidence-review |
+
+
 | Vấn đề | Phương án | Đã chọn | Lý do |
 |---|---|---|---|
 | Không mở được toàn văn quyết định COMCO | (a) dừng chờ; (b) dùng swissinfo, Reuters, thông cáo admin.ch và ghi rõ chưa mở gốc | (b) | Chạy không giám sát; luật kênh cho phép nêu rõ việc chưa mở, không bịa. |
@@ -138,3 +148,110 @@ Chỉ dẫn: mở TỪNG mục còn ghi "chưa mở" bằng fetch_source.py ho�
 | Nivarox sau 12.2022 | (a) kết luận "không có gì"; (b) giữ `chưa kiểm chứng` | (b) | Thử thêm lượt tìm; vẫn không có tài liệu. Không phân biệt được "chưa có" với "chưa công bố". Script nói "tới tháng 12.2022". |
 | c23 ("sáu lần"), c01 (80%) | thử đường mới | giữ quyết định cũ | Không có đường mới: hồ sơ COMCO không công bố (cần BGÖ); không nguồn nào đo đúng đại lượng 80%. Đã ghi gaps.md. |
 
+
+## Review evidence theo chỉ dẫn chủ kênh (2026-12-20)
+
+Chỉ dẫn chủ kênh (ưu tiên hơn khuyến nghị cũ; chế độ review: giữ nguyên e01–e41, chỉ thêm hàng mới và sửa đúng hàng được nêu): cắt lại e42 hẹp hơn; thử tìm vết cắt cho c15 và c25; nêu lý do cho c14, c15, c25, c19, c22 và nguồn bị chặn, thử đường khác; tìm thêm ảnh đồng hồ (ưu tiên số một); thêm ảnh người/nơi (Heinemann, Stas, Spinedi, Ducrey, Sellita, Nivarox, trụ sở COMCO ở Bern); ảnh minh hoạ cho Nivarox.
+
+| Vấn đề | Phương án | Đã chọn | Lý do |
+|---|---|---|---|
+| **Thay thế** dòng evidence cũ "e42: nên cắt lại hẹp hơn / 9:16 chưa kiểm" | (a) giữ; (b) cắt lại | (b) | Bản hẹp 1040 px, chữ lớn, mở lại bằng Read, đã đọc được; hàng e42 sửa tại chỗ (9:16 = có). |
+| **Thay thế** dòng cũ "c15 chưa cắt được (banner cookie)" | (a) thử đóng banner; (b) dùng tài liệu gốc 2016 | (b) | Có quyết định gốc RPW 2016/4 (từ research lần hai): e43, e44. |
+| **Thay thế** dòng cũ "c25 phần ẩn, chưa chụp" | (a) chụp tiếp; (b) kiểm HTML rồi chụp lại | (b) | HTML trang có câu; chụp lại được: e51. e52 thêm vế 85–95%/30% từ cùng bài. |
+| **Thay thế** dòng cũ "c14 admin.ch 403" | dùng đường WebFetch/PDF | đã chọn | e53. |
+| **Thay thế** dòng cũ "c19, c22 Wayback từ chối" | chụp lại | đã chọn | e48, e49 (chữ lời hãng, nhãn `theo hãng`). |
+| e45–e47 | thêm vết cắt quyết định 2013 để trả lời câu hỏi viết kịch bản (Sellita, "cắt linh kiện nhỏ còn sớm", Nivarox là gì) | thêm | Đúng yêu cầu phần research/write của chủ kênh. Số Rz của e45, e46 lấy theo tên file đã lưu; ghi chú nói rõ. |
+| Ảnh e56, e59, e63 không truy được nguồn | (a) xoá; (b) giữ, rủi ro `cao`, không ghi giấy phép bịa | (b) | Chủ kênh ưu tiên ảnh đồng hồ; giữ để chủ kênh quyết, nhưng ghi rõ chưa xác minh. Không viết giấy phép khi trang không nêu. |
+| e61 (toà nhà Hallwylstrasse 4) | dùng riêng / chỉ cùng e60 | chỉ cùng e60 | Trong ảnh không có chữ COMCO; địa chỉ từ chú thích người đăng, nối với e60 (cùng người chụp, số "4"). |
+| e66 Peter Stas ảnh nhỏ 351×456 | bỏ / giữ | giữ | Người đúng (logo FC trên mic), giấy phép rõ; ghi chú chỉ dùng cỡ nhỏ. |
+| Ghi chú cũ ở e24 nói câu "30% Sellita" ở bài 10.7.2011 | giữ / sửa | ghi ở e52 | Đã kiểm HTML: câu nằm trong bài 24.12.2011. Hàng e24 giữ nguyên theo chế độ review, sai nhỏ ghi ở e52. |
+| Hạn chế của lần này | | | Tìm kiếm Commons quá tải nên ảnh Sellita/Nivarox/Heinemann/Spinedi/Ducrey không tìm được; lý do và cách giải quyết ở gaps.md. |
+
+
+## Review evidence lần 2, sau khi kịch bản và research đổi (2026-12-20)
+
+Chỉ dẫn chủ kênh lần này (ưu tiên hơn khuyến nghị cũ): cập nhật evidence theo bản mới của các bước trước; mỗi chỗ không tìm được phải có lý do và cách khắc phục; ảnh đồng hồ là ưu tiên số một.
+
+| Vấn đề | Phương án | Đã chọn | Lý do |
+|---|---|---|---|
+| **Thay thế** dòng "e56, e63 giữ rủi ro `cao`, không truy được nguồn" (review evidence lần 1) | (a) giữ; (b) tìm đường không dùng tìm kiếm | (b) | Duyệt thể loại Commons rồi so byte: e56, e63 xác minh, rủi ro `thấp`, ghi tên file, tác giả, giấy phép. |
+| e59 vẫn không truy được | (a) xoá; (b) giữ `cao`, ghi lý do | (b) | Hash không khớp (bản thu nhỏ); xoá là quyền chủ kênh. |
+| Ảnh SW200 (Sellita) nhỏ | (a) thu; (b) không thu | (b) | 397×598, dưới khung 1080×1920. |
+| c37, c40–c47 chưa có vết cắt | (a) cắt ngay; (b) ghi gaps | (b) | Ưu tiên ảnh đồng hồ; nguồn đã mở, cắt khi kịch bản cần. |
+
+## Áp review theo chỉ dẫn chủ kênh (channel-script-apply-review, 2026-12-20)
+
+Chỉ dẫn chủ kênh (ưu tiên hơn khuyến nghị cũ): làm rõ các câu tối nghĩa ở ch1–ch3; áp quyết định honesty-check.
+
+| Vấn đề | Phương án | Đã chọn | Lý do |
+|---|---|---|---|
+| Ch1 7.1–7.2 mốc tháng bảy | thêm / giữ | giữ (đã có "Hồi tháng bảy năm 2011") | Khớp quyết định chủ kênh |
+| Ch3 8.3 "hai con số không loại trừ nhau" | giữ + "theo mình" | giữ | Chủ kênh quyết |
+| Ch3 12.4 | (a) cắt; (b) giữ sau khi research có bước tìm | (b), **thay thế** dòng "12.4 cắt" ở vòng 1 | Research c47 đã ghi bước tìm; câu nói "mình không tìm thấy", không khẳng định không có |
+| Ch1: vì sao Sellita kháng cáo | giải thích | Sellita vừa đối thủ vừa khách ETA (c40) | Quyết định 2013 Rz 450–451; tỉ lệ bán nguyên trạng không đưa vào (lời hai phía) |
+| Ch1: lộ trình "gắt" | (a) dùng 5–10% của chủ kênh; (b) số bản đầu | (b) 70%/20% so với mức đang áp dụng 85–95% | 5–10% là suy luận (c37), COMCO không nêu |
+| Ch1: Sellita bị đối xử chưa công bằng | "ETA đã làm" / "đề nghị" | "đề nghị", chưa thi hành | c38 |
+| Ch1: "cắt linh kiện nhỏ còn sớm" | giải thích | bộ phận điều chỉnh của Nivarox; lý do thị trường bất định + vụ kiện lò xo silicon | c39 |
+| Ch2: ngày 27.10.2016 | giữ / 24.10 | 24.10 (**thay thế** ngày cũ) | c15: ngày quyết định 24.10, báo 27.10 |
+| Ch2: ý nghĩa lộ trình, xin sửa gì, chi phí giữ năng lực | viết lại | đã viết lại, không thêm số | c28, c15 Rz 9, c16–c17; giải thích chi phí là ý người viết |
+| Ch3: Nivarox là gì | thêm | lò xo cân bằng và chi tiết điều chỉnh nhịp | c39 |
+
+## Honesty-check vòng 2 (channel-script-honesty-check, 2026-12-20)
+
+Chỉ dẫn chủ kênh (ưu tiên hơn khuyến nghị cũ): đọc phần đã đổi, cập nhật `script-check.md` theo bản mới, giữ nguyên phần không ảnh hưởng; mỗi chỗ không tìm được phải có lý do và cách khắc phục; ảnh đồng hồ ưu tiên số một. Đã làm theo: đánh giá lại cả ba chương từ đầu, không dựa kết luận vòng 1, thêm một hàng vào bảng lịch sử mỗi chương.
+
+| Vấn đề | Phương án | Đã chọn | Lý do |
+|---|---|---|---|
+| **Thay thế** verdict vòng 1 của cả ba chương | giữ / đánh giá lại | đánh giá lại (research đổi f03d4d5c thành 025da6fe, cả ba kịch bản đổi) | Chế độ review bản mới |
+| Ch1 mốc tháng 6/7 (7.1–7.2 cũ), Ch2 bịa cảm xúc (7.1 cũ), Ch3 2.2, 6.2, 8.3 cũ | | **đã đóng** | Bản mới khớp claim |
+| Ch1 2.3 "theo một tờ báo" so với nhãn `chưa kiểm chứng` của c01 | coi là lỗi / ghi vào quyết định chủ kênh | quyết định chủ kênh | Chủ kênh đã yêu cầu "theo báo"; không đếm là lỗi |
+| Ch1 4.1, 7.4; Ch2 4.2; Ch3 12.4, 12.5 | | **còn mở**, mỗi cái kèm cách sửa nhỏ nhất | Xem script-check.md từng chương; không sửa kịch bản (ngoài phạm vi bước này) |
+| Mở nguồn | mở lại / dùng trích dẫn research | dùng trích dẫn | Không câu nào cần nguồn gốc; không có khoảng trống mới nên không thêm dòng vào gaps.md |
+
+## Áp review vòng 2 (channel-script-apply-review, 2026-12-20)
+
+Chỉ dẫn chủ kênh (ưu tiên hơn khuyến nghị cũ): áp các sửa mà vòng review sau sẽ kiểm là đã đóng; `script-check.md` ba chương nay cũ, cần chạy lại; không dựng audio, không dịch, không đụng `chapters.json`. Đã làm theo: chỉ sửa `script.vi.txt` và `pronounce.json`; không viết lại `script-check.md` (để agent khác chạy lại, đúng quy trình).
+
+| Vấn đề | Phương án | Đã chọn | Lý do |
+|---|---|---|---|
+| Ch1 dòng 9: review đòi "khoảng chín mươi" thay "85–95" | (a) theo review; (b) giữ 85–95 | (b); **thay thế** đề xuất của review | Honesty: c06 nói 85–95%, "khoảng 90" là số mới. Bỏ mẫu số "ba năm 2009–2011" khỏi lời như review xin; còn hai số 70% và 20% |
+| Ch1 dòng 5: "quyết định đầu tiên" | thêm / giữ | thêm, dính vào câu mở điều tra | c05: tháng 6.2011 vừa mở điều tra vừa cho giảm; "quyết định tháng sáu" ở dòng 6 nay có chỗ bám |
+| Ch1 dòng 8: "Swatch đưa thoả thuận để ngừng bán nhanh hơn" | theo review / bỏ "nhanh hơn" | bỏ "nhanh hơn" | c37 không nói nhanh hơn cái gì; chỉ nói "lộ trình cắt dần riêng của mình" |
+| Ch1 dòng 7: "Nên ETA giảm giao là đánh thẳng vào Sellita" | cắt / "theo mình" | "Theo mình" | script-check 7.4; bỏ "bán lại không sửa" (người nghe không hiểu nó chứng minh gì, review) |
+| Ch1 dòng 4 (4.1) | sửa theo script-check | "đến cuối năm 2012", Nivarox "đến cuối năm 2014" | c27 |
+| Ch1 dòng 12 và 13: "thống lĩnh/lạm dụng" | theo review | "đứng đầu áp đảo … dùng vị thế đó để ép người khác" | Review cứng 4; ch3 vẫn dùng "thống lĩnh" khi kể lời Swatch |
+| Ch2 dòng 4 (4.2) | tách như script-check | COMCO: "khác hẳn dự kiến"; swissinfo chỉ gắn với chỗ đệm hãng nhỏ | c13 |
+| Ch2 dòng 7, 8, 10 | theo review | đã áp; giữ một hedge "chỉ có lời của hãng" ở dòng 10 | Review cứng 1–3; "hạn mức khách không đặt tới" bám c15 |
+| Ch3 dòng 4 | theo review, hạ "bảo lưu quyền kiện" | "Họ nói đang cân nhắc kiện" | Nguồn nói "considering suing"; tránh nặng hơn nguồn |
+| Ch3 dòng 12 (12.4, 12.5) | nêu dấu hiệu vi phạm nhẹ / mốc đúng | cả hai, **thay thế** bản "không kết luận Nivarox sai" đứng một mình | script-check 12.4, 12.5; honesty thắng |
+| Pronounce | | thêm 13 mục | Xem báo cáo |
+
+## Phiên âm
+
+- Tạo `pronounce.json` riêng của tập chỉ với mục đồng nhất `"Ban": "Ban"` (từ tiếng Việt, "Ban" trong "Ban thư ký", bị báo nhầm). Không thêm tên riêng hay viết tắt mới: mọi tên/viết tắt trong kịch bản (COMCO, Donzé, Nivarox...) đã nằm trong bảng chung hoặc không bị báo.
+- Không có mục nào thêm mà tôi không chắc cách đọc. Chủ kênh vẫn nên nghe thử các viết tắt như COMCO khi gen audio.
+
+## Viewer-review vòng 3 (channel-script-viewer-review, chế độ xác nhận sau apply-review, 2026-12-20)
+
+Chỉ dẫn chủ kênh (ưu tiên hơn khuyến nghị cũ): cập nhật phần của bước này theo bản đã sửa, giữ phần không bị ảnh hưởng; mỗi chỗ thiếu ảnh/thông tin phải có lý do và cách khắc phục; ảnh đồng hồ là ưu tiên số một. Đã làm theo: chấm lại bản hiện tại của cả ba chương, thêm hàng vòng 3 vào bảng lịch sử (giữ hàng cũ), không sửa `script.vi.txt`. **Thay thế** điểm ch1 = 7 và "3 Hỏng hiểu mở" của vòng 2.
+
+| Vấn đề | Phương án | Đã chọn | Lý do |
+|---|---|---|---|
+| Ch1 điểm tổng | giữ 7 / nâng 8 | 8 | Ba lỗi hỏng hiểu vòng 2 đã đóng; còn 3 lỗi cứng; hook 8, bài học 7 |
+| Ch3 dòng 12 "dấu hiệu vi phạm nhẹ" dài hơn | đòi cắt / giữ | giữ nội dung, chỉ nêu là [Cứng] | script-check đòi người nghe không hiểu Nivarox trong sạch hoàn toàn; honesty thắng độ gọn |
+| Phần nhìn: trace chưa ánh xạ e56–e66 | tự sửa trace / chuyển | chuyển `channel-evidence-review` | Bước này không sửa trace; lý do: không phải việc của viewer-review; cách khắc phục: dựng lại cột ảnh theo bản script hiện tại |
+| Phần nhìn giữ nguyên 6/5/6 | nâng / giữ | giữ | Ảnh chưa đổi; còn thiếu Sellita, Tudor, Heinemann, Nivarox đúng vật; e59 chưa xác minh giấy phép |
+
+## Honesty-check vòng 3 (channel-script-honesty-check, chế độ xác nhận sau apply-review, 2026-12-20)
+
+Chỉ dẫn chủ kênh (ưu tiên hơn khuyến nghị cũ): các bước trước vừa sửa theo review; đọc phần đổi, cập nhật phần của bước này cho khớp bản mới, giữ phần không bị ảnh hưởng; mọi chỗ thiếu thông tin/ảnh phải nêu lý do cụ thể và cách khắc phục; ảnh đồng hồ là ưu tiên số một. Đã làm theo: chấm lại bản hiện tại của cả ba chương (script ch1 db7da261, ch2 8e3b6cd6, ch3 2a46ff42; research 025da6fe không đổi), thêm một hàng vòng 3 vào mỗi bảng lịch sử và giữ hàng cũ, không sửa `script.vi.txt`. **Thay thế** verdict "chưa" của vòng 2 ở cả ba chương: lỗi cũ (ch1 4.1, 7.4; ch2 4.2; ch3 12.4, 12.5) đã đóng.
+
+| Vấn đề | Phương án | Đã chọn | Lý do |
+|---|---|---|---|
+| Ch2 7.2 "nhu cầu thế giới yếu": trích dẫn c15 chỉ có "môi trường kinh tế khó khăn" | coi là chưa truy / mở nguồn [5] | mở swissinfo 27.10.2016 | Nguồn viết "due to weak global watch demand"; câu khớp, không đếm là lỗi. Gợi ý bổ sung trích dẫn vào c15 ở lần làm research sau |
+| Ch1 2.3 "theo một tờ báo" với c01 `chưa kiểm chứng` | coi là lỗi / ghi vào quyết định chủ kênh | quyết định chủ kênh | Chủ kênh yêu cầu "theo báo" (dòng 130, 122); giữ cách xử lý vòng 2, không đếm lỗi |
+| Ch1 10.2–10.3 hai mốc cơ sở (2009–2011 và 2010) | coi là lỗi / ghi chú | ghi chú, hỏi chủ kênh | Cả hai số đúng nguồn; c38 là chính COMCO so như vậy |
+| Ch2 10.3 "Chi phí ấy là thật" | lỗi / ghi chú | ghi chú | 10.4 liền sau rào "chỉ có lời của hãng", là ý kiến |
+| Ch3 12.5–12.6 Nivarox | | đóng | Đã nêu "dấu hiệu vi phạm nhẹ" và phạm vi "trong các tài liệu COMCO đã công bố" (c45, c47) |
+
+Verdict vòng 3: ch1, ch2, ch3 đều **đủ điều kiện G1**; không có khoảng trống mới, không thêm dòng vào gaps.md.

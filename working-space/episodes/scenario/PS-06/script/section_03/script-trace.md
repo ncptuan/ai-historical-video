@@ -47,3 +47,8 @@
 ## Kiểm máy
 - số chữ: 636 (gồm "Narrator: [tag]"); số dòng: 12; ước tính phút: ~4,2
 - Dòng 12 dài (~90 chữ, 5 câu): người dựng cân nhắc tách khi thu âm.
+
+## Sửa theo chỉ dẫn chủ kênh (2026-12-20)
+
+- 12.1: Nivarox làm lò xo cân bằng và chi tiết điều chỉnh nhịp (c39).
+- 12.4 (khôi phục): "tới 12.2022 chưa thấy diễn biến mới" (c47, chưa kiểm chứng; chỉ mục COMCO + ba lượt tìm web).
