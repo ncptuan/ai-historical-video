@@ -67,7 +67,7 @@ if git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null 2>&1; then
   REVIEW_PATH="working-space/episodes/scenario/$ID/owner-review.md"
   has_review=0
   if [ "$mine" = "$BRANCH" ] && [ "$stt" = awaiting_review ] && git fetch -q --depth 50 origin "$BRANCH" 2>/dev/null \
-     && git cat-file -e "origin/$BRANCH:$REVIEW_PATH" 2>/dev/null; then has_review=1; fi
+     && { git cat-file -e "origin/$BRANCH:$REVIEW_PATH" 2>/dev/null || { [ "${SCOPE:-full}" = review ] && [ -n "${REDO_STEPS:-}" ]; }; }; then has_review=1; fi
   if [ "$mine" = "$BRANCH" ] && { [ "$has_review" = 1 ] || { [ "$stt" != awaiting_review ] && [ "$stt" != done ]; }; }; then
     summary "- chạy tiếp trên nhánh dở dang \`$BRANCH\`"
     git fetch -q --depth 50 origin "$BRANCH" && git checkout -q -B "$BRANCH" "origin/$BRANCH" || die "không lấy được nhánh $BRANCH"
@@ -97,7 +97,7 @@ scope_steps=$(python3 $A/steps_for_scope.py "$SCOPE" names) || die "không đọ
 OR_ARGS=(--steps "$scope_steps")
 if [ "$SCOPE" = review ]; then
   export REVIEW_SCOPE=1
-  [ -f "working-space/episodes/scenario/$ID/owner-review.md" ] || die "chế độ review cần working-space/episodes/scenario/$ID/owner-review.md trên nhánh $BRANCH"
+  [ -f "working-space/episodes/scenario/$ID/owner-review.md" ] || [ -n "${REDO_STEPS:-}" ] || die "chế độ review cần working-space/episodes/scenario/$ID/owner-review.md trên nhánh $BRANCH (hoặc điền redo_step để làm lại một bước)"
   OR_ARGS+=(--groups "$(python3 $A/steps_for_scope.py review groups)" --ignore "$(python3 $A/steps_for_scope.py review skipped)" --alias "write=script")
   # Các bước ngoài phạm vi review (research, outline, write...) coi như đã xong: kết quả của chúng đã nằm trên nhánh.
   for k in $(python3 $A/steps_for_scope.py review skipped); do
@@ -213,6 +213,7 @@ $ORIG_NOTE}" ;; esac
     export TRANSCRIPT="${RUNNER_TEMP:-/tmp}/transcript-$s.jsonl"
     DRY_RUN=$DRY REDO=$redo python3 $A/run_step.py --stage $STAGE --step "$s" --episode "$ID" > "$OUT" 2>&1; src=$?
     cat "$OUT" >> "$LOG"
+    overlay_tools      # Claude không được để lại sửa đổi trong công cụ/skill/bảng phiên âm chung: trả về đúng bản main sau mỗi bước
     [ -s "$TRANSCRIPT" ] && sh working-space/tools/ci/r2.sh put "$TRANSCRIPT" "$PREFIX/logs/transcript-$s-$RUN_ID.jsonl" >/dev/null 2>&1
     res=$(grep '^RESULT ' "$OUT" | tail -1)
     if [ $src -ne 0 ]; then

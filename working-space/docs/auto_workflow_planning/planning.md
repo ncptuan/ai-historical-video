@@ -342,3 +342,10 @@ Yêu cầu của chủ kênh: ở chính workflow review phải có bước tự
 - Thiết kế mới: bảng riêng của từng tập `working-space/episodes/scenario/<ID>/pronounce.json` (cùng thư mục với nội dung tập nên được commit trong PR, không đụng bảng chung, không xung đột khi merge nhiều tập). `render_voice.py` (`episode_pronounce_path`, `load_pronounce(path, episode_path)`) và `align_longtake.py` tự gộp bảng chung + bảng của tập, mục của tập thắng khi trùng khoá. Kiểm: COMCO -> "Cô-mô-cô" khi có bảng tập.
 - Bước mới `pronounce` (Claude, lời nhắc `prompts/pronounce.md`, 40 lượt) chạy SAU `apply-review` (kịch bản đã chốt chữ), ở cả chạy đầy đủ lẫn review: chạy `check_voice_ready.py` lấy từ chưa có phiên âm, thêm mục vào bảng của tập theo kiểu của bảng chung, thêm mục đồng nhất cho từ tiếng Việt bị báo nhầm ("Ban": "Ban"), ghi vào decision-log mục "Phiên âm" những từ không chắc để chủ kênh nghe thử.
 - Cổng giai đoạn 2: tên chưa có phiên âm là mục ❌ chặn (trước là cảnh báo). `check_voice_ready.py` đọc cả bảng của tập.
+
+## Cập nhật 2026-12-20: lỗi cổng báo ✅ nhầm về phiên âm (PS-06, run 50602080091)
+- Hiện tượng: PR có `scenario/PS-06/pronounce.json` chỉ với `"Ban": "Ban"`, bảng chung không đổi, cổng báo "mọi tên riêng đã có phiên âm", nhưng kịch bản có COMCO (11 lần), Sellita (7), Nivarox (2) và bảng trên `main` không có các tên này (kiểm lại: checker báo 17 tên thiếu với bảng của main).
+- Nguyên nhân: một bước Claude trước `pronounce` (nhiều khả năng `script`, theo thói quen skill) ghi tên vào bảng CHUNG trên đĩa của runner. Bước `pronounce` và cổng đọc bảng đó nên thấy "đã đủ"; sau đó bản sửa bị bỏ vì không được commit. Kết quả: cổng ✅ giả, audio sẽ đọc sai tên.
+- Sửa: `stage1.sh` gọi `overlay_tools` SAU MỖI bước Claude để trả công cụ, skill, luật và bảng phiên âm chung về đúng bản main. Từ nay cổng và `pronounce` luôn thấy bảng chung nguyên bản; tên mới đi vào bảng riêng của tập (được commit).
+- Chế độ review nay cho phép chạy lại chỉ bằng `redo_step` (không cần owner-review.md), kể cả khi trạng thái là `awaiting_review`.
+- Cách chạy lại PS-06: Stage 1 review, `episode_id` PS-06, `redo_step` = `pronounce`.
