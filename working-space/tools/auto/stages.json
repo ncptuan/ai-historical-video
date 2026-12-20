@@ -107,5 +107,12 @@
     "add_dirs": [
       "/tmp"
     ]
+  },
+  "tools": {
+    "draft-review": {
+      "name": "draft-review",
+      "prompt_file": "working-space/tools/auto/prompts/draft_review.md",
+      "max_turns": 40
+    }
   }
 }

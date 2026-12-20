@@ -1,0 +1,35 @@
+# Soạn bản nháp owner-review từ auto-reports (Claude đọc báo cáo, đề xuất cách xử lý các khoảng trống).
+# Tốn token Claude (một bước ngắn). Ghi owner-review.draft.md lên nhánh của tập, không mở PR, không đổi trạng thái.
+name: Draft owner review
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode_id:
+        description: "Tập cần soạn bản nháp, ví dụ PS-06"
+        required: true
+
+permissions:
+  contents: write
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Cài Claude Code
+        run: npm install -g @anthropic-ai/claude-code
+      - name: Soạn bản nháp
+        env:
+          EPISODE_ID: ${{ inputs.episode_id }}
+          GH_TOKEN: ${{ github.token }}
+          AUTO_WORKFLOW: "1"
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: bash working-space/tools/auto/draft_review.sh

@@ -44,6 +44,9 @@ def classify(text):
 
 
 def build_prompt(episode, step):
+    if step.get("prompt_file"):   # công cụ riêng (ví dụ draft-review): lời nhắc nằm trong file
+        with open(step["prompt_file"], encoding="utf-8") as f:
+            return f.read().replace("{ID}", episode)
     text = (
         f"AUTO_WORKFLOW=1: chạy không giám sát, không có người trả lời. Theo mục 'Chế độ chạy không giám sát' trong CLAUDE.md.\n"
         f"Dùng skill `{step['skill']}` cho tập {episode}. Làm trọn bước này rồi dừng, không làm sang bước khác.\n"
@@ -55,6 +58,13 @@ def build_prompt(episode, step):
         f"đừng dùng đường dẫn lấy từ kết quả tìm kiếm. Chỉ ghi 'chưa mở' sau khi đã thử cả hai cách. "
         f"Script kiểm tra mà skill nhắc (check_*.py, `uv run ...`) sẽ do HỆ THỐNG chạy sau khi bạn xong: bạn KHÔNG cần chạy nó và đừng dừng việc vì nó. "
         f"Hãy làm trọn phần nội dung của bước. Đừng kết luận 'chưa xong' chỉ vì chưa chạy được script kiểm tra."
+    )
+    text += (
+        "\n\nCHÍNH SÁCH KHOẢNG TRỐNG (chủ kênh đặt, áp cho mọi bước): thông tin, ảnh hoặc nguồn không tìm được thì KHÔNG dừng ở 'chưa tìm được'. "
+        "Thử ít nhất hai đường khác nhau (nguồn thay thế, bản lưu Wayback, trang chỉ mục của nơi công bố, từ khoá hoặc ngôn ngữ khác, cách chụp khác). "
+        "Chỉ chấp nhận thiếu khi đã hết đường. Mỗi khoảng trống còn lại thì thêm một dòng vào "
+        f"working-space/episodes/scenario/{episode}/gaps.md (chỉ ghi nối thêm; nếu chưa có file thì tạo với bảng: bước | mục thiếu | đã thử (URL hoặc cách) | kết quả hoặc mã lỗi | LÝ DO | đường chưa thử hoặc gợi ý cho chủ kênh). "
+        "Một dòng thiếu LÝ DO là chưa đạt. Nếu một khoảng trống cũ đã được giải quyết trong lần này thì thêm dòng 'đã đóng' cho mục đó."
     )
     note = (os.environ.get("OWNER_NOTE") or "").strip()
     if note:
@@ -166,7 +176,7 @@ def dry_run(root, episode, step):
     os.makedirs(os.path.join(d, "auto-dryrun"), exist_ok=True)
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     with open(os.path.join(d, "auto-dryrun", f"{step['name']}.md"), "w", encoding="utf-8") as f:
-        f.write(f"# [DRY-RUN] {step['name']}\n\nFile giả. Skill thật sẽ chạy: `{step['skill']}`. Ghi lúc {now}.\n")
+        f.write(f"# [DRY-RUN] {step['name']}\n\nFile giả. Skill thật sẽ chạy: `{step.get('skill', step['name'])}`. Ghi lúc {now}.\n")
     log = os.path.join(d, "decision-log.md")
     new = not os.path.exists(log)
     with open(log, "a", encoding="utf-8") as f:
@@ -184,6 +194,8 @@ def main(argv=None):
     ap.add_argument("--root", default=".")
     a = ap.parse_args(argv)
     steps = {s["name"]: s for s in load_steps(a.stage)}
+    with open(os.path.join(HERE, "stages.json"), encoding="utf-8") as f:
+        steps.update(json.load(f).get("tools", {}))   # công trình ngoài chuỗi bước, gọi bằng --step <tên>
     if a.step not in steps:
         print(f"x  Bước {a.step!r} không có trong giai đoạn {a.stage}", file=sys.stderr)
         return 2
