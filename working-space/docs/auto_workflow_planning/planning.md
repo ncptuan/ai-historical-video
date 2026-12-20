@@ -312,3 +312,8 @@ Vấn đề: báo cáo ghi "không tìm được" mà thiếu lý do, nên chủ
 3. **Cảm nhận kịch bản vẫn là của chủ kênh**: mục `## write` trong bản nháp chỉ có khung theo chương trong chú thích HTML (không tính là ý kiến); Claude không được bịa cảm nhận.
 Cách dùng: chạy `Draft owner review` -> mở `owner-review.draft.md` trên nhánh -> sửa, điền cảm nhận -> đổi tên thành `owner-review.md` -> chạy `stage-1-script`.
 Công cụ riêng (không thuộc chuỗi 10 bước) khai trong `stages.json` mục `tools`, gọi bằng `run_step.py --step <tên>`. Chưa chạy thử với Claude thật.
+
+## Cập nhật 2026-12-20: chạy lại PS-06 theo owner-review, evidence dừng vì hết lượt
+- research (96 lượt, $1.81, 416 s, 47 claim) và research-review (41 lượt, $0.80, 239 s) xong. evidence lỗi `kind=other` thật ra là `subtype=error_max_turns`: 121 lượt vượt `max_turns` 120 (955 s, $2.80). Không phải lỗi công cụ. Việc đã làm được lưu lên nhánh (commit "dở dang", thư mục evidences 65 file).
+- Sửa: `max_turns` của evidence 120 -> 220; `run_step.py` in dòng `HET_LUOT:` khi bị cắt vì hết lượt. Chạy lại cùng workflow để tiếp tục (dấu `applied-review-<hash>` trên R2 giữ nguyên nên không làm lại research; evidence vẫn nhận chỉ dẫn của owner-review).
+- Mức dùng quota quan sát: tới hết evidence gần 50% cửa sổ Pro. Còn evidence-review, outline, outline-review, write, viewer-review, honesty-check, apply-review.

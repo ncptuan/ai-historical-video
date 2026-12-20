@@ -164,6 +164,9 @@ def real_run(root, episode, step, stage):
         print(f"(không đọc được lỗi lệnh từ transcript: {ex})", file=sys.stderr)
     if is_err or rc != 0:
         kind = classify(text[-2000:])
+        if j.get("subtype") == "error_max_turns":
+            print(f"HET_LUOT: bước dùng hết giới hạn {turns} lượt (max_turns) nên bị cắt giữa chừng. Phần đã làm được lưu lên nhánh; "
+                  "chạy lại cùng workflow để làm tiếp, hoặc tăng max_turns của bước trong stages.json.")
         print(text[-1500:], file=sys.stderr)
         print(f"RESULT kind={kind} turns={turns} cost_usd={cost} secs={secs}")
         return 1
