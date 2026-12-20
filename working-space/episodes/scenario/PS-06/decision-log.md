@@ -255,3 +255,18 @@ Chỉ dẫn chủ kênh (ưu tiên hơn khuyến nghị cũ): các bước trư�
 | Ch3 12.5–12.6 Nivarox | | đóng | Đã nêu "dấu hiệu vi phạm nhẹ" và phạm vi "trong các tài liệu COMCO đã công bố" (c45, c47) |
 
 Verdict vòng 3: ch1, ch2, ch3 đều **đủ điều kiện G1**; không có khoảng trống mới, không thêm dòng vào gaps.md.
+
+## Phiên âm (bước pronounce, 2026-12-20)
+
+Đã tạo `pronounce.json` riêng của tập (chỉ thêm mục thiếu; "Ban" giữ nguyên). Chủ kênh nên nghe thử các mục chưa chắc khi gen audio:
+
+| Từ | Cách đọc đã chọn | Mức chắc |
+|---|---|---|
+| COMCO | "Com-cô" (đọc như một từ; cũng có thể đọc từng chữ) | không chắc, nghe thử |
+| Nivarox | "Ni-va-rốc" | không chắc |
+| Louis Erard | "Lu-i E-ra" (tên Pháp, chữ cuối câm) | không chắc |
+| Frédérique Constant | "Phrê-đê-rích Công-xtăng" (tên Pháp) | không chắc |
+| Andreas Heinemann | "An-đrê-át Hai-nơ-man" (tên Đức) | không chắc |
+| Sellita | "Xê-li-ta" | khá chắc |
+| Tudor | "Tiu-đo" | khá chắc |
+| Group | "Gờ-rúp" | chắc |

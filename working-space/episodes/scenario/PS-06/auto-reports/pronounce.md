@@ -1,11 +1,12 @@
-# Báo cáo của Claude: bước pronounce (RESULT kind=ok turns=6 cost_usd=0.09504750000000002 secs=12)
+# Báo cáo của Claude: bước pronounce (RESULT kind=ok turns=8 cost_usd=0.1477941 secs=24)
 
-Bước `pronounce` của PS-06 xong. `check_voice_ready.py` giờ báo 0 cảnh báo về bảng phiên âm.
+Bước `pronounce` của PS-06 xong. Chạy lại `check_voice_ready.py PS-06` cho kết quả sẵn sàng, 0 lỗi cứng, 0 cảnh báo (trước đó có 17 cảnh báo).
 
-Lúc đầu chỉ có hai cảnh báo, cả hai là "Ban" (section_01 và section_03). Đó là từ tiếng Việt bị báo nhầm, không phải tên riêng. Tôi tạo `working-space/episodes/scenario/PS-06/pronounce.json` với một mục đồng nhất `"Ban": "Ban"`. File này là JSON hợp lệ. Lần chạy lại thì mất cảnh báo.
+- **`working-space/episodes/scenario/PS-06/pronounce.json`:** mục "Ban" cũ được giữ nguyên. Tôi thêm các mục sau:
+  - COMCO, Nivarox, Sellita, Tudor, Group.
+  - Các tên Louis Erard, Frédérique Constant, Andreas Heinemann, mỗi tên có cả bản đầy đủ và từng phần.
+  - "Swatch Group", viết theo kiểu đọc của bảng chung.
+  - Chạy lại không còn cảnh báo nào về bảng phiên âm. JSON đã kiểm hợp lệ.
+- **`decision-log.md`:** thêm mục "Phiên âm", ghi mức chắc của từng cách đọc. Các mục không chắc để chủ kênh nghe thử khi gen audio là COMCO, Nivarox, Louis Erard, Frédérique Constant và Andreas Heinemann. Sellita và Tudor khá chắc, Group chắc.
 
-Tôi không thêm tên riêng hay viết tắt nào. Trong lần kiểm tra không có tên nào được báo là thiếu. Tôi chưa mở file kịch bản, nên chưa đọc câu chứa "Ban". Tôi cũng không soát riêng COMCO, Donzé hay Nivarox trong bảng chung.
-
-Tôi ghi mục "Phiên âm" vào `decision-log.md`. Mục này nói rõ không có mục nào tôi không chắc cách đọc. Nó vẫn nhắc chủ kênh nghe thử các viết tắt như COMCO khi gen audio.
-
-Tôi không sửa kịch bản, `pronounce.json` chung hay file nào khác ngoài hai file trên.
+Tôi không sửa kịch bản hay bảng chung, và không chạy script kiểm tra nào khác.
