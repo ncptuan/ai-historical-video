@@ -106,3 +106,35 @@
 | Ch3: 8.3 "cả hai nói đúng" | (a) ví von của review; (b) kể hai phía theo D2 | (b); bỏ cặp 5–6/3–4 (đã nói ở ch2); giữ "theo mình hai con số không loại trừ nhau" | Honesty thắng: nguồn còn bất đồng về cách tính |
 | Ch3: 12.4 "mình chưa thấy quyết định nào mới" | cắt / giữ | cắt | Research chưa ghi bước tìm |
 | Ch3: lý do đóng hồ sơ Nivarox | giữ "tương xứng" / bỏ | bỏ lý do, giữ "không kết luận Nivarox sai" | Chữ báo cáo, không diễn giải khi chưa có nguồn |
+
+## Làm lại bước research theo chỉ dẫn chủ kênh (2026-12-20)
+
+Chỉ dẫn chủ kênh lần này (ưu tiên hơn khuyến nghị cũ): tìm Nivarox sau 6.12.2022; tài liệu gốc c15 (2016); đối chiếu c23 với hồ sơ COMCO; mở lại các thông cáo chưa mở; số 80% nếu không rõ hơn thì nói "theo báo"; thị phần chỉ dùng ước lượng; assortiments sau 2020 chỉ nêu cam kết đến 2018 và việc Ban thư ký đóng thẩm tra 2022; làm rõ ba điểm từ quyết định gốc.
+
+| Vấn đề | Phương án | Đã chọn | Lý do |
+|---|---|---|---|
+| **Thay thế** dòng "Thông cáo Swatch 18.12.2019 vẫn không mở được" (research 12-19, evidence lần 2) | (a) giữ; (b) dùng Wayback | (b) | Wayback 30.11.2020 mở được toàn văn. c22 giờ có lại số "1 triệu, gấp đôi ETA" nhưng gắn `theo hãng`; không dùng làm số xác nhận. |
+| **Thay thế** dòng "Thông cáo admin.ch 25.10.2013 vẫn không mở" và "Thông cáo COMCO 15.7.2020 (PDF nén)" | (a) giữ; (b) tìm bản đính kèm newsd.admin.ch | (b) | Đường dẫn admin.ch 403 với script, nhưng WebFetch và PDF newsd.admin.ch/attachments mở được. Mở thêm thông cáo 27.10.2016, 19.12.2019. |
+| c15 (2016) chỉ có swissinfo | (a) giữ "theo báo"; (b) dùng thông cáo COMCO 27.10.2016 | (b), **thay thế** dòng cũ "không tìm được tài liệu gốc 2016" | Tài liệu gốc ngoài chỉ mục: ngày quyết định là 24.10.2016, lý do COMCO nêu rõ. Quyết định toàn văn không có trên mạng: ghi vào gaps. |
+| c23 (lời Swatch) so với hồ sơ COMCO | (a) bỏ; (b) giữ `theo hãng`, ghi bất đồng | (b) | Quyết định 2019 không có "sáu lần"; thông cáo COMCO 2020 nói ngược (chậm do cả hành vi các bên). Không có tài liệu thứ ba. Vẫn không đưa vào lời đọc (quyết định outline cũ giữ). |
+| c01 (80%) | (a) giữ `chắc chắn`; (b) hạ `chưa kiểm chứng`, bắt buộc "theo báo" | (b) | Không có nguồn gốc đo đúng đại lượng (COMCO: "über 80 %" bộ máy cơ bán cho bên thứ ba, đại lượng khác). Theo chỉ dẫn chủ kênh. |
+| Nivarox sau 12.2022 | (a) bỏ; (b) tìm rồi ghi lý do | (b) | Chỉ mục COMCO, ba lượt tìm web: không có gì sau 6.12.2022 (đăng 10.5.2023). Ghi c47 `chưa kiểm chứng` và gaps.md. Script nên nói "tới tháng 12.2022". |
+| "Assortiments sau 2020": khẳng định Swatch còn phải giao? | (a) có; (b) chỉ nêu cam kết đến 2018, thẩm tra đóng 2022 | (b) | Đồng ý khuyến nghị chủ kênh. [13] Rz 19: chưa rõ ETA có bán cho bên thứ ba từ 2020. |
+| c36 trước đó ghi "không kết luận Nivarox vi phạm" | (a) giữ; (b) bổ sung c45 | (b) | Báo cáo 2022 có "Anhaltspunkte" vi phạm khá nhẹ và phân biệt đối xử; chỉ không mở điều tra vì tương xứng. Bản cũ dễ bị nghe thành "không có vấn đề". Script chương 3 đã bỏ chữ "tương xứng"; cần xem lại câu "không kết luận Nivarox sai" ở bước áp review kế tiếp. |
+| Sellita có mua bộ máy ETA? | trả lời từ quyết định gốc | Có (c40) | [10] Rz 450: "bezieht … eine grosse Anzahl bereits fertig montierter mechanischer Uhrwerke von ETA und verkauft einen grossen Teil davon unverändert weiter" (Ban thư ký); Sellita nói bán nguyên trạng khoảng 50%; [13] fn 163: mua đến 2019. Tỉ lệ nguyên trạng là lời hai phía, không phải sự thật chắc. |
+| "Lộ trình gắt" khi chủ kênh hiểu chỉ 5–10% | giải thích bằng số của bản đầu | c37–c38 | Bản đầu (evR I): 70/55/40/20% (khách Sellita 50/25% rồi hết); COMCO nói "zu einschneidend" so với mức đã cắt (85–95%). Việc 5–10% khớp mức đã cắt là suy luận của tôi, ghi rõ trong c37. |
+| "Cắt linh kiện nhỏ thì còn sớm" tối nghĩa | giải thích | c39 | Là assortiments (bộ điều chỉnh: lò xo, bánh cóc, cần chặn…); COMCO nói cắt còn sớm vì thị trường bất định và vụ kiện bằng sáng chế lò xo silicon. Kịch bản phải nói rõ, không dùng "linh kiện nhỏ". |
+| "ETA đã làm gì với Sellita" | trả lời từ quyết định gốc | c38 | Bản thoả thuận đầu do Ban thư ký và Swatch ký định cắt mức tối thiểu của Sellita mạnh hơn và dừng sớm hơn khách ETA khác (khoản 3b); COMCO thấy không có lý do khách quan. Đây là đề xuất, chưa thực thi; nói "đề xuất" chứ không nói "ETA đã đối xử". |
+| Số liệu thị phần | (a) tìm số đơn; (b) chỉ khoảng | (b) | Theo chỉ dẫn chủ kênh. |
+
+## Làm lại bước research lần hai theo chỉ dẫn chủ kênh (2026-12-20)
+
+Chỉ dẫn: mở TỪNG mục còn ghi "chưa mở" bằng fetch_source.py hoặc tìm đường hiện hành từ trang chỉ mục; mỗi khoảng trống phải có lý do và cách khắc phục.
+
+| Vấn đề | Phương án | Đã chọn | Lý do |
+|---|---|---|---|
+| **Thay thế** dòng "Quyết định COMCO 24.10.2016: chỉ có thông cáo, RPW 2016/4 chưa thử mở" | (a) giữ; (b) mở RPW 2016/4 | (b) | Đường cũ 404; tìm web giới hạn weko.admin.ch ra đường sd-web hiện hành, tải được. c15 nay có Rz 9, 57–58, 105 và Dispositiv 1 nguyên văn. Thông cáo [16] và kết luận cũ vẫn đúng. |
+| **Thay thế** dòng "Hồ sơ toà về đơn của Swatch: chưa tìm bản án" (c41, gaps) | (a) giữ; (b) tìm trong RPW | (b) | RPW 2021/2 Rz 34: toà bác xin khôi phục đình hoãn; Swatch rút đơn; toà bỏ vụ 20.7.2020; biện pháp có hiệu lực pháp luật. Bản B-4720/2019 là vụ hãng khác, bỏ. |
+| Nivarox sau 12.2022 | (a) kết luận "không có gì"; (b) giữ `chưa kiểm chứng` | (b) | Thử thêm lượt tìm; vẫn không có tài liệu. Không phân biệt được "chưa có" với "chưa công bố". Script nói "tới tháng 12.2022". |
+| c23 ("sáu lần"), c01 (80%) | thử đường mới | giữ quyết định cũ | Không có đường mới: hồ sơ COMCO không công bố (cần BGÖ); không nguồn nào đo đúng đại lượng 80%. Đã ghi gaps.md. |
+

@@ -60,3 +60,9 @@ Nguồn đã mở (tải về /tmp; đường dẫn lấy từ chỉ mục https
 ## Chưa mở
 - Thông cáo Swatch 18.12.2019 (swatchgroup.com, timeout), thông cáo admin.ch 2013 (403), thông cáo COMCO 15.7.2020: không ảnh hưởng, quyết định gốc thay được.
 - Toàn bộ phần lập luận quyết định 2013 chưa đọc hết (chỉ đọc mục đầu, Dispositiv, thị phần).
+
+## Cập nhật lần làm lại hai (2026-12-20)
+- Mở thêm [24] RPW 2016/4 (https://www.weko.admin.ch/dam/de/sd-web/M7aBEjVetls4/RPW%202016-4.pdf): quyết định 24.10.2016 "Das Wiedererwägungsgesuch wird abgewiesen" (Dispositiv 1), Rz 105 "nicht von einer wesentlichen Veränderung … auszugehen". Khớp c15 (Holds); thêm thị phần khoảng và phí 77.327 CHF vào c15.
+- Mở thêm [23] RPW 2021/2 Rz 34: kháng cáo Swatch lên Toà HC Liên bang bị bác xin khôi phục đình hoãn, rồi Swatch rút, toà bỏ vụ 20.7.2020. Bổ sung c41 (trước là "chỉ báo chí"). Không mâu thuẫn với SJX [22].
+- Không mở được / không tìm được: Nivarox sau 12.2022; số hồ sơ toà của kháng cáo Swatch; hồ sơ COMCO cho c23. Lý do và cách khắc phục ở gaps.md.
+

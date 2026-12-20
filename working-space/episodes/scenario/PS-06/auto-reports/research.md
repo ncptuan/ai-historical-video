@@ -1,37 +1,40 @@
-# Báo cáo của Claude: bước research (dựng lại từ transcript run 50468739299; 90 lượt, ~$1.48 quy đổi API, 623s)
+# Báo cáo của Claude: bước research (RESULT kind=ok turns=96 cost_usd=1.8137907000000002 secs=416)
 
-Tôi đã làm lại research PS-06 và mở được toàn văn ba quyết định của COMCO (cơ quan cạnh tranh Thụy Sĩ). Riêng thông cáo của Swatch ngày 18.12.2019 thì vẫn chưa mở được. Tôi chưa chạy `check_research.py`, vì hệ thống sẽ chạy sau.
+Bước research PS-06 làm lại xong. Script `check_research.py` thoát với kết quả `ok: 47 claims`. File là `working-space/channel_planning/deep-research/PS-06.md`. Tôi không làm gì ngoài bước research.
 
-File kết quả: `working-space/channel_planning/deep-research/PS-06.md`. Dòng slate đã trỏ sẵn tới file này và Status đang là `🔎 đang research`, nên tôi không đổi.
+**Nivarox sau 6.12.2022:** không tìm được diễn biến mới.
+- Đã thử trang chỉ mục "Entscheide" của COMCO. Trang này chỉ có báo cáo 6.12.2022 (đăng 10.5.2023).
+- Trang `weko.admin.ch/de/medienmitteilungen` trả 404.
+- Ba lượt tìm web (Đức, Anh, Pháp) chỉ ra tin 2021 và 2023.
+- Vì sao: không thể phân biệt từ ngoài giữa "chưa có gì" và "chưa công bố". Cách khắc phục: hỏi Ban thư ký COMCO xem Nivarox có làm theo lời "anregt" không, hoặc xem báo cáo thường niên 2023–2025. Kịch bản chỉ nên nói tới tháng 12.2022.
 
-**Đã mở thêm**
-- **Ba quyết định gốc của COMCO:** 21.10.2013, 16.12.2019 và 13.7.2020. Đường dẫn cũ trả 404, nên tôi lấy đường dẫn hiện hành từ trang chỉ mục "Entscheide" của weko.admin.ch rồi tải bằng `fetch_source.py`.
-- **Ba bài swissinfo:** các bài 2011, 2016 và 2019. Các trích dẫn "tóm tắt" ở c01, c05, c08 và c16–c19 giờ là nguyên văn.
-- **Claim mới:** thêm c26–c34, gồm thị phần chính thức 2010–2019, nội dung biện pháp tạm thời, kết luận 2020 và quy mô Swatch.
+**Các nguồn chưa mở trước đây, nay đã mở:**
+- **Thông cáo Swatch 18.12.2019:** mở qua bản lưu Wayback, đọc toàn văn.
+- **Thông cáo admin.ch 25.10.2013:** mở qua WebFetch và PDF `newsd.admin.ch`. Đường dẫn gốc vẫn 403 với script.
+- **Thông cáo COMCO 15.7.2020:** mở được toàn văn (bản PDF `newsd.admin.ch/attachments/62162.pdf`).
+- **Thông cáo COMCO 27.10.2016 và 19.12.2019:** cũng mở được.
 
-**Hai tranh cãi cũ đã giải được**
-- **Ngày quyết định tạm thời:** quyết định gốc ghi 16.12.2019. Ngày 18–19.12 chỉ là ngày báo chí đưa tin.
-- **Sellita hay ETA thống lĩnh:** hai bên đo hai đại lượng khác nhau, và cả hai khớp số COMCO. Số của COMCO bị che thành khoảng, không phải số đơn.
+**c15 (2016):** có tài liệu gốc ngoài chỉ mục. COMCO quyết định ngày 24.10.2016, báo đưa tin 27.10. Lý do COMCO nêu: sửa lúc này sẽ đe doạ kế hoạch của đối thủ ETA. Quyết định toàn văn không đăng trên mạng.
 
-| Năm 2019 | ETA | Sellita |
-|---|---|---|
-| Thị phần bán cho bên thứ ba | 30–40% | 50–60% |
-| Sản lượng toàn bộ máy cơ làm ở Thụy Sĩ | 60–70% | 10–20% |
+**c23 (Swatch nói liên hệ COMCO sáu lần):** vẫn lệch, không xác nhận cũng không bác.
+- Quyết định 2019 không có "sáu lần". Thông cáo COMCO 2020 nói ngược lại: chậm trễ một phần do hành vi các bên.
+- Giữ nhãn `theo hãng`. Thư Swatch gửi COMCO không công bố; muốn xem phải xin theo luật minh bạch.
 
-COMCO kết luận ETA vẫn thống lĩnh, dựa trên cả sản lượng và năng lực sản xuất.
+**c01 (80%):** không có nguồn gốc nào đo đúng đại lượng này. Tôi hạ nhãn xuống `chưa kiểm chứng`, kịch bản phải nói "theo báo swissinfo".
 
-**Claim sửa so với lần trước**
-- **Biện pháp tạm thời 16.12.2019:** ETA tạm ngừng giao cho khách hiện có từ 1.1.2020, trừ hàng tồn đọng. Ngoại lệ là công ty độc lập có tối đa 250 nhân sự, với số lượng không quá mức giao năm 2018. Bản tin cũ ghi "đối thủ lớn", chưa chính xác.
-- **Lộ trình 75/65/55% (c12):** nay dẫn nguyên văn từ quyết định gốc.
-- **Thoả thuận đầu (11.2.2013, c09):** COMCO không duyệt và trả về thương lượng lại. Tháng 7 chỉ có ở swissinfo.
+**Ba câu hỏi từ quyết định gốc:**
+- **Sellita có mua bộ máy ETA không:** có. Ban thư ký COMCO viết Sellita mua nhiều bộ máy ETA lắp sẵn và bán lại phần lớn nguyên trạng. Sellita nói chỉ khoảng 50% bán nguyên trạng; tỉ lệ này là lời hai phía. Báo cáo 2022 ghi Sellita còn mua bộ máy ETA đến 2019.
+- **"Gắt" chỗ nào:** bản thoả thuận đầu đòi ETA giao 70% (2014–15), 55%, 40%, rồi 20% (2020–21). COMCO gọi là quá "einschneidend" so với mức đã cắt. Việc chủ kênh hiểu "5–10%" khớp mức cắt từ 2012 là suy luận của tôi, đã ghi rõ trong c37.
+- **Sellita bị đối xử chưa công bằng thế nào:** đó là đề xuất trong bản thoả thuận đầu, chưa thi hành. Mức tối thiểu của Sellita bị cắt mạnh hơn và hết sớm hơn khách ETA khác; COMCO thấy không có lý do khách quan.
+- **"Cắt linh kiện nhỏ thì còn sớm":** là assortiments, bộ phận điều chỉnh làm bộ máy chạy, do Nivarox sản xuất. COMCO nói cắt còn sớm vì thị trường bất định và đang có vụ kiện bằng sáng chế lò xo silicon.
 
-**Còn chưa mở hoặc đã hạ nhãn**
-- **Thông cáo Swatch 18.12.2019:** swatchgroup.com timeout 3 lần, kể cả trang chỉ mục. Hệ quả:
-  - c23 (Swatch nói liên hệ COMCO sáu lần) hạ xuống `chưa kiểm chứng`.
-  - Số "Sellita 1 triệu, gấp đôi ETA" đã bỏ khỏi c22.
-  - Lời Swatch ở c19 và c22 lấy từ swissinfo.
-- **Assortiments (bộ phận điều chỉnh của bộ máy):** quyết định 2020 chỉ xét bộ máy ETA. Claim "Swatch vẫn phải cung assortiments" chỉ có từ Reuters và thông cáo 2013, nên script không nên nói chắc. Thủ tục riêng với Nivarox (công ty con làm assortiments) mới thấy tên trong chỉ mục COMCO ("Assortiments von Nivarox", 6.12.2022), chưa mở.
-- **Quyết định 2013:** tôi chỉ đọc phần thoả thuận, chưa đọc hết phần lập luận. Các câu về 2013 ở c26 lấy từ phần tóm tắt trong quyết định 2019 và 2020.
-- **Thông cáo 2013 của COMCO (admin.ch):** lần này trả 403, nên c10 và c14 vẫn dựa vào bản đã đọc lần trước. Quyết định gốc đã thay được phần cần thiết.
+**Điểm cần chú ý:**
+- Báo cáo Nivarox 2022 ghi có dấu hiệu Nivarox thống lĩnh và phân biệt đối xử khách ngoài, nhưng khá nhẹ, nên Ban thư ký không xin mở điều tra. Câu "không kết luận Nivarox sai" ở chương 3 cần xem lại ở bước áp review kế tiếp.
+- Wayback từ chối kết nối khi tôi thử lại các URL khác, nên không dùng thêm được.
+- Một số nguồn (swissinfo 2021, nau.ch 2023, SJX 2020) tôi chỉ đọc qua WebFetch, không tải về bằng script.
 
-Nhật ký quyết định có thêm bảng "Làm lại bước research". Ba dòng cũ (không mở được toàn văn, ngày 16 hay 18.12, Sellita hay ETA) đã ghi rõ là bị thay thế và lý do.
+**Các file đã sửa hoặc tạo:**
+- `PS-06.md` có thêm claim c37–c47 và nguồn [14]–[22].
+- `gaps.md` mới, mỗi khoảng trống có cột LÝ DO.
+- `decision-log.md` có mục mới đánh dấu các quyết định cũ bị thay thế.
+- Cột kiểm chứng của dòng PS-06 trong slate được cập nhật.

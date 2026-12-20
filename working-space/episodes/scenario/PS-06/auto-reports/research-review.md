@@ -1,23 +1,18 @@
-# Báo cáo của Claude: bước research-review (dựng lại từ transcript run 50475351922; 37 lượt, ~$0.72 quy đổi API, 144s)
+# Báo cáo của Claude: bước research-review (RESULT kind=ok turns=41 cost_usd=0.7957338 secs=239)
 
-Tôi đã review xong research PS-06. `check_research.py` đã chạy và trả `ok: 36 claims`. File research không có claim nào bị tài liệu gốc phản bác.
+Tôi đã mở được hai tài liệu còn "chưa mở" ở lần trước. Nivarox sau 12.2022 vẫn không tìm được tài liệu nào. Script kiểm tra `check_research.py` trả `ok: 47 claims`.
 
-**Đã đổi**
-- **`PS-06.md`:** thêm hai claim còn thiếu, c35 và c36, cùng nguồn [13].
-  - c35: Swatch nộp cam kết giao assortiments (bộ điều chỉnh của Nivarox) cho khách ngoài tập đoàn 5 năm, đến hết 2018. Cam kết kèm tăng giá 15% năm 2014. Swatch nói ý định ngừng giao từ cuối 2009.
-  - c36: ngày 6.12.2022 chỉ Ban thư ký COMCO đóng thẩm tra sơ bộ về Nivarox. Đây không phải quyết định của COMCO.
-  - Thêm ngưỡng thị phần ETA 35% vào c12, sắp lại thứ tự mốc thời gian, và viết lại mục "Việc chưa mở" theo kết quả mới.
-- **Ô kiểm chứng của slate:** cập nhật trong `phrase_01_planning.md` vì ba quyết định COMCO đã mở được.
-- **`decision-log.md`:** thêm hai dòng quyết định của lần review này.
+**Đã đóng**
+- **Quyết định COMCO 24.10.2016 (c15):** đường cũ cho RPW 2016-4 trả 404, nên tôi tìm đường hiện hành bằng tìm kiếm giới hạn trong `weko.admin.ch`. Tài liệu tải được và đã đọc toàn văn. Dispositiv 1 ghi "Das Wiedererwägungsgesuch wird abgewiesen". Rz 105 nói không có thay đổi đáng kể về tình hình thực tế. Tôi thêm vào c15 đơn xin của Swatch, thị phần ETA dạng khoảng (80–90% năm 2010, 60–70% năm 2013) và phí 77.327 CHF.
+- **Kháng cáo của Swatch lên Toà Hành chính Liên bang (c41):** RPW 2021/2 Rz 34 ghi toà bác đơn xin khôi phục hiệu lực đình hoãn. Swatch rút đơn, toà bỏ vụ ngày 20.7.2020, và biện pháp tạm thời có hiệu lực pháp luật. Trước đó mục này chỉ có tin báo SJX. Bản án B-4720/2019 là vụ của một hãng khác ẩn danh, nên tôi không dùng.
 
-**Số claim:** tôi tự lập 20 claim từ bốn tài liệu gốc của COMCO. Cả 20 khớp với file hoặc đã được thêm vào. File còn khoảng 20 claim chỉ dựa vào báo chí (swissinfo, Reuters). Tôi không mở các bài này, nên giữ nguyên nhãn cũ.
+**Vẫn thiếu, đã ghi lý do và cách khắc phục trong `gaps.md`**
+- **Nivarox sau 12.2022:** tôi thử thêm một lượt tìm nhắm 2024–2025, vẫn chỉ ra tài liệu đến 12.2022. Không thể phân biệt "chưa có gì" với "chưa công bố". Kịch bản chỉ nên nói tới 12.2022. Cách khắc phục: hỏi Ban thư ký COMCO hoặc xem báo cáo thường niên 2023–2025.
+- **Số hồ sơ của kháng cáo Swatch:** RPW 2021/2 chỉ có chú thích 68–69 và tôi không đọc được số trong đó. Kịch bản không cần số này. Cách khắc phục: đọc hai chú thích đó trong PDF hoặc tra `bvger.ch`.
+- **c23 ("sáu lần") và c01 (80%):** không có đường mới. Hồ sơ COMCO không công bố, cần xin theo Luật Minh bạch (BGÖ), còn số 80% không có nguồn nào đo đúng đại lượng đó. Cả hai vẫn nằm ngoài lời đọc.
 
-**Không mở được**
-- Thông cáo Swatch 18.12.2019 (timeout).
-- Thông cáo admin.ch 2013 (403).
-- Thông cáo COMCO 15.7.2020.
-- Phần lập luận đầy đủ của quyết định 2013 (tôi chỉ đọc phần Dispositiv, lộ trình giao hàng và thị phần).
+Tôi ghi quyết định thay thế vào `decision-log.md`, gồm hai dòng cũ "chỉ có thông cáo" và "chưa tìm hồ sơ toà". Chỉ dẫn của chủ kênh và việc đã làm theo cũng nằm ở đó. Tôi cũng thêm hai nguồn mới [23] và [24] vào research và cập nhật `factcheck-review.md`.
 
-**Cần chủ kênh quyết:** kịch bản có nên nói về assortiments sau 2020 không. Khuyến nghị: chỉ nêu cam kết đến 2018 và việc Ban thư ký đóng thẩm tra năm 2022, không khẳng định Swatch còn phải giao assortiments.
+Không có quyết định nội dung nào cần chủ kênh chọn lần này. Tôi không sửa hàng slate vì research không đổi điều gì ở đó.
 
-Bảng claim và đối chiếu nằm ở `working-space/channel_planning/deep-research/PS-06/factcheck-review.md`.
+Đường dẫn: `working-space/channel_planning/deep-research/PS-06/factcheck-review.md`
