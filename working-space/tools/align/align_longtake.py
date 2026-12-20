@@ -17,7 +17,7 @@ LEAD = 0.15
 here = os.path.dirname(os.path.abspath(__file__))
 spec = importlib.util.spec_from_file_location('rv', os.path.join(here, '..', 'voice', 'render_voice.py'))
 rv = importlib.util.module_from_spec(spec); spec.loader.exec_module(rv)
-pron = rv.load_pronounce(rv.HERE / 'pronounce.json')
+pron = rv.load_pronounce(rv.HERE / 'pronounce.json', rv.episode_pronounce_path(rv.Path(os.path.join(sec, 'script.vi.txt'))))
 sents = rv.split_sentences(rv.parse_paragraphs(open(os.path.join(sec, 'script.vi.txt'), encoding='utf-8').read(), False, pron))
 norm = lambda t: re.sub(r'[^\w]', '', unicodedata.normalize('NFC', t.lower()))
 parts = os.path.join(sec, 'voice-parts')

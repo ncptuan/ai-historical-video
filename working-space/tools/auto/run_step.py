@@ -74,8 +74,13 @@ def build_prompt(episode, step):
             + f"\nGhi chỉ dẫn này và việc bạn đã làm theo nó vào working-space/episodes/scenario/{episode}/decision-log.md, "
             "đánh dấu quyết định cũ nào bị thay thế."
         )
-    if step.get("extra"):
-        text += "\n\n" + step["extra"]
+    review = os.environ.get("REVIEW_SCOPE") == "1"
+    extra = step.get("review_extra") if review and step.get("review_extra") else step.get("extra")
+    if extra:
+        text += "\n\n" + extra
+    if review and step.get("review_track") == "script" and step["name"] != "script":
+        text += ("\n\nCHẾ ĐỘ REVIEW: kịch bản vừa được sửa theo ý kiến chủ kênh (xem decision-log.md và các commit gần nhất). "
+                 "Đánh giá lại BẢN MỚI, không dựa vào kết luận cũ của bước này; nêu rõ chỗ nào đã đóng, chỗ nào còn mở.")
     if os.environ.get("REDO") == "1":
         text += (
             "\n\nĐÂY LÀ LẦN LÀM LẠI bước này, vì kết quả lần trước còn thiếu. Việc đầu tiên: đọc kết quả lần trước, lấy danh sách các mục "

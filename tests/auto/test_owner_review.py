@@ -27,5 +27,26 @@ class T(unittest.TestCase):
         self.assertEqual(p["notes"]["evidence"], "Thêm c15")
 
 
+class Review(unittest.TestCase):
+    ST = "evidence evidence-review script viewer-review honesty-check apply-review".split()
+    G = [["evidence", "evidence-review"], ["script", "viewer-review", "honesty-check", "apply-review"]]
+    IGN = ["research", "research-review", "outline", "outline-review"]
+
+    def test_tracks_independent(self):
+        p = o.plan("## viewer-review\nChấm lại", self.ST, self.G, self.IGN, {"write": "script"})
+        self.assertEqual(p["redo"], ["viewer-review", "honesty-check", "apply-review"])
+
+    def test_alias_and_ignore(self):
+        t = "## research\nx\n## evidence\nThêm ảnh\n## write\nSửa chương 1\n"
+        p = o.plan(t, self.ST, self.G, self.IGN, {"write": "script"})
+        self.assertEqual(p["redo"], ["evidence", "evidence-review", "script", "viewer-review", "honesty-check", "apply-review"])
+        self.assertIn("Sửa chương 1", p["notes"]["script"])
+        self.assertEqual(p["ignored"], ["research"])
+
+    def test_unknown_still_rejected(self):
+        with self.assertRaises(ValueError):
+            o.plan("## outlin\nx", self.ST, self.G, self.IGN)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -90,9 +90,26 @@ overlay_tools() {
 overlay_tools
 python3 $A/status.py start "$ST" --stage $STAGE --branch "$BRANCH" && push_status
 
+# Phạm vi chạy: full = cả 10 bước; review = chỉ evidence và kịch bản (không làm lại research, outline), theo owner-review.md.
+SCOPE="${SCOPE:-full}"
+case "$SCOPE" in full|review) ;; *) die "SCOPE phải là full hoặc review" ;; esac
+scope_steps=$(python3 $A/steps_for_scope.py "$SCOPE" names) || die "không đọc được danh sách bước"
+OR_ARGS=(--steps "$scope_steps")
+if [ "$SCOPE" = review ]; then
+  export REVIEW_SCOPE=1
+  [ -f "working-space/episodes/scenario/$ID/owner-review.md" ] || die "chế độ review cần working-space/episodes/scenario/$ID/owner-review.md trên nhánh $BRANCH"
+  OR_ARGS+=(--groups "$(python3 $A/steps_for_scope.py review groups)" --ignore "$(python3 $A/steps_for_scope.py review skipped)" --alias "write=script")
+  # Các bước ngoài phạm vi review (research, outline, write...) coi như đã xong: kết quả của chúng đã nằm trên nhánh.
+  for k in $(python3 $A/steps_for_scope.py review skipped); do
+    python3 $A/status.py is-done "$ST" --stage $STAGE --step "$k" || python3 $A/status.py step-done "$ST" --stage $STAGE --step "$k"
+  done
+  push_status
+  summary "- **chế độ review**: chỉ chạy $scope_steps (research, outline, write coi như đã xong)"
+fi
+
 # stop_after sai tên thì vòng lặp sẽ không bao giờ dừng và chạy hết mọi bước (tốn quota): chặn từ đầu.
 if [ -n "${STOP_AFTER:-}" ]; then
-  valid_stop=$(python3 -c 'import json;print(" ".join(s["name"] for s in json.load(open("'$A'/stages.json"))["1"]["steps"]))')
+  valid_stop="$scope_steps"
   case " $valid_stop " in *" $STOP_AFTER "*) ;; *) die "stop_after: không có bước '$STOP_AFTER'. Các bước: $valid_stop" ;; esac
 fi
 
@@ -100,13 +117,15 @@ fi
 REVIEW_PATH="working-space/episodes/scenario/$ID/owner-review.md"
 REVIEW_ACTIVE=0
 if [ -f "$REVIEW_PATH" ]; then
-  steps_list=$(python3 -c 'import json;print(" ".join(s["name"] for s in json.load(open("'$A'/stages.json"))["1"]["steps"]))')
-  rplan=$(python3 $A/owner_review.py plan "$REVIEW_PATH" --steps "$steps_list"); rrc=$?
+  steps_list="$scope_steps"
+  rplan=$(python3 $A/owner_review.py plan "$REVIEW_PATH" "${OR_ARGS[@]}"); rrc=$?
   case $rrc in
     0) REVIEW_ACTIVE=1
+       ign=$(printf '%s' "$rplan" | python3 -c 'import json,sys;print(" ".join(json.load(sys.stdin).get("ignored",[])))')
+       [ -n "$ign" ] && summary "- mục bị bỏ qua ở chế độ review (không chạy lại): $ign"
        REVIEW_REDO=$(printf '%s' "$rplan" | python3 -c 'import json,sys;print(" ".join(json.load(sys.stdin)["redo"]))')
        # Dấu trên R2 (theo nội dung file) để chạy lại sau lỗi giữa chừng không đánh dấu lại các bước đã làm xong theo review này.
-       rsum=$(sha1sum "$REVIEW_PATH" | cut -c1-12); rmark="$PREFIX/applied-review-$rsum"
+       rsum=$(sha1sum "$REVIEW_PATH" | cut -c1-12); rmark="$PREFIX/applied-review-$rsum-$SCOPE"
        if sh working-space/tools/ci/r2.sh exists "$rmark"; then
          summary "- owner-review.md này đã được áp dụng từ lần chạy trước: chỉ chạy tiếp các bước còn dở"
        else
@@ -123,7 +142,7 @@ ORIG_NOTE="${OWNER_NOTE:-}"
 
 # Làm lại bước theo yêu cầu: đánh dấu chưa xong để vòng lặp bên dưới chạy lại. Chỉ bước nêu tên, không đụng bước khác.
 if [ -n "${REDO_STEPS:-}" ]; then
-  valid=$(python3 -c 'import json;print(" ".join(s["name"] for s in json.load(open("'$A'/stages.json"))["1"]["steps"]))')
+  valid="$scope_steps"
   for r in $(printf '%s' "$REDO_STEPS" | tr ',' ' '); do
     case " $valid " in *" $r "*) ;; *) die "redo_step: không có bước '$r'. Các bước: $valid" ;; esac
     python3 $A/status.py step-pending "$ST" --stage $STAGE --step "$r"
@@ -144,7 +163,7 @@ save_wip() {
 }
 
 # ---- 4. Các bước AI, bỏ qua bước đã xong
-steps=$(python3 -c 'import json;print(" ".join(s["name"] for s in json.load(open("'$A'/stages.json"))["1"]["steps"]))')
+steps="$scope_steps"
 LOG="${RUNNER_TEMP:-/tmp}/stage1-$RUN_ID.log"
 : > "$LOG"
 # Luôn tải log lên R2 khi kết thúc, dù thành công, lỗi hay "không có gì mới".
@@ -187,9 +206,10 @@ for s in $steps; do
     redo=0; case ",${REDO_STEPS:-}," in *",$s,"*) redo=1 ;; esac
     export OWNER_NOTE="$ORIG_NOTE"
     if [ "$REVIEW_ACTIVE" = 1 ]; then
-      case " $REVIEW_REDO " in *" $s "*) redo=1; export OWNER_NOTE="$(python3 $A/owner_review.py note "$REVIEW_PATH" "$s" --steps "$steps_list")${ORIG_NOTE:+
+      case " $REVIEW_REDO " in *" $s "*) redo=1; export OWNER_NOTE="$(python3 $A/owner_review.py note "$REVIEW_PATH" "$s" "${OR_ARGS[@]}")${ORIG_NOTE:+
 $ORIG_NOTE}" ;; esac
     fi
+    [ "$SCOPE" = review ] && redo=0     # review: chỉ làm theo chỉ dẫn của chủ kênh, không dùng lời nhắc "làm lại cho đủ"
     export TRANSCRIPT="${RUNNER_TEMP:-/tmp}/transcript-$s.jsonl"
     DRY_RUN=$DRY REDO=$redo python3 $A/run_step.py --stage $STAGE --step "$s" --episode "$ID" > "$OUT" 2>&1; src=$?
     cat "$OUT" >> "$LOG"
@@ -229,6 +249,28 @@ if [ "$REVIEW_ACTIVE" = 1 ] && [ "$PARTIAL" != 1 ]; then
   summary "- owner-review.md đã áp dụng, cất ở owner-reviews/review-$RUN_ID.md"
 fi
 
+# Cổng "sẵn sàng sang giai đoạn 2 (gen audio)": kiểm mọi bước và chất lượng, ghi auto-reports/ready-for-stage-2.md và status.json.
+# Không chặn workflow (PR vẫn được mở), nhưng PR mang nhãn rõ nếu chưa sẵn sàng.
+READYTAG=""; READY_LINE=""
+if [ "$PARTIAL" != 1 ] && [ "$DRY" != 1 ]; then
+  rd="working-space/episodes/scenario/$ID/auto-reports"; mkdir -p "$rd"
+  python3 $A/check_voice_ready.py "$ID" --out "$rd/voice-ready.md" >/dev/null
+  gate_steps=$(python3 $A/steps_for_scope.py full names)
+  [ "$SCOPE" = review ] && gate_steps="$gate_steps $(python3 $A/steps_for_scope.py review names)"
+  gate=$(python3 $A/check_stage1_ready.py "$ID" --status "$ST" --steps "$gate_steps" --out "$rd/ready-for-stage-2.md"); grc=$?
+  if [ $grc -eq 0 ]; then
+    python3 $A/status.py ready "$ST" --stage $STAGE --value yes --message "cổng đạt (run $RUN_ID)"
+    summary "- **cổng giai đoạn 2:** SẴN SÀNG gen audio"
+    READY_LINE="- **Cổng giai đoạn 2: SẴN SÀNG** (xem \`$rd/ready-for-stage-2.md\`)."
+  else
+    python3 $A/status.py ready "$ST" --stage $STAGE --value no --message "$(printf '%s' "$gate" | grep -c '❌') mục chặn (run $RUN_ID)"
+    READYTAG="[CHƯA SẴN SÀNG GĐ2] "
+    summary "- **cổng giai đoạn 2:** CHƯA SẴN SÀNG, xem bên dưới"
+    READY_LINE="- **Cổng giai đoạn 2: CHƯA SẴN SÀNG.** Xem \`$rd/ready-for-stage-2.md\`, ghi ý kiến vào \`owner-review.md\` rồi chạy lại Stage 1 review. Đừng merge cho tới khi sẵn sàng."
+  fi
+  { echo "<details open><summary>Cổng giai đoạn 2</summary>"; echo; printf '%s\n' "$gate"; echo; echo "</details>"; } >> "${GITHUB_STEP_SUMMARY:-/dev/null}"
+fi
+
 # ---- 5. Cập nhật cột Status trong bảng, commit, đẩy nhánh, mở PR
 [ "$PARTIAL" = 1 ] || python3 $A/set_status.py "$PLAN" "$ID" "$DONE_STATUS" || die "không đổi được cột Status của $ID trong $PLAN"
 add_paths "$PLAN" "working-space/channel_planning" "working-space/episodes/scenario/$ID" "working-space/episodes/evidences/$ID"
@@ -244,16 +286,17 @@ body="Giai đoạn 1 (kịch bản) của **$ID — $TITLE**.
 - Merge PR này = duyệt kịch bản; giai đoạn 2 (video) bắt đầu sau đó.
 - Chưa ưng: sửa thẳng trên nhánh \`$BRANCH\`, hoặc chép \`working-space/docs/templates/owner-review.md\` thành \`working-space/episodes/scenario/$ID/owner-review.md\` trên nhánh này, viết ý kiến vào mục của từng bước, rồi chạy lại workflow stage-1-script với episode_id=$ID (không cần điền ô nào khác).
 - **Đọc trước khi merge:** báo cáo từng bước (mục \"Quyết định của chủ kênh\", nguồn chưa mở, claim bị bỏ) ở \`working-space/episodes/scenario/$ID/auto-reports/\`.
-- Quyết định tự chọn của Claude ở \`working-space/episodes/scenario/$ID/decision-log.md\`.
+${READY_LINE:+$READY_LINE
+}- Quyết định tự chọn của Claude ở \`working-space/episodes/scenario/$ID/decision-log.md\`.
 - Log và trạng thái: R2 \`$PREFIX/\`.
 ${PRTAG:+
 **Đây là chạy thử (DRY-RUN): file là file giả. Đóng PR và xoá nhánh, đừng merge.**}"
 PARTTAG=""; [ "$PARTIAL" = 1 ] && PARTTAG="(một phần: tới bước $STOP_AFTER) "
 if url=$(gh pr view "$BRANCH" --json url --jq .url 2>/dev/null); then
   # PR đã có (thường là PR "một phần" từ lần trước): cập nhật tiêu đề và mô tả theo trạng thái hiện tại
-  gh pr edit "$BRANCH" --title "${PRTAG}${PARTTAG}$ID: kịch bản (giai đoạn 1)" --body "$body" >/dev/null 2>&1 || summary "(cảnh báo: không cập nhật được tiêu đề PR)"
+  gh pr edit "$BRANCH" --title "${PRTAG}${READYTAG}${PARTTAG}$ID: kịch bản (giai đoạn 1)" --body "$body" >/dev/null 2>&1 || summary "(cảnh báo: không cập nhật được tiêu đề PR)"
 fi
-[ -n "${url:-}" ] || url=$(gh pr create --base main --head "$BRANCH" --title "${PRTAG}${PARTTAG}$ID: kịch bản (giai đoạn 1)" --body "$body") || die "không tạo được PR (kiểm quyền tạo PR của Actions)"
+[ -n "${url:-}" ] || url=$(gh pr create --base main --head "$BRANCH" --title "${PRTAG}${READYTAG}${PARTTAG}$ID: kịch bản (giai đoạn 1)" --body "$body") || die "không tạo được PR (kiểm quyền tạo PR của Actions)"
 
 if [ "$PARTIAL" = 1 ]; then python3 $A/status.py start "$ST" --stage $STAGE --branch "$BRANCH"; else python3 $A/status.py review "$ST" --stage $STAGE --branch "$BRANCH" --pr "$url"; fi
 push_status

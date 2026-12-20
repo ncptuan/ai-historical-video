@@ -4,6 +4,10 @@ Mẫu review của chủ kênh. Chép file này thành working-space/episodes/sc
 Rồi chạy workflow stage-1-script với episode_id=<ID>, không cần điền ô nào khác.
 Hệ thống làm lại bước sớm nhất bạn viết và MỌI bước sau nó (để khớp nhau), theo chỉ dẫn của bạn.
 Dòng chú thích kiểu này bị bỏ qua.
+
+CHẾ ĐỘ REVIEW (workflow "Stage 1 review"): khi chỉ cần duyệt evidence và kịch bản, dùng các mục evidence, evidence-review, script (hoặc write),
+viewer-review, honesty-check, apply-review, chung. Mục research và outline bị bỏ qua (không làm lại). Mỗi nhánh (evidence | kịch bản) chỉ làm lại
+từ mục sớm nhất bạn viết đến hết nhánh đó; kịch bản được SỬA TỐI THIỂU theo ý kiến, không viết lại từ đầu.
 -->
 
 ## research
