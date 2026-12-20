@@ -84,7 +84,12 @@ overlay_tools() {
   for p in .agents .claude CLAUDE.md working-space/tools working-space/rules working-space/docs/channel-spec.md; do
     git cat-file -e "$MAIN_SHA:$p" 2>/dev/null && keep+=("$p")
   done
+  # Bảng phiên âm chung (tools/voice/pronounce.json) là bảng chủ kênh dùng khi gen audio: các bước Claude được thêm tên riêng vào đó,
+  # nên giữ bản đang có trên đĩa (của nhánh, kèm phần Claude vừa thêm) thay vì phủ bằng main; nó được commit cùng PR.
+  local pj=working-space/tools/voice/pronounce.json pjsave="${RUNNER_TEMP:-/tmp}/pronounce.keep.json"
+  [ -f "$pj" ] && cp "$pj" "$pjsave"
   git checkout "$MAIN_SHA" -- "${keep[@]}" || die "không phủ được công cụ từ main ($MAIN_SHA)"
+  [ -f "$pjsave" ] && cp "$pjsave" "$pj" && rm -f "$pjsave"
   git reset -q -- "${keep[@]}"   # bỏ khỏi index: chỉ để trên đĩa, không commit
 }
 overlay_tools
@@ -157,7 +162,7 @@ git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 # Chỉ thêm đường dẫn đã tồn tại (git add dừng cả lệnh nếu một đường dẫn không có).
 add_paths() { for p in "$@"; do [ -e "$p" ] && git add -- "$p"; done; return 0; }
 save_wip() {
-  add_paths "working-space/channel_planning" "working-space/episodes/scenario/$ID" "working-space/episodes/evidences/$ID"
+  add_paths "working-space/channel_planning" "working-space/episodes/scenario/$ID" "working-space/episodes/evidences/$ID" "working-space/tools/voice/pronounce.json"
   git diff --cached --quiet || git commit -q -m "${PRTAG}$ID giai đoạn 1: dở dang (run $RUN_ID)"
   git push -q origin "$BRANCH" 2>/dev/null || summary "(cảnh báo: không đẩy được phần dở dang lên $BRANCH)"
 }
@@ -274,7 +279,7 @@ fi
 
 # ---- 5. Cập nhật cột Status trong bảng, commit, đẩy nhánh, mở PR
 [ "$PARTIAL" = 1 ] || python3 $A/set_status.py "$PLAN" "$ID" "$DONE_STATUS" || die "không đổi được cột Status của $ID trong $PLAN"
-add_paths "$PLAN" "working-space/channel_planning" "working-space/episodes/scenario/$ID" "working-space/episodes/evidences/$ID"
+add_paths "$PLAN" "working-space/channel_planning" "working-space/episodes/scenario/$ID" "working-space/episodes/evidences/$ID" "working-space/tools/voice/pronounce.json"
 if git diff --cached --quiet; then
   if [ "$PARTIAL" = 1 ]; then summary "**Không có gì mới để commit** (các bước đã xong từ trước). Muốn làm lại một bước thì điền redo_step."; exit 0; fi
   die "không có thay đổi nào để commit"

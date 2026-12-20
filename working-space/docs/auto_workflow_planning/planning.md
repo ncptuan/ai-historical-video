@@ -349,3 +349,10 @@ Yêu cầu của chủ kênh: ở chính workflow review phải có bước tự
 - Sửa: `stage1.sh` gọi `overlay_tools` SAU MỖI bước Claude để trả công cụ, skill, luật và bảng phiên âm chung về đúng bản main. Từ nay cổng và `pronounce` luôn thấy bảng chung nguyên bản; tên mới đi vào bảng riêng của tập (được commit).
 - Chế độ review nay cho phép chạy lại chỉ bằng `redo_step` (không cần owner-review.md), kể cả khi trạng thái là `awaiting_review`.
 - Cách chạy lại PS-06: Stage 1 review, `episode_id` PS-06, `redo_step` = `pronounce`.
+
+## Cập nhật 2026-12-20: phiên âm quay lại BẢNG CHUNG (chủ kênh không đồng ý bảng riêng của tập)
+- Phản hồi của chủ kênh: bước `pronounce` ghi vào `scenario/PS-06/pronounce.json` chứ không vào `working-space/tools/voice/pronounce.json` (bảng họ dùng khi gen audio) nên không đúng. Mình đã tự chọn thiết kế bảng riêng mà không hỏi; đã bỏ.
+- Thiết kế hiện tại: bước `pronounce` sửa BẢNG CHUNG, chỉ thêm mục thiếu (giữ mục cũ và thứ tự), và nếu thấy file riêng cũ `scenario/<ID>/pronounce.json` thì chuyển mục sang bảng chung rồi xoá file đó. `stage1.sh`: `overlay_tools` giữ bản bảng chung đang có trên đĩa khi trả công cụ về bản main (đã kiểm bằng một repo thử), và `add_paths` commit `working-space/tools/voice/pronounce.json` cùng PR. Mọi thứ khác trong `tools/` vẫn trả về bản main sau mỗi bước.
+- Giữ: `render_voice.py`/`align_longtake.py` vẫn đọc `scenario/<ID>/pronounce.json` nếu file đó tồn tại (không dùng nữa, vô hại); `check_voice_ready.py` đọc cả hai.
+- Lưu ý khi merge: nhánh tập thừa hưởng bản bảng chung của main lúc tạo nhánh; nếu hai nhánh cùng thêm mục ở cuối file thì có thể xung đột khi merge (giải quyết bằng cách giữ cả hai).
+- Chạy lại PS-06: Stage 1 review, `episode_id` PS-06, `redo_step` = `pronounce`. 16 mục đã sinh ở bảng riêng (COMCO, Nivarox, Sellita, Louis Erard, Frédérique Constant, Tudor, Andreas Heinemann, "Ban": "Ban"...) sẽ được chuyển sang bảng chung.
