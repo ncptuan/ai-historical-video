@@ -87,3 +87,10 @@
 | Nhận định cuối chương 3 | (a) nghiêng COMCO; (b) trung lập | (a), kèm giới hạn một vụ, một hãng, một cơ quan | Theo outline |
 | c16: bỏ số 1,5 triệu bộ máy | (a) nói cả hai; (b) chỉ 700 nghìn | (b) | Outline: tối đa một số lớn |
 | Ảnh đồng hồ | chưa có ảnh đọc được tên bộ máy | lời không nhắc ảnh | Như outline |
+
+## Kiểm trung thực kịch bản, vòng 1 (2026-12-20)
+
+- **Vấn đề:** câu "Swatch thì không vui" (ch2, 7.1) và "cả hai nói đúng" (ch3, 8.3): coi là lỗi hay chấp nhận?
+- **Phương án:** (a) coi là lỗi, ghi vào script-check; (b) bỏ qua vì nhẹ.
+- **Đã chọn:** (a). **Lý do:** R2.1 cấm gán cảm xúc không nguồn; R3 buộc kể nguồn lệch như lệch. Check không sửa kịch bản, để bước áp review xử lý.
+- **Vấn đề:** c13 ("xét lại nếu thị trường xấu đi") có trích dẫn thin trong research. **Đã chọn:** mở lại swissinfo 25.10.2013, xác nhận câu "could reassess its decision if market conditions deteriorate dramatically"; coi câu ch2 4.2 là truy được.
