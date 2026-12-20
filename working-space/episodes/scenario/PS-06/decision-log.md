@@ -74,3 +74,16 @@
 | Lý do COMCO chặn 7.2013: swissinfo hay quyết định gốc | (a) swissinfo; (b) [10] Rz 476–477 | (b) | Tài liệu gốc, đã mở lần này; ngày đúng là 8.7.2013. |
 | c02 (60%) và c24 ở chương 2 | (a) giữ; (b) bỏ | (b) | Quá nhiều số để nghe; c02 là đại lượng khác c28. |
 | Kết luận "theo mình" ở chương 3 nghiêng về phía COMCO | (a) hỏi chủ kênh; (b) khuyến nghị, ghi giới hạn | (b) | Chạy không giám sát; chủ kênh đổi qua PR. |
+
+## Viết kịch bản (channel-script-write, 2026-12-20)
+
+| Vấn đề | Phương án | Đã chọn | Lý do |
+|---|---|---|---|
+| Dòng cuối chương 3 dài (khoảng 90 chữ, 5 câu) | (a) tách nhiều dòng; (b) giữ một hơi kết | (b), ghi ở trace | Kết chuyện Nivarox đọc liền mạch; người dựng tách khi thu âm nếu cần |
+| Nhắc vai ETA/Swatch/COMCO/Sellita ở đầu chương 2 và 3 | (a) bỏ; (b) nhắc ngắn | (b) | R12.2: người xem TikTok có thể chỉ xem một chương |
+| c13, c15 (chỉ swissinfo) | (a) nói chắc; (b) "theo báo" | (b) | Chưa có tài liệu gốc 2016 |
+| Số 80% (c01) | (a) trộn số COMCO; (b) "theo báo swissinfo", không trộn | (b) | Hai đại lượng khác nhau |
+| Số thị phần chương 2 | (a) mọi mốc; (b) chỉ mốc đầu và cuối, nói là khoảng COMCO | (b) | Giới hạn số nghe được |
+| Nhận định cuối chương 3 | (a) nghiêng COMCO; (b) trung lập | (a), kèm giới hạn một vụ, một hãng, một cơ quan | Theo outline |
+| c16: bỏ số 1,5 triệu bộ máy | (a) nói cả hai; (b) chỉ 700 nghìn | (b) | Outline: tối đa một số lớn |
+| Ảnh đồng hồ | chưa có ảnh đọc được tên bộ máy | lời không nhắc ảnh | Như outline |
