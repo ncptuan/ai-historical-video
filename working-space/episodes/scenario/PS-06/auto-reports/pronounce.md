@@ -1,12 +1,9 @@
-# Báo cáo của Claude: bước pronounce (RESULT kind=ok turns=8 cost_usd=0.1477941 secs=24)
+# Báo cáo của Claude: bước pronounce (RESULT kind=ok turns=7 cost_usd=0.1066938 secs=15)
 
-Bước `pronounce` của PS-06 xong. Chạy lại `check_voice_ready.py PS-06` cho kết quả sẵn sàng, 0 lỗi cứng, 0 cảnh báo (trước đó có 17 cảnh báo).
+Bảng phiên âm cho PS-06 đã đủ. `check_voice_ready.py` báo 0 lỗi và 0 cảnh báo, kể cả sau khi tôi gộp bảng riêng vào bảng chung.
 
-- **`working-space/episodes/scenario/PS-06/pronounce.json`:** mục "Ban" cũ được giữ nguyên. Tôi thêm các mục sau:
-  - COMCO, Nivarox, Sellita, Tudor, Group.
-  - Các tên Louis Erard, Frédérique Constant, Andreas Heinemann, mỗi tên có cả bản đầy đủ và từng phần.
-  - "Swatch Group", viết theo kiểu đọc của bảng chung.
-  - Chạy lại không còn cảnh báo nào về bảng phiên âm. JSON đã kiểm hợp lệ.
-- **`decision-log.md`:** thêm mục "Phiên âm", ghi mức chắc của từng cách đọc. Các mục không chắc để chủ kênh nghe thử khi gen audio là COMCO, Nivarox, Louis Erard, Frédérique Constant và Andreas Heinemann. Sellita và Tudor khá chắc, Group chắc.
+- **Bảng chung:** `working-space/tools/voice/pronounce.json` giờ có 68 mục hợp lệ. Tôi giữ nguyên các mục cũ và thêm 16 mục từ bảng riêng của PS-06 vào cuối, như `COMCO`, `Swatch Group`, `Nivarox`, `Louis Erard`, `Sellita`, `Frédérique Constant`, `Tudor`, `Andreas Heinemann`. Mục `Ban` là mục đồng nhất ("Ban": "Ban").
+- **Bảng riêng:** tôi đã xoá `working-space/episodes/scenario/PS-06/pronounce.json`.
+- **Nhật ký:** `decision-log.md` đã có sẵn mục "Phiên âm (bước pronounce, 2026-12-20)". Mục này đã liệt kê các cách đọc chưa chắc, gồm `Frédérique Constant` và `Andreas Heinemann`, nên tôi không ghi thêm.
 
-Tôi không sửa kịch bản hay bảng chung, và không chạy script kiểm tra nào khác.
+Tôi không sửa kịch bản và không chạy script kiểm tra nào khác. Chủ kênh nên nghe thử các tên người Pháp và Đức, cùng `COMCO`, khi gen audio.
