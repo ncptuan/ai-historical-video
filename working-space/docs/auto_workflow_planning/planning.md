@@ -199,3 +199,8 @@ Chủ kênh muốn chạy **Sonnet 5.5, effort medium** (2026-12-19). Server kh�
 - [ ] **Chạy thật một bước** `research` trên PS-06 (`dry_run` tắt, `stop_after=research`). Tốn token gói Pro. Cần ghi lại: số lượt, chi phí, thời gian, file sinh ra nằm ở đâu (research skill ghi `working-space/channel_planning/deep-research/<ID>.md`), có hỏi giữa chừng không.
 - [ ] Bước `evidence` cần giải quyết ảnh: ảnh tải về không được commit (media), cần đẩy lên R2 `<ID>/evidence` và tải lại ở bước sau; chưa viết.
 - [ ] Kiểm tra từng skill có chạy không giám sát được không (có skill nào hỏi người dùng không).
+
+## Cập nhật 2026-12-20: owner-review đầu tiên của PS-06
+- Bản gốc của chủ kênh (`auto-reports/owner-review.md`) sai 3 điểm: (1) sai đường dẫn, phải là `scenario/PS-06/owner-review.md`; (2) tiêu đề dùng `#` thay vì `##`, nên bị coi là không có mục nào; (3) mục "research", "write" chứa chữ "[Ko có câu hỏi]" bị tính là có chỉ dẫn, kéo cả chuỗi chạy lại từ research (nên xoá hoặc để trống mục không có ý kiến); tiêu đề "đánh giá kịch bản..." không phải tên bước nên bị từ chối.
+- Ý kiến được xếp theo bước CẦN LÀM LẠI chứ không theo báo cáo nơi câu hỏi xuất hiện: việc tìm thông tin -> research; ảnh -> evidence; c23 -> outline; sửa câu chữ + quyết định honesty-check -> write; phần còn lại giữ ở viewer-review, apply-review, chung. Bản sắp xếp lại: `scenario/PS-06/owner-review.md`.
+- Vì ý kiến gồm cả việc tìm thêm nguồn nên bắt đầu từ `research`, toàn bộ 10 bước chạy lại (cascade).
