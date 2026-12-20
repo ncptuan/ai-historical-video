@@ -94,3 +94,15 @@
 - **Phương án:** (a) coi là lỗi, ghi vào script-check; (b) bỏ qua vì nhẹ.
 - **Đã chọn:** (a). **Lý do:** R2.1 cấm gán cảm xúc không nguồn; R3 buộc kể nguồn lệch như lệch. Check không sửa kịch bản, để bước áp review xử lý.
 - **Vấn đề:** c13 ("xét lại nếu thị trường xấu đi") có trích dẫn thin trong research. **Đã chọn:** mở lại swissinfo 25.10.2013, xác nhận câu "could reassess its decision if market conditions deteriorate dramatically"; coi câu ch2 4.2 là truy được.
+
+## Áp review vào kịch bản, vòng 1 (2026-12-20)
+
+| Vấn đề | Phương án | Đã chọn | Lý do |
+|---|---|---|---|
+| Ch1: lệch mốc tháng bảy/tháng mười hai (script-check 7.1–7.2) | (a) thêm mốc tại chỗ; (b) chuyển hai câu lên trước "Cuối năm đó" | (b), kèm mốc "tháng bảy" và "quyết định tháng sáu" | Đúng thứ tự thời gian |
+| Ch1: số 15/30 và 85–95 | (a) "khoảng chín mươi"; (b) bỏ 15/30, giữ khoảng 85–95 | (b) | "Khoảng 90" không có trong nguồn |
+| Ch2: "Swatch thì không vui" | cắt / "Swatch xin sửa thoả thuận" | câu có nguồn | c15 |
+| Ch2: Sellita "hơn một nửa" | giữ / khoảng năm đến sáu phần mười | khoảng năm đến sáu phần mười | Khớp c28 |
+| Ch3: 8.3 "cả hai nói đúng" | (a) ví von của review; (b) kể hai phía theo D2 | (b); bỏ cặp 5–6/3–4 (đã nói ở ch2); giữ "theo mình hai con số không loại trừ nhau" | Honesty thắng: nguồn còn bất đồng về cách tính |
+| Ch3: 12.4 "mình chưa thấy quyết định nào mới" | cắt / giữ | cắt | Research chưa ghi bước tìm |
+| Ch3: lý do đóng hồ sơ Nivarox | giữ "tương xứng" / bỏ | bỏ lý do, giữ "không kết luận Nivarox sai" | Chữ báo cáo, không diễn giải khi chưa có nguồn |
