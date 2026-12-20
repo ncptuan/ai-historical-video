@@ -56,6 +56,14 @@ def build_prompt(episode, step):
         f"Script kiểm tra mà skill nhắc (check_*.py, `uv run ...`) sẽ do HỆ THỐNG chạy sau khi bạn xong: bạn KHÔNG cần chạy nó và đừng dừng việc vì nó. "
         f"Hãy làm trọn phần nội dung của bước. Đừng kết luận 'chưa xong' chỉ vì chưa chạy được script kiểm tra."
     )
+    note = (os.environ.get("OWNER_NOTE") or "").strip()
+    if note:
+        text += (
+            "\n\nCHỈ DẪN CỦA CHỦ KÊNH cho lần chạy này (ưu tiên hơn khuyến nghị của bạn; vẫn tuân thủ luật kênh và quy tắc trung thực): "
+            + note[:6000]
+            + f"\nGhi chỉ dẫn này và việc bạn đã làm theo nó vào working-space/episodes/scenario/{episode}/decision-log.md, "
+            "đánh dấu quyết định cũ nào bị thay thế."
+        )
     if step.get("extra"):
         text += "\n\n" + step["extra"]
     if os.environ.get("REDO") == "1":

@@ -279,3 +279,23 @@ Chủ kênh muốn chạy **Sonnet 5.5, effort medium** (2026-12-19). Server kh�
 - Lần làm lại: 29 lượt, 238 s, $0.28. Claude chỉ mở lại các nguồn "chưa mở" (lời nhắc REDO tập trung vào đó), không dùng `web_shot.py`, bỏ bài swissinfo/Reuters vì "có bản quyền", dừng sớm. Mức Medium cộng với skill chỉ nêu nguyên tắc nên nó chọn việc ít nhất.
 - Sửa: bước có thể mang khoá `extra` trong `stages.json` (lời nhắc riêng, luôn gắn vào prompt, kể cả khi làm lại). Bước `evidence` có quy trình 6 bước bắt buộc (mọi claim phải có hàng evidence hoặc ghi "đã thử gì"; cắt từng câu của nguồn chính thức; chụp trang web bằng `web_shot.py`; tìm ảnh Commons ít nhất 2 từ khoá; mục `## Phủ claim`), và `max_turns` 120 (mặc định 60).
 - Chặn nhập sai: `stop_after` sai tên trước đây không dừng và chạy hết các bước (tốn quota); giờ báo lỗi ngay. `redo_step`, `mark_done`, `episode_id` đã được kiểm tra từ trước.
+
+## Cập nhật 2026-12-19: chủ kênh trả lời "quyết định của chủ kênh" thế nào
+- Server chạy không giám sát nên không hỏi giữa chừng: Claude chọn khuyến nghị, ghi `decision-log.md` và liệt kê ở cuối báo cáo mục "Quyết định của chủ kênh".
+- Cách trả lời: (1) đồng ý = không làm gì; (2) muốn đổi = chạy lại bước với ô mới `owner_note` (chỉ dẫn tự do, ưu tiên hơn khuyến nghị của Claude, được ghi vào decision-log) cùng `redo_step`; (3) sửa tay file trên nhánh (outline.md, script...) rồi chạy tiếp, các bước sau đọc bản đã sửa.
+- Thêm input `owner_note` (workflow) -> biến `OWNER_NOTE` -> `build_prompt` (cắt 2000 ký tự; truyền qua biến môi trường, không nội suy vào lệnh shell).
+- PS-06 outline: 13 lượt, $0.50; outline-review: 20 lượt, $0.42. Outline bỏ qua việc tìm ảnh đồng hồ và nguồn thứ hai cho c14/c15/c23.
+
+## Cập nhật 2026-12-20: chạy một lượt cả giai đoạn thì "review nhỏ từng bước" nằm ở đâu
+- Bỏ qua không gây lỗi. Mỗi bước vẫn chạy, Claude tự chọn khuyến nghị; hậu quả là sai lệch lặng lẽ (ví dụ thiếu ảnh đồng hồ đi thẳng vào kịch bản), không phải lỗi.
+- Các lớp đỡ: (1) 6 bước review tự động trong chuỗi (research-review, evidence-review, outline-review, viewer-review, honesty-check, apply-review); (2) script kiểm của hệ thống sau mỗi bước (khi có `check`); (3) danh sách "phải bỏ / nói rõ" của outline đi vào bước write; (4) PR cuối là cổng duyệt của chủ kênh.
+- Lỗ hổng: báo cáo từng bước (mục "Quyết định của chủ kênh", nguồn chưa mở) chỉ nằm trong Summary. Đã sửa: stage1.sh lưu mỗi báo cáo vào `working-space/episodes/scenario/<ID>/auto-reports/<bước>.md` (commit vào nhánh), PR body trỏ tới thư mục đó.
+- Muốn chủ động dừng giữa chừng ở mốc quan trọng: dùng `stop_after` (ví dụ `outline-review`) rồi chạy tiếp.
+
+## Cập nhật 2026-12-20: phản hồi bằng file `owner-review.md`
+- Chủ kênh chép mẫu `working-space/docs/templates/owner-review.md` thành `working-space/episodes/scenario/<ID>/owner-review.md` TRÊN NHÁNH của tập (sửa trên web GitHub), viết ý kiến dưới tiêu đề `## <tên bước>` (research, evidence, outline, write... và `## chung`), rồi chạy stage-1-script với `episode_id=<ID>`, không điền ô khác.
+- Hệ thống (`owner_review.py`, `stage1.sh`): tự phát hiện file; làm lại bước SỚM NHẤT được nêu và MỌI bước sau nó (dây chuyền, để khớp nhau); mỗi bước nhận đúng chỉ dẫn của nó (+ mục chung); bước chỉ chạy theo dây chuyền nhận câu "cập nhật cho khớp phần đã đổi". Tên mục lạ thì báo lỗi, không bỏ sót im lặng. Mục trống/chú thích bị bỏ qua.
+- Cho phép chạy lại khi trạng thái `awaiting_review` (PR chưa merge) nếu nhánh có file; sau khi áp dụng xong cả chuỗi, file được cất vào `owner-reviews/review-<run>.md`. Có dấu `applied-review-<hash>` trên R2 để chạy lại sau lỗi giữa chừng không đánh dấu lại các bước đã xong. Nếu dùng `stop_after` thì file giữ nguyên.
+- Đã kiểm: 4 test mới (`tests/auto/test_owner_review.py`) và chạy dry-run trọn vòng trên bản sao có remote giả: PR ở `awaiting_review`, thêm file review, chạy lại -> làm lại từ `outline` đến `apply-review`, file được cất. Chưa thử với Claude thật.
+
+- 2026-12-20: chạy full giai đoạn 1: bước `write` max_turns 120; khi PR đã có (PR một phần), stage1.sh cập nhật tiêu đề và mô tả (gh pr edit). Các bước write, viewer-review, honesty-check, apply-review CHƯA từng chạy với Claude thật.

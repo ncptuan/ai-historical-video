@@ -26,6 +26,9 @@ on:
       stop_after:
         description: "Dừng sau bước này (ví dụ research) rồi mở PR một phần; để trống = chạy đủ"
         default: ""
+      owner_note:
+        description: "Chỉ dẫn của chủ kênh cho các bước chạy lần này (ví dụ: đổi sợi dây xuyên tập thành ..., tìm ảnh đồng hồ cho chương 2). Ưu tiên hơn khuyến nghị của Claude"
+        default: ""
 
 permissions:
   contents: write
@@ -74,6 +77,7 @@ jobs:
           PLANNING_FILE: ${{ inputs.planning_file }}
           EPISODE_ID: ${{ inputs.episode_id }}
           STOP_AFTER: ${{ inputs.stop_after }}
+          OWNER_NOTE: ${{ inputs.owner_note }}
           REDO_STEPS: ${{ inputs.redo_step }}
           MARK_DONE: ${{ inputs.mark_done }}
           GH_TOKEN: ${{ github.token }}

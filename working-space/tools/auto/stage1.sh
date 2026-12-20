@@ -64,7 +64,11 @@ python3 $A/status.py can-run "$ST" --stage $STAGE || die "giai đoạn 1 của $
 if git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null 2>&1; then
   mine=$(python3 $A/status.py get "$ST" --stage $STAGE --field branch)
   stt=$(python3 $A/status.py get "$ST" --stage $STAGE --field state)
-  if [ "$mine" = "$BRANCH" ] && [ "$stt" != awaiting_review ] && [ "$stt" != done ]; then
+  REVIEW_PATH="working-space/episodes/scenario/$ID/owner-review.md"
+  has_review=0
+  if [ "$mine" = "$BRANCH" ] && [ "$stt" = awaiting_review ] && git fetch -q --depth 50 origin "$BRANCH" 2>/dev/null \
+     && git cat-file -e "origin/$BRANCH:$REVIEW_PATH" 2>/dev/null; then has_review=1; fi
+  if [ "$mine" = "$BRANCH" ] && { [ "$has_review" = 1 ] || { [ "$stt" != awaiting_review ] && [ "$stt" != done ]; }; }; then
     summary "- chạy tiếp trên nhánh dở dang \`$BRANCH\`"
     git fetch -q --depth 50 origin "$BRANCH" && git checkout -q -B "$BRANCH" "origin/$BRANCH" || die "không lấy được nhánh $BRANCH"
   else
@@ -91,6 +95,31 @@ if [ -n "${STOP_AFTER:-}" ]; then
   valid_stop=$(python3 -c 'import json;print(" ".join(s["name"] for s in json.load(open("'$A'/stages.json"))["1"]["steps"]))')
   case " $valid_stop " in *" $STOP_AFTER "*) ;; *) die "stop_after: không có bước '$STOP_AFTER'. Các bước: $valid_stop" ;; esac
 fi
+
+# Review của chủ kênh (owner-review.md trên nhánh): làm lại bước sớm nhất được nêu và mọi bước sau nó, theo chỉ dẫn trong file.
+REVIEW_PATH="working-space/episodes/scenario/$ID/owner-review.md"
+REVIEW_ACTIVE=0
+if [ -f "$REVIEW_PATH" ]; then
+  steps_list=$(python3 -c 'import json;print(" ".join(s["name"] for s in json.load(open("'$A'/stages.json"))["1"]["steps"]))')
+  rplan=$(python3 $A/owner_review.py plan "$REVIEW_PATH" --steps "$steps_list"); rrc=$?
+  case $rrc in
+    0) REVIEW_ACTIVE=1
+       REVIEW_REDO=$(printf '%s' "$rplan" | python3 -c 'import json,sys;print(" ".join(json.load(sys.stdin)["redo"]))')
+       # Dấu trên R2 (theo nội dung file) để chạy lại sau lỗi giữa chừng không đánh dấu lại các bước đã làm xong theo review này.
+       rsum=$(sha1sum "$REVIEW_PATH" | cut -c1-12); rmark="$PREFIX/applied-review-$rsum"
+       if sh working-space/tools/ci/r2.sh exists "$rmark"; then
+         summary "- owner-review.md này đã được áp dụng từ lần chạy trước: chỉ chạy tiếp các bước còn dở"
+       else
+         for r in $REVIEW_REDO; do python3 $A/status.py step-pending "$ST" --stage $STAGE --step "$r"; done
+         push_status
+         printf 'applied %s run %s\n' "$rsum" "$RUN_ID" > "${RUNNER_TEMP:-/tmp}/rmark" && sh working-space/tools/ci/r2.sh put "${RUNNER_TEMP:-/tmp}/rmark" "$rmark" >/dev/null 2>&1 || die "không ghi được dấu áp dụng review lên R2"
+         summary "- **áp dụng owner-review.md**: làm lại từ \`${REVIEW_REDO%% *}\` đến hết ($REVIEW_REDO)"
+       fi ;;
+    3) summary "- owner-review.md không có mục nào có nội dung, bỏ qua" ;;
+    *) die "owner-review.md sai định dạng: $rplan" ;;
+  esac
+fi
+ORIG_NOTE="${OWNER_NOTE:-}"
 
 # Làm lại bước theo yêu cầu: đánh dấu chưa xong để vòng lặp bên dưới chạy lại. Chỉ bước nêu tên, không đụng bước khác.
 if [ -n "${REDO_STEPS:-}" ]; then
@@ -156,6 +185,11 @@ for s in $steps; do
     OUT="${RUNNER_TEMP:-/tmp}/step-$s.out"
     echo "== $s ==" >> "$LOG"
     redo=0; case ",${REDO_STEPS:-}," in *",$s,"*) redo=1 ;; esac
+    export OWNER_NOTE="$ORIG_NOTE"
+    if [ "$REVIEW_ACTIVE" = 1 ]; then
+      case " $REVIEW_REDO " in *" $s "*) redo=1; export OWNER_NOTE="$(python3 $A/owner_review.py note "$REVIEW_PATH" "$s" --steps "$steps_list")${ORIG_NOTE:+
+$ORIG_NOTE}" ;; esac
+    fi
     export TRANSCRIPT="${RUNNER_TEMP:-/tmp}/transcript-$s.jsonl"
     DRY_RUN=$DRY REDO=$redo python3 $A/run_step.py --stage $STAGE --step "$s" --episode "$ID" > "$OUT" 2>&1; src=$?
     cat "$OUT" >> "$LOG"
@@ -176,12 +210,24 @@ for s in $steps; do
     if [ "$DRY" != 1 ] && [ -n "${GITHUB_STEP_SUMMARY:-}" ]; then
       { echo "<details><summary>Báo cáo của Claude: $s</summary>"; echo; echo '```'; grep -v '^RESULT \|^PERMISSION_DENIALS \|^TOOL_ERROR ' "$OUT" | head -c 6000; echo '```'; echo "</details>"; } >> "$GITHUB_STEP_SUMMARY"
     fi
+    # Lưu báo cáo vào nhánh để chủ kênh đọc ở PR sau khi chạy hết (không chỉ trong Summary)
+    if [ "$DRY" != 1 ]; then
+      rd="working-space/episodes/scenario/$ID/auto-reports"; mkdir -p "$rd"
+      { echo "# Báo cáo của Claude: bước $s (${res:-không rõ})"; echo; grep -v '^RESULT \|^PERMISSION_DENIALS \|^TOOL_ERROR ' "$OUT" | head -c 20000; } > "$rd/$s.md"
+    fi
     errs=$(grep '^TOOL_ERROR ' "$OUT" | head -8)
     if [ -n "$errs" ]; then { echo "<details><summary>Lệnh của Claude bị lỗi ($s)</summary>"; echo; echo '```'; echo "${errs//TOOL_ERROR /}"; echo '```'; echo "</details>"; } | tee -a "${GITHUB_STEP_SUMMARY:-/dev/null}" >/dev/null; fi
     den=$(grep '^PERMISSION_DENIALS ' "$OUT" | tail -1); [ -n "$den" ] && summary "  - **Bị từ chối quyền:** ${den#PERMISSION_DENIALS }"
   fi
   if [ -n "${STOP_AFTER:-}" ] && [ "$s" = "$STOP_AFTER" ]; then PARTIAL=1; summary "- dừng sau bước $s theo yêu cầu (STOP_AFTER)"; break; fi
 done
+
+# Review đã áp dụng xong cả chuỗi thì cất vào owner-reviews/ để không bị áp lại. Dừng giữa chừng (STOP_AFTER) thì giữ nguyên.
+if [ "$REVIEW_ACTIVE" = 1 ] && [ "$PARTIAL" != 1 ]; then
+  mkdir -p "working-space/episodes/scenario/$ID/owner-reviews"
+  mv "$REVIEW_PATH" "working-space/episodes/scenario/$ID/owner-reviews/review-$RUN_ID.md"
+  summary "- owner-review.md đã áp dụng, cất ở owner-reviews/review-$RUN_ID.md"
+fi
 
 # ---- 5. Cập nhật cột Status trong bảng, commit, đẩy nhánh, mở PR
 [ "$PARTIAL" = 1 ] || python3 $A/set_status.py "$PLAN" "$ID" "$DONE_STATUS" || die "không đổi được cột Status của $ID trong $PLAN"
@@ -196,13 +242,18 @@ git push -q origin "$BRANCH" || die "không đẩy được nhánh $BRANCH"
 body="Giai đoạn 1 (kịch bản) của **$ID — $TITLE**.
 
 - Merge PR này = duyệt kịch bản; giai đoạn 2 (video) bắt đầu sau đó.
-- Chưa ưng: sửa thẳng trên nhánh \`$BRANCH\`, hoặc viết \`owner-review.md\` (verdict: changes) rồi chạy workflow revise.
+- Chưa ưng: sửa thẳng trên nhánh \`$BRANCH\`, hoặc chép \`working-space/docs/templates/owner-review.md\` thành \`working-space/episodes/scenario/$ID/owner-review.md\` trên nhánh này, viết ý kiến vào mục của từng bước, rồi chạy lại workflow stage-1-script với episode_id=$ID (không cần điền ô nào khác).
+- **Đọc trước khi merge:** báo cáo từng bước (mục \"Quyết định của chủ kênh\", nguồn chưa mở, claim bị bỏ) ở \`working-space/episodes/scenario/$ID/auto-reports/\`.
 - Quyết định tự chọn của Claude ở \`working-space/episodes/scenario/$ID/decision-log.md\`.
 - Log và trạng thái: R2 \`$PREFIX/\`.
 ${PRTAG:+
 **Đây là chạy thử (DRY-RUN): file là file giả. Đóng PR và xoá nhánh, đừng merge.**}"
 PARTTAG=""; [ "$PARTIAL" = 1 ] && PARTTAG="(một phần: tới bước $STOP_AFTER) "
-url=$(gh pr view "$BRANCH" --json url --jq .url 2>/dev/null) || url=$(gh pr create --base main --head "$BRANCH" --title "${PRTAG}${PARTTAG}$ID: kịch bản (giai đoạn 1)" --body "$body") || die "không tạo được PR (kiểm quyền tạo PR của Actions)"
+if url=$(gh pr view "$BRANCH" --json url --jq .url 2>/dev/null); then
+  # PR đã có (thường là PR "một phần" từ lần trước): cập nhật tiêu đề và mô tả theo trạng thái hiện tại
+  gh pr edit "$BRANCH" --title "${PRTAG}${PARTTAG}$ID: kịch bản (giai đoạn 1)" --body "$body" >/dev/null 2>&1 || summary "(cảnh báo: không cập nhật được tiêu đề PR)"
+fi
+[ -n "${url:-}" ] || url=$(gh pr create --base main --head "$BRANCH" --title "${PRTAG}${PARTTAG}$ID: kịch bản (giai đoạn 1)" --body "$body") || die "không tạo được PR (kiểm quyền tạo PR của Actions)"
 
 if [ "$PARTIAL" = 1 ]; then python3 $A/status.py start "$ST" --stage $STAGE --branch "$BRANCH"; else python3 $A/status.py review "$ST" --stage $STAGE --branch "$BRANCH" --pr "$url"; fi
 push_status
