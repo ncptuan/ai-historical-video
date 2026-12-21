@@ -226,7 +226,7 @@ jobs:
     needs: [prep, audio]
     if: ${{ !cancelled() && needs.prep.result == 'success' && !inputs.dry_run && inputs.stop_after != 'voice' && inputs.stop_after != 'align' && (needs.audio.result == 'success' || needs.audio.result == 'skipped') }}
     runs-on: ubuntu-latest
-    timeout-minutes: 240
+    timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
         with:

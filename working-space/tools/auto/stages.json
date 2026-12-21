@@ -169,21 +169,24 @@
         "skill": "channel-video-plan",
         "max_turns": 150,
         "extra": "Lập kế hoạch dựng cho MỌI chương của tập (mỗi thư mục script/section_NN đã có voice.mp3, voice-parts/s_*.mp3 và words.json do hệ thống tạo sẵn). Ghi chapters.json và plan.md cho từng chương. Không sửa chữ kịch bản. Không render gì.",
-        "review_extra": "CHẾ ĐỘ REVIEW VIDEO: chủ kênh đã xem video và ghi ý kiến (xem CHỈ DẪN CỦA CHỦ KÊNH). KHÔNG làm lại từ đầu: chỉ sửa đúng chương, câu, đoạn, ảnh được nêu và những gì phụ thuộc trực tiếp vào chúng; giữ nguyên mọi phần khác của chapters.json, plan.md, doodles.py. Ghi lại trong báo cáo từng chỗ đã sửa (chương, câu, trước/sau) và mọi ý kiến chưa làm được kèm lý do. Ý kiến nào cần ảnh chưa có trong evidence thì không tự tìm ảnh: ghi vào báo cáo."
+        "review_extra": "CHẾ ĐỘ REVIEW VIDEO: chủ kênh đã xem video và ghi ý kiến (xem CHỈ DẪN CỦA CHỦ KÊNH). KHÔNG làm lại từ đầu: chỉ sửa đúng chương, câu, đoạn, ảnh được nêu và những gì phụ thuộc trực tiếp vào chúng; giữ nguyên mọi phần khác của chapters.json, plan.md, doodles.py. Ghi lại trong báo cáo từng chỗ đã sửa (chương, câu, trước/sau) và mọi ý kiến chưa làm được kèm lý do. Ý kiến nào cần ảnh chưa có trong evidence thì không tự tìm ảnh: ghi vào báo cáo.",
+        "timeout_s": 4500
       },
       {
         "name": "plan-review",
         "skill": "channel-video-plan-review",
         "max_turns": 150,
         "extra": "Review kế hoạch của MỌI chương như agent thứ hai (R11.1), rồi sửa những gì nguồn cho phép; ghi evaluation/plan_review.md cho từng chương. Phần cần chủ kênh quyết thì ghi rõ trong báo cáo, không tự chọn một phía. Không render gì.",
-        "review_extra": "CHẾ ĐỘ REVIEW VIDEO: chủ kênh đã xem video và ghi ý kiến (xem CHỈ DẪN CỦA CHỦ KÊNH). KHÔNG làm lại từ đầu: chỉ sửa đúng chương, câu, đoạn, ảnh được nêu và những gì phụ thuộc trực tiếp vào chúng; giữ nguyên mọi phần khác của chapters.json, plan.md, doodles.py. Ghi lại trong báo cáo từng chỗ đã sửa (chương, câu, trước/sau) và mọi ý kiến chưa làm được kèm lý do. Ý kiến nào cần ảnh chưa có trong evidence thì không tự tìm ảnh: ghi vào báo cáo."
+        "review_extra": "CHẾ ĐỘ REVIEW VIDEO: chủ kênh đã xem video và ghi ý kiến (xem CHỈ DẪN CỦA CHỦ KÊNH). KHÔNG làm lại từ đầu: chỉ sửa đúng chương, câu, đoạn, ảnh được nêu và những gì phụ thuộc trực tiếp vào chúng; giữ nguyên mọi phần khác của chapters.json, plan.md, doodles.py. Ghi lại trong báo cáo từng chỗ đã sửa (chương, câu, trước/sau) và mọi ý kiến chưa làm được kèm lý do. Ý kiến nào cần ảnh chưa có trong evidence thì không tự tìm ảnh: ghi vào báo cáo.",
+        "timeout_s": 4500
       },
       {
         "name": "render-prep",
         "skill": "channel-video-render",
         "max_turns": 220,
         "extra": "CHỈ làm phần CHUẨN BỊ của skill này, cho MỌI chương: bước 1 (retime.py, apply_alignment.py nếu giọng từng câu, đồng bộ plan.md), bước 2 (doodles.py), bước 3 (box cho mọi mark), bước 4 (xuất ảnh kiểm tra `build_part.py ... --stills`, xem contact sheet, sửa lỗi nhìn thấy). KHÔNG chạy `build_part.py --all`, `--concat` và không render đoạn nào: hệ thống sẽ render ở bước sau. Không cập nhật cột Status trong bảng planning (hệ thống làm). Cuối báo cáo nêu: nét mực còn ước lượng bằng mắt, ảnh có chữ nhỏ trên điện thoại, thứ còn thiếu.",
-        "review_extra": "CHẾ ĐỘ REVIEW VIDEO: chủ kênh đã xem video và ghi ý kiến (xem CHỈ DẪN CỦA CHỦ KÊNH). KHÔNG làm lại từ đầu: chỉ sửa đúng chương, câu, đoạn, ảnh được nêu và những gì phụ thuộc trực tiếp vào chúng; giữ nguyên mọi phần khác của chapters.json, plan.md, doodles.py. Ghi lại trong báo cáo từng chỗ đã sửa (chương, câu, trước/sau) và mọi ý kiến chưa làm được kèm lý do. Ý kiến nào cần ảnh chưa có trong evidence thì không tự tìm ảnh: ghi vào báo cáo."
+        "review_extra": "CHẾ ĐỘ REVIEW VIDEO: chủ kênh đã xem video và ghi ý kiến (xem CHỈ DẪN CỦA CHỦ KÊNH). KHÔNG làm lại từ đầu: chỉ sửa đúng chương, câu, đoạn, ảnh được nêu và những gì phụ thuộc trực tiếp vào chúng; giữ nguyên mọi phần khác của chapters.json, plan.md, doodles.py. Ghi lại trong báo cáo từng chỗ đã sửa (chương, câu, trước/sau) và mọi ý kiến chưa làm được kèm lý do. Ý kiến nào cần ảnh chưa có trong evidence thì không tự tìm ảnh: ghi vào báo cáo.",
+        "timeout_s": 8400
       },
       {
         "name": "render",

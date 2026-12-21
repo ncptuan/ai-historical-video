@@ -73,7 +73,7 @@ fi
 # Công cụ, skill, luật luôn lấy từ bản main đang chạy (nhánh có thể tạo từ main cũ); chỉ nội dung lấy từ nhánh. Không commit các file phủ.
 overlay_tools() {
   local p keep=()
-  for p in .agents .claude CLAUDE.md working-space/tools working-space/rules working-space/docs/channel-spec.md; do
+  for p in .agents .claude .github/actions CLAUDE.md working-space/tools working-space/rules working-space/docs/channel-spec.md; do
     git cat-file -e "$MAIN_SHA:$p" 2>/dev/null && keep+=("$p")
   done
   git checkout "$MAIN_SHA" -- "${keep[@]}" || die "không phủ được công cụ từ main ($MAIN_SHA)"
