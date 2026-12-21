@@ -44,3 +44,22 @@ class Stage2Config(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Stage2OwnerReview(unittest.TestCase):
+    STEPS = ["voice", "align", "plan", "plan-review", "render-prep", "render"]
+
+    def test_cascade_from_earliest_mentioned(self):
+        import sys
+        sys.path.insert(0, os.path.join(ROOT, "working-space/tools/auto"))
+        import owner_review
+        p = owner_review.plan("## render-prep\nChương 1, 0:42 lệch.\n\n## plan\nđổi ảnh e17\n", self.STEPS, [self.STEPS])
+        self.assertEqual(p["redo"], ["plan", "plan-review", "render-prep", "render"])
+        self.assertIn("e17", p["notes"]["plan"])
+
+    def test_template_has_valid_headings_and_is_empty(self):
+        import sys
+        sys.path.insert(0, os.path.join(ROOT, "working-space/tools/auto"))
+        import owner_review
+        with open(os.path.join(ROOT, "working-space/docs/templates/owner-review-video.md"), encoding="utf-8") as f:
+            self.assertIsNone(owner_review.plan(f.read(), self.STEPS, [self.STEPS]))

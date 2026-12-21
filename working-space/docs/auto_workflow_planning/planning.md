@@ -409,3 +409,11 @@ Yêu cầu của chủ kênh: ở chính workflow review phải có bước tự
 - **Dự kiến:** align và render mỗi thứ còn khoảng 1/3 thời gian; voice ~ 1/3; cộng thêm vài phút cài môi trường mỗi job (lemo/Chromium cho render).
 - **Hạn chế đã biết:** lỗi hết credit Vbee trong job audio không được ghi vào bộ ngắt mạch (`status.json`) nên chạy lại sẽ thử lại Vbee; lỗi ở job render chỉ hiện trên Actions (chạy lại cùng episode_id là làm lại, tập hợp video đã xong không bị mất vì ở R2, nhưng render làm lại cả chương).
 - **Đã thử:** chạy giả từng pha (all dừng ở plan → claude → finish) trên R2 thật `_dryrun/PS-99`; cú pháp YAML; chọn chương, chữ ký giọng. **Chưa thử:** cả luồng nhiều job trên GitHub.
+
+### 2026-12-21: review video bằng `owner-review.md` (giống giai đoạn 1)
+- Chủ kênh xem video (R2 `<ID>/video/chNN/video.mp4` hoặc Artifacts), chép `working-space/docs/templates/owner-review-video.md` thành `working-space/episodes/scenario/<ID>/owner-review.md` **trên nhánh `<id>/stage-2-video`**, ghi ý kiến vào mục của bước (nêu chương, câu/mốc giờ), rồi chạy stage-2-video với `episode_id` (không điền ô khác).
+- Mục hợp lệ: `voice, align, plan, plan-review, render-prep, render, chung`. Sai tên mục thì `prep` dừng ngay và báo (trước khi tốn gì). Làm lại bước sớm nhất được nêu và mọi bước sau nó. Các bước Claude có `review_extra`: **chỉ sửa đúng chỗ được nêu**, không lập lại kế hoạch từ đầu; ý kiến cần ảnh chưa có thì ghi báo cáo, không tự tìm ảnh.
+- Job giọng/căn từ chỉ chạy khi review hoặc `redo_step` nhắc `voice`/`align` (khi đó ép căn lại); còn lại dùng bản trên R2. `render` luôn dựng lại cả chương bị ảnh hưởng (chưa dựng lại từng đoạn).
+- Sau khi áp xong, file được cất ở `owner-reviews/review-video-<run>.md`; PR giai đoạn 2 hiện có được cập nhật (không mở PR mới). Dấu `applied-review-<sha>-s2` trên R2 chống áp lại khi chạy tiếp sau lỗi.
+- Sửa lỗi phát hiện khi thử: pha `finish` không còn `die` khi không có gì để commit (lần chạy review, văn bản đã được pha claude commit).
+- Đã thử chạy giả: áp review, cất file, báo lỗi tên mục. Chưa thử trên GitHub.

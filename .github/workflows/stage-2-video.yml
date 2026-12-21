@@ -69,6 +69,8 @@ jobs:
     outputs:
       id: ${{ steps.ep.outputs.id }}
       sections: ${{ steps.ep.outputs.sections }}
+      skip_audio: ${{ steps.rv.outputs.skip_audio }}
+      force_align: ${{ steps.rv.outputs.force_align }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -97,6 +99,32 @@ jobs:
         with:
           parts: "system rclone"
           claude: ${{ inputs.dry_run && 'false' || 'true' }}
+
+      - name: Đọc owner-review.md trên nhánh giai đoạn 2 (nếu có)
+        id: rv
+        env:
+          ID: ${{ steps.ep.outputs.id }}
+          REDO_INPUT: ${{ inputs.redo_step }}
+        run: |
+          skip=0; force=0
+          B="$(printf '%s' "$ID" | tr 'A-Z' 'a-z')/stage-2-video"
+          F="working-space/episodes/scenario/$ID/owner-review.md"
+          steps=$(python3 -c 'import json;print(" ".join(s["name"] for s in json.load(open("working-space/tools/auto/stages.json"))["2"]["steps"]))')
+          redo=""
+          if [ "$DRY_RUN" != 1 ] && git ls-remote --exit-code --heads origin "$B" >/dev/null 2>&1; then
+            git fetch -q --depth 1 origin "$B"
+            if git cat-file -e "FETCH_HEAD:$F" 2>/dev/null; then
+              git show "FETCH_HEAD:$F" > "$RUNNER_TEMP/or.md"
+              plan=$(python3 working-space/tools/auto/owner_review.py plan "$RUNNER_TEMP/or.md" --steps "$steps" --groups "$steps"); rc=$?
+              if [ $rc -eq 0 ]; then redo=$(printf '%s' "$plan" | python3 -c 'import json,sys;print(" ".join(json.load(sys.stdin)["redo"]))'); skip=1
+              elif [ $rc -ne 3 ]; then echo "owner-review.md sai định dạng: $plan" | tee -a "$GITHUB_STEP_SUMMARY"; exit 1; fi
+            fi
+          fi
+          [ -n "$REDO_INPUT" ] && { redo="$redo $(printf '%s' "$REDO_INPUT" | tr ',' ' ')"; skip=1; }
+          # Giọng/căn từ chỉ chạy lại khi review hoặc redo_step nhắc tới chúng; còn lại dùng bản trên R2
+          case " $redo " in *" voice "*|*" align "*) skip=0; force=1 ;; esac
+          echo "skip_audio=$skip" >> "$GITHUB_OUTPUT"; echo "force_align=$force" >> "$GITHUB_OUTPUT"
+          echo "review/redo: ${redo:-không có}; bỏ qua job giọng: $skip" | tee -a "$GITHUB_STEP_SUMMARY"
 
       - name: Chốt giai đoạn 1 (PR kịch bản đã merge)
         env:
@@ -157,7 +185,7 @@ jobs:
   # ---- Giọng và căn từ, mỗi chương một job
   audio:
     needs: prep
-    if: ${{ !inputs.dry_run }}
+    if: ${{ !inputs.dry_run && needs.prep.outputs.skip_audio != '1' }}
     runs-on: ubuntu-latest
     timeout-minutes: 120
     strategy:
@@ -176,7 +204,7 @@ jobs:
         env:
           SECTION: ${{ matrix.section }}
           SKIP_ALIGN: ${{ inputs.stop_after == 'voice' && '1' || '0' }}
-          FORCE_ALIGN: ${{ (contains(inputs.redo_step, 'align') || contains(inputs.redo_step, 'voice')) && '1' || '0' }}
+          FORCE_ALIGN: ${{ needs.prep.outputs.force_align }}
           VBEE_TOKEN: ${{ secrets.VBEE_TOKEN }}
           VBEE_APP_ID: ${{ secrets.VBEE_APP_ID }}
           R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
@@ -196,7 +224,7 @@ jobs:
   # ---- Claude: kế hoạch dựng, review, chuẩn bị render (một job cho mọi chương)
   claude:
     needs: [prep, audio]
-    if: ${{ !inputs.dry_run && inputs.stop_after != 'voice' && inputs.stop_after != 'align' }}
+    if: ${{ !cancelled() && needs.prep.result == 'success' && !inputs.dry_run && inputs.stop_after != 'voice' && inputs.stop_after != 'align' && (needs.audio.result == 'success' || needs.audio.result == 'skipped') }}
     runs-on: ubuntu-latest
     timeout-minutes: 240
     steps:
@@ -228,7 +256,7 @@ jobs:
   # ---- Render, mỗi chương một job
   render:
     needs: [prep, claude]
-    if: ${{ !inputs.dry_run && (inputs.stop_after == '' || inputs.stop_after == 'render') }}
+    if: ${{ !cancelled() && needs.claude.result == 'success' && !inputs.dry_run && (inputs.stop_after == '' || inputs.stop_after == 'render') }}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     strategy:
@@ -270,7 +298,7 @@ jobs:
   # ---- Chốt và mở PR
   finish:
     needs: [prep, render]
-    if: ${{ !inputs.dry_run && (inputs.stop_after == '' || inputs.stop_after == 'render') }}
+    if: ${{ !cancelled() && needs.render.result == 'success' && !inputs.dry_run && (inputs.stop_after == '' || inputs.stop_after == 'render') }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:

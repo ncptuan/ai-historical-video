@@ -57,7 +57,11 @@ python3 $A/status.py can-run "$ST" --stage $STAGE || die "giai đoạn 2 của $
 if git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null 2>&1; then
   mine=$(python3 $A/status.py get "$ST" --stage $STAGE --field branch)
   stt=$(python3 $A/status.py get "$ST" --stage $STAGE --field state)
-  if [ "$mine" = "$BRANCH" ] && [ "$stt" != awaiting_review ] && [ "$stt" != done ]; then
+  # Nhánh đang chờ duyệt được chạy lại chỉ khi chủ kênh đã để owner-review.md trên nhánh hoặc điền redo_step.
+  has_review=0
+  if [ "$mine" = "$BRANCH" ] && [ "$stt" = awaiting_review ] && git fetch -q --depth 50 origin "$BRANCH" 2>/dev/null \
+     && { git cat-file -e "origin/$BRANCH:working-space/episodes/scenario/$ID/owner-review.md" 2>/dev/null || [ -n "${REDO_STEPS:-}" ]; }; then has_review=1; fi
+  if [ "$mine" = "$BRANCH" ] && { [ "$has_review" = 1 ] || { [ "$stt" != awaiting_review ] && [ "$stt" != done ]; }; }; then
     summary "- chạy tiếp trên nhánh dở dang \`$BRANCH\`"
     git fetch -q --depth 50 origin "$BRANCH" && git checkout -q -B "$BRANCH" "origin/$BRANCH" || die "không lấy được nhánh $BRANCH"
   else
@@ -80,6 +84,30 @@ python3 $A/status.py start "$ST" --stage $STAGE --branch "$BRANCH" && push_statu
 
 steps=$(python3 -c 'import json;print(" ".join(s["name"] for s in json.load(open("'$A'/stages.json"))["2"]["steps"]))')
 if [ -n "${STOP_AFTER:-}" ]; then case " $steps " in *" $STOP_AFTER "*) ;; *) die "stop_after: không có bước '$STOP_AFTER'. Các bước: $steps" ;; esac; fi
+# Review video của chủ kênh (owner-review.md trên nhánh): làm lại bước sớm nhất được nêu và mọi bước sau nó, theo chỉ dẫn trong file.
+REVIEW_PATH="working-space/episodes/scenario/$ID/owner-review.md"
+REVIEW_ACTIVE=0; REVIEW_REDO=""
+if [ -f "$REVIEW_PATH" ]; then
+  OR_ARGS=(--steps "$steps" --groups "$steps")
+  rplan=$(python3 $A/owner_review.py plan "$REVIEW_PATH" "${OR_ARGS[@]}"); rrc=$?
+  case $rrc in
+    0) REVIEW_ACTIVE=1; export REVIEW_SCOPE=1
+       REVIEW_REDO=$(printf '%s' "$rplan" | python3 -c 'import json,sys;print(" ".join(json.load(sys.stdin)["redo"]))')
+       # Dấu trên R2 (theo nội dung file): chạy lại sau lỗi giữa chừng không đánh dấu lại các bước đã làm xong theo review này.
+       rsum=$(sha1sum "$REVIEW_PATH" | cut -c1-12); rmark="$PREFIX/applied-review-$rsum-s2"
+       if sh working-space/tools/ci/r2.sh exists "$rmark"; then
+         summary "- owner-review.md này đã được áp dụng từ lần chạy trước: chỉ chạy tiếp các bước còn dở"
+       else
+         for r in $REVIEW_REDO; do python3 $A/status.py step-pending "$ST" --stage $STAGE --step "$r"; done
+         push_status
+         printf 'applied %s run %s\n' "$rsum" "$RUN_ID" > "${RUNNER_TEMP:-/tmp}/rmark" && sh working-space/tools/ci/r2.sh put "${RUNNER_TEMP:-/tmp}/rmark" "$rmark" >/dev/null 2>&1 || die "không ghi được dấu áp dụng review lên R2"
+         summary "- **áp dụng owner-review.md**: làm lại từ \`${REVIEW_REDO%% *}\` đến hết ($REVIEW_REDO)"
+       fi ;;
+    3) summary "- owner-review.md không có mục nào có nội dung, bỏ qua" ;;
+    *) die "owner-review.md sai định dạng: $rplan" ;;
+  esac
+fi
+
 for r in $(printf '%s' "${REDO_STEPS:-}" | tr ',' ' '); do
   case " $steps " in *" $r "*) ;; *) die "redo_step: không có bước '$r'. Các bước: $steps" ;; esac
   python3 $A/status.py step-pending "$ST" --stage $STAGE --step "$r"; summary "- làm lại bước $r theo yêu cầu"
@@ -147,7 +175,12 @@ for s in $loop_steps; do
     OUT="${RUNNER_TEMP:-/tmp}/step-$s.out"; echo "== $s ==" >> "$LOG"
     [ "$s" = voice ] || pull_voice
     runcmd=$(python3 -c 'import json,sys;print(next((x.get("run","") for x in json.load(open("'$A'/stages.json"))["2"]["steps"] if x["name"]==sys.argv[1]),""))' "$s")
-    export OWNER_NOTE="$ORIG_NOTE" TRANSCRIPT="${RUNNER_TEMP:-/tmp}/transcript-$s.jsonl"
+    export OWNER_NOTE="$ORIG_NOTE"
+    if [ "$REVIEW_ACTIVE" = 1 ]; then
+      case " $REVIEW_REDO " in *" $s "*) export OWNER_NOTE="$(python3 $A/owner_review.py note "$REVIEW_PATH" "$s" "${OR_ARGS[@]}")${ORIG_NOTE:+
+$ORIG_NOTE}" ;; esac
+    fi
+    export TRANSCRIPT="${RUNNER_TEMP:-/tmp}/transcript-$s.jsonl"
     if [ -n "$runcmd" ] && [ "$DRY" != 1 ]; then
       bash -c "${runcmd//\{ID\}/$ID}" > "$OUT" 2>&1; src=$?
     else
@@ -175,6 +208,13 @@ for s in $loop_steps; do
   if [ -n "${STOP_AFTER:-}" ] && [ "$s" = "$STOP_AFTER" ]; then PARTIAL=1; summary "- dừng sau bước $s theo yêu cầu (STOP_AFTER)"; break; fi
 done
 
+# Review đã áp dụng xong phần Claude thì cất vào owner-reviews/ để không bị áp lại (dừng giữa chừng thì giữ nguyên).
+if [ "$REVIEW_ACTIVE" = 1 ] && [ "$PARTIAL" != 1 ] && [ "$PHASE" != finish ]; then
+  mkdir -p "working-space/episodes/scenario/$ID/owner-reviews"
+  mv "$REVIEW_PATH" "working-space/episodes/scenario/$ID/owner-reviews/review-video-$RUN_ID.md"
+  summary "- owner-review.md đã áp dụng, cất ở owner-reviews/review-video-$RUN_ID.md"
+fi
+
 # Pha claude xong mà không dừng giữa chừng: chỉ lưu văn bản lên nhánh, các job render song song sẽ lấy từ đó; PR do pha finish mở.
 if [ "$PHASE" = claude ] && [ "$PARTIAL" != 1 ]; then
   save_wip; summary "- đã lưu kế hoạch dựng lên nhánh \`$BRANCH\`, chờ các job render"; exit 0
@@ -195,9 +235,11 @@ fi
 add_paths "$PLAN" "working-space/channel_planning" "working-space/episodes/scenario/$ID" "working-space/episodes/evidences/$ID"
 if git diff --cached --quiet; then
   if [ "$PARTIAL" = 1 ]; then summary "**Không có gì mới để commit.**"; exit 0; fi
-  die "không có thay đổi nào để commit"
+  # Pha finish: văn bản đã được pha claude commit từ trước (ví dụ chạy lại theo review, cột Status đã đúng) nên không còn gì để commit; vẫn mở/cập nhật PR.
+  [ "$PHASE" = finish ] || die "không có thay đổi nào để commit"
+else
+  git commit -q -m "${PRTAG}$ID giai đoạn 2: video (run $RUN_ID)" || die "commit lỗi"
 fi
-git commit -q -m "${PRTAG}$ID giai đoạn 2: video (run $RUN_ID)" || die "commit lỗi"
 git push -q origin "$BRANCH" || die "không đẩy được nhánh $BRANCH"
 
 body="Giai đoạn 2 (video) của **$ID — $TITLE**.
@@ -205,7 +247,7 @@ body="Giai đoạn 2 (video) của **$ID — $TITLE**.
 - Giọng và video nằm ở R2 \`$ID/voice/\`, \`$ID/video/\`; bản nghe/xem nhanh tải ở mục **Artifacts** của lần chạy (giữ 7 ngày). Git chỉ chứa văn bản (kế hoạch dựng, words.json, doodles.py).
 - Merge PR này = duyệt video; giai đoạn 3 (xuất bản) bắt đầu sau đó (chưa có workflow).
 - Báo cáo từng bước: \`working-space/episodes/scenario/$ID/auto-reports-stage2/\`. Quyết định tự chọn của Claude: \`working-space/episodes/scenario/$ID/decision-log.md\`.
-- Chưa ưng: sửa thẳng trên nhánh \`$BRANCH\`, hoặc chạy lại workflow stage-2-video với episode_id=$ID và redo_step.
+- Chưa ưng: chép \`working-space/docs/templates/owner-review-video.md\` thành \`working-space/episodes/scenario/$ID/owner-review.md\` trên nhánh \`$BRANCH\`, viết ý kiến vào mục của từng bước (ghi rõ chương, câu), rồi chạy lại workflow stage-2-video với episode_id=$ID (không cần điền ô nào khác). Hoặc sửa thẳng chapters.json, doodles.py trên nhánh.
 ${PRTAG:+
 **Đây là chạy thử (DRY-RUN): file là file giả. Đóng PR và xoá nhánh, đừng merge.**}"
 PARTTAG=""; [ "$PARTIAL" = 1 ] && PARTTAG="(một phần: tới bước $STOP_AFTER) "
