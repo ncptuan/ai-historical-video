@@ -437,3 +437,18 @@ Chủ kênh yêu cầu (owner-review PS-06): vẽ tay nhiều hơn, ảnh đồn
 - **Nguyên nhân 2 (phụ):** annotation "Can't find action.yml ... .github/actions/setup-stage2": nhánh `ps-06/stage-2-video` được tạo trước khi thư mục action tồn tại trên main, nên lúc chuyển sang nhánh thì thư mục bị gỡ khỏi đĩa, bước dọn của action không tìm thấy. Sửa: `overlay_tools` của `stage2.sh` phủ thêm `.github/actions` từ main (không commit).
 - **Sửa:** `stages.json` đặt `timeout_s`: plan 4500, plan-review 4500, render-prep 8400 giây; job `claude` `timeout-minutes` 330. Phần đã làm của `render-prep` được lưu lên nhánh; chạy lại cùng `episode_id` thì dấu `applied-review` trên R2 giữ nguyên, chỉ chạy tiếp `render-prep` (và `render`), vẫn áp ghi chú review.
 - **Hướng giảm thời gian về sau (chưa làm):** tách `render-prep` thành ba lần chạy Claude song song, mỗi chương một lần.
+
+## Tách `render-prep` thành mỗi chương một job Claude song song (2026-12-21)
+
+**Vì sao:** lần chạy review đầu tiên, `render-prep` (chuẩn bị render cho cả 3 chương, vẽ nhiều nét hơn theo luật R6.1/R6.2, xuất ảnh kiểm tra trên Linux chậm) vượt giới hạn 3000 s của bước. Chạy 3 chương nối tiếp trong một lần Claude vừa lâu vừa dễ hết giới hạn.
+
+**Luồng job mới:** `prep` → `audio` (mỗi chương) → `claude` (chỉ `plan`, `plan-review`) → `chapter_prep` (mỗi chương một job, `PHASE=prep`, `SECTION=NN`) → `join` (`PHASE=join`) → `render` (mỗi chương) → `finish`.
+
+- `chapter_prep`: chạy Claude với skill `channel-video-render`, chỉ phần chuẩn bị, chỉ cho chương của job (lời nhắc có "PHẠM VI LẦN CHẠY NÀY"). Không ghi git, không ghi `status.json`. Cuối job: đóng gói các file văn bản đã đổi (đúng những gì git sẽ giữ, tính theo `git status`) thành `<ID>/prep/chNN/prep-<run>.tgz` trên R2; `decision-log.md` và `gaps.md` là file dùng chung nên chỉ lấy các dòng chương này thêm vào (`prep-<run>.decision-log.txt`, `.gaps.txt`). Báo cáo nằm ở `auto-reports-stage2/render-prep-chNN.md`.
+- `join`: tải gói của mọi chương, giải nén vào nhánh, nối ghi chú vào `decision-log.md` và `gaps.md`, đánh dấu `render-prep` xong, cất `owner-review.md` vào `owner-reviews/` (việc này trước đây làm ở job `claude`, nay dời về `join` để các job prep còn đọc được file review), commit và đẩy nhánh.
+- Giới hạn mỗi chương: 8400 s cho bước (`stages.json`), 170 phút cho job. Lỗi của job prep không tính vào bộ ngắt mạch (giống job audio); chạy lại cả workflow sẽ chạy lại các chương chưa đóng gói trong cùng lần chạy, còn lần chạy mới thì làm lại cả ba chương (render-prep vẫn chưa `done`).
+- Điều kiện: `chapter_prep` và `join` chạy khi `stop_after` rỗng, `render-prep` hoặc `render`; `stop_after=render-prep` dừng ở `join` và mở PR một phần.
+- Chạy tay một job (`PHASE=all`, chạy giả) vẫn làm `render-prep` cho mọi chương một lượt như cũ.
+
+**Đã thử:** chạy giả PS-99 (kho git cục bộ, R2 `_dryrun/PS-99`): `claude` → `prep` chương 01, 02 (mỗi cái một bản clone mới) → `join`: file được gộp, `decision-log.md` có đủ dòng của cả hai chương, `render-prep` được đánh dấu xong. Chưa thử: Claude thật chạy song song trên GitHub.
+**Lưu ý dọn:** lần thử đầu (trước khi sửa tiền tố) vô tình ghi vài file thử vào `PS-99/prep/` ở gốc bucket R2 (không phải `_dryrun/`); là file giả, xoá được.

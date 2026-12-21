@@ -221,7 +221,7 @@ jobs:
           retention-days: 7
           if-no-files-found: ignore
 
-  # ---- Claude: kế hoạch dựng, review, chuẩn bị render (một job cho mọi chương)
+  # ---- Claude: kế hoạch dựng và review kế hoạch (một job cho mọi chương)
   claude:
     needs: [prep, audio]
     if: ${{ !cancelled() && needs.prep.result == 'success' && !inputs.dry_run && inputs.stop_after != 'voice' && inputs.stop_after != 'align' && (needs.audio.result == 'success' || needs.audio.result == 'skipped') }}
@@ -253,10 +253,71 @@ jobs:
           R2_BUCKET: ${{ secrets.R2_BUCKET }}
         run: bash working-space/tools/auto/stage2.sh
 
+  # ---- Claude: chuẩn bị render, mỗi chương một job song song (kết quả văn bản đưa lên R2, job join gộp vào nhánh)
+  chapter_prep:
+    needs: [prep, claude]
+    if: ${{ !cancelled() && needs.claude.result == 'success' && !inputs.dry_run && (inputs.stop_after == '' || inputs.stop_after == 'render-prep' || inputs.stop_after == 'render') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    strategy:
+      fail-fast: false
+      matrix:
+        section: ${{ fromJSON(needs.prep.outputs.sections) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: ./.github/actions/setup-stage2
+        with:
+          parts: "system lemo align rclone"
+          claude: "true"
+      - name: Chuẩn bị render chương ${{ matrix.section }} (Claude)
+        env:
+          PHASE: prep
+          SECTION: ${{ matrix.section }}
+          EPISODE_ID: ${{ needs.prep.outputs.id }}
+          STOP_AFTER: ${{ inputs.stop_after }}
+          OWNER_NOTE: ${{ inputs.owner_note }}
+          AUTO_WORKFLOW: "1"
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: bash working-space/tools/auto/stage2.sh
+
+  # ---- Gộp kết quả chuẩn bị các chương vào nhánh giai đoạn 2
+  join:
+    needs: [prep, chapter_prep]
+    if: ${{ !cancelled() && needs.chapter_prep.result == 'success' && !inputs.dry_run }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: ./.github/actions/setup-stage2
+        with:
+          parts: "system rclone"
+      - name: Gộp kết quả vào nhánh
+        env:
+          PHASE: join
+          EPISODE_ID: ${{ needs.prep.outputs.id }}
+          STOP_AFTER: ${{ inputs.stop_after }}
+          GH_TOKEN: ${{ github.token }}
+          AUTO_WORKFLOW: "1"
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: bash working-space/tools/auto/stage2.sh
+
   # ---- Render, mỗi chương một job
   render:
-    needs: [prep, claude]
-    if: ${{ !cancelled() && needs.claude.result == 'success' && !inputs.dry_run && (inputs.stop_after == '' || inputs.stop_after == 'render') }}
+    needs: [prep, join]
+    if: ${{ !cancelled() && needs.join.result == 'success' && !inputs.dry_run && (inputs.stop_after == '' || inputs.stop_after == 'render') }}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     strategy:

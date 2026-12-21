@@ -78,6 +78,14 @@ def build_prompt(episode, step):
     extra = step.get("review_extra") if review and step.get("review_extra") else step.get("extra")
     if extra:
         text += "\n\n" + extra
+    sec = (os.environ.get("SECTION") or "").strip()
+    if sec and step["name"] == "render-prep":   # job song song: mỗi chương một lần chạy
+        text += (
+            f"\n\nPHẠM VI LẦN CHẠY NÀY: CHỈ chương {sec} (thư mục working-space/episodes/scenario/{episode}/script/section_{sec}). "
+            "Các chương khác do job khác làm song song: KHÔNG đọc để sửa, KHÔNG sửa file của chương khác. "
+            "Nếu có CHỈ DẪN CỦA CHỦ KÊNH: chỉ áp dụng phần nói về chương này và phần chung cho mọi chương; bỏ qua phần chỉ nói về chương khác. "
+            f"Ghi decision-log.md/gaps.md chỉ bằng cách nối thêm dòng, mỗi dòng bắt đầu bằng 'chương {sec}:'. Không tạo file báo cáo riêng."
+        )
     if review and step.get("review_track") == "script" and step["name"] != "script":
         text += ("\n\nCHẾ ĐỘ REVIEW: kịch bản vừa được sửa theo ý kiến chủ kênh (xem decision-log.md và các commit gần nhất). "
                  "Đánh giá lại BẢN MỚI, không dựa vào kết luận cũ của bước này; nêu rõ chỗ nào đã đóng, chỗ nào còn mở.")

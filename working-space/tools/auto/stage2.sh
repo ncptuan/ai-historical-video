@@ -5,7 +5,8 @@
 # Biến môi trường:
 #   EPISODE_ID   tập cần chạy (bắt buộc, trừ DRY_RUN)
 #   DRY_RUN=1    tập giả PS-99, R2 _dryrun/PS-99/, các bước ghi file giả, không gọi Vbee/Claude/render
-#   PHASE        all (mặc định) | claude | finish, xem bên dưới
+#   PHASE        all (mặc định) | claude | prep | join | finish, xem bên dưới
+#   SECTION      (PHASE=prep) chương cần chuẩn bị render, ví dụ 01
 #   MERGED=1     workflow được kích hoạt bởi việc merge PR giai đoạn 1
 #   FORCE=1      chạy dù cổng giai đoạn 1 báo chưa sẵn sàng
 #   REDO_STEPS   các bước làm lại (cách nhau dấu phẩy)      MARK_DONE   các bước đánh dấu đã xong
@@ -16,10 +17,15 @@ A=working-space/tools/auto
 DRY=${DRY_RUN:-0}
 RUN_ID=${RUN_ID:-${GITHUB_RUN_ID:-local}}
 STAGE=2
-# PHASE: all = mọi bước tuần tự trong một job (chạy giả, chạy tay trên máy); claude = chỉ plan, plan-review, render-prep (voice/align đã làm ở các job song song);
-#        finish = kiểm video đã có trên R2, chốt bước render, mở PR. Workflow thật dùng claude rồi finish.
+# PHASE: all = mọi bước tuần tự trong một job (chạy giả, chạy tay trên máy);
+#        claude = chỉ plan, plan-review (voice/align đã làm ở các job song song);
+#        prep = bước render-prep của MỘT chương (SECTION), mỗi chương một job Claude song song; kết quả (văn bản) đóng gói đưa lên R2, không đụng git hay status.json;
+#        join = gộp kết quả các job prep vào nhánh, chốt render-prep, cất owner-review.md đã áp dụng;
+#        finish = kiểm video đã có trên R2, chốt bước render, mở PR. Workflow thật dùng claude, prep, join, (render song song), finish.
 PHASE=${PHASE:-all}
-case "$PHASE" in all|claude|finish) ;; *) echo "PHASE phải là all, claude hoặc finish" >&2; exit 2 ;; esac
+case "$PHASE" in all|claude|prep|join|finish) ;; *) echo "PHASE phải là all, claude, prep, join hoặc finish" >&2; exit 2 ;; esac
+PAR=0; case "$PHASE" in prep|join) PAR=1 ;; esac   # pha chạy song song: không ghi status.json
+if [ "$PHASE" = prep ]; then [ -n "${SECTION:-}" ] || { echo "PHASE=prep cần SECTION" >&2; exit 2; }; fi
 summary() { echo "$*" | tee -a "${GITHUB_STEP_SUMMARY:-/dev/null}"; }
 die()     { summary "**Dừng:** $*"; exit 1; }
 MAIN_SHA=$(git rev-parse HEAD)
@@ -80,7 +86,7 @@ overlay_tools() {
   git reset -q -- "${keep[@]}"
 }
 overlay_tools
-python3 $A/status.py start "$ST" --stage $STAGE --branch "$BRANCH" && push_status
+[ "$PHASE" = prep ] || { python3 $A/status.py start "$ST" --stage $STAGE --branch "$BRANCH" && push_status; }
 
 steps=$(python3 -c 'import json;print(" ".join(s["name"] for s in json.load(open("'$A'/stages.json"))["2"]["steps"]))')
 if [ -n "${STOP_AFTER:-}" ]; then case " $steps " in *" $STOP_AFTER "*) ;; *) die "stop_after: không có bước '$STOP_AFTER'. Các bước: $steps" ;; esac; fi
@@ -95,7 +101,7 @@ if [ -f "$REVIEW_PATH" ]; then
        REVIEW_REDO=$(printf '%s' "$rplan" | python3 -c 'import json,sys;print(" ".join(json.load(sys.stdin)["redo"]))')
        # Dấu trên R2 (theo nội dung file): chạy lại sau lỗi giữa chừng không đánh dấu lại các bước đã làm xong theo review này.
        rsum=$(sha1sum "$REVIEW_PATH" | cut -c1-12); rmark="$PREFIX/applied-review-$rsum-s2"
-       if sh working-space/tools/ci/r2.sh exists "$rmark"; then
+       if [ "$PAR" = 1 ] || sh working-space/tools/ci/r2.sh exists "$rmark"; then
          summary "- owner-review.md này đã được áp dụng từ lần chạy trước: chỉ chạy tiếp các bước còn dở"
        else
          for r in $REVIEW_REDO; do python3 $A/status.py step-pending "$ST" --stage $STAGE --step "$r"; done
@@ -108,6 +114,7 @@ if [ -f "$REVIEW_PATH" ]; then
   esac
 fi
 
+[ "$PAR" = 1 ] && { REDO_STEPS=""; MARK_DONE=""; }
 for r in $(printf '%s' "${REDO_STEPS:-}" | tr ',' ' '); do
   case " $steps " in *" $r "*) ;; *) die "redo_step: không có bước '$r'. Các bước: $steps" ;; esac
   python3 $A/status.py step-pending "$ST" --stage $STAGE --step "$r"; summary "- làm lại bước $r theo yêu cầu"
@@ -123,14 +130,29 @@ r2has() { sh working-space/tools/ci/r2.sh exists "$1"; }
 chapters_on_disk() { for d in working-space/episodes/scenario/$ID/script/section_*; do [ -d "$d" ] && printf '%s\n' "${d##*section_}"; done; }
 if [ "$PHASE" = claude ]; then
   for n in $(chapters_on_disk); do
-    r2has "$ID/voice/ch$n/voice.mp3" || die "chương $n chưa có voice.mp3 trên R2 (job voice/align lỗi?)"
-    r2has "$ID/align/ch$n/words.json" || die "chương $n chưa có words.json trên R2 (job voice/align lỗi?)"
-    sh working-space/tools/ci/r2.sh get "$ID/align/ch$n/words.json" "working-space/episodes/scenario/$ID/script/section_$n/words.json" >/dev/null 2>&1 || die "không tải được words.json chương $n"
+    r2has "$PREFIX/voice/ch$n/voice.mp3" || die "chương $n chưa có voice.mp3 trên R2 (job voice/align lỗi?)"
+    r2has "$PREFIX/align/ch$n/words.json" || die "chương $n chưa có words.json trên R2 (job voice/align lỗi?)"
+    sh working-space/tools/ci/r2.sh get "$PREFIX/align/ch$n/words.json" "working-space/episodes/scenario/$ID/script/section_$n/words.json" >/dev/null 2>&1 || die "không tải được words.json chương $n"
   done
   for k in voice align; do python3 $A/status.py step-done "$ST" --stage $STAGE --step "$k"; done
   push_status
+elif [ "$PHASE" = join ]; then
+  for n in $(chapters_on_disk); do
+    r2has "$PREFIX/prep/ch$n/prep-$RUN_ID.tgz" || die "chương $n chưa có kết quả chuẩn bị render trên R2 (job prep chương $n lỗi?)"
+    T="${RUNNER_TEMP:-/tmp}/prep-ch$n.tgz"
+    sh working-space/tools/ci/r2.sh get "$PREFIX/prep/ch$n/prep-$RUN_ID.tgz" "$T" >/dev/null 2>&1 || die "không tải được kết quả chuẩn bị chương $n"
+    tar xzf "$T" || die "kết quả chuẩn bị chương $n bị hỏng"
+    for f in decision-log gaps; do
+      if sh working-space/tools/ci/r2.sh get "$PREFIX/prep/ch$n/prep-$RUN_ID.$f.txt" "${RUNNER_TEMP:-/tmp}/add.txt" >/dev/null 2>&1 && [ -s "${RUNNER_TEMP:-/tmp}/add.txt" ]; then
+        cat "${RUNNER_TEMP:-/tmp}/add.txt" >> "working-space/episodes/scenario/$ID/$f.md"
+      fi
+    done
+  done
+  python3 $A/status.py step-done "$ST" --stage $STAGE --step render-prep
+  push_status
+  [ "${STOP_AFTER:-}" = render-prep ] && PARTIAL_JOIN=1
 elif [ "$PHASE" = finish ]; then
-  for n in $(chapters_on_disk); do r2has "$ID/video/ch$n/video.mp4" || die "chương $n chưa có video trên R2 (job render lỗi?)"; done
+  for n in $(chapters_on_disk); do r2has "$PREFIX/video/ch$n/video.mp4" || die "chương $n chưa có video trên R2 (job render lỗi?)"; done
   python3 $A/status.py step-done "$ST" --stage $STAGE --step render
   push_status
 fi
@@ -153,24 +175,26 @@ pull_voice() {
     [ -d "$sec" ] || continue
     n=${sec##*section_}
     ls "$sec"/voice-parts/s_*.mp3 >/dev/null 2>&1 && continue
-    sh working-space/tools/ci/r2.sh pull "$ID/voice/ch$n/voice-parts" "$sec/voice-parts" >/dev/null 2>&1 || true
-    [ -f "$sec/voice.mp3" ] || sh working-space/tools/ci/r2.sh get "$ID/voice/ch$n/voice.mp3" "$sec/voice.mp3" >/dev/null 2>&1 || true
+    sh working-space/tools/ci/r2.sh pull "$PREFIX/voice/ch$n/voice-parts" "$sec/voice-parts" >/dev/null 2>&1 || true
+    [ -f "$sec/voice.mp3" ] || sh working-space/tools/ci/r2.sh get "$PREFIX/voice/ch$n/voice.mp3" "$sec/voice.mp3" >/dev/null 2>&1 || true
   done
 }
 
 # ---- 4. Các bước
-LOG="${RUNNER_TEMP:-/tmp}/stage2-$RUN_ID.log"; : > "$LOG"
-upload_log() { [ -s "$LOG" ] && sh working-space/tools/ci/r2.sh put "$LOG" "$PREFIX/logs/stage2-$RUN_ID.log" >/dev/null 2>&1; return 0; }
+LOGNAME="stage2-$RUN_ID-$PHASE${SECTION:+-ch$SECTION}.log"; LOG="${RUNNER_TEMP:-/tmp}/$LOGNAME"; : > "$LOG"
+upload_log() { [ -s "$LOG" ] && sh working-space/tools/ci/r2.sh put "$LOG" "$PREFIX/logs/$LOGNAME" >/dev/null 2>&1; return 0; }
 trap upload_log EXIT
 ORIG_NOTE="${OWNER_NOTE:-}"
-PARTIAL=0
+PARTIAL=${PARTIAL_JOIN:-0}
 case "$PHASE" in
-  claude) loop_steps="plan plan-review render-prep" ;;
-  finish) loop_steps="" ;;
+  claude) loop_steps="plan plan-review" ;;
+  prep)   loop_steps="render-prep" ;;
+  join|finish) loop_steps="" ;;
   *)      loop_steps="$steps" ;;
 esac
 for s in $loop_steps; do
   if python3 $A/status.py is-done "$ST" --stage $STAGE --step "$s"; then summary "- $s: đã xong từ trước, bỏ qua"
+  elif [ "$PHASE" = prep ] && sh working-space/tools/ci/r2.sh exists "$PREFIX/prep/ch$SECTION/prep-$RUN_ID.tgz"; then summary "- $s chương $SECTION: đã xong trong lần chạy này, bỏ qua"
   else
     OUT="${RUNNER_TEMP:-/tmp}/step-$s.out"; echo "== $s ==" >> "$LOG"
     [ "$s" = voice ] || pull_voice
@@ -188,36 +212,59 @@ $ORIG_NOTE}" ;; esac
     fi
     cat "$OUT" >> "$LOG"
     overlay_tools
-    [ -s "$TRANSCRIPT" ] && sh working-space/tools/ci/r2.sh put "$TRANSCRIPT" "$PREFIX/logs/transcript-$s-$RUN_ID.jsonl" >/dev/null 2>&1
+    SUF=""; [ "$PHASE" = prep ] && SUF="-ch$SECTION"
+    [ -s "$TRANSCRIPT" ] && sh working-space/tools/ci/r2.sh put "$TRANSCRIPT" "$PREFIX/logs/transcript-$s$SUF-$RUN_ID.jsonl" >/dev/null 2>&1
     res=$(grep '^RESULT ' "$OUT" | tail -1)
     if [ $src -ne 0 ]; then
       kind=$(printf '%s' "$res" | sed -n 's/.*kind=\([a-z]*\).*/\1/p'); kind=${kind:-other}
+      if [ "$PHASE" = prep ]; then   # job song song: không ghi status.json, không đẩy nhánh
+        upload_log; die "bước $s chương $SECTION lỗi (mã $src, loại $kind): $(tail -n 4 "$OUT" | tr '\n' ' ')"
+      fi
       out=$(python3 $A/status.py fail "$ST" --stage $STAGE --kind "$kind" --message "bước $s mã $src: $(tail -c 300 "$OUT")")
       push_status; upload_log; save_wip
       die "bước $s lỗi (mã $src, loại $kind, $out): $(tail -n 4 "$OUT" | tr '\n' ' ')"
     fi
-    python3 $A/status.py step-done "$ST" --stage $STAGE --step "$s" && push_status
-    summary "- $s: xong ${res:+($res)}"
+    [ "$PHASE" = prep ] || { python3 $A/status.py step-done "$ST" --stage $STAGE --step "$s" && push_status; }
+    summary "- $s${SUF:+ chương $SECTION}: xong ${res:+($res)}"
     if [ "$DRY" != 1 ]; then
       rd="working-space/episodes/scenario/$ID/auto-reports-stage2"; mkdir -p "$rd"
-      { echo "# Báo cáo giai đoạn 2: bước $s (${res:-không rõ})"; echo; grep -v '^RESULT \|^PERMISSION_DENIALS \|^TOOL_ERROR ' "$OUT" | head -c 20000; } > "$rd/$s.md"
-      { echo "<details><summary>Báo cáo: $s</summary>"; echo; echo '```'; grep -v '^RESULT \|^PERMISSION_DENIALS \|^TOOL_ERROR ' "$OUT" | head -c 6000; echo '```'; echo "</details>"; } >> "${GITHUB_STEP_SUMMARY:-/dev/null}"
+      { echo "# Báo cáo giai đoạn 2: bước $s${SUF:+ chương $SECTION} (${res:-không rõ})"; echo; grep -v '^RESULT \|^PERMISSION_DENIALS \|^TOOL_ERROR ' "$OUT" | head -c 20000; } > "$rd/$s$SUF.md"
+      { echo "<details><summary>Báo cáo: $s${SUF:+ chương $SECTION}</summary>"; echo; echo '```'; grep -v '^RESULT \|^PERMISSION_DENIALS \|^TOOL_ERROR ' "$OUT" | head -c 6000; echo '```'; echo "</details>"; } >> "${GITHUB_STEP_SUMMARY:-/dev/null}"
     fi
     den=$(grep '^PERMISSION_DENIALS ' "$OUT" | tail -1); [ -n "$den" ] && summary "  - **Bị từ chối quyền:** ${den#PERMISSION_DENIALS }"
   fi
   if [ -n "${STOP_AFTER:-}" ] && [ "$s" = "$STOP_AFTER" ]; then PARTIAL=1; summary "- dừng sau bước $s theo yêu cầu (STOP_AFTER)"; break; fi
 done
 
+# Pha prep: đóng gói phần văn bản đã đổi của chương này (đúng thứ git sẽ giữ) lên R2; pha join gộp vào nhánh.
+if [ "$PHASE" = prep ]; then
+  P="$PREFIX/prep/ch$SECTION"; T="${RUNNER_TEMP:-/tmp}/prep-ch$SECTION.tgz"
+  if ! sh working-space/tools/ci/r2.sh exists "$P/prep-$RUN_ID.tgz"; then
+    for f in decision-log gaps; do   # file dùng chung: chỉ lấy các dòng chương này thêm vào
+      F="working-space/episodes/scenario/$ID/$f.md"; AD="${RUNNER_TEMP:-/tmp}/add-$f.txt"; : > "$AD"
+      if [ -f "$F" ]; then git show "HEAD:$F" > "${RUNNER_TEMP:-/tmp}/old-$f.txt" 2>/dev/null || : > "${RUNNER_TEMP:-/tmp}/old-$f.txt"
+        diff "${RUNNER_TEMP:-/tmp}/old-$f.txt" "$F" | sed -n 's/^> //p' > "$AD"; fi
+      sh working-space/tools/ci/r2.sh put "$AD" "$P/prep-$RUN_ID.$f.txt" >/dev/null 2>&1 || die "không tải được ghi chú $f lên R2"
+    done
+    git -c core.quotepath=false status --porcelain --untracked-files=all -- "working-space/channel_planning" "working-space/episodes/scenario/$ID" "working-space/episodes/evidences/$ID" \
+      | cut -c4- | grep -v -e "/decision-log.md$" -e "/gaps.md$" -e "/owner-review.md$" > "${RUNNER_TEMP:-/tmp}/prep-files.txt" || true
+    if [ -s "${RUNNER_TEMP:-/tmp}/prep-files.txt" ]; then tar czf "$T" -T "${RUNNER_TEMP:-/tmp}/prep-files.txt"; else tar czf "$T" --files-from /dev/null; fi
+    sh working-space/tools/ci/r2.sh put "$T" "$P/prep-$RUN_ID.tgz" >/dev/null 2>&1 || die "không tải kết quả chuẩn bị lên R2"
+    summary "- đã đóng gói $(wc -l < "${RUNNER_TEMP:-/tmp}/prep-files.txt" | tr -d ' ') file của chương $SECTION lên R2"
+  fi
+  exit 0
+fi
+
 # Review đã áp dụng xong phần Claude thì cất vào owner-reviews/ để không bị áp lại (dừng giữa chừng thì giữ nguyên).
-if [ "$REVIEW_ACTIVE" = 1 ] && [ "$PARTIAL" != 1 ] && [ "$PHASE" != finish ]; then
+if [ "$REVIEW_ACTIVE" = 1 ] && [ "$PARTIAL" != 1 ] && [ "$PHASE" != finish ] && [ "$PHASE" != claude ]; then
   mkdir -p "working-space/episodes/scenario/$ID/owner-reviews"
   mv "$REVIEW_PATH" "working-space/episodes/scenario/$ID/owner-reviews/review-video-$RUN_ID.md"
   summary "- owner-review.md đã áp dụng, cất ở owner-reviews/review-video-$RUN_ID.md"
 fi
 
 # Pha claude xong mà không dừng giữa chừng: chỉ lưu văn bản lên nhánh, các job render song song sẽ lấy từ đó; PR do pha finish mở.
-if [ "$PHASE" = claude ] && [ "$PARTIAL" != 1 ]; then
-  save_wip; summary "- đã lưu kế hoạch dựng lên nhánh \`$BRANCH\`, chờ các job render"; exit 0
+if { [ "$PHASE" = claude ] || [ "$PHASE" = join ]; } && [ "$PARTIAL" != 1 ]; then
+  save_wip; summary "- đã lưu lên nhánh \`$BRANCH\` (pha $PHASE), chờ job kế tiếp"; exit 0
 fi
 
 # Gom giọng và video để chủ kênh nghe/xem ngay (workflow tải lên Artifacts, giữ 7 ngày). Bản gốc nằm ở R2.
