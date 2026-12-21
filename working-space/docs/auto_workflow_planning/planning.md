@@ -452,3 +452,23 @@ Chủ kênh yêu cầu (owner-review PS-06): vẽ tay nhiều hơn, ảnh đồn
 
 **Đã thử:** chạy giả PS-99 (kho git cục bộ, R2 `_dryrun/PS-99`): `claude` → `prep` chương 01, 02 (mỗi cái một bản clone mới) → `join`: file được gộp, `decision-log.md` có đủ dòng của cả hai chương, `render-prep` được đánh dấu xong. Chưa thử: Claude thật chạy song song trên GitHub.
 **Lưu ý dọn:** lần thử đầu (trước khi sửa tiền tố) vô tình ghi vài file thử vào `PS-99/prep/` ở gốc bucket R2 (không phải `_dryrun/`); là file giả, xoá được.
+
+## Sau khi video giai đoạn 2 đã ổn: việc tiếp theo (2026-12-21)
+
+1. Chủ kênh merge PR giai đoạn 2 (`ps-06/stage-2-video`) = duyệt video. Merge xong, bảng planning của PS-06 có Status `🎬 đang dựng`.
+2. Giai đoạn 3 (xuất bản: video dài 16:9, short, thumbnail, tiêu đề và mô tả) **chưa có workflow**. Làm tay bằng các skill `channel-publish-long-video`, `channel-publish-short-video`, `channel-publish-pack`, hoặc nhờ dựng workflow `stage-3-publish.yml` (cùng khuôn giai đoạn 2: kích hoạt khi merge PR giai đoạn 2, kết thúc bằng PR).
+3. Chưa tự động: `status.py finish` cho giai đoạn 2 sau merge; cron hàng tuần (chưa bật, xem mục trước); `phrase_02_planning`; thông báo Telegram.
+
+## Workflow giai đoạn 3 (xuất bản) đã dựng (2026-12-21)
+
+**Kích hoạt:** tự chạy khi PR giai đoạn 2 (`ps-NN/stage-2-video`) được merge; hoặc chạy tay `stage-3-publish` với `episode_id`. Merge PR giai đoạn 3 = duyệt gói đăng. Việc đăng lên YouTube/TikTok/Reels vẫn do chủ kênh làm tay.
+
+**File mới:** `.github/workflows/stage-3-publish.yml`, `working-space/tools/auto/stage3.sh` (điều phối, `PHASE=all|claude|finish`), `s3_tools.sh` (ghép short, dựng video dài), `close_stage2.sh` (chốt giai đoạn 2 khi PR đã merge), `working-space/docs/templates/owner-review-publish.md`, `tests/auto/test_stage3_config.py`; mục `"3"` trong `stages.json`. `run_step.py` giờ thay `{ID}` trong `extra`.
+
+**Bước:** `pack` (skill channel-publish-pack: tiêu đề, mô tả, caption, thumbnail, mốc chương, `check_pack.py`) → `side-scenes` (skill channel-publish-long-video, chỉ phần viết `side_scenes.py`) → `taglines` (skill channel-publish-short-video, chỉ phần viết `taglines.json`) → `short` (ghép intro + chương + outtro) và `long` (video dài 16:9), hai bước dựng chạy bằng công cụ, không qua Claude.
+
+**Job:** `prep` (chốt giai đoạn 2, preflight) → `claude` (3 bước Claude, lưu văn bản và thumbnail lên nhánh `<id>/stage-3-publish`) → `short` và `long` song song (lấy văn bản từ nhánh, video chương từ R2 `<ID>/video/chNN/`, đẩy kết quả lên R2 `<ID>/publish/`) → `finish` (kiểm dấu hoàn tất `built-short-<run>`, `built-long-<run>` và file trên R2, chạy `check_pack.py`, đổi Status thành `✅ xong`, mở PR). Lỗi `check_pack` hoặc mô tả không khớp mốc chương không chặn PR mà được ghi vào mô tả PR.
+
+**Chỗ khác giai đoạn 2:** nhánh tạo thẳng từ `main` (giai đoạn 2 đã merge); short và long luôn dựng lại mỗi lần chạy (dấu hoàn tất theo mã lần chạy, tránh nhận nhầm file cũ); `stop_after` chỉ nhận `pack`, `side-scenes`, `taglines`; review qua `owner-review.md` trên nhánh giai đoạn 3, mục `pack, side-scenes, taglines, short, long, chung`, dây chuyền như giai đoạn 2.
+
+**Đã thử:** chạy giả PS-99 (`PHASE=all`; `claude` rồi `finish` với dấu giả trên R2 `_dryrun`), `close_stage2.sh`, test cấu hình. **Chưa thử:** Claude thật, `build_thumbnail`, ghép short và dựng video dài trên Linux (chưa biết tốc độ; `~/lemo-opuscar` và intro/outtro dựng bằng trình duyệt), `check_pack.py` trên runner. Chưa tự động: chốt giai đoạn 3 (`status.py finish`) sau khi merge PR giai đoạn 3.

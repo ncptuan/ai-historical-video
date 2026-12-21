@@ -193,5 +193,42 @@
         "run": "bash working-space/tools/auto/s2_tools.sh render {ID}"
       }
     ]
+  },
+  "3": {
+    "branch_suffix": "stage-3-publish",
+    "done_status": "✅ xong",
+    "steps": [
+      {
+        "name": "pack",
+        "skill": "channel-publish-pack",
+        "max_turns": 150,
+        "timeout_s": 7200,
+        "extra": "Làm gói đăng của tập theo skill: tiêu đề, mô tả, caption, thumbnails.json, chạy build_thumbnail.py cho mọi thumbnail và NHÌN từng cái, chapter_marks.py, README.md. Video chương đã được tải sẵn ở script/section_NN/video.mp4 (không sửa, không commit). Chạy check_pack.py cho tới khi đạt (hoặc ghi rõ trong báo cáo lỗi nào còn lại). Khi skill nhắc hỏi chủ kênh thì chọn phương án bạn khuyến nghị và ghi vào decision-log.md. Không ghép video short/dài, không đổi cột Status trong bảng planning (hệ thống làm).",
+        "review_extra": "CHẾ ĐỘ REVIEW XUẤT BẢN: chủ kênh đã xem bản xuất bản và ghi ý kiến (xem CHỈ DẪN CỦA CHỦ KÊNH). KHÔNG làm lại từ đầu: chỉ sửa đúng chỗ được nêu (tiêu đề, mô tả, thumbnail, hình rìa, tagline của chương nào) và những gì phụ thuộc trực tiếp vào đó; giữ nguyên phần còn lại. Ghi lại trong báo cáo từng chỗ đã sửa (trước/sau) và ý kiến chưa làm được kèm lý do. Luật trung thực của kênh vẫn áp dụng cho mọi chữ trên tiêu đề, mô tả, thumbnail."
+      },
+      {
+        "name": "side-scenes",
+        "skill": "channel-publish-long-video",
+        "max_turns": 80,
+        "timeout_s": 4500,
+        "extra": "CHỈ làm phần 'Before running: the margin pictures' của skill: viết working-space/episodes/scenario/{ID}/side_scenes.py (nếu chưa có hoặc chương nào thiếu), xem thử bằng build_side.py --stills như skill nói và sửa chỗ chồng chéo. KHÔNG chạy build_long.py và không dựng video: hệ thống dựng ở bước sau. Liệt kê các hình đã vẽ trong báo cáo. Không đổi cột Status trong bảng planning.",
+        "review_extra": "CHẾ ĐỘ REVIEW XUẤT BẢN: chủ kênh đã xem bản xuất bản và ghi ý kiến (xem CHỈ DẪN CỦA CHỦ KÊNH). KHÔNG làm lại từ đầu: chỉ sửa đúng chỗ được nêu (tiêu đề, mô tả, thumbnail, hình rìa, tagline của chương nào) và những gì phụ thuộc trực tiếp vào đó; giữ nguyên phần còn lại. Ghi lại trong báo cáo từng chỗ đã sửa (trước/sau) và ý kiến chưa làm được kèm lý do. Luật trung thực của kênh vẫn áp dụng cho mọi chữ trên tiêu đề, mô tả, thumbnail."
+      },
+      {
+        "name": "taglines",
+        "skill": "channel-publish-short-video",
+        "max_turns": 40,
+        "extra": "CHỈ làm bước 1 và 2 của skill: viết publish/media/{ID}/taglines.json (giữ file nếu đã có và hợp lệ) từ title.txt và thumbnails.json của từng chương. KHÔNG chạy join_short.py và không dựng video: hệ thống ghép ở bước sau. Liệt kê các tagline đã viết trong báo cáo.",
+        "review_extra": "CHẾ ĐỘ REVIEW XUẤT BẢN: chủ kênh đã xem bản xuất bản và ghi ý kiến (xem CHỈ DẪN CỦA CHỦ KÊNH). KHÔNG làm lại từ đầu: chỉ sửa đúng chỗ được nêu (tiêu đề, mô tả, thumbnail, hình rìa, tagline của chương nào) và những gì phụ thuộc trực tiếp vào đó; giữ nguyên phần còn lại. Ghi lại trong báo cáo từng chỗ đã sửa (trước/sau) và ý kiến chưa làm được kèm lý do. Luật trung thực của kênh vẫn áp dụng cho mọi chữ trên tiêu đề, mô tả, thumbnail."
+      },
+      {
+        "name": "short",
+        "run": "bash working-space/tools/auto/s3_tools.sh short {ID}"
+      },
+      {
+        "name": "long",
+        "run": "bash working-space/tools/auto/s3_tools.sh long {ID}"
+      }
+    ]
   }
 }

@@ -1,0 +1,276 @@
+# Giai đoạn 3 (xuất bản): gói đăng (tiêu đề, mô tả, thumbnail), hình rìa video dài, tagline, ghép short, dựng video dài, mở PR.
+# TỰ CHẠY khi PR giai đoạn 2 (nhánh ps-NN/stage-2-video) được merge vào main (merge = duyệt video).
+# CHẠY TAY: Actions > stage-3-publish > Run workflow, điền episode_id (tập đã merge giai đoạn 2).
+# Tốn token Claude (gói Pro) và giờ runner (dựng video dài trên Linux chậm hơn Mac nhiều lần). Không đăng gì lên YouTube/TikTok.
+#
+# Các job:
+#   prep    chốt giai đoạn 2, preflight
+#   claude  một job: pack (tiêu đề, mô tả, thumbnail), side-scenes (hình rìa video dài), taglines (short)
+#   short   ghép intro + chương + outtro cho từng short        (song song với long)
+#   long    dựng video dài 16:9                                (song song với short)
+#   finish  kiểm đủ file trên R2, chạy check_pack, mở PR
+#   dry     chạy thử PS-99, tất cả trong một job, không gọi Claude/dựng video
+name: stage-3-publish
+
+on:
+  pull_request:
+    types: [closed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Chạy thử với dữ liệu giả PS-99 (không gọi Claude, không dựng video)"
+        type: boolean
+        default: false
+      episode_id:
+        description: "Tập cần chạy, ví dụ PS-06 (giai đoạn 2 đã merge)"
+        default: ""
+      redo_step:
+        description: "Làm lại bước đã xong, cách nhau dấu phẩy. Các bước: pack, side-scenes, taglines, short, long"
+        default: ""
+      mark_done:
+        description: "Đánh dấu bước ĐÃ XONG mà không chạy lại (kết quả đã nằm trên nhánh). Các bước: pack, side-scenes, taglines"
+        default: ""
+      stop_after:
+        description: "Dừng sau bước Claude này và mở PR một phần: pack, side-scenes hoặc taglines. Để trống = chạy đủ"
+        default: ""
+      owner_note:
+        description: "Chỉ dẫn của chủ kênh cho các bước Claude lần này"
+        default: ""
+
+permissions:
+  contents: write
+  pull-requests: write
+
+defaults:
+  run:
+    shell: bash
+
+concurrency:
+  group: stage-3-${{ github.event.pull_request.head.ref || inputs.episode_id || 'manual' }}
+  cancel-in-progress: false
+
+env:
+  DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+  MERGED: ${{ github.event_name == 'pull_request' && '1' || '0' }}
+
+jobs:
+  prep:
+    # Sự kiện PR: chỉ khi đã merge và là nhánh giai đoạn 2 thật (ps-NN/stage-2-video, không phải dryrun-)
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.pull_request.merged == true && endsWith(github.event.pull_request.head.ref, '/stage-2-video') && !startsWith(github.event.pull_request.head.ref, 'dryrun-'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      id: ${{ steps.ep.outputs.id }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Xác định tập
+        id: ep
+        env:
+          HEAD_REF: ${{ github.event.pull_request.head.ref }}
+          INPUT_ID: ${{ inputs.episode_id }}
+        run: |
+          if [ "$MERGED" = 1 ]; then ID=$(printf '%s' "${HEAD_REF%%/*}" | tr 'a-z' 'A-Z'); else ID="$INPUT_ID"; fi
+          if [ "$DRY_RUN" = 1 ]; then ID=PS-99; fi
+          printf '%s' "$ID" | grep -Eq '^[A-Z]+-[0-9]+$' || { echo "episode_id không hợp lệ: '$ID' (ví dụ PS-06)"; exit 1; }
+          if [ "$DRY_RUN" != 1 ]; then
+            [ -s "working-space/episodes/scenario/$ID/script/section_01/chapters.json" ] || { echo "main chưa có kế hoạch dựng của $ID (PR giai đoạn 2 đã merge chưa?)"; exit 1; }
+          fi
+          echo "id=$ID" >> "$GITHUB_OUTPUT"
+          echo "Tập: $ID (merge=$MERGED, dry=$DRY_RUN)" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - uses: ./.github/actions/setup-stage2
+        with:
+          parts: "system rclone"
+          claude: ${{ inputs.dry_run && 'false' || 'true' }}
+
+      - name: Chốt giai đoạn 2 (PR video đã merge)
+        env:
+          EPISODE_ID: ${{ steps.ep.outputs.id }}
+          GH_TOKEN: ${{ github.token }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: bash working-space/tools/auto/close_stage2.sh
+
+      - name: Preflight
+        env:
+          STAGE: "3"
+          EPISODE: ${{ steps.ep.outputs.id }}
+          CHECK_CLAUDE: ${{ !inputs.dry_run && '1' || '0' }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: |
+          set +e
+          bash working-space/tools/auto/preflight.sh 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
+          exit "${PIPESTATUS[0]}"
+
+  # ---- Chạy thử: một job, các bước ghi file giả
+  dry:
+    needs: prep
+    if: ${{ inputs.dry_run }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: ./.github/actions/setup-stage2
+        with:
+          parts: "system rclone"
+      - name: Giai đoạn 3 (chạy thử)
+        env:
+          EPISODE_ID: ${{ needs.prep.outputs.id }}
+          STOP_AFTER: ${{ inputs.stop_after }}
+          REDO_STEPS: ${{ inputs.redo_step }}
+          MARK_DONE: ${{ inputs.mark_done }}
+          GH_TOKEN: ${{ github.token }}
+          AUTO_WORKFLOW: "1"
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: bash working-space/tools/auto/stage3.sh
+
+  # ---- Claude: gói đăng, hình rìa, tagline
+  claude:
+    needs: prep
+    if: ${{ !cancelled() && needs.prep.result == 'success' && !inputs.dry_run }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: ./.github/actions/setup-stage2
+        with:
+          parts: "system lemo rclone"
+          claude: "true"
+      - name: Gói đăng, hình rìa, tagline (Claude)
+        env:
+          PHASE: claude
+          EPISODE_ID: ${{ needs.prep.outputs.id }}
+          STOP_AFTER: ${{ inputs.stop_after }}
+          OWNER_NOTE: ${{ inputs.owner_note }}
+          REDO_STEPS: ${{ inputs.redo_step }}
+          MARK_DONE: ${{ inputs.mark_done }}
+          GH_TOKEN: ${{ github.token }}
+          AUTO_WORKFLOW: "1"
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: bash working-space/tools/auto/stage3.sh
+
+  # ---- Ghép short (song song với long)
+  short:
+    needs: [prep, claude]
+    if: ${{ !cancelled() && needs.claude.result == 'success' && !inputs.dry_run && inputs.stop_after == '' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - name: Lấy gói đăng từ nhánh giai đoạn 3 (công cụ vẫn là bản main)
+        env:
+          ID: ${{ needs.prep.outputs.id }}
+        run: |
+          B="$(printf '%s' "$ID" | tr 'A-Z' 'a-z')/stage-3-publish"
+          git fetch -q --depth 1 origin "$B"
+          git checkout FETCH_HEAD -- working-space/episodes working-space/channel_planning working-space/publish/media
+      - uses: ./.github/actions/setup-stage2
+        with:
+          parts: "system lemo rclone"
+      - name: Ghép short
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: bash working-space/tools/auto/s3_tools.sh short "${{ needs.prep.outputs.id }}" 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"; exit "${PIPESTATUS[0]}"
+      - name: Short để xem (giữ 7 ngày)
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: short
+          path: ${{ runner.temp }}/review-media
+          retention-days: 7
+          if-no-files-found: ignore
+
+  # ---- Dựng video dài (song song với short)
+  long:
+    needs: [prep, claude]
+    if: ${{ !cancelled() && needs.claude.result == 'success' && !inputs.dry_run && inputs.stop_after == '' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - name: Lấy gói đăng và hình rìa từ nhánh giai đoạn 3 (công cụ vẫn là bản main)
+        env:
+          ID: ${{ needs.prep.outputs.id }}
+        run: |
+          B="$(printf '%s' "$ID" | tr 'A-Z' 'a-z')/stage-3-publish"
+          git fetch -q --depth 1 origin "$B"
+          git checkout FETCH_HEAD -- working-space/episodes working-space/channel_planning working-space/publish/media
+      - uses: ./.github/actions/setup-stage2
+        with:
+          parts: "system lemo rclone"
+      - name: Dựng video dài
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: bash working-space/tools/auto/s3_tools.sh long "${{ needs.prep.outputs.id }}" 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"; exit "${PIPESTATUS[0]}"
+      - name: Video dài để xem (giữ 7 ngày)
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: long
+          path: ${{ runner.temp }}/review-media
+          retention-days: 7
+          if-no-files-found: ignore
+
+  # ---- Chốt và mở PR
+  finish:
+    needs: [prep, short, long]
+    if: ${{ !cancelled() && needs.short.result == 'success' && needs.long.result == 'success' && !inputs.dry_run && inputs.stop_after == '' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: ./.github/actions/setup-stage2
+        with:
+          parts: "system rclone"
+      - name: Mở PR giai đoạn 3
+        env:
+          PHASE: finish
+          EPISODE_ID: ${{ needs.prep.outputs.id }}
+          GH_TOKEN: ${{ github.token }}
+          AUTO_WORKFLOW: "1"
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: bash working-space/tools/auto/stage3.sh

@@ -77,7 +77,7 @@ def build_prompt(episode, step):
     review = os.environ.get("REVIEW_SCOPE") == "1"
     extra = step.get("review_extra") if review and step.get("review_extra") else step.get("extra")
     if extra:
-        text += "\n\n" + extra
+        text += "\n\n" + extra.replace("{ID}", episode)
     sec = (os.environ.get("SECTION") or "").strip()
     if sec and step["name"] == "render-prep":   # job song song: mỗi chương một lần chạy
         text += (
