@@ -1,0 +1,2747 @@
+{
+ "s_001.mp3": {
+  "text": "Cắt dồn thì ai thắng, hãng cắt hay hãng bị cắt.",
+  "words": [
+   {
+    "w": "Cắt",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "w": "dồn",
+    "start": 0.18,
+    "end": 0.48
+   },
+   {
+    "w": "thì",
+    "start": 0.48,
+    "end": 0.66
+   },
+   {
+    "w": "ai",
+    "start": 0.66,
+    "end": 0.88
+   },
+   {
+    "w": "thắng,",
+    "start": 0.88,
+    "end": 1.24
+   },
+   {
+    "w": "hãng",
+    "start": 1.62,
+    "end": 1.84
+   },
+   {
+    "w": "cắt",
+    "start": 1.84,
+    "end": 2.04
+   },
+   {
+    "w": "hay",
+    "start": 2.04,
+    "end": 2.24
+   },
+   {
+    "w": "hãng",
+    "start": 2.24,
+    "end": 2.5
+   },
+   {
+    "w": "bị",
+    "start": 2.5,
+    "end": 2.68
+   },
+   {
+    "w": "cắt.",
+    "start": 2.68,
+    "end": 2.92
+   }
+  ]
+ },
+ "s_002.mp3": {
+  "text": "Ngày 21 tháng 10 năm 2013, công cô duyệt thỏa thuận mới mà sách thương lượng lại sau khi bản đầu bị bác.",
+  "words": [
+   {
+    "w": "Ngày",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "w": "21",
+    "start": 0.2,
+    "end": 0.66
+   },
+   {
+    "w": "tháng",
+    "start": 0.66,
+    "end": 1.0
+   },
+   {
+    "w": "10",
+    "start": 1.0,
+    "end": 1.26
+   },
+   {
+    "w": "năm",
+    "start": 1.26,
+    "end": 1.52
+   },
+   {
+    "w": "2013,",
+    "start": 1.52,
+    "end": 2.46
+   },
+   {
+    "w": "công",
+    "start": 3.24,
+    "end": 3.34
+   },
+   {
+    "w": "cô",
+    "start": 3.34,
+    "end": 3.58
+   },
+   {
+    "w": "duyệt",
+    "start": 3.58,
+    "end": 3.88
+   },
+   {
+    "w": "thỏa",
+    "start": 3.88,
+    "end": 4.14
+   },
+   {
+    "w": "thuận",
+    "start": 4.14,
+    "end": 4.4
+   },
+   {
+    "w": "mới",
+    "start": 4.4,
+    "end": 4.7
+   },
+   {
+    "w": "mà",
+    "start": 4.7,
+    "end": 5.14
+   },
+   {
+    "w": "sách",
+    "start": 5.14,
+    "end": 5.38
+   },
+   {
+    "w": "thương",
+    "start": 5.38,
+    "end": 5.58
+   },
+   {
+    "w": "lượng",
+    "start": 5.58,
+    "end": 5.82
+   },
+   {
+    "w": "lại",
+    "start": 5.82,
+    "end": 6.16
+   },
+   {
+    "w": "sau",
+    "start": 6.16,
+    "end": 6.7
+   },
+   {
+    "w": "khi",
+    "start": 6.7,
+    "end": 6.88
+   },
+   {
+    "w": "bản",
+    "start": 6.88,
+    "end": 7.12
+   },
+   {
+    "w": "đầu",
+    "start": 7.12,
+    "end": 7.34
+   },
+   {
+    "w": "bị",
+    "start": 7.34,
+    "end": 7.56
+   },
+   {
+    "w": "bác.",
+    "start": 7.56,
+    "end": 7.84
+   }
+  ]
+ },
+ "s_003.mp3": {
+  "text": "Mình nhắc cho ai mới nghe, Soit Group là hãng làm bộ máy ETA, Comco là cơ quan cạnh tranh của Thủy Sĩ, còn Celita là đối thủ chính của ETA ở bộ máy.",
+  "words": [
+   {
+    "w": "Mình",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "w": "nhắc",
+    "start": 0.18,
+    "end": 0.4
+   },
+   {
+    "w": "cho",
+    "start": 0.4,
+    "end": 0.58
+   },
+   {
+    "w": "ai",
+    "start": 0.58,
+    "end": 0.72
+   },
+   {
+    "w": "mới",
+    "start": 0.72,
+    "end": 0.94
+   },
+   {
+    "w": "nghe,",
+    "start": 0.94,
+    "end": 1.28
+   },
+   {
+    "w": "Soit",
+    "start": 1.64,
+    "end": 1.84
+   },
+   {
+    "w": "Group",
+    "start": 1.84,
+    "end": 2.12
+   },
+   {
+    "w": "là",
+    "start": 2.12,
+    "end": 2.46
+   },
+   {
+    "w": "hãng",
+    "start": 2.46,
+    "end": 2.74
+   },
+   {
+    "w": "làm",
+    "start": 2.74,
+    "end": 2.9
+   },
+   {
+    "w": "bộ",
+    "start": 2.9,
+    "end": 3.14
+   },
+   {
+    "w": "máy",
+    "start": 3.14,
+    "end": 3.42
+   },
+   {
+    "w": "ETA,",
+    "start": 3.42,
+    "end": 3.72
+   },
+   {
+    "w": "Comco",
+    "start": 4.1,
+    "end": 4.52
+   },
+   {
+    "w": "là",
+    "start": 4.52,
+    "end": 4.72
+   },
+   {
+    "w": "cơ",
+    "start": 4.72,
+    "end": 4.96
+   },
+   {
+    "w": "quan",
+    "start": 4.96,
+    "end": 5.16
+   },
+   {
+    "w": "cạnh",
+    "start": 5.16,
+    "end": 5.4
+   },
+   {
+    "w": "tranh",
+    "start": 5.4,
+    "end": 5.66
+   },
+   {
+    "w": "của",
+    "start": 5.66,
+    "end": 5.82
+   },
+   {
+    "w": "Thủy",
+    "start": 5.82,
+    "end": 6.08
+   },
+   {
+    "w": "Sĩ,",
+    "start": 6.08,
+    "end": 6.38
+   },
+   {
+    "w": "còn",
+    "start": 6.62,
+    "end": 6.94
+   },
+   {
+    "w": "Celita",
+    "start": 6.94,
+    "end": 7.4
+   },
+   {
+    "w": "là",
+    "start": 7.4,
+    "end": 7.62
+   },
+   {
+    "w": "đối",
+    "start": 7.62,
+    "end": 7.82
+   },
+   {
+    "w": "thủ",
+    "start": 7.82,
+    "end": 8.04
+   },
+   {
+    "w": "chính",
+    "start": 8.04,
+    "end": 8.28
+   },
+   {
+    "w": "của",
+    "start": 8.28,
+    "end": 8.54
+   },
+   {
+    "w": "ETA",
+    "start": 8.54,
+    "end": 8.88
+   },
+   {
+    "w": "ở",
+    "start": 8.88,
+    "end": 9.08
+   },
+   {
+    "w": "bộ",
+    "start": 9.08,
+    "end": 9.3
+   },
+   {
+    "w": "máy.",
+    "start": 9.3,
+    "end": 9.64
+   }
+  ]
+ },
+ "s_004.mp3": {
+  "text": "Thỏa thuận mới đặt ra một lộ trình.",
+  "words": [
+   {
+    "w": "Thỏa",
+    "start": 0.0,
+    "end": 0.3
+   },
+   {
+    "w": "thuận",
+    "start": 0.3,
+    "end": 0.56
+   },
+   {
+    "w": "mới",
+    "start": 0.56,
+    "end": 0.84
+   },
+   {
+    "w": "đặt",
+    "start": 0.84,
+    "end": 1.08
+   },
+   {
+    "w": "ra",
+    "start": 1.08,
+    "end": 1.3
+   },
+   {
+    "w": "một",
+    "start": 1.3,
+    "end": 1.52
+   },
+   {
+    "w": "lộ",
+    "start": 1.52,
+    "end": 1.76
+   },
+   {
+    "w": "trình.",
+    "start": 1.76,
+    "end": 2.06
+   }
+  ]
+ },
+ "s_005.mp3": {
+  "text": "Xoát phải giao ít dần, 75% so với mức trung bình các năm 2009 đến 11 trong 2 năm đầu, rồi 65, rồi 55.",
+  "words": [
+   {
+    "w": "Xoát",
+    "start": 0.0,
+    "end": 0.26
+   },
+   {
+    "w": "phải",
+    "start": 0.26,
+    "end": 0.48
+   },
+   {
+    "w": "giao",
+    "start": 0.48,
+    "end": 0.8
+   },
+   {
+    "w": "ít",
+    "start": 0.8,
+    "end": 1.04
+   },
+   {
+    "w": "dần,",
+    "start": 1.04,
+    "end": 1.32
+   },
+   {
+    "w": "75",
+    "start": 1.48,
+    "end": 2.08
+   },
+   {
+    "w": "%",
+    "start": 2.08,
+    "end": 2.48
+   },
+   {
+    "w": "so",
+    "start": 2.48,
+    "end": 2.9
+   },
+   {
+    "w": "với",
+    "start": 2.9,
+    "end": 3.1
+   },
+   {
+    "w": "mức",
+    "start": 3.1,
+    "end": 3.32
+   },
+   {
+    "w": "trung",
+    "start": 3.32,
+    "end": 3.56
+   },
+   {
+    "w": "bình",
+    "start": 3.56,
+    "end": 3.8
+   },
+   {
+    "w": "các",
+    "start": 3.8,
+    "end": 4.12
+   },
+   {
+    "w": "năm",
+    "start": 4.12,
+    "end": 4.34
+   },
+   {
+    "w": "2009",
+    "start": 4.34,
+    "end": 5.16
+   },
+   {
+    "w": "đến",
+    "start": 5.16,
+    "end": 5.86
+   },
+   {
+    "w": "11",
+    "start": 5.86,
+    "end": 6.3
+   },
+   {
+    "w": "trong",
+    "start": 6.3,
+    "end": 6.62
+   },
+   {
+    "w": "2",
+    "start": 6.62,
+    "end": 6.86
+   },
+   {
+    "w": "năm",
+    "start": 6.86,
+    "end": 7.06
+   },
+   {
+    "w": "đầu,",
+    "start": 7.06,
+    "end": 7.34
+   },
+   {
+    "w": "rồi",
+    "start": 7.7,
+    "end": 7.82
+   },
+   {
+    "w": "65,",
+    "start": 7.82,
+    "end": 8.4
+   },
+   {
+    "w": "rồi",
+    "start": 8.72,
+    "end": 8.98
+   },
+   {
+    "w": "55.",
+    "start": 8.98,
+    "end": 9.3
+   }
+  ]
+ },
+ "s_006.mp3": {
+  "text": "Hết năm 2019 thì hết nghĩa vụ.",
+  "words": [
+   {
+    "w": "Hết",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "w": "năm",
+    "start": 0.24,
+    "end": 0.46
+   },
+   {
+    "w": "2019",
+    "start": 0.46,
+    "end": 1.46
+   },
+   {
+    "w": "thì",
+    "start": 1.46,
+    "end": 2.18
+   },
+   {
+    "w": "hết",
+    "start": 2.18,
+    "end": 2.44
+   },
+   {
+    "w": "nghĩa",
+    "start": 2.44,
+    "end": 2.74
+   },
+   {
+    "w": "vụ.",
+    "start": 2.74,
+    "end": 2.98
+   }
+  ]
+ },
+ "s_007.mp3": {
+  "text": "Lộ trình không cứng hoàn toàn.",
+  "words": [
+   {
+    "w": "Lộ",
+    "start": 0.0,
+    "end": 0.26
+   },
+   {
+    "w": "trình",
+    "start": 0.26,
+    "end": 0.52
+   },
+   {
+    "w": "không",
+    "start": 0.52,
+    "end": 0.8
+   },
+   {
+    "w": "cứng",
+    "start": 0.8,
+    "end": 1.08
+   },
+   {
+    "w": "hoàn",
+    "start": 1.08,
+    "end": 1.42
+   },
+   {
+    "w": "toàn.",
+    "start": 1.42,
+    "end": 1.78
+   }
+  ]
+ },
+ "s_008.mp3": {
+  "text": "Công cô nói có thể xét lại nếu thị trường diễn ra khác hẳn dự kiến.",
+  "words": [
+   {
+    "w": "Công",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "w": "cô",
+    "start": 0.2,
+    "end": 0.38
+   },
+   {
+    "w": "nói",
+    "start": 0.38,
+    "end": 0.72
+   },
+   {
+    "w": "có",
+    "start": 0.72,
+    "end": 0.98
+   },
+   {
+    "w": "thể",
+    "start": 0.98,
+    "end": 1.16
+   },
+   {
+    "w": "xét",
+    "start": 1.16,
+    "end": 1.42
+   },
+   {
+    "w": "lại",
+    "start": 1.42,
+    "end": 1.74
+   },
+   {
+    "w": "nếu",
+    "start": 1.74,
+    "end": 2.2
+   },
+   {
+    "w": "thị",
+    "start": 2.2,
+    "end": 2.4
+   },
+   {
+    "w": "trường",
+    "start": 2.4,
+    "end": 2.68
+   },
+   {
+    "w": "diễn",
+    "start": 2.68,
+    "end": 3.0
+   },
+   {
+    "w": "ra",
+    "start": 3.0,
+    "end": 3.2
+   },
+   {
+    "w": "khác",
+    "start": 3.2,
+    "end": 3.5
+   },
+   {
+    "w": "hẳn",
+    "start": 3.5,
+    "end": 3.8
+   },
+   {
+    "w": "dự",
+    "start": 3.8,
+    "end": 4.04
+   },
+   {
+    "w": "kiến.",
+    "start": 4.04,
+    "end": 4.38
+   }
+  ]
+ },
+ "s_009.mp3": {
+  "text": "Theo báo SwissInfo, còn có chỗ đệm cho hãng nhỏ lâm cảnh khó khăn tột độ.",
+  "words": [
+   {
+    "w": "Theo",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "w": "báo",
+    "start": 0.16,
+    "end": 0.5
+   },
+   {
+    "w": "SwissInfo,",
+    "start": 0.5,
+    "end": 1.42
+   },
+   {
+    "w": "còn",
+    "start": 1.64,
+    "end": 1.92
+   },
+   {
+    "w": "có",
+    "start": 1.92,
+    "end": 2.1
+   },
+   {
+    "w": "chỗ",
+    "start": 2.1,
+    "end": 2.32
+   },
+   {
+    "w": "đệm",
+    "start": 2.32,
+    "end": 2.62
+   },
+   {
+    "w": "cho",
+    "start": 2.62,
+    "end": 2.82
+   },
+   {
+    "w": "hãng",
+    "start": 2.82,
+    "end": 3.08
+   },
+   {
+    "w": "nhỏ",
+    "start": 3.08,
+    "end": 3.36
+   },
+   {
+    "w": "lâm",
+    "start": 3.36,
+    "end": 3.64
+   },
+   {
+    "w": "cảnh",
+    "start": 3.64,
+    "end": 3.88
+   },
+   {
+    "w": "khó",
+    "start": 3.88,
+    "end": 4.1
+   },
+   {
+    "w": "khăn",
+    "start": 4.1,
+    "end": 4.34
+   },
+   {
+    "w": "tột",
+    "start": 4.34,
+    "end": 4.58
+   },
+   {
+    "w": "độ.",
+    "start": 4.58,
+    "end": 4.84
+   }
+  ]
+ },
+ "s_010.mp3": {
+  "text": "Trong lúc Eta giao ích dần, vị trí của Eta và Selita đổi chỗ cho nhau.",
+  "words": [
+   {
+    "w": "Trong",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "w": "lúc",
+    "start": 0.2,
+    "end": 0.38
+   },
+   {
+    "w": "Eta",
+    "start": 0.38,
+    "end": 0.7
+   },
+   {
+    "w": "giao",
+    "start": 0.7,
+    "end": 0.96
+   },
+   {
+    "w": "ích",
+    "start": 0.96,
+    "end": 1.14
+   },
+   {
+    "w": "dần,",
+    "start": 1.14,
+    "end": 1.44
+   },
+   {
+    "w": "vị",
+    "start": 1.8,
+    "end": 1.96
+   },
+   {
+    "w": "trí",
+    "start": 1.96,
+    "end": 2.26
+   },
+   {
+    "w": "của",
+    "start": 2.26,
+    "end": 2.44
+   },
+   {
+    "w": "Eta",
+    "start": 2.44,
+    "end": 2.82
+   },
+   {
+    "w": "và",
+    "start": 2.82,
+    "end": 3.0
+   },
+   {
+    "w": "Selita",
+    "start": 3.0,
+    "end": 3.52
+   },
+   {
+    "w": "đổi",
+    "start": 3.52,
+    "end": 3.88
+   },
+   {
+    "w": "chỗ",
+    "start": 3.88,
+    "end": 4.18
+   },
+   {
+    "w": "cho",
+    "start": 4.18,
+    "end": 4.34
+   },
+   {
+    "w": "nhau.",
+    "start": 4.34,
+    "end": 4.64
+   }
+  ]
+ },
+ "s_011.mp3": {
+  "text": "Theo số công cô công bố, năm 2010, ETA chiếm khoảng 8 đến 9 phần 10 số bộ máy cơ bán cho bên thứ ba.",
+  "words": [
+   {
+    "w": "Theo",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "w": "số",
+    "start": 0.18,
+    "end": 0.42
+   },
+   {
+    "w": "công",
+    "start": 0.42,
+    "end": 0.62
+   },
+   {
+    "w": "cô",
+    "start": 0.62,
+    "end": 0.8
+   },
+   {
+    "w": "công",
+    "start": 0.8,
+    "end": 1.04
+   },
+   {
+    "w": "bố,",
+    "start": 1.04,
+    "end": 1.36
+   },
+   {
+    "w": "năm",
+    "start": 1.74,
+    "end": 1.94
+   },
+   {
+    "w": "2010,",
+    "start": 1.94,
+    "end": 2.82
+   },
+   {
+    "w": "ETA",
+    "start": 3.48,
+    "end": 3.76
+   },
+   {
+    "w": "chiếm",
+    "start": 3.76,
+    "end": 4.16
+   },
+   {
+    "w": "khoảng",
+    "start": 4.16,
+    "end": 4.4
+   },
+   {
+    "w": "8",
+    "start": 4.4,
+    "end": 4.7
+   },
+   {
+    "w": "đến",
+    "start": 4.7,
+    "end": 4.9
+   },
+   {
+    "w": "9",
+    "start": 4.9,
+    "end": 5.12
+   },
+   {
+    "w": "phần",
+    "start": 5.12,
+    "end": 5.44
+   },
+   {
+    "w": "10",
+    "start": 5.44,
+    "end": 5.66
+   },
+   {
+    "w": "số",
+    "start": 5.66,
+    "end": 5.88
+   },
+   {
+    "w": "bộ",
+    "start": 5.88,
+    "end": 6.08
+   },
+   {
+    "w": "máy",
+    "start": 6.08,
+    "end": 6.34
+   },
+   {
+    "w": "cơ",
+    "start": 6.34,
+    "end": 6.56
+   },
+   {
+    "w": "bán",
+    "start": 6.56,
+    "end": 6.82
+   },
+   {
+    "w": "cho",
+    "start": 6.82,
+    "end": 7.04
+   },
+   {
+    "w": "bên",
+    "start": 7.04,
+    "end": 7.22
+   },
+   {
+    "w": "thứ",
+    "start": 7.22,
+    "end": 7.44
+   },
+   {
+    "w": "ba.",
+    "start": 7.44,
+    "end": 7.66
+   }
+  ]
+ },
+ "s_012.mp3": {
+  "text": "Đến năm 2019, chỉ còn 3 đến 4 phần 10.",
+  "words": [
+   {
+    "w": "Đến",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "w": "năm",
+    "start": 0.2,
+    "end": 0.4
+   },
+   {
+    "w": "2019,",
+    "start": 0.4,
+    "end": 1.28
+   },
+   {
+    "w": "chỉ",
+    "start": 1.92,
+    "end": 2.18
+   },
+   {
+    "w": "còn",
+    "start": 2.18,
+    "end": 2.48
+   },
+   {
+    "w": "3",
+    "start": 2.48,
+    "end": 2.74
+   },
+   {
+    "w": "đến",
+    "start": 2.74,
+    "end": 2.92
+   },
+   {
+    "w": "4",
+    "start": 2.92,
+    "end": 3.24
+   },
+   {
+    "w": "phần",
+    "start": 3.24,
+    "end": 3.52
+   },
+   {
+    "w": "10.",
+    "start": 3.52,
+    "end": 3.76
+   }
+  ]
+ },
+ "s_013.mp3": {
+  "text": "Solita thì từ khoảng 1 đến 2 phần 10 lên khoảng 5 đến 6 phần 10.",
+  "words": [
+   {
+    "w": "Solita",
+    "start": 0.0,
+    "end": 0.56
+   },
+   {
+    "w": "thì",
+    "start": 0.56,
+    "end": 1.0
+   },
+   {
+    "w": "từ",
+    "start": 1.0,
+    "end": 1.2
+   },
+   {
+    "w": "khoảng",
+    "start": 1.2,
+    "end": 1.52
+   },
+   {
+    "w": "1",
+    "start": 1.52,
+    "end": 1.76
+   },
+   {
+    "w": "đến",
+    "start": 1.76,
+    "end": 1.96
+   },
+   {
+    "w": "2",
+    "start": 1.96,
+    "end": 2.26
+   },
+   {
+    "w": "phần",
+    "start": 2.26,
+    "end": 2.48
+   },
+   {
+    "w": "10",
+    "start": 2.48,
+    "end": 2.66
+   },
+   {
+    "w": "lên",
+    "start": 2.66,
+    "end": 2.86
+   },
+   {
+    "w": "khoảng",
+    "start": 2.86,
+    "end": 3.18
+   },
+   {
+    "w": "5",
+    "start": 3.18,
+    "end": 3.42
+   },
+   {
+    "w": "đến",
+    "start": 3.42,
+    "end": 3.6
+   },
+   {
+    "w": "6",
+    "start": 3.6,
+    "end": 3.92
+   },
+   {
+    "w": "phần",
+    "start": 3.92,
+    "end": 4.18
+   },
+   {
+    "w": "10.",
+    "start": 4.18,
+    "end": 4.42
+   }
+  ]
+ },
+ "s_014.mp3": {
+  "text": "Comco chỉ công bố khoản vì số đơn là bí mật kinh doanh.",
+  "words": [
+   {
+    "w": "Comco",
+    "start": 0.0,
+    "end": 0.38
+   },
+   {
+    "w": "chỉ",
+    "start": 0.38,
+    "end": 0.6
+   },
+   {
+    "w": "công",
+    "start": 0.6,
+    "end": 0.82
+   },
+   {
+    "w": "bố",
+    "start": 0.82,
+    "end": 1.04
+   },
+   {
+    "w": "khoản",
+    "start": 1.04,
+    "end": 1.46
+   },
+   {
+    "w": "vì",
+    "start": 1.46,
+    "end": 1.96
+   },
+   {
+    "w": "số",
+    "start": 1.96,
+    "end": 2.18
+   },
+   {
+    "w": "đơn",
+    "start": 2.18,
+    "end": 2.44
+   },
+   {
+    "w": "là",
+    "start": 2.44,
+    "end": 2.66
+   },
+   {
+    "w": "bí",
+    "start": 2.66,
+    "end": 2.9
+   },
+   {
+    "w": "mật",
+    "start": 2.9,
+    "end": 3.14
+   },
+   {
+    "w": "kinh",
+    "start": 3.14,
+    "end": 3.38
+   },
+   {
+    "w": "doanh.",
+    "start": 3.38,
+    "end": 3.66
+   }
+  ]
+ },
+ "s_015.mp3": {
+  "text": "Theo mình, con số này cho thấy lộ trình có tác dụng, eta giao ít đi thì selita lớn lên và ngành bớt phụ thuộc vào một nguồn.",
+  "words": [
+   {
+    "w": "Theo",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "w": "mình,",
+    "start": 0.16,
+    "end": 0.44
+   },
+   {
+    "w": "con",
+    "start": 0.7,
+    "end": 0.96
+   },
+   {
+    "w": "số",
+    "start": 0.96,
+    "end": 1.2
+   },
+   {
+    "w": "này",
+    "start": 1.2,
+    "end": 1.44
+   },
+   {
+    "w": "cho",
+    "start": 1.44,
+    "end": 1.66
+   },
+   {
+    "w": "thấy",
+    "start": 1.66,
+    "end": 1.86
+   },
+   {
+    "w": "lộ",
+    "start": 1.86,
+    "end": 2.12
+   },
+   {
+    "w": "trình",
+    "start": 2.12,
+    "end": 2.38
+   },
+   {
+    "w": "có",
+    "start": 2.38,
+    "end": 2.6
+   },
+   {
+    "w": "tác",
+    "start": 2.6,
+    "end": 2.84
+   },
+   {
+    "w": "dụng,",
+    "start": 2.84,
+    "end": 3.16
+   },
+   {
+    "w": "eta",
+    "start": 3.44,
+    "end": 3.7
+   },
+   {
+    "w": "giao",
+    "start": 3.7,
+    "end": 4.12
+   },
+   {
+    "w": "ít",
+    "start": 4.12,
+    "end": 4.34
+   },
+   {
+    "w": "đi",
+    "start": 4.34,
+    "end": 4.5
+   },
+   {
+    "w": "thì",
+    "start": 4.5,
+    "end": 4.74
+   },
+   {
+    "w": "selita",
+    "start": 4.74,
+    "end": 5.24
+   },
+   {
+    "w": "lớn",
+    "start": 5.24,
+    "end": 5.64
+   },
+   {
+    "w": "lên",
+    "start": 5.64,
+    "end": 5.92
+   },
+   {
+    "w": "và",
+    "start": 5.92,
+    "end": 6.44
+   },
+   {
+    "w": "ngành",
+    "start": 6.44,
+    "end": 6.68
+   },
+   {
+    "w": "bớt",
+    "start": 6.68,
+    "end": 6.98
+   },
+   {
+    "w": "phụ",
+    "start": 6.98,
+    "end": 7.2
+   },
+   {
+    "w": "thuộc",
+    "start": 7.2,
+    "end": 7.42
+   },
+   {
+    "w": "vào",
+    "start": 7.42,
+    "end": 7.6
+   },
+   {
+    "w": "một",
+    "start": 7.6,
+    "end": 7.8
+   },
+   {
+    "w": "nguồn.",
+    "start": 7.8,
+    "end": 8.14
+   }
+  ]
+ },
+ "s_016.mp3": {
+  "text": "Nhưng mình chỉ nói hai việc xảy ra cùng thời gian, không nói chắc các dần là nguyên nhân duy nhất.",
+  "words": [
+   {
+    "w": "Nhưng",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "w": "mình",
+    "start": 0.2,
+    "end": 0.36
+   },
+   {
+    "w": "chỉ",
+    "start": 0.36,
+    "end": 0.58
+   },
+   {
+    "w": "nói",
+    "start": 0.58,
+    "end": 0.94
+   },
+   {
+    "w": "hai",
+    "start": 0.94,
+    "end": 1.2
+   },
+   {
+    "w": "việc",
+    "start": 1.2,
+    "end": 1.42
+   },
+   {
+    "w": "xảy",
+    "start": 1.42,
+    "end": 1.72
+   },
+   {
+    "w": "ra",
+    "start": 1.72,
+    "end": 1.94
+   },
+   {
+    "w": "cùng",
+    "start": 1.94,
+    "end": 2.2
+   },
+   {
+    "w": "thời",
+    "start": 2.2,
+    "end": 2.5
+   },
+   {
+    "w": "gian,",
+    "start": 2.5,
+    "end": 2.86
+   },
+   {
+    "w": "không",
+    "start": 3.08,
+    "end": 3.38
+   },
+   {
+    "w": "nói",
+    "start": 3.38,
+    "end": 3.68
+   },
+   {
+    "w": "chắc",
+    "start": 3.68,
+    "end": 3.98
+   },
+   {
+    "w": "các",
+    "start": 3.98,
+    "end": 4.18
+   },
+   {
+    "w": "dần",
+    "start": 4.18,
+    "end": 4.46
+   },
+   {
+    "w": "là",
+    "start": 4.46,
+    "end": 4.76
+   },
+   {
+    "w": "nguyên",
+    "start": 4.76,
+    "end": 5.06
+   },
+   {
+    "w": "nhân",
+    "start": 5.06,
+    "end": 5.22
+   },
+   {
+    "w": "duy",
+    "start": 5.22,
+    "end": 5.4
+   },
+   {
+    "w": "nhất.",
+    "start": 5.4,
+    "end": 5.64
+   }
+  ]
+ },
+ "s_017.mp3": {
+  "text": "Xoát xin công cô sửa thỏa thuận cho ETA được bán tự do phần hạn mức mà khách không đặt tới.",
+  "words": [
+   {
+    "w": "Xoát",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "w": "xin",
+    "start": 0.28,
+    "end": 0.48
+   },
+   {
+    "w": "công",
+    "start": 0.48,
+    "end": 0.68
+   },
+   {
+    "w": "cô",
+    "start": 0.68,
+    "end": 0.92
+   },
+   {
+    "w": "sửa",
+    "start": 0.92,
+    "end": 1.28
+   },
+   {
+    "w": "thỏa",
+    "start": 1.28,
+    "end": 1.52
+   },
+   {
+    "w": "thuận",
+    "start": 1.52,
+    "end": 1.86
+   },
+   {
+    "w": "cho",
+    "start": 1.86,
+    "end": 2.32
+   },
+   {
+    "w": "ETA",
+    "start": 2.32,
+    "end": 2.72
+   },
+   {
+    "w": "được",
+    "start": 2.72,
+    "end": 3.08
+   },
+   {
+    "w": "bán",
+    "start": 3.08,
+    "end": 3.36
+   },
+   {
+    "w": "tự",
+    "start": 3.36,
+    "end": 3.62
+   },
+   {
+    "w": "do",
+    "start": 3.62,
+    "end": 3.9
+   },
+   {
+    "w": "phần",
+    "start": 3.9,
+    "end": 4.22
+   },
+   {
+    "w": "hạn",
+    "start": 4.22,
+    "end": 4.46
+   },
+   {
+    "w": "mức",
+    "start": 4.46,
+    "end": 4.72
+   },
+   {
+    "w": "mà",
+    "start": 4.72,
+    "end": 5.08
+   },
+   {
+    "w": "khách",
+    "start": 5.08,
+    "end": 5.32
+   },
+   {
+    "w": "không",
+    "start": 5.32,
+    "end": 5.52
+   },
+   {
+    "w": "đặt",
+    "start": 5.52,
+    "end": 5.76
+   },
+   {
+    "w": "tới.",
+    "start": 5.76,
+    "end": 6.06
+   }
+  ]
+ },
+ "s_018.mp3": {
+  "text": "Ngày 24 tháng 10 năm 2016, Công Cô từ chối, dù sách viện lý do nhu cầu thế giới yếu.",
+  "words": [
+   {
+    "w": "Ngày",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "w": "24",
+    "start": 0.22,
+    "end": 0.66
+   },
+   {
+    "w": "tháng",
+    "start": 0.66,
+    "end": 1.0
+   },
+   {
+    "w": "10",
+    "start": 1.0,
+    "end": 1.26
+   },
+   {
+    "w": "năm",
+    "start": 1.26,
+    "end": 1.54
+   },
+   {
+    "w": "2016,",
+    "start": 1.54,
+    "end": 2.5
+   },
+   {
+    "w": "Công",
+    "start": 3.36,
+    "end": 3.52
+   },
+   {
+    "w": "Cô",
+    "start": 3.52,
+    "end": 3.72
+   },
+   {
+    "w": "từ",
+    "start": 3.72,
+    "end": 3.88
+   },
+   {
+    "w": "chối,",
+    "start": 3.88,
+    "end": 4.36
+   },
+   {
+    "w": "dù",
+    "start": 4.52,
+    "end": 4.88
+   },
+   {
+    "w": "sách",
+    "start": 4.88,
+    "end": 5.08
+   },
+   {
+    "w": "viện",
+    "start": 5.08,
+    "end": 5.34
+   },
+   {
+    "w": "lý",
+    "start": 5.34,
+    "end": 5.54
+   },
+   {
+    "w": "do",
+    "start": 5.54,
+    "end": 5.78
+   },
+   {
+    "w": "nhu",
+    "start": 5.78,
+    "end": 6.08
+   },
+   {
+    "w": "cầu",
+    "start": 6.08,
+    "end": 6.3
+   },
+   {
+    "w": "thế",
+    "start": 6.3,
+    "end": 6.5
+   },
+   {
+    "w": "giới",
+    "start": 6.5,
+    "end": 6.74
+   },
+   {
+    "w": "yếu.",
+    "start": 6.74,
+    "end": 7.02
+   }
+  ]
+ },
+ "s_019.mp3": {
+  "text": "Theo báo, lý do của công cô là sửa lúc này sẽ đe dọa dự án của đối thủ.",
+  "words": [
+   {
+    "w": "Theo",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "w": "báo,",
+    "start": 0.16,
+    "end": 0.52
+   },
+   {
+    "w": "lý",
+    "start": 0.92,
+    "end": 1.08
+   },
+   {
+    "w": "do",
+    "start": 1.08,
+    "end": 1.28
+   },
+   {
+    "w": "của",
+    "start": 1.28,
+    "end": 1.48
+   },
+   {
+    "w": "công",
+    "start": 1.48,
+    "end": 1.66
+   },
+   {
+    "w": "cô",
+    "start": 1.66,
+    "end": 1.92
+   },
+   {
+    "w": "là",
+    "start": 1.92,
+    "end": 2.12
+   },
+   {
+    "w": "sửa",
+    "start": 2.12,
+    "end": 2.42
+   },
+   {
+    "w": "lúc",
+    "start": 2.42,
+    "end": 2.58
+   },
+   {
+    "w": "này",
+    "start": 2.58,
+    "end": 2.82
+   },
+   {
+    "w": "sẽ",
+    "start": 2.82,
+    "end": 3.12
+   },
+   {
+    "w": "đe",
+    "start": 3.12,
+    "end": 3.32
+   },
+   {
+    "w": "dọa",
+    "start": 3.32,
+    "end": 3.64
+   },
+   {
+    "w": "dự",
+    "start": 3.64,
+    "end": 3.84
+   },
+   {
+    "w": "án",
+    "start": 3.84,
+    "end": 4.08
+   },
+   {
+    "w": "của",
+    "start": 4.08,
+    "end": 4.24
+   },
+   {
+    "w": "đối",
+    "start": 4.24,
+    "end": 4.46
+   },
+   {
+    "w": "thủ.",
+    "start": 4.46,
+    "end": 4.74
+   }
+  ]
+ },
+ "s_020.mp3": {
+  "text": "Theo lời soát, khác như Celita và Tudor đặt cho năm sau ít hơn năm nay 700.000 bộ máy.",
+  "words": [
+   {
+    "w": "Theo",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "w": "lời",
+    "start": 0.14,
+    "end": 0.38
+   },
+   {
+    "w": "soát,",
+    "start": 0.38,
+    "end": 0.64
+   },
+   {
+    "w": "khác",
+    "start": 0.86,
+    "end": 1.0
+   },
+   {
+    "w": "như",
+    "start": 1.0,
+    "end": 1.22
+   },
+   {
+    "w": "Celita",
+    "start": 1.22,
+    "end": 1.78
+   },
+   {
+    "w": "và",
+    "start": 1.78,
+    "end": 2.06
+   },
+   {
+    "w": "Tudor",
+    "start": 2.06,
+    "end": 2.56
+   },
+   {
+    "w": "đặt",
+    "start": 2.56,
+    "end": 2.88
+   },
+   {
+    "w": "cho",
+    "start": 2.88,
+    "end": 3.06
+   },
+   {
+    "w": "năm",
+    "start": 3.06,
+    "end": 3.24
+   },
+   {
+    "w": "sau",
+    "start": 3.24,
+    "end": 3.52
+   },
+   {
+    "w": "ít",
+    "start": 3.52,
+    "end": 3.76
+   },
+   {
+    "w": "hơn",
+    "start": 3.76,
+    "end": 3.98
+   },
+   {
+    "w": "năm",
+    "start": 3.98,
+    "end": 4.14
+   },
+   {
+    "w": "nay",
+    "start": 4.14,
+    "end": 4.42
+   },
+   {
+    "w": "700",
+    "start": 4.42,
+    "end": 4.84
+   },
+   {
+    "w": ".000",
+    "start": 4.84,
+    "end": 5.16
+   },
+   {
+    "w": "bộ",
+    "start": 5.16,
+    "end": 5.42
+   },
+   {
+    "w": "máy.",
+    "start": 5.42,
+    "end": 5.78
+   }
+  ]
+ },
+ "s_021.mp3": {
+  "text": "Khách đặt ít đi thì eta ít đơn hơn, mà dây chuyền thì vẫn phải giữ sẵn.",
+  "words": [
+   {
+    "w": "Khách",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "w": "đặt",
+    "start": 0.16,
+    "end": 0.36
+   },
+   {
+    "w": "ít",
+    "start": 0.36,
+    "end": 0.58
+   },
+   {
+    "w": "đi",
+    "start": 0.58,
+    "end": 0.72
+   },
+   {
+    "w": "thì",
+    "start": 0.72,
+    "end": 0.94
+   },
+   {
+    "w": "eta",
+    "start": 0.94,
+    "end": 1.22
+   },
+   {
+    "w": "ít",
+    "start": 1.22,
+    "end": 1.54
+   },
+   {
+    "w": "đơn",
+    "start": 1.54,
+    "end": 1.78
+   },
+   {
+    "w": "hơn,",
+    "start": 1.78,
+    "end": 2.12
+   },
+   {
+    "w": "mà",
+    "start": 2.34,
+    "end": 2.64
+   },
+   {
+    "w": "dây",
+    "start": 2.64,
+    "end": 2.92
+   },
+   {
+    "w": "chuyền",
+    "start": 2.92,
+    "end": 3.2
+   },
+   {
+    "w": "thì",
+    "start": 3.2,
+    "end": 3.36
+   },
+   {
+    "w": "vẫn",
+    "start": 3.36,
+    "end": 3.6
+   },
+   {
+    "w": "phải",
+    "start": 3.6,
+    "end": 3.82
+   },
+   {
+    "w": "giữ",
+    "start": 3.82,
+    "end": 4.06
+   },
+   {
+    "w": "sẵn.",
+    "start": 4.06,
+    "end": 4.44
+   }
+  ]
+ },
+ "s_022.mp3": {
+  "text": "Nên suất nói có thể phải tăng giá rất mạnh để bù chi phí giữ năng lực đó.",
+  "words": [
+   {
+    "w": "Nên",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "w": "suất",
+    "start": 0.2,
+    "end": 0.42
+   },
+   {
+    "w": "nói",
+    "start": 0.42,
+    "end": 0.68
+   },
+   {
+    "w": "có",
+    "start": 0.68,
+    "end": 0.98
+   },
+   {
+    "w": "thể",
+    "start": 0.98,
+    "end": 1.16
+   },
+   {
+    "w": "phải",
+    "start": 1.16,
+    "end": 1.36
+   },
+   {
+    "w": "tăng",
+    "start": 1.36,
+    "end": 1.62
+   },
+   {
+    "w": "giá",
+    "start": 1.62,
+    "end": 1.92
+   },
+   {
+    "w": "rất",
+    "start": 1.92,
+    "end": 2.14
+   },
+   {
+    "w": "mạnh",
+    "start": 2.14,
+    "end": 2.5
+   },
+   {
+    "w": "để",
+    "start": 2.5,
+    "end": 2.94
+   },
+   {
+    "w": "bù",
+    "start": 2.94,
+    "end": 3.18
+   },
+   {
+    "w": "chi",
+    "start": 3.18,
+    "end": 3.4
+   },
+   {
+    "w": "phí",
+    "start": 3.4,
+    "end": 3.66
+   },
+   {
+    "w": "giữ",
+    "start": 3.66,
+    "end": 3.92
+   },
+   {
+    "w": "năng",
+    "start": 3.92,
+    "end": 4.14
+   },
+   {
+    "w": "lực",
+    "start": 4.14,
+    "end": 4.34
+   },
+   {
+    "w": "đó.",
+    "start": 4.34,
+    "end": 4.62
+   }
+  ]
+ },
+ "s_023.mp3": {
+  "text": "Vậy cầm cô từ chối sửa như thế, đúng hay sai?",
+  "words": [
+   {
+    "w": "Vậy",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "w": "cầm",
+    "start": 0.22,
+    "end": 0.48
+   },
+   {
+    "w": "cô",
+    "start": 0.48,
+    "end": 0.64
+   },
+   {
+    "w": "từ",
+    "start": 0.64,
+    "end": 0.86
+   },
+   {
+    "w": "chối",
+    "start": 0.86,
+    "end": 1.2
+   },
+   {
+    "w": "sửa",
+    "start": 1.2,
+    "end": 1.54
+   },
+   {
+    "w": "như",
+    "start": 1.54,
+    "end": 1.66
+   },
+   {
+    "w": "thế,",
+    "start": 1.66,
+    "end": 2.0
+   },
+   {
+    "w": "đúng",
+    "start": 2.26,
+    "end": 2.54
+   },
+   {
+    "w": "hay",
+    "start": 2.54,
+    "end": 2.76
+   },
+   {
+    "w": "sai?",
+    "start": 2.76,
+    "end": 3.1
+   }
+  ]
+ },
+ "s_024.mp3": {
+  "text": "Một bên là hãng gánh chi phí giữ máy móc không chạy hết công suất.",
+  "words": [
+   {
+    "w": "Một",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "w": "bên",
+    "start": 0.2,
+    "end": 0.4
+   },
+   {
+    "w": "là",
+    "start": 0.4,
+    "end": 0.6
+   },
+   {
+    "w": "hãng",
+    "start": 0.6,
+    "end": 0.88
+   },
+   {
+    "w": "gánh",
+    "start": 0.88,
+    "end": 1.1
+   },
+   {
+    "w": "chi",
+    "start": 1.1,
+    "end": 1.34
+   },
+   {
+    "w": "phí",
+    "start": 1.34,
+    "end": 1.62
+   },
+   {
+    "w": "giữ",
+    "start": 1.62,
+    "end": 1.9
+   },
+   {
+    "w": "máy",
+    "start": 1.9,
+    "end": 2.12
+   },
+   {
+    "w": "móc",
+    "start": 2.12,
+    "end": 2.38
+   },
+   {
+    "w": "không",
+    "start": 2.38,
+    "end": 2.6
+   },
+   {
+    "w": "chạy",
+    "start": 2.6,
+    "end": 2.92
+   },
+   {
+    "w": "hết",
+    "start": 2.92,
+    "end": 3.12
+   },
+   {
+    "w": "công",
+    "start": 3.12,
+    "end": 3.32
+   },
+   {
+    "w": "suất.",
+    "start": 3.32,
+    "end": 3.58
+   }
+  ]
+ },
+ "s_025.mp3": {
+  "text": "Bên kia là các hãng đang dựng nguồn cung riêng mà chưa kịp đứng vẫn.",
+  "words": [
+   {
+    "w": "Bên",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "w": "kia",
+    "start": 0.2,
+    "end": 0.4
+   },
+   {
+    "w": "là",
+    "start": 0.4,
+    "end": 0.58
+   },
+   {
+    "w": "các",
+    "start": 0.58,
+    "end": 0.82
+   },
+   {
+    "w": "hãng",
+    "start": 0.82,
+    "end": 1.14
+   },
+   {
+    "w": "đang",
+    "start": 1.14,
+    "end": 1.3
+   },
+   {
+    "w": "dựng",
+    "start": 1.3,
+    "end": 1.62
+   },
+   {
+    "w": "nguồn",
+    "start": 1.62,
+    "end": 1.86
+   },
+   {
+    "w": "cung",
+    "start": 1.86,
+    "end": 2.02
+   },
+   {
+    "w": "riêng",
+    "start": 2.02,
+    "end": 2.4
+   },
+   {
+    "w": "mà",
+    "start": 2.4,
+    "end": 2.82
+   },
+   {
+    "w": "chưa",
+    "start": 2.82,
+    "end": 3.12
+   },
+   {
+    "w": "kịp",
+    "start": 3.12,
+    "end": 3.4
+   },
+   {
+    "w": "đứng",
+    "start": 3.4,
+    "end": 3.6
+   },
+   {
+    "w": "vẫn.",
+    "start": 3.6,
+    "end": 3.88
+   }
+  ]
+ },
+ "s_026.mp3": {
+  "text": "Theo mình, quyết định ấy nhất quán với điều công cô làm từ năm 2013, giữ nhịp để đối thủ kịp lớn.",
+  "words": [
+   {
+    "w": "Theo",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "w": "mình,",
+    "start": 0.18,
+    "end": 0.46
+   },
+   {
+    "w": "quyết",
+    "start": 0.86,
+    "end": 1.08
+   },
+   {
+    "w": "định",
+    "start": 1.08,
+    "end": 1.28
+   },
+   {
+    "w": "ấy",
+    "start": 1.28,
+    "end": 1.52
+   },
+   {
+    "w": "nhất",
+    "start": 1.52,
+    "end": 1.84
+   },
+   {
+    "w": "quán",
+    "start": 1.84,
+    "end": 2.14
+   },
+   {
+    "w": "với",
+    "start": 2.14,
+    "end": 2.34
+   },
+   {
+    "w": "điều",
+    "start": 2.34,
+    "end": 2.52
+   },
+   {
+    "w": "công",
+    "start": 2.52,
+    "end": 2.76
+   },
+   {
+    "w": "cô",
+    "start": 2.76,
+    "end": 3.0
+   },
+   {
+    "w": "làm",
+    "start": 3.0,
+    "end": 3.26
+   },
+   {
+    "w": "từ",
+    "start": 3.26,
+    "end": 3.48
+   },
+   {
+    "w": "năm",
+    "start": 3.48,
+    "end": 3.74
+   },
+   {
+    "w": "2013,",
+    "start": 3.74,
+    "end": 4.72
+   },
+   {
+    "w": "giữ",
+    "start": 5.34,
+    "end": 5.7
+   },
+   {
+    "w": "nhịp",
+    "start": 5.7,
+    "end": 5.98
+   },
+   {
+    "w": "để",
+    "start": 5.98,
+    "end": 6.16
+   },
+   {
+    "w": "đối",
+    "start": 6.16,
+    "end": 6.4
+   },
+   {
+    "w": "thủ",
+    "start": 6.4,
+    "end": 6.62
+   },
+   {
+    "w": "kịp",
+    "start": 6.62,
+    "end": 6.94
+   },
+   {
+    "w": "lớn.",
+    "start": 6.94,
+    "end": 7.32
+   }
+  ]
+ },
+ "s_027.mp3": {
+  "text": "Nhưng mình cũng thấy phần của soát.",
+  "words": [
+   {
+    "w": "Nhưng",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "w": "mình",
+    "start": 0.18,
+    "end": 0.36
+   },
+   {
+    "w": "cũng",
+    "start": 0.36,
+    "end": 0.62
+   },
+   {
+    "w": "thấy",
+    "start": 0.62,
+    "end": 0.94
+   },
+   {
+    "w": "phần",
+    "start": 0.94,
+    "end": 1.34
+   },
+   {
+    "w": "của",
+    "start": 1.34,
+    "end": 1.54
+   },
+   {
+    "w": "soát.",
+    "start": 1.54,
+    "end": 1.8
+   }
+  ]
+ },
+ "s_028.mp3": {
+  "text": "Chi phí ấy là thật, dây chuyền vẫn phải giữ sẵn du khách đặt ít đi.",
+  "words": [
+   {
+    "w": "Chi",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "w": "phí",
+    "start": 0.14,
+    "end": 0.34
+   },
+   {
+    "w": "ấy",
+    "start": 0.34,
+    "end": 0.54
+   },
+   {
+    "w": "là",
+    "start": 0.54,
+    "end": 0.78
+   },
+   {
+    "w": "thật,",
+    "start": 0.78,
+    "end": 1.1
+   },
+   {
+    "w": "dây",
+    "start": 1.36,
+    "end": 1.54
+   },
+   {
+    "w": "chuyền",
+    "start": 1.54,
+    "end": 1.78
+   },
+   {
+    "w": "vẫn",
+    "start": 1.78,
+    "end": 2.02
+   },
+   {
+    "w": "phải",
+    "start": 2.02,
+    "end": 2.3
+   },
+   {
+    "w": "giữ",
+    "start": 2.3,
+    "end": 2.54
+   },
+   {
+    "w": "sẵn",
+    "start": 2.54,
+    "end": 3.0
+   },
+   {
+    "w": "du",
+    "start": 3.0,
+    "end": 3.16
+   },
+   {
+    "w": "khách",
+    "start": 3.16,
+    "end": 3.42
+   },
+   {
+    "w": "đặt",
+    "start": 3.42,
+    "end": 3.64
+   },
+   {
+    "w": "ít",
+    "start": 3.64,
+    "end": 3.88
+   },
+   {
+    "w": "đi.",
+    "start": 3.88,
+    "end": 4.04
+   }
+  ]
+ },
+ "s_029.mp3": {
+  "text": "Mình chỉ có lời của hãng về con số này nên chưa đo được nó nặng bao nhiêu.",
+  "words": [
+   {
+    "w": "Mình",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "w": "chỉ",
+    "start": 0.18,
+    "end": 0.34
+   },
+   {
+    "w": "có",
+    "start": 0.34,
+    "end": 0.58
+   },
+   {
+    "w": "lời",
+    "start": 0.58,
+    "end": 0.82
+   },
+   {
+    "w": "của",
+    "start": 0.82,
+    "end": 1.04
+   },
+   {
+    "w": "hãng",
+    "start": 1.04,
+    "end": 1.34
+   },
+   {
+    "w": "về",
+    "start": 1.34,
+    "end": 1.54
+   },
+   {
+    "w": "con",
+    "start": 1.54,
+    "end": 1.78
+   },
+   {
+    "w": "số",
+    "start": 1.78,
+    "end": 2.02
+   },
+   {
+    "w": "này",
+    "start": 2.02,
+    "end": 2.34
+   },
+   {
+    "w": "nên",
+    "start": 2.34,
+    "end": 2.8
+   },
+   {
+    "w": "chưa",
+    "start": 2.8,
+    "end": 3.1
+   },
+   {
+    "w": "đo",
+    "start": 3.1,
+    "end": 3.38
+   },
+   {
+    "w": "được",
+    "start": 3.38,
+    "end": 3.6
+   },
+   {
+    "w": "nó",
+    "start": 3.6,
+    "end": 3.8
+   },
+   {
+    "w": "nặng",
+    "start": 3.8,
+    "end": 4.12
+   },
+   {
+    "w": "bao",
+    "start": 4.12,
+    "end": 4.34
+   },
+   {
+    "w": "nhiêu.",
+    "start": 4.34,
+    "end": 4.66
+   }
+  ]
+ },
+ "s_030.mp3": {
+  "text": "Rồi đến cuối năm 2019, nghĩa vụ hết hạn.",
+  "words": [
+   {
+    "w": "Rồi",
+    "start": 0.0,
+    "end": 0.26
+   },
+   {
+    "w": "đến",
+    "start": 0.26,
+    "end": 0.44
+   },
+   {
+    "w": "cuối",
+    "start": 0.44,
+    "end": 0.72
+   },
+   {
+    "w": "năm",
+    "start": 0.72,
+    "end": 0.94
+   },
+   {
+    "w": "2019,",
+    "start": 0.94,
+    "end": 1.84
+   },
+   {
+    "w": "nghĩa",
+    "start": 2.66,
+    "end": 2.88
+   },
+   {
+    "w": "vụ",
+    "start": 2.88,
+    "end": 3.08
+   },
+   {
+    "w": "hết",
+    "start": 3.08,
+    "end": 3.3
+   },
+   {
+    "w": "hạn.",
+    "start": 3.3,
+    "end": 3.66
+   }
+  ]
+ },
+ "s_031.mp3": {
+  "text": "Khi đó sách có được ngừng bán thật không và cuộc chơi sẽ ra sao?",
+  "words": [
+   {
+    "w": "Khi",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "w": "đó",
+    "start": 0.18,
+    "end": 0.4
+   },
+   {
+    "w": "sách",
+    "start": 0.4,
+    "end": 0.68
+   },
+   {
+    "w": "có",
+    "start": 0.68,
+    "end": 0.84
+   },
+   {
+    "w": "được",
+    "start": 0.84,
+    "end": 1.04
+   },
+   {
+    "w": "ngừng",
+    "start": 1.04,
+    "end": 1.3
+   },
+   {
+    "w": "bán",
+    "start": 1.3,
+    "end": 1.58
+   },
+   {
+    "w": "thật",
+    "start": 1.58,
+    "end": 1.86
+   },
+   {
+    "w": "không",
+    "start": 1.86,
+    "end": 2.14
+   },
+   {
+    "w": "và",
+    "start": 2.14,
+    "end": 2.66
+   },
+   {
+    "w": "cuộc",
+    "start": 2.66,
+    "end": 2.92
+   },
+   {
+    "w": "chơi",
+    "start": 2.92,
+    "end": 3.24
+   },
+   {
+    "w": "sẽ",
+    "start": 3.24,
+    "end": 3.44
+   },
+   {
+    "w": "ra",
+    "start": 3.44,
+    "end": 3.66
+   },
+   {
+    "w": "sao?",
+    "start": 3.66,
+    "end": 4.02
+   }
+  ]
+ }
+}

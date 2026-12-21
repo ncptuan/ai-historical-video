@@ -270,3 +270,52 @@ Verdict vòng 3: ch1, ch2, ch3 đều **đủ điều kiện G1**; không có kh
 | Sellita | "Xê-li-ta" | khá chắc |
 | Tudor | "Tiu-đo" | khá chắc |
 | Group | "Gờ-rúp" | chắc |
+
+## Lập kế hoạch dựng (channel-video-plan, 2026-12-21)
+
+| Vấn đề | Phương án | Đã chọn | Lý do |
+|---|---|---|---|
+| Cột `evidence` của script-trace trống ở cả 3 chương | (a) dừng; (b) tự sửa trace; (c) ánh xạ theo cột `claim` của evidence.md và ghi rõ | (c) | Skill cấm sửa trace; chạy không giám sát. Mọi ảnh chọn đều có trong evidence.md và khớp claim của câu; liệt kê ở mục "Cần người xem" của plan |
+| Trace lệch số câu (ch1 29 hàng/43 câu; ch2 30/31; ch3 34/37) | (a) đoán theo số; (b) căn theo chữ, ghi claim và kind theo lời hiện tại, ghi lệch | (b) | Số câu và file `s_*.mp3` khớp; chỉ trace cũ. Không đoán |
+| Thời điểm nét mực | (a) ước lượng theo tỉ lệ; (b) dùng `words.json` (ASR của giọng đã thu) | (b) | Hệ thống đã tạo sẵn; từ không khớp (tên riêng bị nhận sai) thì thử biến thể, còn lại mới ước lượng |
+| Nhãn tay cho ảnh người và nơi chốn chụp khác năm sự kiện (e04, e30, e60, e62, e05) | (a) không nhãn; (b) "minh hoạ"; (c) "chụp <năm>" | (c) | Đúng sự thật, không để người xem hiểu là ảnh của năm sự kiện; "minh hoạ" dành cho ảnh đồng hồ (e03, e56, e63, e64) |
+| Ảnh đã dùng ở chương trước nhưng cần lại ở cùng chương (e26, e33, e44, e39, e12) | (a) bỏ; (b) hạ cánh lần hai với id `@2` | (b) | Dựng hai phía của câu hỏi chính; theo luật id hạ cánh hai lần của skill |
+| Câu có chữ trên ảnh hẹp hơn lời (02-8 "khác hẳn dự kiến" vs "deteriorate dramatically"; 02-19 "theo báo" vs ảnh quyết định gốc) | (a) bỏ pick; (b) giữ pick và gắn cờ cho chủ kênh | (b) | Không sửa lời ở bước này; chữ pick là chữ thật trên ảnh |
+| Đoạn tranh luận không có ảnh (02-23 đến 02-29, 03-27 đến 03-30, 01-35 đến 01-43) | (a) chèn ảnh "trông giống"; (b) chữ viết tay đen/đỏ, thêm lại ảnh gốc đã dùng làm nền cho nét đỏ | (b) | R2: không lấp bằng ảnh không đúng; ảnh dùng lại là sự thật, nét đỏ là ý kiến |
+| Không dùng e49, e42, e59 | (a) dùng; (b) bỏ | (b) | Theo outline (bỏ số "một triệu", c23) và evidence (e59 chưa xác minh giấy phép) |
+
+
+## Review kế hoạch dựng (channel-video-plan-review, 2026-12-21, agent thứ hai R11.1)
+
+| Vấn đề | Phương án | Đã chọn | Lý do |
+|---|---|---|---|
+| JSON lệch schema của builder và `check_plan.py` (`lands.id`, `clear` và `sfx` là chuỗi, ảnh rơi trước câu 0,3 s, mật độ theo cảm xúc, từ khoá là chữ số) | (a) để nguyên và báo; (b) chuẩn hoá bằng script | (b) | Là lỗi B (của plan), không cần hỏi; giữ nguyên giờ từ `words.json` |
+| Trace lệch số câu (29/43, 30/31, 34/37) | (a) căn lại trace; (b) chỉ báo | (b) | Skill: sửa trace chỉ khi chủ kênh nói có. Ghi A1 ở cả ba chương; `check_plan.py` còn đúng một lỗi này |
+| 02-8: ảnh e36 nói "xấu đi mạnh", lời nói "khác hẳn dự kiến" | (a) giữ e36 và cờ; (b) đổi pick sang e55 (thông cáo COMCO 2020: "nicht wie 2013 angenommen"); (c) sửa lời | (b), không sửa lời | Ảnh có sẵn, không đổi chữ kịch bản; e36 vẫn dùng cho 02-9. Chủ kênh xác nhận (A3 ch.02) |
+| 02-19: lời "Theo báo" mà ảnh là quyết định gốc COMCO, ý khác lời | (a) đổi lời sang "theo quyết định của COMCO…"; (b) chụp lại bài báo; (c) giữ | không chọn | Chữ kịch bản là của chủ kênh; ghi A2 ch.02, khuyến nghị (a) |
+| 01-37: e33@2 hẹp hơn lời "cả ngành đang dựa vào ETA" | (a) giữ + cờ; (b) đổi lời; (c) bỏ ảnh | không chọn | Chữ kịch bản; ghi A2 ch.01, khuyến nghị (b) |
+| Câu thiếu ảnh mà nguồn công khai có (01-14–16, 01-24, 02-17, 03-6, 03-8, 03-13, 03-24, 03-33) | (a) giữ chữ viết tay; (b) thu vết cắt từ PDF gốc COMCO | (b) | Quyền thu evidence đã cho (2026-12-16); thêm e67–e75, `check_evidence.py` ok. R2: mỗi ảnh chứa đúng chữ của câu, ghi giới hạn vào cờ |
+| 01-11: e24 đã trên bàn và có "independent brands are furious" | (a) giữ chữ viết tay; (b) pick trên e24 | (b) | Không cần ảnh mới; vế "chủ yếu vì thời gian chuyển tiếp quá ngắn" không có trên ảnh, ghi cờ |
+| 01-25: số 85–95% không có trên e46 | (a) chữ viết tay; (b) e27@2 hạ cánh lần hai | (b) | Ảnh thật có số, đúng luật id `@2` |
+| 03-24: e74 rơi theo lời "COMCO đáp" hay 0,7 s sau e73 | (a) 0,7 s; (b) theo lời | (b) | Người xem thấy lời đáp khi nghe lời đáp; ghi C6 |
+| Đoạn dựng mở bằng đại từ ("Đó", "Nó", "Bên kia", "Còn") | (a) để; (b) đổi biên | (b) | Mỗi đoạn vẫn 30–60 s; ghi trong plan_review từng chương |
+| e56 (Seiko) dưới câu về Nivarox; e64 dưới "đổi chỗ" và "dây chuyền"; e05 dưới 03-2 | (a) bỏ; (b) giữ có nhãn "minh hoạ" | giữ nguyên, ghi A | Chọn ảnh là việc chủ kênh (R12.7); không đề xuất câu "ảnh minh hoạ" trong lời |
+| Dòng dịch cho chữ Đức và Anh | (a) không; (b) thêm trường `gloss` do agent dịch | (b) | Luật người xem phải đọc được; bản dịch chờ chủ kênh kiểm (A5/A6) |
+| Chụp bài swissinfo 19.12.2019 cho 03-11 (kiện đòi bồi thường) | (a) chụp bằng chromium; (b) ghi gap | (b) | Lệnh chromium cần phê duyệt, chạy không giám sát; ghi `gaps.md` |
+
+## Chuẩn bị dựng chương 01 (channel-video-render, 2026-12-21)
+
+| Vấn đề | Phương án | Đã chọn | Lý do |
+|---|---|---|---|
+| Mực 01-38..40 và 01-41..43 | (a) mỗi câu một nhóm; (b) một nhóm xếp chồng ba dòng | (b) | Ba câu liền nhau cùng một ý; camera giữ một khung, không nhảy |
+| Mực dưới ảnh ở 01-9, 01-17, 01-22, 01-30, 01-34, 01-38..40 | (a) camera `in` theo ảnh; (b) camera `ink`, frame = ảnh gần nhất + nhóm | (b) | Mực nằm dưới ảnh nên khung `in` cắt mất; không đổi `desk` hay lời |
+| `box` của 30 mark | (a) để trống; (b) đếm ký tự theo references/boxes.md | (b) | Mark không box thì không được vẽ; đã chỉnh sau still (01-13, 01-21, 01-23, 01-24, 01-29, 01-31, 01-33) |
+| render-chuẩn-bị ch.02 (2026-12-21): `box` của 21 mark | (a) để trống; (b) đo trên ảnh gốc rồi chỉnh theo still | (b) | Mark không box thì không được vẽ; đã chỉnh 02-2, 02-5, 02-11, 02-15, 02-19, 02-26, 02-30 sau still |
+| ch.02 02-5: vòng tròn ba dòng lộ trình | (a) vòng quanh cả dòng «2014 und 2015: 75% der Referenzmenge»; (b) chỉ vòng con số 75% / 65% / 55% | (b) | Vòng cả dòng đè chữ, khó đọc trên điện thoại; lời câu đọc đúng ba con số. `target` trong chapters.json vẫn ghi cả dòng |
+| ch.02 02-21/22: ảnh e64 hạ lần hai | (a) giữ id `e64`; (b) id `e64@2` (evidence, desk, lands, refs, labels, frame, lệnh dọn ở 02-22) | (b) | Cùng id hạ hai lần thì lần sau ghi đè vị trí lần đầu (bẫy trong skill) |
+| ch.02 02-15: mark `link` e10→e16 | (a) giữ type `link` (page.html không có, vẽ như vòng tròn); (b) đổi type | (a), chỉ khoanh [80–90] % trên e10 | Không đổi plan; mũi tên tới e16 chưa có trong page |
+| ch.02 nhóm mực | (a) mỗi câu một nhóm; (b) gộp 02-23..25 (hai phía) và 02-27..29 (ý kiến của mình) | (b) | Các câu liền nhau cùng một ý, camera giữ một khung |
+| Nét mực ch.03: hộp chữ cho 32 mark (render-chuẩn-bị) | (a) để trống; (b) đo theo pixel ảnh gốc, chỉnh sau still | (b) | Mark không box thì không được vẽ; gạch chân hạ đáy hộp xuống chân chữ sau still đầu |
+| Mark 03-25 (e15), 03-34 (e22) trên ảnh dải mỏng | (a) giữ circle; (b) gạch chân | (b) | Vòng bị kẹp mép ảnh thành mảng đen che chữ; plan.md đã sửa |
+| Mark loại link ở 03-20 (e02), 03-26 (e16) | (a) giữ; (b) đổi circle | (b) | page.html không có nét link |
+| Mực ch.03 (doodles.py, 9 nhóm) | (a) chép nguyên câu draw; (b) từ khoá ngắn, bỏ ký tự ≠ | (b) | Font không có ≠; doodles.py tự giữ frame của plan vì Ink() xoá frame mọi câu |
