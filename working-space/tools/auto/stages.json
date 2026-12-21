@@ -1,12 +1,13 @@
 {
-  "_note": "Các bước của từng giai đoạn, theo thứ tự. skill là tên skill trong .claude/skills/. Giai đoạn 2, 3 sẽ điền khi nối Claude thật.",
+  "_note": "Các bước của từng giai đoạn, theo thứ tự. skill là tên skill trong .claude/skills/. Giai đoạn 2, 3 sẽ điền khi nối Claude thật. Mục check (nếu có) là lệnh kiểm tra do HỆ THỐNG chạy sau bước ({ID} thay bằng ID tập); Claude không cần chạy script kiểm tra.",
   "1": {
     "branch_suffix": "stage-1-script",
     "done_status": "✍️ có kịch bản",
     "steps": [
       {
         "name": "research",
-        "skill": "channel-slate-research"
+        "skill": "channel-slate-research",
+        "check": "python3 .agents/skills/channel-slate-research/scripts/check_research.py working-space/channel_planning/deep-research/{ID}.md"
       },
       {
         "name": "research-review",
@@ -14,11 +15,16 @@
       },
       {
         "name": "evidence",
-        "skill": "channel-slate-evidence"
+        "skill": "channel-slate-evidence",
+        "max_turns": 220,
+        "extra": "QUY TRÌNH BẮT BUỘC cho bước evidence (làm theo thứ tự, không dừng sớm):\n1. Đọc file research, lập danh sách MỌI claim (c01…) và nguồn của từng claim.\n2. Nguồn chính thức (quyết định, phán quyết, hồ sơ): tải bằng fetch_source.py, rồi cắt TỪNG câu hoặc bảng mà một claim dựa vào thành ảnh PNG đọc được ở 9:16 (pdftotext để tìm trang, pdftoppm -r 200 -f N -l N để ra ảnh, cắt vùng cần). Không dừng ở một ảnh cho mỗi tài liệu.\n3. Nguồn là trang web đã mở được (báo, thông cáo, trang hãng): chạy `uv run working-space/tools/evidence/web_shot.py <url> <tên>.png --find \"<4–12 từ chép đúng>\"` để chụp câu mà claim dựa vào. Cắt một câu ngắn của bài có bản quyền được lưu ở rủi ro `trung bình` (skill cho phép); đó là trích dẫn, không phải ảnh của bài. Chỉ ảnh/hình minh hoạ có bản quyền mới bỏ.\n4. Mỗi người, nơi chốn, vật được claim nêu tên: tìm ảnh giấy phép tự do trên Wikimedia Commons (API commons.wikimedia.org/w/api.php qua curl hoặc WebSearch), thử ít nhất 2 từ khoá khác nhau trước khi ghi 'không có'.\n5. Cuối evidence.md thêm mục `## Phủ claim`: bảng mỗi claim một dòng, cột `hàng evidence` (id e..) HOẶC `đã thử` (nguồn, cách, kết quả). Claim nào không có cả hai thì chưa xong: quay lại làm. Chỉ dừng khi mọi claim có một trong hai.\n6. Mở lại ảnh đã lưu bằng Read để đọc câu pick trước khi ghi `đọc được ở 9:16` là `có`.",
+        "review_track": "evidence",
+        "review_extra": "CHẾ ĐỘ REVIEW (chủ kênh duyệt evidence, KHÔNG làm lại từ đầu): giữ nguyên mọi ảnh và hàng đã có. CHỈ làm đúng các việc trong CHỈ DẪN CỦA CHỦ KÊNH (thêm ảnh còn thiếu, cắt lại ảnh chưa đọc được, đóng khoảng trống bằng đường khác). Không chạy lại quy trình phủ claim toàn bộ. Việc mới thì thêm hàng mới (id tiếp theo), việc sửa thì sửa đúng hàng đó; cập nhật mục `## Phủ claim` và gaps.md cho phần đã đổi. Mở lại ảnh mới bằng Read trước khi ghi `đọc được ở 9:16`."
       },
       {
         "name": "evidence-review",
-        "skill": "channel-evidence-review"
+        "skill": "channel-evidence-review",
+        "review_track": "evidence"
       },
       {
         "name": "outline",
@@ -30,19 +36,51 @@
       },
       {
         "name": "write",
-        "skill": "channel-script-write"
+        "skill": "channel-script-write",
+        "max_turns": 120
+      },
+      {
+        "name": "script",
+        "skill": "channel-script-apply-review",
+        "max_turns": 100,
+        "review_only": true,
+        "review_track": "script",
+        "extra": "BƯỚC NÀY CHỈ DÙNG Ở CHẾ ĐỘ REVIEW: không có review.md hay script-check.md mới. Nguồn sửa là CHỈ DẪN CỦA CHỦ KÊNH. Mở script.vi.txt hiện có của từng chương và SỬA TỐI THIỂU theo từng ý kiến; KHÔNG viết lại kịch bản từ đầu, giữ nguyên phần không bị góp ý. Với mỗi ý kiến: sửa, hoặc ghi vào decision-log.md vì sao không sửa. Khi chủ kênh hỏi một câu thực tế (ví dụ 'Sellita có nhập linh kiện từ ETA không?'), trả lời bằng research và quyết định gốc đã có rồi viết câu đó rõ vào kịch bản; thiếu dữ kiện thì nói đúng mức chắc chắn của nguồn. Câu tối nghĩa phải viết lại thành câu nghe hiểu ngay khi đọc thành tiếng (luật kênh). Giữ giọng, độ dài và luật trung thực; không thêm số liệu không có trong research. Cập nhật script-trace.md của chương nếu có. Không dựng audio, không đụng chapters.json."
       },
       {
         "name": "viewer-review",
-        "skill": "channel-script-viewer-review"
+        "skill": "channel-script-viewer-review",
+        "review_track": "script"
       },
       {
         "name": "honesty-check",
-        "skill": "channel-script-honesty-check"
+        "skill": "channel-script-honesty-check",
+        "review_track": "script"
       },
       {
         "name": "apply-review",
-        "skill": "channel-script-apply-review"
+        "skill": "channel-script-apply-review",
+        "review_track": "script"
+      },
+      {
+        "name": "pronounce",
+        "prompt_file": "working-space/tools/auto/prompts/pronounce.md",
+        "max_turns": 40,
+        "review_track": "script"
+      },
+      {
+        "name": "viewer-review-final",
+        "skill": "channel-script-viewer-review",
+        "review_only": true,
+        "review_track": "script",
+        "extra": "VÒNG XÁC NHẬN SAU KHI ÁP REVIEW (chế độ review): kịch bản vừa được sửa bởi bước apply-review. Chấm/kiểm lại BẢN HIỆN TẠI thành một vòng mới (thêm một dòng vào bảng lịch sử, giữ nguyên các dòng cũ). KHÔNG sửa script.vi.txt ở bước này. Verdict phải phản ánh đúng bản hiện tại; hệ thống dựa vào dòng cuối của bảng để quyết định có sang giai đoạn 2 hay không."
+      },
+      {
+        "name": "honesty-check-final",
+        "skill": "channel-script-honesty-check",
+        "review_only": true,
+        "review_track": "script",
+        "extra": "VÒNG XÁC NHẬN SAU KHI ÁP REVIEW (chế độ review): kịch bản vừa được sửa bởi bước apply-review. Chấm/kiểm lại BẢN HIỆN TẠI thành một vòng mới (thêm một dòng vào bảng lịch sử, giữ nguyên các dòng cũ). KHÔNG sửa script.vi.txt ở bước này. Verdict phải phản ánh đúng bản hiện tại; hệ thống dựa vào dòng cuối của bảng để quyết định có sang giai đoạn 2 hay không."
       }
     ]
   },
@@ -69,7 +107,27 @@
       "Bash(curl *)",
       "Bash(git status*)",
       "Bash(git diff*)",
-      "Bash(git log*)"
+      "Bash(git log*)",
+      "Bash(uv run *)",
+      "Bash(pdftotext *)",
+      "Bash(pdfinfo *)",
+      "Bash(file *)",
+      "Bash(cp *)",
+      "Bash(find *)",
+      "Bash(sort *)",
+      "Bash(grep *)",
+      "Bash(uv *)",
+      "Bash(python3 -I *)",
+      "Bash(cd *)",
+      "Bash(awk *)",
+      "Bash(tr *)",
+      "Bash(echo *)",
+      "Bash(pdftoppm *)",
+      "Bash(pdftocairo *)",
+      "Bash(bash /tmp/*)",
+      "Bash(rm *)",
+      "Bash(sed *)",
+      "Bash(mv *)"
     ],
     "disallowed_tools": [
       "Bash(git push*)",
@@ -79,6 +137,16 @@
       "Bash(rm -rf*)",
       "Bash(sudo*)",
       "Bash(gh *)"
+    ],
+    "add_dirs": [
+      "/tmp"
     ]
+  },
+  "tools": {
+    "draft-review": {
+      "name": "draft-review",
+      "prompt_file": "working-space/tools/auto/prompts/draft_review.md",
+      "max_turns": 40
+    }
   }
 }

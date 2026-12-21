@@ -1,0 +1,76 @@
+# Giai đoạn 1, CHẾ ĐỘ REVIEW: chủ kênh duyệt evidence và kịch bản. Không làm lại research, outline.
+# Đọc working-space/episodes/scenario/<ID>/owner-review.md trên nhánh của tập. Mục hợp lệ:
+#   ## evidence, ## evidence-review  (nhánh evidence: làm lại từ mục sớm nhất, chỉ theo chỉ dẫn, giữ ảnh đã có)
+#   ## script (hoặc ## write), ## viewer-review, ## honesty-check, ## apply-review  (nhánh kịch bản: sửa tối thiểu rồi chấm lại)
+#   Sau apply-review tự chạy thêm một vòng xác nhận (viewer-review-final, honesty-check-final) rồi CỔNG "sẵn sàng sang giai đoạn 2" (không dùng Claude).
+#   ## chung  (áp cho mọi bước chạy lại);  mục research/outline... bị bỏ qua.
+# TỐN TOKEN gói Pro (Sonnet 5.5, medium).
+name: Stage 1 review (evidence và kịch bản)
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode_id:
+        description: "Tập cần review, ví dụ PS-06 (bắt buộc)"
+        required: true
+      stop_after:
+        description: "Dừng sau bước này (evidence, evidence-review, script, viewer-review, honesty-check, apply-review, viewer-review-final, honesty-check-final); để trống = chạy hết phần có trong owner-review.md"
+        default: ""
+      redo_step:
+        description: "Làm lại thêm bước đã xong (cách nhau bằng dấu phẩy); thường để trống"
+        default: ""
+
+permissions:
+  contents: write
+  pull-requests: write
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Cài công cụ (ffmpeg, rclone)
+        run: sh working-space/tools/ci/setup-env.sh system rclone
+
+      - uses: astral-sh/setup-uv@v5
+
+      - name: Cài Claude Code
+        run: npm install -g @anthropic-ai/claude-code
+
+      - name: Preflight
+        env:
+          STAGE: "1"
+          CHECK_CLAUDE: "1"
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: |
+          set +e
+          bash working-space/tools/auto/preflight.sh 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
+          exit "${PIPESTATUS[0]}"
+
+      - name: Review giai đoạn 1
+        env:
+          SCOPE: review
+          DRY_RUN: "0"
+          EPISODE_ID: ${{ inputs.episode_id }}
+          STOP_AFTER: ${{ inputs.stop_after }}
+          REDO_STEPS: ${{ inputs.redo_step }}
+          GH_TOKEN: ${{ github.token }}
+          AUTO_WORKFLOW: "1"
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: bash working-space/tools/auto/stage1.sh

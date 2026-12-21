@@ -57,11 +57,19 @@ def clean_line(line: str, keep_tags: bool) -> str:
     return line.strip()
 
 
-def load_pronounce(path: Path) -> list[tuple[re.Pattern, str]]:
-    """Respell foreign names the way a Vietnamese narrator says them (longest key first)."""
-    if not path.exists():
+def episode_pronounce_path(script: Path) -> Path:
+    """Bảng phiên âm riêng của tập: scenario/<ID>/pronounce.json (script nằm ở scenario/<ID>/script/section_XX/script.vi.txt)."""
+    return script.resolve().parent.parent.parent / "pronounce.json"
+
+
+def load_pronounce(path: Path, episode_path: Path | None = None) -> list[tuple[re.Pattern, str]]:
+    """Respell foreign names the way a Vietnamese narrator says them (longest key first).
+    Bảng chung (tools/voice/pronounce.json) cộng bảng riêng của tập; mục của tập thắng khi trùng khoá."""
+    table = json.loads(path.read_text()) if path.exists() else {}
+    if episode_path is not None and episode_path.exists():
+        table.update(json.loads(episode_path.read_text()))
+    if not table:
         return []
-    table = json.loads(path.read_text())
     keys = sorted(table, key=len, reverse=True)
     return [(re.compile(rf"(?<![\w-]){re.escape(k)}(?![\w-])"), table[k]) for k in keys]
 
@@ -276,7 +284,7 @@ def render_edge(args: argparse.Namespace) -> None:
     """One sentence = one request = voice-parts/s_NNN.mp3 for every engine, so the video
     steps (retime, word alignment) work the same whichever voice made the audio."""
     eleven = args.engine == "elevenlabs"
-    paras = parse_paragraphs(args.script.read_text(), keep_tags=eleven and "v3" in args.model, pronounce=load_pronounce(args.pronounce))
+    paras = parse_paragraphs(args.script.read_text(), keep_tags=eleven and "v3" in args.model, pronounce=load_pronounce(args.pronounce, episode_pronounce_path(args.script)))
     sentences = split_sentences_tagged(paras) if eleven else split_sentences(paras)
     el = eleven_setup(args) if eleven else None
     rate_hz, bitrate = (44100, "128k") if args.engine in ("elevenlabs", "vbee") else (24000, "48k")
@@ -332,7 +340,7 @@ def render_longtake(args: argparse.Namespace) -> None:
     no seams between sentences). Then align_longtake.py cuts it into voice-parts/s_NNN.mp3 + timing.json
     + voice.mp3, so every later step sees the same layout as the per-sentence flow."""
     el = eleven_setup(args)
-    paras = parse_paragraphs(args.script.read_text(), keep_tags="v3" in args.model, pronounce=load_pronounce(args.pronounce))
+    paras = parse_paragraphs(args.script.read_text(), keep_tags="v3" in args.model, pronounce=load_pronounce(args.pronounce, episode_pronounce_path(args.script)))
     text = " ".join(paras)
     if len(text) > LONGTAKE_LIMIT:
         raise SystemExit(f"Chapter text is {len(text)} characters; one request takes at most {LONGTAKE_LIMIT}. "

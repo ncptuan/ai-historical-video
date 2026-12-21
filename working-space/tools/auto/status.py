@@ -15,6 +15,7 @@ Bộ ngắt mạch:
 Dùng:
   status.py init FILE --episode PS-03 [--planning-file F]
   status.py show FILE
+  status.py ready FILE --stage 1 --value yes|no [--message N]  ghi kết quả cổng "sẵn sàng sang giai đoạn sau"
   status.py start FILE --stage 1 [--branch B]   đặt running (nhớ nhánh), từ chối nếu blocked
   status.py get FILE --stage 1 --field branch   in một trường của giai đoạn
   status.py step-done FILE --stage 1 --step research
@@ -130,7 +131,7 @@ def can_run(st, s):
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("cmd", choices=["init", "show", "start", "step-done", "step-pending", "is-done",
-                                    "fail", "review", "finish", "can-run", "unblock", "get"])
+                                    "fail", "review", "finish", "can-run", "unblock", "get", "ready"])
     ap.add_argument("file")
     ap.add_argument("--episode")
     ap.add_argument("--planning-file")
@@ -141,6 +142,7 @@ def main(argv=None):
     ap.add_argument("--branch")
     ap.add_argument("--pr")
     ap.add_argument("--field")
+    ap.add_argument("--value", choices=["yes", "no"])
     a = ap.parse_args(argv)
 
     if a.cmd == "init":
@@ -187,6 +189,10 @@ def main(argv=None):
             finish(st, a.stage)
         elif a.cmd == "unblock":
             unblock(st, a.stage)
+        elif a.cmd == "ready":
+            if not a.value:
+                ap.error("ready cần --value yes|no")
+            stage(st, a.stage)["ready_for_next"] = {"ok": a.value == "yes", "note": (a.message or "")[:300], "at": now()}
     except (PermissionError, ValueError) as e:
         print(f"x  {e}", file=sys.stderr)
         return EXIT_BLOCKED if isinstance(e, PermissionError) else 2
