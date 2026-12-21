@@ -1,34 +1,39 @@
-# Báo cáo giai đoạn 2: bước render-prep (RESULT kind=ok turns=1 cost_usd=3.7178599 secs=440)
+# Báo cáo giai đoạn 2: bước render-prep (RESULT kind=ok turns=53 cost_usd=0.5686889 secs=5469)
 
-Cả ba chương PS-06 đã chuẩn bị xong. Mình chưa render đoạn nào, chưa chạy `--all` hay `--concat`, chưa đụng cột Status và chưa commit. Mình chưa tự xem lại contact sheet của cả ba chương. Phần xem still và sửa lỗi nhìn thấy do ba fork làm, mỗi fork một chương.
+Đã dựng xong cả 3 chương PS-06 và ghép thành `video.mp4`, đạt kiểm tra. Chỉ có độ dài là chưa thật khớp: mỗi video dài hơn giọng 0,79–0,80 s, đúng phần giữ khung cuối `TAIL`.
 
-**Đã làm**
-- **Bước 1:** `retime.py` chạy cho cả ba chương, không câu nào đổi thời lượng. Tổng thời lượng lệch tối đa 0,01 s so với `voice.mp3`: chương 01 là 243,56 s, chương 02 là 167,94 s, chương 03 là 208,43 s. Giọng từng câu đã được căn ở giai đoạn trước, nên mình không chạy lại `apply_alignment.py`. Không câu nào đổi lời so với plan.
-- **Bước 2:** đã viết và chạy `doodles.py` cho cả ba chương. Chương 01 có 10 nhóm mực (32 nét), chương 02 có 8 nhóm (33 nét), chương 03 có 9 nhóm (28 nét).
-- **Bước 3:** đã đặt `box` cho 83/83 mark (30, 21 và 32 theo từng chương). Mọi ảnh `lands` đều có `refs`. Ảnh minh hoạ có `w`.
-- **Bước 4:** đã xuất still cho mọi đoạn (6, 4 và 5 đoạn) và xem contact sheet. Đã sửa các lỗi nhìn thấy: vòng đè dòng dưới, gạch chân xuyên chữ, vòng lệch.
-- **Sửa trong plan:**
-  - Chương 02, câu 02-21: ảnh e64 hạ lần hai nên đổi thành `e64@2`.
-  - Hai mark `link` ở chương 03 (03-20, 03-26) đổi thành `circle`, vì `page.html` không có nét `link`.
-  - Hai mark trên ảnh dải mỏng ở chương 03 (03-25, 03-34) đổi từ `circle` thành `underline`, vì vòng che mất chữ. `plan.md` chương 03 đã sửa cùng chỗ.
-  - Chương 02 còn mark `link` ở 02-15, hiện vẽ thành vòng đỏ quanh [80–90] % trên e10, không có mũi tên tới e16.
-- **Ghi chép:** đã thêm vào `decision-log.md` và `gaps.md`.
+**File và độ dài** (trong `working-space/episodes/scenario/PS-06/script/`)
 
-**Nét mực còn ước lượng bằng mắt**
-- Cả 83 `box` đều là ước lượng theo ảnh, đã chỉnh theo still. Mình chưa duyệt lại hết sau lần chỉnh cuối.
-- Chương 01: chưa xem lại kỹ e09, e19, e45, e46, e67, e68, e69. Ở 01-29 (e46) vòng vẫn lấn sang chữ "Form" (còn lỗi).
-- Chương 02: chưa chắc nhất e18 «genehmigt» và ba số trên e20. Lần chỉnh e17 và e20 cuối chưa xem lại lúc vẽ xong.
-- Chương 03: chưa xem kỹ ở mọi thời điểm vòng trên e02 (03-20), e06 và e16. Hai chỗ gạch chân nhiều hộp là e20 (03-28, 3 hộp) và e71 (03-33, 3 hộp).
+| Chương | Video | Độ dài | Giọng + 0,8 s | Đoạn |
+|---|---|---|---|---|
+| 1 | `section_01/video.mp4` | 245,03 s | 245,04 s | 6 |
+| 2 | `section_02/video.mp4` | 172,33 s | 172,33 s | 4 |
+| 3 | `section_03/video.mp4` | 210,20 s | 210,20 s | 5 |
 
-**Ảnh có chữ nhỏ trên điện thoại** (giới hạn của ảnh nguồn, không phóng to)
-- Chương 01: e09, e19, e68, e69 (trang PDF COMCO); e23, e26, e45, e46 khi camera zoom ra. Ở 01-38..40, e26@2 và e33@2 nằm cạnh mực nên chữ nhỏ.
-- Chương 02: e16 (bảng thị phần: camera zoom vào cột 2019, hai vòng ETA và Sellita dính nhau), e10, e36, e31, e55, và e44@2 ở 02-27..29.
-- Chương 03: e22, e15, e11 nhỏ nhất, rồi e06, e07, e70, e75, e12, e71, e47, e14, e48.
+- Các đoạn lẻ nằm ở `video-parts/seg_NN.mp4` trong từng chương.
+- Cả ba video đo được −14,0 LUFS và có luồng âm thanh AAC.
+- Tôi chưa nghe thử tiếng sột soạt của bút và giấy, vì môi trường này không phát được âm thanh. Mức đó vẫn theo hằng `SFX_LEVEL` đã chốt.
+- Tôi xem khung cuối của cả ba chương và khung ở giây 2 của chương 1: mọi nét mực đã vẽ xong. Khung cuối chương 2 và 3 còn đủ chữ và hình.
+
+**Các chỉ dẫn của chủ kênh**
+- **Thêm nét vẽ tay (cả 3 chương):** `doodles.py` có thêm nhà máy, bánh răng, người, tài liệu, trục thời gian, cái cân, kính lúp, đồng hồ, dấu hỏi. Chương 1 có 10 nhóm, chương 2 có 8, chương 3 có 9. Lần chạy này tôi chỉ chạy lại và dựng, không sửa thêm nét nào.
+- **Chương 1, 0:00–0:04:** giấy không còn trắng. Nhà máy vẽ từ giây 0,2, rồi bánh răng ở 1,4 s và dấu hỏi đỏ ở 2,5 s. Tôi đã xem khung giây 1 và giây 2 để chắc có hình.
+- **Chương 2, 1:06–1:12:** không còn khoanh tròn trên bảng. Khung giây 66 có gạch chân đúng dòng "30–90 % … Drittkunden" ở trên, khung giây 70 chỉ tô nhẹ ô 2019 và các số vẫn đọc được. Trong 3 chương chỉ còn một `circle` ở câu 01-3 (chữ ETA cam trên mặt tiền, ít chữ). Đoạn nhật ký trước đó của lần này đã ghi nó.
+- Tôi đã ghi vào `decision-log.md` việc làm theo chỉ dẫn và kết quả kiểm.
+
+**Còn ước lượng bằng mắt (`box`)**
+- Chương 1 có 30 box, chương 2 có 21, chương 3 có 32. Lần này tôi chưa kiểm lại từng box.
+- Riêng 01-29 (e46) vòng đỏ còn lấn sang chữ "Form".
+- Nếu chủ kênh thấy box nào lệch thì báo chương và câu để tôi chỉnh.
+
+**Chữ nhỏ trên điện thoại:** e09, e19, e68, e69 ở chương 1 (giới hạn của ảnh gốc). Chữ trích văn bản tiếng Đức ở chương 2 và 3 cũng nhỏ.
 
 **Còn thiếu**
-- `gloss` chưa được vẽ ở cả ba chương, chủ kênh quyết định có hiện hay không.
-- Chương 01, câu 01-20 (thoả thuận riêng 2013): chưa có ảnh, chỉ có chữ viết tay. Khoảng trống này đã có sẵn trong `gaps.md`.
-- Chương 02: thiếu mũi tên e10 → e16 ở 02-15, thiếu ảnh gốc cho câu chuyển 02-10. e63 và e64 chỉ là ảnh minh hoạ, không đọc được chữ trong ảnh.
-- Chương 03: 03-1, 03-27, 03-30 chỉ có mực, chưa có ảnh nền.
-- Nhãn "chụp 2021"/"chụp 2020" và "minh hoạ" do `page.html` dán lên góc ảnh minh hoạ ở chương 03. Mình chưa kiểm xem có trái R6.1.9 không.
-- Chưa kiểm khung cuối từng chương (nét mực cuối đã vẽ xong chưa). Việc này chỉ làm được sau khi render. Ở chương 02, khung cuối đoạn 4 có đủ hai dòng mực, nhưng đó là still chứ chưa phải frame của video đã render.
+- `gloss` (nghĩa tiếng Việt của chữ nước ngoài) không được vẽ, chờ chủ kênh quyết định.
+- Chưa có ảnh thật cho 03-1, 03-27, 03-30 (chỉ có nét mực). Muốn thêm ảnh thì cần tác vụ evidence riêng, có nguồn và giấy phép.
+- Thiếu hình ngoặc ngang để gộp ba chữ ở 03-30. Cái cân ở 01-40 bỏ vì nhóm chữ đó đã chật.
+- Mũi tên nối ở 02-15 chưa vẽ được vì `page.html` không hỗ trợ `link`. Câu này chỉ còn vòng đỏ trên e10.
+
+**Chữ đổi so với kế hoạch:** không có câu nào đổi lời. Giờ từng câu đã khớp giọng mới từ bước kế hoạch trước.
+
+**Trạng thái tập:** PS-06 đã là `🎬 đang dựng` nên tôi giữ nguyên. Tôi không commit; thư mục `video-parts/` và các `video.mp4` đều lớn, cần chủ kênh đồng ý trước khi commit.

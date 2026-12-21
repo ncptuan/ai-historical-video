@@ -357,3 +357,7 @@ Chỉ dẫn của chủ kênh (ưu tiên hơn khuyến nghị của agent): (1) 
 | 02-3: chữ "Swatch → ETA" dùng ký tự `→` mà font viết tay không có | (a) giữ; (b) đổi thành "Swatch, bộ máy ETA" | (b) | Bẫy glyph trong skill; nghĩa không đổi |
 | 01-40 cái cân (plan `draw`) và 03-30 ngoặc gộp | (a) nhét vào; (b) bỏ, báo | (b) | Nhóm 01-38..40 chật chữ, cái cân sẽ đè chữ; `brace` thư viện là ngoặc dọc, không gộp được ba chữ nằm ngang: `thiếu hình` ngoặc ngang |
 | Nét thêm mới có thể kết thúc sau giọng + TAIL | kiểm | đã kiểm nét cuối mỗi chương (xem báo cáo) | Luật chương không kết thúc khi mực còn vẽ |
+
+### Kết quả dựng (channel-video-render, chạy lại 2026-12-21)
+
+Làm theo chỉ dẫn chủ kênh ở mục "Dựng video, theo ý kiến chủ kênh về video" phía trên; không có quyết định mới. Đã chạy lại `doodles.py` cả 3 chương rồi dựng lại toàn bộ đoạn và ghép. Kiểm: độ dài video = voice.mp3 + 0,8 s (ch1 245,03 / 244,24; ch2 172,33 / 171,53; ch3 210,20 / 209,40), −14,0 LUFS, có luồng AAC, khung cuối mỗi chương nét đã vẽ xong. Ch1 giây 2: nhà máy + bánh răng đã vẽ (không còn giấy trắng). Ch2 1:06–1:12: gạch chân + tô nhẹ ô 2019, không còn khoanh tròn.

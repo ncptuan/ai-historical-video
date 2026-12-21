@@ -20,11 +20,11 @@
    {
     "w": "ai",
     "start": 0.6,
-    "end": 0.8
+    "end": 0.82
    },
    {
     "w": "thắng,",
-    "start": 0.8,
+    "start": 0.82,
     "end": 1.1
    },
    {
@@ -95,21 +95,21 @@
    {
     "w": "công",
     "start": 3.72,
-    "end": 3.82
+    "end": 3.8
    },
    {
     "w": "cơ",
-    "start": 3.82,
-    "end": 4.08
+    "start": 3.8,
+    "end": 4.06
    },
    {
     "w": "duyệt",
-    "start": 4.08,
-    "end": 4.32
+    "start": 4.06,
+    "end": 4.3
    },
    {
     "w": "thỏa",
-    "start": 4.32,
+    "start": 4.3,
     "end": 4.54
    },
    {
@@ -130,11 +130,11 @@
    {
     "w": "quét",
     "start": 5.48,
-    "end": 5.78
+    "end": 5.76
    },
    {
     "w": "thương",
-    "start": 5.78,
+    "start": 5.76,
     "end": 6.04
    },
    {
@@ -265,11 +265,11 @@
    {
     "w": "cơ",
     "start": 4.88,
-    "end": 5.14
+    "end": 5.12
    },
    {
     "w": "quan",
-    "start": 5.14,
+    "start": 5.12,
     "end": 5.32
    },
    {
@@ -519,7 +519,7 @@
    },
    {
     "w": "rồi",
-    "start": 9.3,
+    "start": 9.24,
     "end": 9.54
    },
    {
@@ -565,7 +565,7 @@
    {
     "w": "vụ.",
     "start": 2.62,
-    "end": 2.84
+    "end": 2.82
    }
   ]
  },
@@ -690,7 +690,7 @@
   ]
  },
  "s_009.mp3": {
-  "text": "Theo báo Squid Info, còn có chủ điện cho hãng nhỏ lâm cảnh khó khăn tục đụ.",
+  "text": "Theo báo SweetInfo, còn có chủ điện cho hãng nhỏ lâm cảnh khó khăn tục đụ.",
   "words": [
    {
     "w": "Theo",
@@ -703,23 +703,18 @@
     "end": 0.5
    },
    {
-    "w": "Squid",
+    "w": "SweetInfo,",
     "start": 0.5,
-    "end": 0.82
-   },
-   {
-    "w": "Info,",
-    "start": 0.82,
-    "end": 1.34
+    "end": 1.3
    },
    {
     "w": "còn",
     "start": 1.58,
-    "end": 1.78
+    "end": 1.76
    },
    {
     "w": "có",
-    "start": 1.78,
+    "start": 1.76,
     "end": 1.94
    },
    {
@@ -760,11 +755,11 @@
    {
     "w": "khó",
     "start": 3.7,
-    "end": 3.98
+    "end": 3.96
    },
    {
     "w": "khăn",
-    "start": 3.98,
+    "start": 3.96,
     "end": 4.24
    },
    {
@@ -790,11 +785,11 @@
    {
     "w": "lúc",
     "start": 0.18,
-    "end": 0.42
+    "end": 0.4
    },
    {
     "w": "Eta",
-    "start": 0.42,
+    "start": 0.4,
     "end": 0.82
    },
    {
@@ -810,7 +805,7 @@
    {
     "w": "dần,",
     "start": 1.24,
-    "end": 1.54
+    "end": 1.52
    },
    {
     "w": "vị",
@@ -865,7 +860,7 @@
   ]
  },
  "s_011.mp3": {
-  "text": "Theo số công cô công bố, năm 2010, ETA chiếm khoảng 8 đến 9 phần 10 số bộ máy cơ bán cho bên thứ 3.",
+  "text": "Theo số công cô công bố, năm 2010, ETA chiếm khoảng 8 đến 9 phần 10 số bộ máy cơ bán cho bên thứ ba.",
   "words": [
    {
     "w": "Theo",
@@ -988,7 +983,7 @@
     "end": 7.64
    },
    {
-    "w": "3.",
+    "w": "ba.",
     "start": 7.64,
     "end": 7.84
    }
@@ -1085,16 +1080,16 @@
    {
     "w": "2",
     "start": 1.78,
-    "end": 2.12
+    "end": 2.1
    },
    {
     "w": "phần",
-    "start": 2.12,
-    "end": 2.36
+    "start": 2.1,
+    "end": 2.34
    },
    {
     "w": "10",
-    "start": 2.36,
+    "start": 2.34,
     "end": 2.56
    },
    {
@@ -1210,11 +1205,11 @@
    {
     "w": "Theo",
     "start": 0.0,
-    "end": 0.16
+    "end": 0.18
    },
    {
     "w": "mình,",
-    "start": 0.16,
+    "start": 0.18,
     "end": 0.46
    },
    {
@@ -1265,16 +1260,16 @@
    {
     "w": "dụng,",
     "start": 3.16,
-    "end": 3.5
+    "end": 3.52
    },
    {
     "w": "eta",
-    "start": 3.7,
-    "end": 3.98
+    "start": 3.68,
+    "end": 3.96
    },
    {
     "w": "giao",
-    "start": 3.98,
+    "start": 3.96,
     "end": 4.32
    },
    {
@@ -1325,11 +1320,11 @@
    {
     "w": "phụ",
     "start": 7.12,
-    "end": 7.32
+    "end": 7.3
    },
    {
     "w": "thuộc",
-    "start": 7.32,
+    "start": 7.3,
     "end": 7.56
    },
    {
@@ -1409,7 +1404,7 @@
    },
    {
     "w": "không",
-    "start": 3.18,
+    "start": 3.16,
     "end": 3.36
    },
    {
@@ -1535,11 +1530,11 @@
    {
     "w": "hạn",
     "start": 4.04,
-    "end": 4.26
+    "end": 4.28
    },
    {
     "w": "mức",
-    "start": 4.26,
+    "start": 4.28,
     "end": 4.54
    },
    {
@@ -1570,7 +1565,7 @@
   ]
  },
  "s_018.mp3": {
-  "text": "Ngày 24 tháng 10 năm 2016, Công Cô từ chối Dư Quách Viện Lý Do Nhu Cầu Thế Giới Yếu.",
+  "text": "Ngày 24 tháng 10 năm 2016, Công Cô từ chối Du Quách Viện Lý Do Nhu Cầu Thế Giới Yếu.",
   "words": [
    {
     "w": "Ngày",
@@ -1623,13 +1618,13 @@
     "end": 4.84
    },
    {
-    "w": "Dư",
+    "w": "Du",
     "start": 4.84,
-    "end": 5.34
+    "end": 5.28
    },
    {
     "w": "Quách",
-    "start": 5.34,
+    "start": 5.28,
     "end": 5.54
    },
    {
@@ -1640,11 +1635,11 @@
    {
     "w": "Lý",
     "start": 5.84,
-    "end": 6.04
+    "end": 6.06
    },
    {
     "w": "Do",
-    "start": 6.04,
+    "start": 6.06,
     "end": 6.22
    },
    {
@@ -1675,7 +1670,7 @@
   ]
  },
  "s_019.mp3": {
-  "text": "Theo báo, lý do của công cô là sở lúc này sẽ đe dọa dự án của đối thủ.",
+  "text": "Theo báo, lý do của cầm cô là sở lúc này sẽ đe dọa dự án của đối thủ.",
   "words": [
    {
     "w": "Theo",
@@ -1685,7 +1680,7 @@
    {
     "w": "báo,",
     "start": 0.14,
-    "end": 0.48
+    "end": 0.46
    },
    {
     "w": "lý",
@@ -1703,28 +1698,28 @@
     "end": 1.42
    },
    {
-    "w": "công",
+    "w": "cầm",
     "start": 1.42,
-    "end": 1.62
+    "end": 1.7
    },
    {
     "w": "cô",
-    "start": 1.62,
-    "end": 1.9
+    "start": 1.7,
+    "end": 1.88
    },
    {
     "w": "là",
-    "start": 1.9,
+    "start": 1.88,
     "end": 2.1
    },
    {
     "w": "sở",
     "start": 2.1,
-    "end": 2.32
+    "end": 2.3
    },
    {
     "w": "lúc",
-    "start": 2.32,
+    "start": 2.3,
     "end": 2.6
    },
    {
@@ -1755,16 +1750,16 @@
    {
     "w": "án",
     "start": 4.0,
-    "end": 4.28
+    "end": 4.26
    },
    {
     "w": "của",
-    "start": 4.28,
-    "end": 4.48
+    "start": 4.26,
+    "end": 4.46
    },
    {
     "w": "đối",
-    "start": 4.48,
+    "start": 4.46,
     "end": 4.7
    },
    {
@@ -1775,7 +1770,7 @@
   ]
  },
  "s_020.mp3": {
-  "text": "Theo lời quét, khách như Celita và Tiêu Đo đặt cho năm sau ít hơn năm nay 700.000 bộ máy.",
+  "text": "Theo lời Quách, khách như Celita và Tiêu Đo đặt cho năm sau ít hơn năm nay 700.000 bộ máy.",
   "words": [
    {
     "w": "Theo",
@@ -1788,7 +1783,7 @@
     "end": 0.42
    },
    {
-    "w": "quét,",
+    "w": "Quách,",
     "start": 0.42,
     "end": 0.74
    },
@@ -1820,11 +1815,11 @@
    {
     "w": "Đo",
     "start": 2.46,
-    "end": 2.64
+    "end": 2.66
    },
    {
     "w": "đặt",
-    "start": 2.64,
+    "start": 2.66,
     "end": 2.9
    },
    {
@@ -1885,7 +1880,7 @@
   ]
  },
  "s_021.mp3": {
-  "text": "Khánh đặt ít đi thì eta ít đơn hơn, mà dây truyền thì vẫn phải giữ sẵn.",
+  "text": "Khánh đặt ít đi thì eta ít đơn hơn, mà dây chuyền thì vẫn phải giữ sẵn.",
   "words": [
    {
     "w": "Khánh",
@@ -1934,7 +1929,7 @@
    },
    {
     "w": "mà",
-    "start": 2.5,
+    "start": 2.64,
     "end": 2.74
    },
    {
@@ -1943,13 +1938,13 @@
     "end": 3.02
    },
    {
-    "w": "truyền",
+    "w": "chuyền",
     "start": 3.02,
-    "end": 3.32
+    "end": 3.3
    },
    {
     "w": "thì",
-    "start": 3.32,
+    "start": 3.3,
     "end": 3.48
    },
    {
@@ -2005,16 +2000,16 @@
    {
     "w": "phải",
     "start": 1.34,
-    "end": 1.58
+    "end": 1.56
    },
    {
     "w": "tăng",
-    "start": 1.58,
-    "end": 1.86
+    "start": 1.56,
+    "end": 1.88
    },
    {
     "w": "giá",
-    "start": 1.86,
+    "start": 1.88,
     "end": 2.12
    },
    {
@@ -2070,16 +2065,16 @@
   ]
  },
  "s_023.mp3": {
-  "text": "Vậy câm cô từ chói rửa như thế đúng hay sai?",
+  "text": "Vậy cơm cô từ chói rửa như thế đúng hay sai?",
   "words": [
    {
     "w": "Vậy",
     "start": 0.0,
-    "end": 0.26
+    "end": 0.28
    },
    {
-    "w": "câm",
-    "start": 0.26,
+    "w": "cơm",
+    "start": 0.28,
     "end": 0.56
    },
    {
@@ -2365,7 +2360,7 @@
    {
     "w": "2013,",
     "start": 3.94,
-    "end": 4.98
+    "end": 4.9
    },
    {
     "w": "giữ",
@@ -2405,7 +2400,7 @@
   ]
  },
  "s_027.mp3": {
-  "text": "Nhưng mình cũng thấy phần của sưu ách.",
+  "text": "Nhưng mình cũng thấy phần của sưu quát.",
   "words": [
    {
     "w": "Nhưng",
@@ -2415,11 +2410,11 @@
    {
     "w": "mình",
     "start": 0.2,
-    "end": 0.38
+    "end": 0.4
    },
    {
     "w": "cũng",
-    "start": 0.38,
+    "start": 0.4,
     "end": 0.62
    },
    {
@@ -2443,7 +2438,7 @@
     "end": 1.82
    },
    {
-    "w": "ách.",
+    "w": "quát.",
     "start": 1.82,
     "end": 1.92
    }
@@ -2479,7 +2474,7 @@
    },
    {
     "w": "dây",
-    "start": 1.38,
+    "start": 1.4,
     "end": 1.56
    },
    {
@@ -2600,11 +2595,11 @@
    {
     "w": "đo",
     "start": 3.26,
-    "end": 3.52
+    "end": 3.54
    },
    {
     "w": "được",
-    "start": 3.52,
+    "start": 3.54,
     "end": 3.76
    },
    {
@@ -2680,7 +2675,7 @@
   ]
  },
  "s_031.mp3": {
-  "text": "Khi đó, quét có được ngừng bán thật không và cuộc chơi sẽ ra sao?",
+  "text": "Khi đó, web có được ngừng bán thật không? Và cuộc chơi sẽ ra sao?",
   "words": [
    {
     "w": "Khi",
@@ -2693,13 +2688,13 @@
     "end": 0.52
    },
    {
-    "w": "quét",
+    "w": "web",
     "start": 0.8,
-    "end": 1.0
+    "end": 0.98
    },
    {
     "w": "có",
-    "start": 1.0,
+    "start": 0.98,
     "end": 1.2
    },
    {
@@ -2723,18 +2718,18 @@
     "end": 2.14
    },
    {
-    "w": "không",
+    "w": "không?",
     "start": 2.14,
     "end": 2.4
    },
    {
-    "w": "và",
-    "start": 2.4,
-    "end": 2.86
+    "w": "Và",
+    "start": 2.56,
+    "end": 2.88
    },
    {
     "w": "cuộc",
-    "start": 2.86,
+    "start": 2.88,
     "end": 3.1
    },
    {
