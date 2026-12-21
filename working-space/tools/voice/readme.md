@@ -112,7 +112,7 @@ Chạy từ thư mục gốc của repo:
 
 ```bash
 python3 working-space/tools/voice/vbee_tts.py "Xin chào, đây là giọng Vbee." \
-  --mode async --voice 477828f933db4cb8875404730b3ca987_vc --out /tmp/t.mp3
+  --mode async --voice s_hochiminh_female_vyquangcao_advertise_vc --out /tmp/t.mp3
 open /tmp/t.mp3
 ```
 
@@ -122,7 +122,7 @@ open /tmp/t.mp3
 python3 working-space/tools/voice/render_voice.py \
   working-space/episodes/scenario/PS-XX/script/section_XX/script.vi.txt \
   --engine vbee --vbee-mode async \
-  --vbee-voice 477828f933db4cb8875404730b3ca987_vc \
+  --vbee-voice s_hochiminh_female_vyquangcao_advertise_vc \
   --speed 0.75 --pause 0.4 \
   --out working-space/episodes/scenario/PS-XX/script/section_XX/voice.mp3
 ```
