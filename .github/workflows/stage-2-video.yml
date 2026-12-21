@@ -1,7 +1,15 @@
 # Giai đoạn 2 (video): giọng Vbee, căn từ, kế hoạch dựng, review kế hoạch, chuẩn bị render, render, mở PR.
 # TỰ CHẠY khi PR giai đoạn 1 (nhánh ps-NN/stage-1-script) được merge vào main (merge = duyệt kịch bản).
 # CHẠY TAY: Actions > stage-2-video > Run workflow, điền episode_id (tập đã merge giai đoạn 1).
-# Tốn credit Vbee, token Claude (gói Pro) và nhiều giờ runner (render Linux chậm hơn Mac khoảng 8,8 lần).
+# Tốn credit Vbee, token Claude (gói Pro) và giờ runner (render Linux chậm hơn Mac khoảng 8,8 lần).
+#
+# Các job (chương chạy song song để rút thời gian):
+#   prep    chốt giai đoạn 1, preflight, lấy danh sách chương
+#   audio   mỗi chương một job: giọng Vbee + căn từ                      (song song)
+#   claude  một job: plan, plan-review, render-prep (cần mọi chương)
+#   render  mỗi chương một job: render video                             (song song)
+#   finish  kiểm đủ video trên R2, mở PR
+#   dry     chạy thử PS-99, tất cả trong một job, không gọi Vbee/Claude/render
 name: stage-2-video
 
 on:
@@ -25,10 +33,10 @@ on:
         description: "Làm lại bước đã xong, cách nhau dấu phẩy. Các bước: voice, align, plan, plan-review, render-prep, render"
         default: ""
       mark_done:
-        description: "Đánh dấu bước ĐÃ XONG mà không chạy lại (kết quả đã nằm trên nhánh). Các bước: voice, align, plan, plan-review, render-prep, render"
+        description: "Đánh dấu bước ĐÃ XONG mà không chạy lại (kết quả đã nằm trên nhánh). Các bước: plan, plan-review, render-prep"
         default: ""
       stop_after:
-        description: "Dừng sau bước này rồi mở PR một phần; để trống = chạy đủ. Thứ tự: voice, align, plan, plan-review, render-prep, render"
+        description: "Dừng sau bước này; để trống = chạy đủ. Thứ tự: voice, align (dừng sau job giọng, không mở PR), plan, plan-review, render-prep (mở PR một phần), render"
         default: ""
       owner_note:
         description: "Chỉ dẫn của chủ kênh cho các bước Claude lần này"
@@ -46,24 +54,28 @@ concurrency:
   group: stage-2-${{ github.event.pull_request.head.ref || inputs.episode_id || 'manual' }}
   cancel-in-progress: false
 
+env:
+  DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+  MERGED: ${{ github.event_name == 'pull_request' && '1' || '0' }}
+
 jobs:
-  stage2:
+  prep:
     # Sự kiện PR: chỉ khi đã merge và là nhánh giai đoạn 1 thật (ps-NN/stage-1-script, không phải dryrun-)
     if: >-
       github.event_name == 'workflow_dispatch' ||
       (github.event.pull_request.merged == true && endsWith(github.event.pull_request.head.ref, '/stage-1-script') && !startsWith(github.event.pull_request.head.ref, 'dryrun-'))
     runs-on: ubuntu-latest
-    timeout-minutes: 350
-    env:
-      DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
-      MERGED: ${{ github.event_name == 'pull_request' && '1' || '0' }}
+    timeout-minutes: 30
+    outputs:
+      id: ${{ steps.ep.outputs.id }}
+      sections: ${{ steps.ep.outputs.sections }}
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
           fetch-depth: 1
 
-      - name: Xác định tập
+      - name: Xác định tập và danh sách chương
         id: ep
         env:
           HEAD_REF: ${{ github.event.pull_request.head.ref }}
@@ -72,30 +84,19 @@ jobs:
           if [ "$MERGED" = 1 ]; then ID=$(printf '%s' "${HEAD_REF%%/*}" | tr 'a-z' 'A-Z'); else ID="$INPUT_ID"; fi
           if [ "$DRY_RUN" = 1 ]; then ID=PS-99; fi
           printf '%s' "$ID" | grep -Eq '^[A-Z]+-[0-9]+$' || { echo "episode_id không hợp lệ: '$ID' (ví dụ PS-06)"; exit 1; }
+          secs="[]"
+          if [ "$DRY_RUN" != 1 ]; then
+            secs=$(ls -d "working-space/episodes/scenario/$ID/script/section_"* 2>/dev/null | sed 's/.*section_//' | python3 -c 'import json,sys;print(json.dumps([l.strip() for l in sys.stdin if l.strip()]))')
+            [ "$secs" != "[]" ] || { echo "main chưa có chương nào của $ID (PR giai đoạn 1 đã merge chưa?)"; exit 1; }
+          fi
           echo "id=$ID" >> "$GITHUB_OUTPUT"
-          echo "Tập: $ID (merge=$MERGED, dry=$DRY_RUN)" | tee -a "$GITHUB_STEP_SUMMARY"
+          echo "sections=$secs" >> "$GITHUB_OUTPUT"
+          echo "Tập: $ID, chương: $secs (merge=$MERGED, dry=$DRY_RUN)" | tee -a "$GITHUB_STEP_SUMMARY"
 
-      - uses: actions/setup-python@v5
+      - uses: ./.github/actions/setup-stage2
         with:
-          python-version: "3.12"
-
-      - uses: actions/setup-node@v4
-        with:
-          node-version: "20"
-
-      - name: Cài ffmpeg, rclone, faster-whisper, lemo-opuscar
-        if: ${{ !inputs.dry_run }}
-        run: sh working-space/tools/ci/setup-env.sh system lemo align rclone
-      - name: Cài rclone (chạy thử)
-        if: ${{ inputs.dry_run }}
-        run: sh working-space/tools/ci/setup-env.sh system rclone
-
-      - name: Cài uv
-        uses: astral-sh/setup-uv@v5
-
-      - name: Cài Claude Code
-        if: ${{ !inputs.dry_run }}
-        run: npm install -g @anthropic-ai/claude-code
+          parts: "system rclone"
+          claude: ${{ inputs.dry_run && 'false' || 'true' }}
 
       - name: Chốt giai đoạn 1 (PR kịch bản đã merge)
         env:
@@ -121,35 +122,173 @@ jobs:
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
           R2_BUCKET: ${{ secrets.R2_BUCKET }}
         run: |
-          # Chạy thử: preflight giai đoạn 2 vẫn kiểm Vbee thật (10 ký tự). Chấp nhận, vì nó là điều kiện bắt buộc của giai đoạn 2.
           set +e
           bash working-space/tools/auto/preflight.sh 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
           exit "${PIPESTATUS[0]}"
 
-      - name: Giai đoạn 2
+  # ---- Chạy thử: một job, các bước ghi file giả
+  dry:
+    needs: prep
+    if: ${{ inputs.dry_run }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: ./.github/actions/setup-stage2
+        with:
+          parts: "system rclone"
+      - name: Giai đoạn 2 (chạy thử)
         env:
-          EPISODE_ID: ${{ steps.ep.outputs.id }}
+          EPISODE_ID: ${{ needs.prep.outputs.id }}
           STOP_AFTER: ${{ inputs.stop_after }}
-          OWNER_NOTE: ${{ inputs.owner_note }}
           REDO_STEPS: ${{ inputs.redo_step }}
           MARK_DONE: ${{ inputs.mark_done }}
-          FORCE: ${{ inputs.force && '1' || '0' }}
           GH_TOKEN: ${{ github.token }}
           AUTO_WORKFLOW: "1"
-          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          VBEE_TOKEN: ${{ secrets.VBEE_TOKEN }}
-          VBEE_APP_ID: ${{ secrets.VBEE_APP_ID }}
           R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
           R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
           R2_BUCKET: ${{ secrets.R2_BUCKET }}
         run: bash working-space/tools/auto/stage2.sh
 
-      - name: Tải giọng và video để nghe/xem (giữ 7 ngày)
-        if: ${{ always() && !inputs.dry_run }}
+  # ---- Giọng và căn từ, mỗi chương một job
+  audio:
+    needs: prep
+    if: ${{ !inputs.dry_run }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        section: ${{ fromJSON(needs.prep.outputs.sections) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: ./.github/actions/setup-stage2
+        with:
+          parts: "system align rclone"
+      - name: Giọng Vbee và căn từ, chương ${{ matrix.section }}
+        env:
+          SECTION: ${{ matrix.section }}
+          SKIP_ALIGN: ${{ inputs.stop_after == 'voice' && '1' || '0' }}
+          FORCE_ALIGN: ${{ (contains(inputs.redo_step, 'align') || contains(inputs.redo_step, 'voice')) && '1' || '0' }}
+          VBEE_TOKEN: ${{ secrets.VBEE_TOKEN }}
+          VBEE_APP_ID: ${{ secrets.VBEE_APP_ID }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: bash working-space/tools/auto/s2_tools.sh audio "${{ needs.prep.outputs.id }}" 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"; exit "${PIPESTATUS[0]}"
+      - name: Giọng để nghe (giữ 7 ngày)
+        if: ${{ always() }}
         uses: actions/upload-artifact@v4
         with:
-          name: review-media-${{ steps.ep.outputs.id }}
+          name: voice-ch${{ matrix.section }}
           path: ${{ runner.temp }}/review-media
           retention-days: 7
           if-no-files-found: ignore
+
+  # ---- Claude: kế hoạch dựng, review, chuẩn bị render (một job cho mọi chương)
+  claude:
+    needs: [prep, audio]
+    if: ${{ !inputs.dry_run && inputs.stop_after != 'voice' && inputs.stop_after != 'align' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: ./.github/actions/setup-stage2
+        with:
+          parts: "system lemo align rclone"
+          claude: "true"
+      - name: Kế hoạch dựng (Claude)
+        env:
+          PHASE: claude
+          EPISODE_ID: ${{ needs.prep.outputs.id }}
+          STOP_AFTER: ${{ inputs.stop_after }}
+          OWNER_NOTE: ${{ inputs.owner_note }}
+          REDO_STEPS: ${{ inputs.redo_step }}
+          MARK_DONE: ${{ inputs.mark_done }}
+          GH_TOKEN: ${{ github.token }}
+          AUTO_WORKFLOW: "1"
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: bash working-space/tools/auto/stage2.sh
+
+  # ---- Render, mỗi chương một job
+  render:
+    needs: [prep, claude]
+    if: ${{ !inputs.dry_run && (inputs.stop_after == '' || inputs.stop_after == 'render') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        section: ${{ fromJSON(needs.prep.outputs.sections) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - name: Lấy kế hoạch dựng từ nhánh giai đoạn 2 (công cụ vẫn là bản main)
+        env:
+          ID: ${{ needs.prep.outputs.id }}
+        run: |
+          B="$(printf '%s' "$ID" | tr 'A-Z' 'a-z')/stage-2-video"
+          git fetch -q --depth 1 origin "$B"
+          git checkout FETCH_HEAD -- working-space/episodes working-space/channel_planning
+      - uses: ./.github/actions/setup-stage2
+        with:
+          parts: "system lemo rclone"
+      - name: Render chương ${{ matrix.section }}
+        env:
+          SECTION: ${{ matrix.section }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: bash working-space/tools/auto/s2_tools.sh render "${{ needs.prep.outputs.id }}" 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"; exit "${PIPESTATUS[0]}"
+      - name: Video để xem (giữ 7 ngày)
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-ch${{ matrix.section }}
+          path: ${{ runner.temp }}/review-media
+          retention-days: 7
+          if-no-files-found: ignore
+
+  # ---- Chốt và mở PR
+  finish:
+    needs: [prep, render]
+    if: ${{ !inputs.dry_run && (inputs.stop_after == '' || inputs.stop_after == 'render') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: ./.github/actions/setup-stage2
+        with:
+          parts: "system rclone"
+      - name: Mở PR giai đoạn 2
+        env:
+          PHASE: finish
+          EPISODE_ID: ${{ needs.prep.outputs.id }}
+          GH_TOKEN: ${{ github.token }}
+          AUTO_WORKFLOW: "1"
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: bash working-space/tools/auto/stage2.sh

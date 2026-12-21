@@ -1,0 +1,27 @@
+# Cài môi trường cho một job giai đoạn 2. Cần checkout repo trước (để đọc working-space/tools/ci/setup-env.sh).
+name: setup-stage2
+description: Python, Node, các phần của setup-env.sh, uv và (tuỳ chọn) Claude Code
+inputs:
+  parts:
+    description: "Các phần của setup-env.sh: system, lemo, align, rclone"
+    default: "system rclone"
+  claude:
+    description: "Cài Claude Code (true/false)"
+    default: "false"
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: "3.12"
+    - uses: actions/setup-node@v4
+      with:
+        node-version: "20"
+    - name: Cài công cụ (setup-env.sh)
+      shell: bash
+      run: sh working-space/tools/ci/setup-env.sh ${{ inputs.parts }}
+    - uses: astral-sh/setup-uv@v5
+    - name: Cài Claude Code
+      if: ${{ inputs.claude == 'true' }}
+      shell: bash
+      run: npm install -g @anthropic-ai/claude-code

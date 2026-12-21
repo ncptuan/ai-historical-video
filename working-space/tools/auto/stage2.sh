@@ -5,6 +5,7 @@
 # Biến môi trường:
 #   EPISODE_ID   tập cần chạy (bắt buộc, trừ DRY_RUN)
 #   DRY_RUN=1    tập giả PS-99, R2 _dryrun/PS-99/, các bước ghi file giả, không gọi Vbee/Claude/render
+#   PHASE        all (mặc định) | claude | finish, xem bên dưới
 #   MERGED=1     workflow được kích hoạt bởi việc merge PR giai đoạn 1
 #   FORCE=1      chạy dù cổng giai đoạn 1 báo chưa sẵn sàng
 #   REDO_STEPS   các bước làm lại (cách nhau dấu phẩy)      MARK_DONE   các bước đánh dấu đã xong
@@ -15,6 +16,10 @@ A=working-space/tools/auto
 DRY=${DRY_RUN:-0}
 RUN_ID=${RUN_ID:-${GITHUB_RUN_ID:-local}}
 STAGE=2
+# PHASE: all = mọi bước tuần tự trong một job (chạy giả, chạy tay trên máy); claude = chỉ plan, plan-review, render-prep (voice/align đã làm ở các job song song);
+#        finish = kiểm video đã có trên R2, chốt bước render, mở PR. Workflow thật dùng claude rồi finish.
+PHASE=${PHASE:-all}
+case "$PHASE" in all|claude|finish) ;; *) echo "PHASE phải là all, claude hoặc finish" >&2; exit 2 ;; esac
 summary() { echo "$*" | tee -a "${GITHUB_STEP_SUMMARY:-/dev/null}"; }
 die()     { summary "**Dừng:** $*"; exit 1; }
 MAIN_SHA=$(git rev-parse HEAD)
@@ -85,6 +90,23 @@ for m in $(printf '%s' "${MARK_DONE:-}" | tr ',' ' '); do
 done
 [ -n "${REDO_STEPS:-}${MARK_DONE:-}" ] && { python3 $A/status.py unblock "$ST" --stage $STAGE; python3 $A/status.py start "$ST" --stage $STAGE --branch "$BRANCH"; push_status; }
 
+# Các job song song (voice, align, render) ghi kết quả lên R2 và không đụng status.json; ở đây kiểm đủ rồi mới chốt bước.
+r2has() { sh working-space/tools/ci/r2.sh exists "$1"; }
+chapters_on_disk() { for d in working-space/episodes/scenario/$ID/script/section_*; do [ -d "$d" ] && printf '%s\n' "${d##*section_}"; done; }
+if [ "$PHASE" = claude ]; then
+  for n in $(chapters_on_disk); do
+    r2has "$ID/voice/ch$n/voice.mp3" || die "chương $n chưa có voice.mp3 trên R2 (job voice/align lỗi?)"
+    r2has "$ID/align/ch$n/words.json" || die "chương $n chưa có words.json trên R2 (job voice/align lỗi?)"
+    sh working-space/tools/ci/r2.sh get "$ID/align/ch$n/words.json" "working-space/episodes/scenario/$ID/script/section_$n/words.json" >/dev/null 2>&1 || die "không tải được words.json chương $n"
+  done
+  for k in voice align; do python3 $A/status.py step-done "$ST" --stage $STAGE --step "$k"; done
+  push_status
+elif [ "$PHASE" = finish ]; then
+  for n in $(chapters_on_disk); do r2has "$ID/video/ch$n/video.mp4" || die "chương $n chưa có video trên R2 (job render lỗi?)"; done
+  python3 $A/status.py step-done "$ST" --stage $STAGE --step render
+  push_status
+fi
+
 git config user.name  "github-actions[bot]"
 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 add_paths() { for p in "$@"; do [ -e "$p" ] && git add -- "$p"; done; return 0; }
@@ -114,7 +136,12 @@ upload_log() { [ -s "$LOG" ] && sh working-space/tools/ci/r2.sh put "$LOG" "$PRE
 trap upload_log EXIT
 ORIG_NOTE="${OWNER_NOTE:-}"
 PARTIAL=0
-for s in $steps; do
+case "$PHASE" in
+  claude) loop_steps="plan plan-review render-prep" ;;
+  finish) loop_steps="" ;;
+  *)      loop_steps="$steps" ;;
+esac
+for s in $loop_steps; do
   if python3 $A/status.py is-done "$ST" --stage $STAGE --step "$s"; then summary "- $s: đã xong từ trước, bỏ qua"
   else
     OUT="${RUNNER_TEMP:-/tmp}/step-$s.out"; echo "== $s ==" >> "$LOG"
@@ -148,8 +175,13 @@ for s in $steps; do
   if [ -n "${STOP_AFTER:-}" ] && [ "$s" = "$STOP_AFTER" ]; then PARTIAL=1; summary "- dừng sau bước $s theo yêu cầu (STOP_AFTER)"; break; fi
 done
 
+# Pha claude xong mà không dừng giữa chừng: chỉ lưu văn bản lên nhánh, các job render song song sẽ lấy từ đó; PR do pha finish mở.
+if [ "$PHASE" = claude ] && [ "$PARTIAL" != 1 ]; then
+  save_wip; summary "- đã lưu kế hoạch dựng lên nhánh \`$BRANCH\`, chờ các job render"; exit 0
+fi
+
 # Gom giọng và video để chủ kênh nghe/xem ngay (workflow tải lên Artifacts, giữ 7 ngày). Bản gốc nằm ở R2.
-if [ "$DRY" != 1 ]; then
+if [ "$DRY" != 1 ] && [ "$PHASE" = all ]; then
   M="${RUNNER_TEMP:-/tmp}/review-media"; rm -rf "$M"; mkdir -p "$M"
   for sec in working-space/episodes/scenario/$ID/script/section_*; do
     n=${sec##*section_}

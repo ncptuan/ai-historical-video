@@ -398,3 +398,14 @@ Yêu cầu của chủ kênh: ở chính workflow review phải có bước tự
 - Giai đoạn 3 (xuất bản) và bước `status.py finish` cho giai đoạn 2 sau khi merge PR video: chưa làm.
 
 **Chốt giọng (2026-12-21):** chủ kênh chọn `477828f933db4cb8875404730b3ca987_vc`, đã ghi vào `auto-workflow.config.json` mục `voice`. Tốc độ 0.75 và khoảng nghỉ 0.4 vẫn là số lấy từ readme, chưa được xác nhận.
+
+### 2026-12-21: chạy song song theo chương (sau lần chạy thật đầu: voice 14 phút, align 24 phút, plan 9,5 phút, plan-review 17 phút, render còn chạy; tổng gần 2 giờ)
+- **Nguyên nhân chậm:** runner 2 lõi chạy ba chương nối tiếp; align ~3 giây chạy / giây âm thanh; render Linux chậm hơn Mac 8,8 lần.
+- **Thiết kế mới** (`stage-2-video.yml`, các job): `prep` (chốt giai đoạn 1, preflight, lấy danh sách chương) → `audio` (mỗi chương một job: Vbee + căn từ, song song) → `claude` (một job: plan, plan-review, render-prep, cần đủ mọi chương) → `render` (mỗi chương một job, song song) → `finish` (kiểm đủ video trên R2, mở PR). Chạy thử (`dry_run`) vẫn một job `dry`.
+- **Truyền dữ liệu giữa job:** media qua R2 (`<ID>/voice/chNN/`, `<ID>/align/chNN/words.json` + `voice.sig`, `<ID>/video/chNN/video.mp4`); văn bản qua nhánh `<id>/stage-2-video` (pha claude đẩy lên, job render lấy về). Các job song song KHÔNG ghi `status.json` (tránh ghi đè lẫn nhau); pha claude và finish kiểm file trên R2 rồi mới chốt bước `voice`, `align`, `render`.
+- **Căn từ có chữ ký:** `voice.sig` = sha1 các câu mp3; giọng không đổi thì dùng lại `words.json` trên R2 (bỏ qua ~24 phút). `redo_step` có `align` hoặc `voice` thì bắt căn lại.
+- `stage2.sh` có biến `PHASE` (all | claude | finish); `s2_tools.sh` có `SECTION`, bước `audio`. Môi trường dùng chung: `.github/actions/setup-stage2/action.yml`.
+- `stop_after=voice|align`: chỉ chạy job audio, không mở PR. `plan|plan-review|render-prep`: pha claude mở PR một phần. `render` hoặc để trống: chạy đủ.
+- **Dự kiến:** align và render mỗi thứ còn khoảng 1/3 thời gian; voice ~ 1/3; cộng thêm vài phút cài môi trường mỗi job (lemo/Chromium cho render).
+- **Hạn chế đã biết:** lỗi hết credit Vbee trong job audio không được ghi vào bộ ngắt mạch (`status.json`) nên chạy lại sẽ thử lại Vbee; lỗi ở job render chỉ hiện trên Actions (chạy lại cùng episode_id là làm lại, tập hợp video đã xong không bị mất vì ở R2, nhưng render làm lại cả chương).
+- **Đã thử:** chạy giả từng pha (all dừng ở plan → claude → finish) trên R2 thật `_dryrun/PS-99`; cú pháp YAML; chọn chương, chữ ký giọng. **Chưa thử:** cả luồng nhiều job trên GitHub.
