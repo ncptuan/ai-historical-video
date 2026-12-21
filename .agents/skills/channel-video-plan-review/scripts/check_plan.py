@@ -21,6 +21,10 @@ label; a picture whose evidence row says 9:16 unchecked carries a flag; opinion 
 counts match the json; changed audio (`stale`) is named in `timing_note`; total audio is
 within 0.3 s of voice.mp3 when no audio is stale and ffprobe exists.
 
+Warnings (lines starting "warn:", never change the exit code): a `circle` mark on a `chữ` picture whose box is wide
+(>= 30% of the width) or thin (<= 5% of the height) is a ring around a line of text in a dense picture, which covers the
+neighbouring words (R6.2, owner's rule 2026-12-21): use `highlight` or `underline` there.
+
 Exit 0 when clean, 1 with one error per line, 2 when a file is unreadable.
 """
 
@@ -99,6 +103,7 @@ def main() -> int:
     args = ap.parse_args()
     folder = Path(args.folder)
     errors: list[str] = []
+    warnings: list[str] = []
 
     def err(msg: str) -> None:
         errors.append(msg)
@@ -216,6 +221,11 @@ def main() -> int:
                 err(f"{lid}: mark on {m['evidence']} starts before it lands")
             if m.get("keyword") and m["keyword"] not in l.get("vi", ""):
                 err(f"{lid}: keyword '{m['keyword']}' is not in the sentence")
+            if m.get("type") == "circle" and ev.get(m.get("evidence", "").split("@")[0], {}).get("mục đích") == "chữ":
+                for b in m.get("box") or []:
+                    if len(b) == 4 and (b[2] - b[0] >= 0.30 or b[3] - b[1] <= 0.05):
+                        warnings.append(f"warn: {lid}: circle on text picture {m['evidence']} with a wide or thin box {b}: it will cover neighbouring words; use highlight or underline (R6.2)")
+                        break
             if m.get("timing") == "estimated" and "keyword_est" in m and m["start"] > m["keyword_est"] - 0.15 + 1e-6:
                 err(f"{lid}: estimated mark starts later than keyword_est - 0.15 s")
         if kind == "opinion" and "theo mình" not in l.get("vi", "").lower():
@@ -277,6 +287,8 @@ def main() -> int:
             if f.strip() and f"**{l['id']}**: {f}" not in plan:
                 err(f"{l['id']}: flag missing from plan.md Cờ: {f[:50]}")
 
+    if warnings:
+        print("\n".join(warnings))
     if errors:
         print("\n".join(errors))
         return 1

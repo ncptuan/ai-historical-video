@@ -49,6 +49,15 @@ Go claim by claim through the research file before you stop. For each claim, one
 - A source that timed out is tried again once, and by another route (an archive copy, the publisher's index page) before it goes in the missing list.
 - A picture that would only decorate (no claim, no object the script names) is not worth a row. Few rows is fine when the missing list is honest and complete; few rows because the run gave up early is not.
 
+## Watch photos (owner's rule, 2026-12-21; rules R12.7)
+
+The channel needs attractive watch pictures, not only documents: they hold the viewer's eye, open chapters and break up pages of text. Collect them on purpose, in this run, not only when a claim names an object.
+
+- **Target: at least 8–10 good, usable watch pictures per episode** (`ảnh` rows, beyond the document crops). Good means sharp, well lit, the dial or movement readable, no heavy watermark, at least ~1200 px on the long side. Aim for variety: the brand and models in the story, rivals and watches of the same period, close-ups of a dial or movement, a museum piece, an old workshop or factory photo. Several of them must work as an opening picture (strong, simple, nice to look at).
+- **Where first:** Wikimedia Commons (search the brand, model, movement calibre, museum, with at least two keywords, and the category pages), then other sources whose page states a free licence (for example open-access museum collections such as Smithsonian Open Access, The Met, Rijksmuseum), then press photos. Brand press photos and advertising are `cao` risk (R9.2): use only when the page states a licence that allows it.
+- **Each picture gets a full row:** `loại` (`ảnh hiện vật` or `ảnh sản phẩm`), `mục đích` `ảnh`, `ref` (author, year, licence exactly as the page states; a licence the page does not state is not written, and no source is invented), `rủi ro`, `claim` empty (a watch photo creates no claim), and in `ghi chú` the year it was taken and what it does not prove. Add the column `đúng vật?` (spec): `minh hoạ` by default; `cùng mẫu` only when the page names the same model or reference as the story; `đúng vật` only when the page says it is the very watch of the event. Open every saved image before you write `đọc được ở 9:16`.
+- **Not enough pictures:** do not stop at the first few. Try other keywords and languages, other collections and the brand's museum or archive pages. If the target is still not met, say so in `gaps.md` with each route tried and the reason it failed (same format as the gap policy), and list it in the closing report.
+
 ## Before you finish
 
 Run `uv run "<directory of this file>/scripts/check_evidence.py" <evidence.md>`. It checks the columns, the purpose, the risk, the pick sentence on a `chữ` row, and that each file sits beside the markdown. The run is finished when the script exits 0. Then tell the owner the path, which claims have no picture, and which sources did not open.

@@ -25,6 +25,8 @@ Fix rows in place. A picture that fails the bar for good (unreadable, hides the 
 
 List, from the research file, the claims, people and places that have no picture, and which of them a picture could actually prove. A claim that is a number or a sentence is better carried by a document crop than by a photograph, so say so rather than hunting for a photo. Report separately the evidence rows that tie to no claim.
 
+Also count the good watch pictures (owner's rule 2026-12-21, R12.7): the episode needs at least 8–10 sharp, attractive, correctly licensed `ảnh` rows of watches (dial or movement close-ups, product or museum pieces, period photos), varied, and good enough to open a chapter. Fewer is a gap: fill it by the "Watch photos" section of `channel-slate-evidence`, or name each route tried in the missing list.
+
 ## Fill the gaps
 
 Collect what is missing yourself, following R4 and R9; do not call another skill for it.

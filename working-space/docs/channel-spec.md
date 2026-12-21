@@ -27,7 +27,7 @@
 | Lớp | Vai trò | Nguồn từ |
 |---|---|---|
 | Ảnh chụp | Sự thật, không chỉnh sửa | Evidence (mục 5) |
-| Nét mực | Đen = sự kiện, đỏ = ý kiến. Trên ảnh: chỉ khoanh/gạch/nối (`marks`). Trên giấy trống: chữ, mũi tên, sơ đồ ngắn (`ink`, R6.1) | `marks` và `ink` trong kế hoạch dựng chương |
+| Nét mực | Đen = sự kiện, đỏ = ý kiến. Trên ảnh: đánh dấu/gạch/nối (`marks`; ảnh dày chữ thì chỉ đánh dấu nhẹ, R6.2). Trên giấy trống: vẽ tay nhiều, gồm chữ, mũi tên, sơ đồ và hình minh hoạ (`ink`, R6.1) | `marks` và `ink` trong kế hoạch dựng chương |
 | Giọng kể | Cảm xúc, ý kiến, hài | Kịch bản |
 
 Tai nhận 100% nội dung; mắt nhận ý chính và liên kết bằng chứng. Chi tiết: rule R6.
@@ -139,9 +139,9 @@ Quy tắc: `mục đích` chỉ một giá trị. `mục đích = chữ` thì `c
 ```
 
 - `kind`: `fact` hoặc `opinion`. `opinion` thì mọi `marks` dùng `ink: red`, và lời đọc có "theo mình".
-- `marks.type`: `circle` / `underline` / `link` (nối hai bằng chứng). `at: "keyword"`: nét xuất hiện trước hoặc cùng từ khoá (R6, một lời một nét).
+- `marks.type`: `circle` (chỉ cho mục tiêu nhỏ, đứng riêng) / `underline` / `highlight` (dải mảnh nửa trong suốt, cho ảnh hoặc bảng dày chữ, R6.2) / `link` (nối hai bằng chứng). `at: "keyword"`: nét xuất hiện trước hoặc cùng từ khoá (R6, một lời một nét).
 - `marks` có thể rỗng cho câu chuyển ý.
-- `ink` (tuỳ chọn, trên câu mà nhóm bắt đầu): nét vẽ độc lập trên giấy, `[{id, start, w, h, items}]`; `items` là chữ hoặc hình (`line`, `arrow`, `curve`, `wave`, `circle`, `rect`, `cross`, `path`, `watch`, `bank`) với `t0`/`t1` tuyệt đối. Không viết tay: sinh bằng `doodles.py` của chương (thư viện `tools/render/ink.py`). Cùng câu có thể có `frame` (id ảnh + nhóm để camera `ink` khung chung) và `lands[].w/dx/same_row` để đặt ảnh nhỏ cạnh nhau.
+- `ink` (tuỳ chọn, trên câu mà nhóm bắt đầu): nét vẽ độc lập trên giấy, `[{id, start, w, h, items}]`; `items` là chữ hoặc hình (`line`, `arrow`, `curve`, `wave`, `circle`, `rect`, `cross`, `path`, `watch`, `bank`, và từ 2026-12-21: `person`, `factory`, `house`, `coin`, `stack`, `document`, `gear`, `question`, `check`, `magnifier`, `clock`, `timeline`, `scales`, `star`, `bolt`, `brace`) với `t0`/`t1` tuyệt đối. Không viết tay: sinh bằng `doodles.py` của chương (thư viện `tools/render/ink.py`). Cùng câu có thể có `frame` (id ảnh + nhóm để camera `ink` khung chung) và `lands[].w/dx/same_row` để đặt ảnh nhỏ cạnh nhau.
 - Mỗi chương một file: `chapters.json` nằm trong `scenario/{ID}/script/section_NN/` và mảng `chapters` chỉ có một phần tử (`id` = `NN`). Không gộp nhiều chương vào một file.
 
 `voice/dur.json`: thời lượng từng câu (giây), dạng `{ "01-1": 4.786 }`.

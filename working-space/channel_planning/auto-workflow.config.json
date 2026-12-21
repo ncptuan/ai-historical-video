@@ -10,9 +10,9 @@
   "voice": {
     "engine": "vbee",
     "mode": "async",
-    "voice": "477828f933db4cb8875404730b3ca987_vc",
+    "voice": "s_hochiminh_female_vyquangcao_advertise_vc",
     "speed": "0.75",
     "pause": "0.4",
-    "_note": "Giọng cho giai đoạn 2, chủ kênh chốt 2026-12-21. Tốc độ 0.75 và nghỉ 0.4 lấy từ readme của tools/voice; chủ kênh chưa xác nhận hai số này."
+    "_note": "Giọng cho giai đoạn 2, chủ kênh đổi 2026-12-21 sang s_hochiminh_female_vyquangcao_advertise_vc (trước đó 477828f9…_vc). Tốc độ 0.75 và nghỉ 0.4 giữ như cũ, lấy từ readme của tools/voice."
   }
 }

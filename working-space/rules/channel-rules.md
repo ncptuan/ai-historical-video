@@ -1,6 +1,6 @@
 # Rule của kênh: câu chuyện kinh doanh đồng hồ, dựng từ bằng chứng thật
 
-> **Phiên bản:** 1.2.0 (2026-12-14)
+> **Phiên bản:** 1.4.0 (2026-12-21)
 > **Dành cho:** chủ kênh và mọi agent (Claude hoặc model khác) làm bất kỳ bước nào của dây chuyền.
 > **Vai trò:** đây là luật *làm thế nào*. Định nghĩa *làm gì, file nào, cổng nào* nằm ở [channel-spec.md](../docs/channel-spec.md). Hai file đi cùng nhau; mâu thuẫn thì sửa cả hai, không để lệch.
 > **Nguồn gốc:** tổng hợp từ [brainstorm ngách đồng hồ](../../_bmad-output/brainstorm-dong-ho-niche/ideas.md), [brainstorm video từ bằng chứng](../../_bmad-output/brainstorm-video-tu-bang-chung/brainstorm-video-tu-bang-chung.md) và [pipeline-spec.md](../docs/pipeline-spec.md). Mỗi rule ghi `(nguồn: …)` để truy ngược.
@@ -79,7 +79,7 @@ Loại 3–5 là ý kiến nên không vi phạm R2, miễn là nói rõ "theo m
 | Lớp | Vai trò | Quy tắc |
 |---|---|---|
 | Ảnh chụp | Sự thật | Không chỉnh sửa |
-| Nét mực | Dẫn mắt | **Đen = sự kiện, đỏ = ý kiến.** Chỉ khoanh, gạch, nối |
+| Nét mực | Dẫn mắt và minh hoạ | **Đen = sự kiện, đỏ = ý kiến.** Trên ảnh: chỉ đánh dấu, gạch, nối (dữ liệu dày thì chỉ đánh dấu nhẹ, R6.2). Trên giấy trống: vẽ tay nhiều để diễn giải (R6.1) |
 | Giọng kể | Cảm xúc, ý kiến, phân tích, hài | Ý kiến phải nói "theo mình" |
 
 **Hai kênh độc lập:**
@@ -90,15 +90,25 @@ Loại 3–5 là ý kiến nên không vi phạm R2, miễn là nói rõ "theo m
 
 **Nét mực:**
 - **Một lời, một nét:** mỗi ý lớn trong lời kể ứng với đúng một nét pick. Nét xuất hiện **trước hoặc cùng lúc** với từ khoá, **không bao giờ trễ**.
-- Nét chỉ **nhặt** phần đang nói ra khỏi bằng chứng. **KHÔNG ĐƯỢC** viết lại cả nội dung bằng nét vẽ.
+- Nét trên ảnh chỉ **nhặt** phần đang nói ra khỏi bằng chứng. **KHÔNG ĐƯỢC** viết lại cả nội dung bằng nét vẽ. (Nét vẽ trên giấy trống thì khác: đó là hình minh hoạ, xem R6.1.)
+- **R6.2. Ảnh hoặc bảng dày thông tin chỉ đánh dấu nhẹ (chủ kênh chốt 2026-12-21).** Khi một ảnh có nhiều thông tin (bảng, trang văn bản dày, ảnh chụp tài liệu, nhiều dòng chữ sát nhau), **KHÔNG khoanh tròn**: vòng khoanh che chữ quanh nó và làm nhoè cả bảng. Chỉ dùng nét nhẹ đúng dòng hoặc ô cần pick: `highlight` (dải mảnh nửa trong suốt, ưu tiên cho một dòng/cụm chữ trong đoạn dày), `underline` (gạch chân), hoặc khung mảnh. **Khoanh tròn (`circle`) chỉ cho mục tiêu nhỏ, đứng riêng** (một con số, một cái tên, một chi tiết của ảnh vật), nơi vòng không chạm chữ khác. `box` luôn khít đúng chữ cần pick, không rộng hơn. Ảnh `chữ` có nhiều dòng thì mặc định là `highlight` hoặc `underline`; `check_plan.py` cảnh báo khi một `circle` nằm trên ảnh `chữ` mà `box` rộng hoặc mỏng (dạng một dòng chữ).
 - Nét có thể biểu cảm: run và đậm lúc khủng hoảng, mượt lúc đứng dậy.
 
-**Nét vẽ trên giấy (R6.1, thêm 2026-12-15 theo chủ kênh):** nét trên ảnh (ở trên) chỉ khoanh/gạch/nối. Ngoài ra, chỗ nào không có ảnh để pick thì lời kể được **vẽ thẳng lên giấy** bằng mực: chữ viết tay ngắn, mũi tên, khung, thang thời gian, sơ đồ đơn giản.
+**Nét vẽ trên giấy (R6.1, thêm 2026-12-15, nâng 2026-12-21 theo chủ kênh):** nét trên ảnh (ở trên) chỉ đánh dấu, gạch, nối. Ngoài ra, chỗ nào không có ảnh để pick thì lời kể được **vẽ thẳng lên giấy** bằng mực: chữ viết tay ngắn, mũi tên, khung, thang thời gian, sơ đồ, và **hình vẽ minh hoạ** (người, nhà máy, tờ văn bản, đồng xu, bánh răng, kính lúp, cái cân, đồng hồ, dấu hỏi, tia chớp...).
+
+**Vì sao nâng (chủ kênh, 2026-12-21):** video chỉ lấy evidence rồi khoanh điểm quan trọng thì hay nhưng nhàm, kênh khó cạnh tranh. Vẽ tay là thế mạnh của kênh: phải vẽ **thật nhiều** để khán giả bất ngờ vì khả năng vẽ, mà vẫn giữ mọi luật trung thực ở dưới.
+
+0. **Nét vẽ nhiều là mặc định, không phải ngoại lệ (2026-12-21).**
+   - **Hook, 3-4 giây đầu chương không bao giờ là giấy trắng:** phải có thứ để nhìn hoặc thứ đang vẽ ra (hình, chữ viết tay, ảnh rơi xuống). Nếu chưa có ảnh nào ở đầu chương thì vẽ ngay một hình gợi cảnh hoặc câu hỏi của chương.
+   - **Mật độ tối thiểu mỗi chương:** (a) ít nhất một nhóm nét vẽ cho mỗi khoảng 3-4 câu kể; (b) mọi câu trên 5 giây mà bàn không có ảnh để pick phải có nét; (c) mỗi chương có vài hình vẽ hẳn (người, vật, nơi chốn, sơ đồ khối có mũi tên), không chỉ chữ và gạch chân; (d) quan hệ "ai làm gì với ai", "A rồi B", "A hơn B" vẽ thành ô + mũi tên, cái cân, trục thời gian, thay vì chỉ nói.
+   - **Đa dạng:** không lặp một kiểu hình trong cả chương; đổi giữa hình, sơ đồ khối, trục thời gian, chữ lớn một con số đã có nguồn.
+   - **Vẽ để diễn giải, không trang trí:** mỗi hình phải gắn với một ý trong câu đang nói (R6.1.3); hình không có ý để gắn thì bỏ.
+   - Thư viện hình: `working-space/tools/render/ink.py` (docstring đầu file liệt kê hình và hàm tiện); thiếu hình cần dùng thì chủ kênh/biên tập viên bổ sung vào thư viện, không vẽ bằng `path` ước chừng cho từng chương.
 1. **Phủ nét:** câu nào đang đọc mà màn hình không có nét nào chạy theo thì phải có nét vẽ trên giấy; không để giấy trắng quá khoảng 5 giây khi lời đang kể. Câu chuyển ý ngắn thì được bỏ.
 2. **Màu:** đen = lời dẫn, sự kiện; đỏ = ý của mình, câu hỏi gửi người xem, lời nhắc ("nhớ con số này", "sẽ quay lại"), lời rào đón ("đây là lập luận của một sử gia").
 3. **Chỉ nhặt ý, không chép lại lời:** chữ trên giấy là từ khoá và quan hệ (A → B, A ≠ B, mốc năm), không viết lại cả câu.
 4. **Không bịa số:** sơ đồ không dựa trên số liệu có nguồn (đường cong, mũi tên giảm) phải ghi tay "hình phác" hoặc "không theo số liệu". Số và năm vẽ lên giấy phải có trong claim của câu đó.
-5. **Hình phác không thay ảnh thật:** vẽ đồng hồ/vật bằng mực chỉ là chỗ giữ; có ảnh thật đủ nguồn và giấy phép thì thả ảnh thay vào.
+5. **Hình phác không thay ảnh thật:** vẽ đồng hồ/vật bằng mực chỉ là chỗ giữ; có ảnh thật đủ nguồn và giấy phép thì thả ảnh thay vào. Hình minh hoạ chung (người, nhà máy, đồng xu...) không phải là bằng chứng và không được dùng để ngụ ý một chi tiết có thật (số lượng, hình dạng, địa điểm cụ thể) mà claim không có.
 6. **Ảnh minh hoạ không che nhau:** ảnh dọc/ảnh đồng hồ minh hoạ thu nhỏ (cao tối đa khoảng 480 px trên bàn), đứng cạnh nhau, ảnh này không được che ảnh kia.
 7. **Bàn:** nhóm nét vẽ đặt dưới mọi thứ đang nằm trên bàn; dọn ảnh cũ trước khi vẽ sơ đồ cần chỗ rộng.
 8. **Nguồn kẹp dưới ảnh (chủ kênh chốt 2026-12-17):** mọi ảnh evidence và ảnh minh hoạ hiện trên bàn đều có dòng nguồn viết tay ngay bên dưới (`refs` trong `chapters.json`, lấy từ cột `ref` của `evidence.md`: tác giả, năm, giấy phép). Ảnh nào không có dòng này là lỗi. Ảnh minh hoạ nhỏ dùng bản rút gọn ("Tác giả, CC BY-SA 4.0") để hai dòng nguồn cạnh nhau không chạm nhau.
@@ -199,6 +209,7 @@ Kênh kể chuyện, không đọc báo cáo. Kịch bản chính xác nhưng kh
 **6. Ý kiến và hài.** Mọi ý kiến có "theo mình" (R2, R5). Hài theo R7.
 
 **7. Gắn sự kiện với đồng hồ.** Mục tiêu: mỗi chương nối sự kiện với ít nhất một ảnh đồng hồ thật, vì chỉ ảnh tài liệu thì khô.
+- **Ảnh đồng hồ đẹp ngay từ bước evidence (chủ kênh chốt 2026-12-21).** Ảnh đồng hồ đẹp (cận cảnh mặt số, bộ máy, ảnh sản phẩm, ảnh hiện vật bảo tàng, ảnh lịch sử đúng thời) là thứ kéo người xem; không đợi tới bước kịch bản. Bước `channel-slate-evidence` **chủ động tìm** loại ảnh này theo skill của nó. Mục tiêu tối thiểu **8-10 ảnh đồng hồ đẹp, dùng được** cho mỗi tập (đủ làm hình mở đầu chương và hình nền giữa các tài liệu), đa dạng: chính hãng/mẫu trong câu chuyện, đối thủ, đồng hồ cùng thời, bộ máy, xưởng/ảnh lịch sử. Không đủ số thì ghi lý do và các hướng đã thử vào `gaps.md`. Mọi ảnh vẫn qua đủ nhãn, `ref` (tác giả, năm, giấy phép), `đúng vật?` như dưới đây; **không bịa nguồn hay giấy phép**, không dùng ảnh quảng cáo/ảnh chính thức của hãng nếu không có giấy phép rõ (R9.2).
 - Ở bước lập kế hoạch và viết kịch bản (bước 5), biên tập **ĐƯỢC** tìm thêm ảnh đồng hồ (mẫu liên quan tới sự kiện) và lưu vào `evidence/`. Mỗi tấm thêm vào phải được ghi vào `evidence.md` với đủ nhãn, `ref`, mức rủi ro như R4 và R9.
 - Thêm cột **đúng vật?** với ba giá trị: `đúng vật` (chính chiếc đồng hồ trong sự kiện), `cùng mẫu` (cùng mẫu hoặc đời, khác chiếc), `minh hoạ` (chỉ gợi hình). **Nhãn tay trên hình** là chỗ nói rõ khi là `cùng mẫu` hoặc `minh hoạ` ("cùng mẫu, không phải chiếc trong vụ này" / "minh hoạ"), hiện cùng lúc ảnh rơi. **Lời kể KHÔNG thêm** vế kiểu "chiếc trên hình chỉ là ảnh minh hoạ" hay "đây là chiếc cùng mẫu": nghe như đọc chú thích, như trích dẫn (chủ kênh quyết 2026-12-16). Lời chỉ cần không khẳng định ảnh là vật thật ("đây chính là chiếc…"); nếu câu nói về một chiếc cụ thể mà ảnh chỉ là cùng mẫu/minh hoạ, đổi ảnh hoặc bỏ ảnh, đừng vá bằng vế lời. **KHÔNG ĐƯỢC** để người xem tưởng ảnh minh hoạ là vật thật của sự kiện (R2).
 - Ảnh đồng hồ không tạo claim. Mọi điều nói về nó (năm, số lượng, giá, tính năng) vẫn truy về `claim id` trong `research.md`.
@@ -215,6 +226,7 @@ Kênh kể chuyện, không đọc báo cáo. Kịch bản chính xác nhưng kh
 
 | Ngày | Thay đổi |
 |---|---|
+| 2026-12-21 | v1.4.0, theo review video PS-06 của chủ kênh: (1) R6.1 nâng: vẽ tay nhiều là mặc định, hook đầu chương không giấy trắng, mật độ tối thiểu, bộ hình vẽ mở rộng trong `ink.py`; (2) R12.7: bước evidence chủ động tìm ảnh đồng hồ đẹp, tối thiểu 8-10 ảnh/tập; (3) R6.2 mới: ảnh/bảng dày thông tin không khoanh tròn, chỉ đánh dấu nhẹ (`highlight`, gạch chân), `check_plan.py` cảnh báo |
 | 2026-12-17 | R6.1 thêm mục 8 (mọi ảnh có dòng nguồn viết tay bên dưới) và 9 (chữ cho khán giả không đè lên ảnh evidence), theo review video PS-02 chương 1 |
 | 2026-12-15 | v1.3.0: R6.1 mới: nét vẽ độc lập trên giấy (phủ nét, màu, không bịa số, hình phác, ảnh minh hoạ không che nhau). Nới câu "chỉ khoanh, gạch, nối" cho nét trên ảnh |
 | 2026-12-14 | v1.0.0: tổng hợp lần đầu từ hai brainstorm và pipeline-spec 0.1.0 |
