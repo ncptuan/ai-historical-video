@@ -356,3 +356,40 @@ Yêu cầu của chủ kênh: ở chính workflow review phải có bước tự
 - Giữ: `render_voice.py`/`align_longtake.py` vẫn đọc `scenario/<ID>/pronounce.json` nếu file đó tồn tại (không dùng nữa, vô hại); `check_voice_ready.py` đọc cả hai.
 - Lưu ý khi merge: nhánh tập thừa hưởng bản bảng chung của main lúc tạo nhánh; nếu hai nhánh cùng thêm mục ở cuối file thì có thể xung đột khi merge (giải quyết bằng cách giữ cả hai).
 - Chạy lại PS-06: Stage 1 review, `episode_id` PS-06, `redo_step` = `pronounce`. 16 mục đã sinh ở bảng riêng (COMCO, Nivarox, Sellita, Louis Erard, Frédérique Constant, Tudor, Andreas Heinemann, "Ban": "Ban"...) sẽ được chuyển sang bảng chung.
+
+## Cập nhật 2026-12-21: workflow giai đoạn 2 (`stage-2-video`)
+
+**Yêu cầu của chủ kênh:** merge PR kịch bản xong thì giai đoạn 2 tự chạy, và có thêm cách chạy tay.
+
+**Trả lời "merge xong có tự chạy không?":** trước đây KHÔNG, mọi workflow chỉ có `workflow_dispatch`. Giờ đã thêm.
+
+### Đã làm
+- `.github/workflows/stage-2-video.yml`:
+  - Tự chạy khi PR từ nhánh `ps-NN/stage-1-script` được merge vào `main` (điều kiện: `merged == true`, nhánh kết thúc `/stage-1-script`, không phải `dryrun-`). Checkout `main` (không dùng ref merge vì nó có thể không còn).
+  - Chạy tay: Actions > stage-2-video > Run workflow. Ô: `dry_run`, `episode_id` (bắt buộc khi chạy tay), `force`, `redo_step`, `mark_done`, `stop_after`, `owner_note`.
+  - Khoá `concurrency` theo tập (hai lần chạy cùng tập không chạy song song). `timeout-minutes: 350`.
+- `close_stage1.sh` (chạy trước preflight): chốt giai đoạn 1 = `done` trong `status.json` trên R2. Tự chạy: tin sự kiện merge. Chạy tay: hỏi `gh pr list --state merged` cho nhánh stage-1; chưa merge thì dừng. Nếu cổng "sẵn sàng giai đoạn 2" của giai đoạn 1 ghi **chưa sẵn sàng** thì dừng (tránh tốn credit Vbee cho kịch bản chưa đạt), trừ khi `force`. Thiếu cờ (chạy cũ) thì cảnh báo rồi chạy tiếp.
+- `stage2.sh` (bản rút gọn của `stage1.sh`): nhánh `<id>/stage-2-video` từ main, overlay công cụ từ main, resume, circuit breaker, `STOP_AFTER`/`REDO_STEPS`/`MARK_DONE`, báo cáo từng bước vào `auto-reports-stage2/`, đổi Status thành `🎬 đang dựng`, mở PR, log lên R2. Giọng và video **không** vào git (đã `.gitignore`); lấy lại từ R2 khi runner mới.
+- Các bước (`stages.json` mục `"2"`):
+  1. `voice` (công cụ): `render_voice.py` Vbee async từng chương; kéo mp3 cũ từ R2 trước để cache (không tốn credit lại); đẩy `voice.mp3`, `voice-parts` lên `<ID>/voice/chNN/`.
+  2. `align` (công cụ): `transcribe_words.py` (faster-whisper) → `words.json`.
+  3. `plan` (Claude, skill `channel-video-plan`).
+  4. `plan-review` (Claude, skill `channel-video-plan-review`).
+  5. `render-prep` (Claude, skill `channel-video-render` chỉ bước 1–4: retime, doodles, box, ảnh kiểm tra; KHÔNG render).
+  6. `render` (công cụ): `build_part.py --all` từng chương; kiểm độ dài video = giọng + 0,8 s (±0,05) và có luồng tiếng; đẩy `video.mp4` lên `<ID>/video/chNN/`.
+  Lý do tách render ra khỏi Claude: một lệnh render kéo dài hàng chục phút, vượt giới hạn của một lệnh Bash trong Claude, và không cần Claude trông.
+- Artifacts: `voice.mp3` và `video.mp4` từng chương được tải lên Artifacts của lần chạy (giữ 7 ngày) để chủ kênh nghe/xem ngay; bản gốc ở R2.
+- Cấu hình giọng: `auto-workflow.config.json` mục `voice` (engine vbee, mode async, voice, speed 0.75, pause 0.4).
+- Test: `tests/auto/test_stage2_config.py`; 43 test đạt.
+
+### Đã thử và chưa thử
+- **Đã thử (chạy giả, R2 thật ở `_dryrun/PS-99/`, `gh` giả):** chốt giai đoạn 1; chạy 3 bước rồi dừng (`STOP_AFTER`); chạy tiếp từ nhánh dở dang; lỗi hết quota giả ở bước `render` thì blocked; gỡ blocked chạy tiếp đủ 6 bước, mở PR; chạy lại khi PR đang chờ thì từ chối.
+- **CHƯA thử:** mọi thứ gọi thật: Vbee với kịch bản thật, `transcribe_words.py` trên runner, ba bước Claude (lời nhắc `extra` là mới viết), `build_part.py --all` trên runner (đã thử 1 đoạn trong `render-test`), kiểm độ dài, Artifacts, và sự kiện `pull_request closed` (chỉ chạy được sau khi file workflow nằm trên `main` và một PR thật được merge).
+
+### Điều chủ kênh cần quyết/xác nhận
+- **Giọng:** mã trong config là NoNa Phạm `s_hochiminh_female_nonapham_news_vc` (lấy từ ghi chú cũ), speed 0.75, pause 0.4 (lấy từ readme). Readme lại có ví dụ mã `477828f9…_vc`. Chọn giọng nào cho PS-06 thì sửa `voice` trong config trước khi merge PR PS-06.
+- Chi phí khi merge: tốn credit Vbee + quota Claude (3 bước) + khoảng giờ runner. Muốn chặn tự chạy tạm thời thì tắt workflow trong tab Actions (Disable workflow).
+- `plan-review` chưa có lệnh `check` do hệ thống chạy (`check_plan.py`), để tránh chặn nhầm khi có mục chỉ chủ kênh quyết được.
+- Giai đoạn 3 (xuất bản) và bước `status.py finish` cho giai đoạn 2 sau khi merge PR video: chưa làm.
+
+**Chốt giọng (2026-12-21):** chủ kênh chọn `477828f933db4cb8875404730b3ca987_vc`, đã ghi vào `auto-workflow.config.json` mục `voice`. Tốc độ 0.75 và khoảng nghỉ 0.4 vẫn là số lấy từ readme, chưa được xác nhận.

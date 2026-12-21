@@ -127,7 +127,10 @@
       "Bash(bash /tmp/*)",
       "Bash(rm *)",
       "Bash(sed *)",
-      "Bash(mv *)"
+      "Bash(mv *)",
+      "Bash(ffprobe *)",
+      "Bash(ffmpeg *)",
+      "Bash(~/.venvs/align/bin/python *)"
     ],
     "disallowed_tools": [
       "Bash(git push*)",
@@ -148,5 +151,41 @@
       "prompt_file": "working-space/tools/auto/prompts/draft_review.md",
       "max_turns": 40
     }
+  },
+  "2": {
+    "branch_suffix": "stage-2-video",
+    "done_status": "🎬 đang dựng",
+    "steps": [
+      {
+        "name": "voice",
+        "run": "bash working-space/tools/auto/s2_tools.sh voice {ID}"
+      },
+      {
+        "name": "align",
+        "run": "bash working-space/tools/auto/s2_tools.sh align {ID}"
+      },
+      {
+        "name": "plan",
+        "skill": "channel-video-plan",
+        "max_turns": 150,
+        "extra": "Lập kế hoạch dựng cho MỌI chương của tập (mỗi thư mục script/section_NN đã có voice.mp3, voice-parts/s_*.mp3 và words.json do hệ thống tạo sẵn). Ghi chapters.json và plan.md cho từng chương. Không sửa chữ kịch bản. Không render gì."
+      },
+      {
+        "name": "plan-review",
+        "skill": "channel-video-plan-review",
+        "max_turns": 150,
+        "extra": "Review kế hoạch của MỌI chương như agent thứ hai (R11.1), rồi sửa những gì nguồn cho phép; ghi evaluation/plan_review.md cho từng chương. Phần cần chủ kênh quyết thì ghi rõ trong báo cáo, không tự chọn một phía. Không render gì."
+      },
+      {
+        "name": "render-prep",
+        "skill": "channel-video-render",
+        "max_turns": 220,
+        "extra": "CHỈ làm phần CHUẨN BỊ của skill này, cho MỌI chương: bước 1 (retime.py, apply_alignment.py nếu giọng từng câu, đồng bộ plan.md), bước 2 (doodles.py), bước 3 (box cho mọi mark), bước 4 (xuất ảnh kiểm tra `build_part.py ... --stills`, xem contact sheet, sửa lỗi nhìn thấy). KHÔNG chạy `build_part.py --all`, `--concat` và không render đoạn nào: hệ thống sẽ render ở bước sau. Không cập nhật cột Status trong bảng planning (hệ thống làm). Cuối báo cáo nêu: nét mực còn ước lượng bằng mắt, ảnh có chữ nhỏ trên điện thoại, thứ còn thiếu."
+      },
+      {
+        "name": "render",
+        "run": "bash working-space/tools/auto/s2_tools.sh render {ID}"
+      }
+    ]
   }
 }

@@ -6,5 +6,13 @@
   "claude": {
     "model": "claude-sonnet-5-5",
     "effort": "medium"
+  },
+  "voice": {
+    "engine": "vbee",
+    "mode": "async",
+    "voice": "477828f933db4cb8875404730b3ca987_vc",
+    "speed": "0.75",
+    "pause": "0.4",
+    "_note": "Giọng cho giai đoạn 2, chủ kênh chốt 2026-12-21. Tốc độ 0.75 và nghỉ 0.4 lấy từ readme của tools/voice; chủ kênh chưa xác nhận hai số này."
   }
 }

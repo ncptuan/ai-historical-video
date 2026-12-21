@@ -1,0 +1,187 @@
+#!/usr/bin/env bash
+# Giai đoạn 2 (video): giọng Vbee, căn từ, kế hoạch dựng, review kế hoạch, chuẩn bị render, render; đẩy lên R2; mở PR.
+# Chạy trong .github/workflows/stage-2-video.yml, tự chạy khi PR kịch bản (giai đoạn 1) được merge, hoặc chạy tay.
+#
+# Biến môi trường:
+#   EPISODE_ID   tập cần chạy (bắt buộc, trừ DRY_RUN)
+#   DRY_RUN=1    tập giả PS-99, R2 _dryrun/PS-99/, các bước ghi file giả, không gọi Vbee/Claude/render
+#   MERGED=1     workflow được kích hoạt bởi việc merge PR giai đoạn 1
+#   FORCE=1      chạy dù cổng giai đoạn 1 báo chưa sẵn sàng
+#   REDO_STEPS   các bước làm lại (cách nhau dấu phẩy)      MARK_DONE   các bước đánh dấu đã xong
+#   STOP_AFTER   dừng sau bước này, mở PR một phần         OWNER_NOTE  chỉ dẫn của chủ kênh cho các bước Claude
+set -uo pipefail
+cd "$(dirname "$0")/../../.."
+A=working-space/tools/auto
+DRY=${DRY_RUN:-0}
+RUN_ID=${RUN_ID:-${GITHUB_RUN_ID:-local}}
+STAGE=2
+summary() { echo "$*" | tee -a "${GITHUB_STEP_SUMMARY:-/dev/null}"; }
+die()     { summary "**Dừng:** $*"; exit 1; }
+MAIN_SHA=$(git rev-parse HEAD)
+
+# ---- 1. Tập
+if [ "$DRY" = 1 ]; then
+  ID=PS-99; PLAN=tests/auto/fixtures/dryrun_planning.md; TITLE="tập giả"
+else
+  [ -n "${EPISODE_ID:-}" ] || die "cần episode_id"
+  sel=$(python3 $A/select_episode.py --episode "$EPISODE_ID"); rc=$?
+  [ $rc -eq 0 ] || die "không tìm thấy $EPISODE_ID trong bảng planning (mã $rc): $sel"
+  ID=$(printf '%s' "$sel" | python3 -c 'import json,sys; print(json.load(sys.stdin)["id"])')
+  PLAN=$(printf '%s' "$sel" | python3 -c 'import json,sys; print(json.load(sys.stdin)["planning_file"])')
+  TITLE=$(printf '%s' "$sel" | python3 -c 'import json,sys; print(json.load(sys.stdin)["title"])')
+  [ -s "working-space/episodes/scenario/$ID/script/section_01/script.vi.txt" ] || die "main chưa có kịch bản của $ID (working-space/episodes/scenario/$ID/script/section_01/script.vi.txt). PR giai đoạn 1 đã merge chưa?"
+fi
+SUFFIX=$(python3 -c 'import json;print(json.load(open("'$A'/stages.json"))["2"]["branch_suffix"])')
+DONE_STATUS=$(python3 -c 'import json;print(json.load(open("'$A'/stages.json"))["2"]["done_status"])')
+lower=$(printf '%s' "$ID" | tr 'A-Z' 'a-z')
+if [ "$DRY" = 1 ]; then BRANCH="dryrun-$lower/$SUFFIX"; PREFIX="_dryrun/$ID"; PRTAG="[DRY-RUN] "
+else BRANCH="$lower/$SUFFIX"; PREFIX="$ID"; PRTAG=""; fi
+summary "## Giai đoạn 2: $ID — $TITLE"
+summary "- nhánh \`$BRANCH\`, R2 \`$PREFIX/\`, DRY_RUN=$DRY"
+
+# ---- 2. Trạng thái trên R2
+ST="${RUNNER_TEMP:-/tmp}/status-$ID.json"
+sh working-space/tools/ci/r2.sh exists "$PREFIX/status.json"; ex=$?
+[ $ex -eq 0 ] || die "không có hoặc không đọc được $PREFIX/status.json (mã $ex)"
+sh working-space/tools/ci/r2.sh get "$PREFIX/status.json" "$ST" >/dev/null 2>&1 || die "không tải được status.json"
+push_status() { sh working-space/tools/ci/r2.sh put "$ST" "$PREFIX/status.json" >/dev/null 2>&1 || die "không ghi được status.json lên R2"; }
+[ "$(python3 $A/status.py get "$ST" --stage 1 --field state)" = done ] || die "giai đoạn 1 của $ID chưa chốt (merge PR kịch bản rồi chạy lại)"
+python3 $A/status.py can-run "$ST" --stage $STAGE || die "giai đoạn 2 của $ID đang blocked (xem status.json). Gỡ bằng status.py unblock rồi chạy lại."
+
+# ---- 3. Nhánh
+if git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null 2>&1; then
+  mine=$(python3 $A/status.py get "$ST" --stage $STAGE --field branch)
+  stt=$(python3 $A/status.py get "$ST" --stage $STAGE --field state)
+  if [ "$mine" = "$BRANCH" ] && [ "$stt" != awaiting_review ] && [ "$stt" != done ]; then
+    summary "- chạy tiếp trên nhánh dở dang \`$BRANCH\`"
+    git fetch -q --depth 50 origin "$BRANCH" && git checkout -q -B "$BRANCH" "origin/$BRANCH" || die "không lấy được nhánh $BRANCH"
+  else
+    die "nhánh $BRANCH đã tồn tại (trạng thái $stt). Merge hoặc xoá nó trước; workflow không ghi đè."
+  fi
+else
+  git checkout -q -b "$BRANCH" || die "không tạo được nhánh $BRANCH"
+fi
+# Công cụ, skill, luật luôn lấy từ bản main đang chạy (nhánh có thể tạo từ main cũ); chỉ nội dung lấy từ nhánh. Không commit các file phủ.
+overlay_tools() {
+  local p keep=()
+  for p in .agents .claude CLAUDE.md working-space/tools working-space/rules working-space/docs/channel-spec.md; do
+    git cat-file -e "$MAIN_SHA:$p" 2>/dev/null && keep+=("$p")
+  done
+  git checkout "$MAIN_SHA" -- "${keep[@]}" || die "không phủ được công cụ từ main ($MAIN_SHA)"
+  git reset -q -- "${keep[@]}"
+}
+overlay_tools
+python3 $A/status.py start "$ST" --stage $STAGE --branch "$BRANCH" && push_status
+
+steps=$(python3 -c 'import json;print(" ".join(s["name"] for s in json.load(open("'$A'/stages.json"))["2"]["steps"]))')
+if [ -n "${STOP_AFTER:-}" ]; then case " $steps " in *" $STOP_AFTER "*) ;; *) die "stop_after: không có bước '$STOP_AFTER'. Các bước: $steps" ;; esac; fi
+for r in $(printf '%s' "${REDO_STEPS:-}" | tr ',' ' '); do
+  case " $steps " in *" $r "*) ;; *) die "redo_step: không có bước '$r'. Các bước: $steps" ;; esac
+  python3 $A/status.py step-pending "$ST" --stage $STAGE --step "$r"; summary "- làm lại bước $r theo yêu cầu"
+done
+for m in $(printf '%s' "${MARK_DONE:-}" | tr ',' ' '); do
+  case " $steps " in *" $m "*) ;; *) die "mark_done: không có bước '$m'. Các bước: $steps" ;; esac
+  python3 $A/status.py step-done "$ST" --stage $STAGE --step "$m"; summary "- bước $m: đánh dấu đã xong theo yêu cầu"
+done
+[ -n "${REDO_STEPS:-}${MARK_DONE:-}" ] && { python3 $A/status.py unblock "$ST" --stage $STAGE; python3 $A/status.py start "$ST" --stage $STAGE --branch "$BRANCH"; push_status; }
+
+git config user.name  "github-actions[bot]"
+git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+add_paths() { for p in "$@"; do [ -e "$p" ] && git add -- "$p"; done; return 0; }
+# Chỉ văn bản vào git (kế hoạch, words.json, doodles.py...). mp3/mp4/video-parts bị .gitignore chặn; media nằm trên R2.
+save_wip() {
+  add_paths "working-space/channel_planning" "working-space/episodes/scenario/$ID" "working-space/episodes/evidences/$ID"
+  git diff --cached --quiet || git commit -q -m "${PRTAG}$ID giai đoạn 2: dở dang (run $RUN_ID)"
+  git push -q origin "$BRANCH" 2>/dev/null || summary "(cảnh báo: không đẩy được phần dở dang lên $BRANCH)"
+}
+
+# Runner mới thì voice-parts/*.mp3 không còn trên đĩa (không nằm trong git): lấy lại từ R2 trước mọi bước cần giọng.
+pull_voice() {
+  [ "$DRY" = 1 ] && return 0
+  local sec n
+  for sec in working-space/episodes/scenario/$ID/script/section_*; do
+    [ -d "$sec" ] || continue
+    n=${sec##*section_}
+    ls "$sec"/voice-parts/s_*.mp3 >/dev/null 2>&1 && continue
+    sh working-space/tools/ci/r2.sh pull "$ID/voice/ch$n/voice-parts" "$sec/voice-parts" >/dev/null 2>&1 || true
+    [ -f "$sec/voice.mp3" ] || sh working-space/tools/ci/r2.sh get "$ID/voice/ch$n/voice.mp3" "$sec/voice.mp3" >/dev/null 2>&1 || true
+  done
+}
+
+# ---- 4. Các bước
+LOG="${RUNNER_TEMP:-/tmp}/stage2-$RUN_ID.log"; : > "$LOG"
+upload_log() { [ -s "$LOG" ] && sh working-space/tools/ci/r2.sh put "$LOG" "$PREFIX/logs/stage2-$RUN_ID.log" >/dev/null 2>&1; return 0; }
+trap upload_log EXIT
+ORIG_NOTE="${OWNER_NOTE:-}"
+PARTIAL=0
+for s in $steps; do
+  if python3 $A/status.py is-done "$ST" --stage $STAGE --step "$s"; then summary "- $s: đã xong từ trước, bỏ qua"
+  else
+    OUT="${RUNNER_TEMP:-/tmp}/step-$s.out"; echo "== $s ==" >> "$LOG"
+    [ "$s" = voice ] || pull_voice
+    runcmd=$(python3 -c 'import json,sys;print(next((x.get("run","") for x in json.load(open("'$A'/stages.json"))["2"]["steps"] if x["name"]==sys.argv[1]),""))' "$s")
+    export OWNER_NOTE="$ORIG_NOTE" TRANSCRIPT="${RUNNER_TEMP:-/tmp}/transcript-$s.jsonl"
+    if [ -n "$runcmd" ] && [ "$DRY" != 1 ]; then
+      bash -c "${runcmd//\{ID\}/$ID}" > "$OUT" 2>&1; src=$?
+    else
+      DRY_RUN=$DRY REDO=0 python3 $A/run_step.py --stage $STAGE --step "$s" --episode "$ID" > "$OUT" 2>&1; src=$?
+    fi
+    cat "$OUT" >> "$LOG"
+    overlay_tools
+    [ -s "$TRANSCRIPT" ] && sh working-space/tools/ci/r2.sh put "$TRANSCRIPT" "$PREFIX/logs/transcript-$s-$RUN_ID.jsonl" >/dev/null 2>&1
+    res=$(grep '^RESULT ' "$OUT" | tail -1)
+    if [ $src -ne 0 ]; then
+      kind=$(printf '%s' "$res" | sed -n 's/.*kind=\([a-z]*\).*/\1/p'); kind=${kind:-other}
+      out=$(python3 $A/status.py fail "$ST" --stage $STAGE --kind "$kind" --message "bước $s mã $src: $(tail -c 300 "$OUT")")
+      push_status; upload_log; save_wip
+      die "bước $s lỗi (mã $src, loại $kind, $out): $(tail -n 4 "$OUT" | tr '\n' ' ')"
+    fi
+    python3 $A/status.py step-done "$ST" --stage $STAGE --step "$s" && push_status
+    summary "- $s: xong ${res:+($res)}"
+    if [ "$DRY" != 1 ]; then
+      rd="working-space/episodes/scenario/$ID/auto-reports-stage2"; mkdir -p "$rd"
+      { echo "# Báo cáo giai đoạn 2: bước $s (${res:-không rõ})"; echo; grep -v '^RESULT \|^PERMISSION_DENIALS \|^TOOL_ERROR ' "$OUT" | head -c 20000; } > "$rd/$s.md"
+      { echo "<details><summary>Báo cáo: $s</summary>"; echo; echo '```'; grep -v '^RESULT \|^PERMISSION_DENIALS \|^TOOL_ERROR ' "$OUT" | head -c 6000; echo '```'; echo "</details>"; } >> "${GITHUB_STEP_SUMMARY:-/dev/null}"
+    fi
+    den=$(grep '^PERMISSION_DENIALS ' "$OUT" | tail -1); [ -n "$den" ] && summary "  - **Bị từ chối quyền:** ${den#PERMISSION_DENIALS }"
+  fi
+  if [ -n "${STOP_AFTER:-}" ] && [ "$s" = "$STOP_AFTER" ]; then PARTIAL=1; summary "- dừng sau bước $s theo yêu cầu (STOP_AFTER)"; break; fi
+done
+
+# Gom giọng và video để chủ kênh nghe/xem ngay (workflow tải lên Artifacts, giữ 7 ngày). Bản gốc nằm ở R2.
+if [ "$DRY" != 1 ]; then
+  M="${RUNNER_TEMP:-/tmp}/review-media"; rm -rf "$M"; mkdir -p "$M"
+  for sec in working-space/episodes/scenario/$ID/script/section_*; do
+    n=${sec##*section_}
+    [ -f "$sec/voice.mp3" ] && cp "$sec/voice.mp3" "$M/ch$n-voice.mp3"
+    [ -f "$sec/video.mp4" ] && cp "$sec/video.mp4" "$M/ch$n-video.mp4"
+  done
+fi
+
+# ---- 5. Status trong bảng, commit, đẩy nhánh, mở PR
+[ "$PARTIAL" = 1 ] || python3 $A/set_status.py "$PLAN" "$ID" "$DONE_STATUS" || die "không đổi được cột Status của $ID trong $PLAN"
+add_paths "$PLAN" "working-space/channel_planning" "working-space/episodes/scenario/$ID" "working-space/episodes/evidences/$ID"
+if git diff --cached --quiet; then
+  if [ "$PARTIAL" = 1 ]; then summary "**Không có gì mới để commit.**"; exit 0; fi
+  die "không có thay đổi nào để commit"
+fi
+git commit -q -m "${PRTAG}$ID giai đoạn 2: video (run $RUN_ID)" || die "commit lỗi"
+git push -q origin "$BRANCH" || die "không đẩy được nhánh $BRANCH"
+
+body="Giai đoạn 2 (video) của **$ID — $TITLE**.
+
+- Giọng và video nằm ở R2 \`$ID/voice/\`, \`$ID/video/\`; bản nghe/xem nhanh tải ở mục **Artifacts** của lần chạy (giữ 7 ngày). Git chỉ chứa văn bản (kế hoạch dựng, words.json, doodles.py).
+- Merge PR này = duyệt video; giai đoạn 3 (xuất bản) bắt đầu sau đó (chưa có workflow).
+- Báo cáo từng bước: \`working-space/episodes/scenario/$ID/auto-reports-stage2/\`. Quyết định tự chọn của Claude: \`working-space/episodes/scenario/$ID/decision-log.md\`.
+- Chưa ưng: sửa thẳng trên nhánh \`$BRANCH\`, hoặc chạy lại workflow stage-2-video với episode_id=$ID và redo_step.
+${PRTAG:+
+**Đây là chạy thử (DRY-RUN): file là file giả. Đóng PR và xoá nhánh, đừng merge.**}"
+PARTTAG=""; [ "$PARTIAL" = 1 ] && PARTTAG="(một phần: tới bước $STOP_AFTER) "
+if url=$(gh pr view "$BRANCH" --json url --jq .url 2>/dev/null); then
+  gh pr edit "$BRANCH" --title "${PRTAG}${PARTTAG}$ID: video (giai đoạn 2)" --body "$body" >/dev/null 2>&1 || summary "(cảnh báo: không cập nhật được tiêu đề PR)"
+fi
+[ -n "${url:-}" ] || url=$(gh pr create --base main --head "$BRANCH" --title "${PRTAG}${PARTTAG}$ID: video (giai đoạn 2)" --body "$body") || die "không tạo được PR"
+if [ "$PARTIAL" = 1 ]; then python3 $A/status.py start "$ST" --stage $STAGE --branch "$BRANCH"; else python3 $A/status.py review "$ST" --stage $STAGE --branch "$BRANCH" --pr "$url"; fi
+push_status
+upload_log
+summary "**Xong.** PR: $url"

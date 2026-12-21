@@ -1,0 +1,155 @@
+# Giai đoạn 2 (video): giọng Vbee, căn từ, kế hoạch dựng, review kế hoạch, chuẩn bị render, render, mở PR.
+# TỰ CHẠY khi PR giai đoạn 1 (nhánh ps-NN/stage-1-script) được merge vào main (merge = duyệt kịch bản).
+# CHẠY TAY: Actions > stage-2-video > Run workflow, điền episode_id (tập đã merge giai đoạn 1).
+# Tốn credit Vbee, token Claude (gói Pro) và nhiều giờ runner (render Linux chậm hơn Mac khoảng 8,8 lần).
+name: stage-2-video
+
+on:
+  pull_request:
+    types: [closed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Chạy thử với dữ liệu giả PS-99 (không gọi Vbee, Claude, không render)"
+        type: boolean
+        default: false
+      episode_id:
+        description: "Tập cần chạy, ví dụ PS-06 (giai đoạn 1 đã merge)"
+        default: ""
+      force:
+        description: "Chạy dù cổng giai đoạn 1 báo chưa sẵn sàng"
+        type: boolean
+        default: false
+      redo_step:
+        description: "Làm lại bước đã xong, cách nhau dấu phẩy. Các bước: voice, align, plan, plan-review, render-prep, render"
+        default: ""
+      mark_done:
+        description: "Đánh dấu bước ĐÃ XONG mà không chạy lại (kết quả đã nằm trên nhánh). Các bước: voice, align, plan, plan-review, render-prep, render"
+        default: ""
+      stop_after:
+        description: "Dừng sau bước này rồi mở PR một phần; để trống = chạy đủ. Thứ tự: voice, align, plan, plan-review, render-prep, render"
+        default: ""
+      owner_note:
+        description: "Chỉ dẫn của chủ kênh cho các bước Claude lần này"
+        default: ""
+
+permissions:
+  contents: write
+  pull-requests: write
+
+defaults:
+  run:
+    shell: bash
+
+concurrency:
+  group: stage-2-${{ github.event.pull_request.head.ref || inputs.episode_id || 'manual' }}
+  cancel-in-progress: false
+
+jobs:
+  stage2:
+    # Sự kiện PR: chỉ khi đã merge và là nhánh giai đoạn 1 thật (ps-NN/stage-1-script, không phải dryrun-)
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.pull_request.merged == true && endsWith(github.event.pull_request.head.ref, '/stage-1-script') && !startsWith(github.event.pull_request.head.ref, 'dryrun-'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+      MERGED: ${{ github.event_name == 'pull_request' && '1' || '0' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Xác định tập
+        id: ep
+        env:
+          HEAD_REF: ${{ github.event.pull_request.head.ref }}
+          INPUT_ID: ${{ inputs.episode_id }}
+        run: |
+          if [ "$MERGED" = 1 ]; then ID=$(printf '%s' "${HEAD_REF%%/*}" | tr 'a-z' 'A-Z'); else ID="$INPUT_ID"; fi
+          if [ "$DRY_RUN" = 1 ]; then ID=PS-99; fi
+          printf '%s' "$ID" | grep -Eq '^[A-Z]+-[0-9]+$' || { echo "episode_id không hợp lệ: '$ID' (ví dụ PS-06)"; exit 1; }
+          echo "id=$ID" >> "$GITHUB_OUTPUT"
+          echo "Tập: $ID (merge=$MERGED, dry=$DRY_RUN)" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Cài ffmpeg, rclone, faster-whisper, lemo-opuscar
+        if: ${{ !inputs.dry_run }}
+        run: sh working-space/tools/ci/setup-env.sh system lemo align rclone
+      - name: Cài rclone (chạy thử)
+        if: ${{ inputs.dry_run }}
+        run: sh working-space/tools/ci/setup-env.sh system rclone
+
+      - name: Cài uv
+        uses: astral-sh/setup-uv@v5
+
+      - name: Cài Claude Code
+        if: ${{ !inputs.dry_run }}
+        run: npm install -g @anthropic-ai/claude-code
+
+      - name: Chốt giai đoạn 1 (PR kịch bản đã merge)
+        env:
+          EPISODE_ID: ${{ steps.ep.outputs.id }}
+          FORCE: ${{ inputs.force && '1' || '0' }}
+          GH_TOKEN: ${{ github.token }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: bash working-space/tools/auto/close_stage1.sh
+
+      - name: Preflight
+        env:
+          STAGE: "2"
+          EPISODE: ${{ steps.ep.outputs.id }}
+          CHECK_CLAUDE: ${{ !inputs.dry_run && '1' || '0' }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          VBEE_TOKEN: ${{ secrets.VBEE_TOKEN }}
+          VBEE_APP_ID: ${{ secrets.VBEE_APP_ID }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: |
+          # Chạy thử: preflight giai đoạn 2 vẫn kiểm Vbee thật (10 ký tự). Chấp nhận, vì nó là điều kiện bắt buộc của giai đoạn 2.
+          set +e
+          bash working-space/tools/auto/preflight.sh 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
+          exit "${PIPESTATUS[0]}"
+
+      - name: Giai đoạn 2
+        env:
+          EPISODE_ID: ${{ steps.ep.outputs.id }}
+          STOP_AFTER: ${{ inputs.stop_after }}
+          OWNER_NOTE: ${{ inputs.owner_note }}
+          REDO_STEPS: ${{ inputs.redo_step }}
+          MARK_DONE: ${{ inputs.mark_done }}
+          FORCE: ${{ inputs.force && '1' || '0' }}
+          GH_TOKEN: ${{ github.token }}
+          AUTO_WORKFLOW: "1"
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          VBEE_TOKEN: ${{ secrets.VBEE_TOKEN }}
+          VBEE_APP_ID: ${{ secrets.VBEE_APP_ID }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: bash working-space/tools/auto/stage2.sh
+
+      - name: Tải giọng và video để nghe/xem (giữ 7 ngày)
+        if: ${{ always() && !inputs.dry_run }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: review-media-${{ steps.ep.outputs.id }}
+          path: ${{ runner.temp }}/review-media
+          retention-days: 7
+          if-no-files-found: ignore
