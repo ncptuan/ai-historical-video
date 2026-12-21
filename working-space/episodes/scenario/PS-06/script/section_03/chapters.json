@@ -3,42 +3,42 @@
   {
    "id": "03",
    "title": "Hết hạn",
-   "est_seconds": 208.43,
+   "est_seconds": 209.41,
    "plan_status": "chưa duyệt (G-gate: chờ chủ kênh)",
    "timing_source": "words.json (ASR trên giọng đã thu); từ khoá không khớp thì timing=estimated",
-   "audio_total": 208.42,
-   "voice_mp3": 208.42,
+   "audio_total": 209.41,
+   "voice_mp3": 209.41,
    "diff_vs_voice": -0.0,
    "segments": [
     {
      "from": "03-1",
      "to": "03-8",
      "start": 0.0,
-     "dur": 43.77
+     "dur": 44.12
     },
     {
      "from": "03-9",
      "to": "03-16",
-     "start": 44.17,
-     "dur": 49.6
+     "start": 44.52,
+     "dur": 49.95
     },
     {
      "from": "03-17",
      "to": "03-24",
-     "start": 94.17,
-     "dur": 36.61
+     "start": 94.87,
+     "dur": 35.92
     },
     {
      "from": "03-25",
      "to": "03-30",
-     "start": 131.17,
-     "dur": 31.81
+     "start": 131.19,
+     "dur": 31.74
     },
     {
      "from": "03-31",
      "to": "03-37",
-     "start": 163.37,
-     "dur": 45.06
+     "start": 163.33,
+     "dur": 46.08
     }
    ],
    "lines": [
@@ -51,7 +51,7 @@
      "audio": {
       "file": "voice-parts/s_001.mp3",
       "start": 0.0,
-      "dur": 2.83
+      "dur": 2.97
      },
      "evidence": [],
      "label": null,
@@ -67,6 +67,12 @@
      "sfx": [
       {
        "sound": "pen",
+       "at": 0.1,
+       "dur": 0.8,
+       "ink": true
+      },
+      {
+       "sound": "pen",
        "at": 0.3,
        "dur": 1.05,
        "ink": true
@@ -79,15 +85,38 @@
       },
       {
        "sound": "pen",
+       "at": 1.5,
+       "dur": 0.8,
+       "ink": true
+      },
+      {
+       "sound": "pen",
        "at": 2.1,
        "dur": 0.6,
        "ink": true
       }
      ],
      "flags": [
+      "nét vẽ thêm (ý chủ kênh 2026-12-21): person, question; doodles.py chưa có, bước dựng thêm",
       "nét vẽ: nhóm i03_001 (mực độc lập trên giấy)"
      ],
      "trace_row": "1.1",
+     "draw": [
+      {
+       "kind": "person",
+       "what": "người = Swatch",
+       "ink": "black",
+       "keyword": "Swatch",
+       "at_s": null
+      },
+      {
+       "kind": "question",
+       "what": "dấu hỏi lớn",
+       "ink": "red",
+       "keyword": "không",
+       "at_s": null
+      }
+     ],
      "ink": [
       {
        "id": "i03_001",
@@ -95,6 +124,28 @@
        "w": 960,
        "h": 300,
        "items": [
+        {
+         "k": "person",
+         "c": "black",
+         "ctr": [
+          -400,
+          0
+         ],
+         "sc": 0.9,
+         "t0": 0.1,
+         "t1": 0.9
+        },
+        {
+         "k": "question",
+         "c": "red",
+         "ctr": [
+          400,
+          0
+         ],
+         "sc": 1.0,
+         "t0": 1.5,
+         "t1": 2.3
+        },
         {
          "k": "text",
          "text": "Swatch có quyền",
@@ -150,8 +201,8 @@
      "kind": "fact",
      "audio": {
       "file": "voice-parts/s_002.mp3",
-      "start": 3.23,
-      "dur": 6.38
+      "start": 3.37,
+      "dur": 6.27
      },
      "evidence": [
       "e60",
@@ -164,7 +215,7 @@
      },
      "lands": [
       {
-       "at": 3.23,
+       "at": 3.37,
        "w": 440,
        "dx": -215,
        "same_row": true,
@@ -172,7 +223,7 @@
        "evidence": "e60"
       },
       {
-       "at": 3.93,
+       "at": 4.07,
        "w": 440,
        "dx": 215,
        "same_row": true,
@@ -183,7 +234,7 @@
      "clear": [
       {
        "evidence": "i03_001",
-       "at": 3.23,
+       "at": 3.37,
        "how": "fade",
        "ink": true
       }
@@ -202,16 +253,16 @@
      "marks": [
       {
        "evidence": "e60",
-       "type": "circle",
+       "type": "highlight",
        "target": "Wettbewerbskommission WEKO … Competition Commission COMCO",
        "ink": "black",
        "keyword": "COMCO",
        "at": "keyword",
        "keyword_time": 7.35,
-       "start": 6.69,
-       "timing": "words",
+       "start": 6.99,
+       "timing": "aligned",
        "gloss": "Ủy ban Cạnh tranh (WEKO / COMCO), bảng trước trụ sở",
-       "keyword_est": 7.19,
+       "keyword_est": 7.29,
        "box": [
         [
          0.35,
@@ -219,7 +270,8 @@
          0.68,
          0.39
         ]
-       ]
+       ],
+       "type_cu": "circle"
       }
      ],
      "density": "thưa",
@@ -227,19 +279,20 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 3.23
+       "at": 3.37
       },
       {
        "sound": "paper",
-       "at": 3.93
+       "at": 4.07
       },
       {
        "sound": "pen",
-       "at": 6.69
+       "at": 6.99
       }
      ],
      "flags": [
-      "e60 chụp 2021, e05 chụp 2020: nhãn tay ghi năm chụp vì không phải năm sự kiện; e60 chỉ chứng minh địa chỉ năm 2021"
+      "e60 chụp 2021, e05 chụp 2020: nhãn tay ghi năm chụp vì không phải năm sự kiện; e60 chỉ chứng minh địa chỉ năm 2021",
+      "căn từ ASR (mlx-whisper)"
      ],
      "trace_row": "1.2",
      "frame": [
@@ -256,8 +309,8 @@
      "kind": "fact",
      "audio": {
       "file": "voice-parts/s_003.mp3",
-      "start": 10.01,
-      "dur": 4.32
+      "start": 10.04,
+      "dur": 4.45
      },
      "evidence": [
       "e01"
@@ -266,7 +319,7 @@
      "labels": {},
      "lands": [
       {
-       "at": 10.01,
+       "at": 10.04,
        "w": 900,
        "dx": 0,
        "same_row": false,
@@ -277,12 +330,12 @@
      "clear": [
       {
        "evidence": "e60",
-       "at": 10.01,
+       "at": 10.04,
        "how": "fade"
       },
       {
        "evidence": "e05",
-       "at": 10.01,
+       "at": 10.04,
        "how": "fade"
       }
      ],
@@ -304,10 +357,10 @@
        "keyword": "hết",
        "at": "keyword",
        "keyword_time": 11.43,
-       "start": 11.09,
-       "timing": "words",
+       "start": 11.26,
+       "timing": "aligned",
        "gloss": "sau 31.12.2019 không còn nghĩa vụ giao hàng",
-       "keyword_est": 11.59,
+       "keyword_est": 11.56,
        "box": [
         [
          0.05,
@@ -323,14 +376,16 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 10.01
+       "at": 10.04
       },
       {
        "sound": "pen",
-       "at": 11.09
+       "at": 11.26
       }
      ],
-     "flags": [],
+     "flags": [
+      "căn từ ASR (mlx-whisper)"
+     ],
      "trace_row": "1.3",
      "frame": [
       "e01"
@@ -346,8 +401,8 @@
      "kind": "fact",
      "audio": {
       "file": "voice-parts/s_004.mp3",
-      "start": 14.73,
-      "dur": 3.89
+      "start": 14.89,
+      "dur": 3.79
      },
      "evidence": [
       "e38"
@@ -356,7 +411,7 @@
      "labels": {},
      "lands": [
       {
-       "at": 14.73,
+       "at": 14.89,
        "w": 900,
        "dx": 0,
        "same_row": false,
@@ -367,7 +422,7 @@
      "clear": [
       {
        "evidence": "e01",
-       "at": 14.73,
+       "at": 14.89,
        "how": "fade"
       }
      ],
@@ -389,10 +444,10 @@
        "keyword": "tạm",
        "at": "keyword",
        "keyword_time": 17.79,
-       "start": 17.56,
-       "timing": "words",
+       "start": 17.61,
+       "timing": "aligned",
        "gloss": "tạm đình chỉ việc giao bộ máy đồng hồ",
-       "keyword_est": 18.06,
+       "keyword_est": 17.91,
        "box": [
         [
          0.4,
@@ -414,14 +469,16 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 14.73
+       "at": 14.89
       },
       {
        "sound": "pen",
-       "at": 17.56
+       "at": 17.61
       }
      ],
-     "flags": [],
+     "flags": [
+      "căn từ ASR (mlx-whisper)"
+     ],
      "trace_row": "2.1",
      "frame": [
       "e38"
@@ -437,8 +494,8 @@
      "kind": "fact",
      "audio": {
       "file": "voice-parts/s_005.mp3",
-      "start": 19.02,
-      "dur": 10.14
+      "start": 19.08,
+      "dur": 10.37
      },
      "evidence": [
       "e06",
@@ -448,7 +505,7 @@
      "labels": {},
      "lands": [
       {
-       "at": 19.02,
+       "at": 19.08,
        "w": 900,
        "dx": 0,
        "same_row": false,
@@ -456,7 +513,7 @@
        "evidence": "e06"
       },
       {
-       "at": 19.72,
+       "at": 19.78,
        "w": 900,
        "dx": 0,
        "same_row": false,
@@ -482,17 +539,17 @@
      "marks": [
       {
        "evidence": "e06",
-       "type": "circle",
+       "type": "highlight",
        "target": "ab dem 1. Januar 2020 vorläufig ausgesetzt",
        "ink": "black",
        "keyword": "đầu",
        "at": "keyword",
        "keyword_time": 19.16,
-       "start": 19.02,
-       "timing": "words",
+       "start": 19.08,
+       "timing": "aligned",
        "clamped_to_landing": true,
        "gloss": "từ 1.1.2020 tạm đình chỉ",
-       "keyword_est": 19.2,
+       "keyword_est": 19.22,
        "box": [
         [
          0.8,
@@ -506,7 +563,8 @@
          0.53,
          0.78
         ]
-       ]
+       ],
+       "type_cu": "circle"
       },
       {
        "evidence": "e07",
@@ -516,10 +574,10 @@
        "keyword": "trừ",
        "at": "keyword",
        "keyword_time": 25.34,
-       "start": 24.93,
-       "timing": "words",
+       "start": 25.26,
+       "timing": "aligned",
        "gloss": "chỉ giao cho doanh nghiệp vừa và nhỏ",
-       "keyword_est": 25.43,
+       "keyword_est": 25.56,
        "box": [
         [
          0.06,
@@ -535,22 +593,24 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 19.02
+       "at": 19.08
       },
       {
        "sound": "pen",
-       "at": 19.02
+       "at": 19.08
       },
       {
        "sound": "paper",
-       "at": 19.72
+       "at": 19.78
       },
       {
        "sound": "pen",
-       "at": 24.93
+       "at": 25.26
       }
      ],
-     "flags": [],
+     "flags": [
+      "căn từ ASR (mlx-whisper)"
+     ],
      "trace_row": "2.2",
      "frame": [
       "e06",
@@ -567,8 +627,8 @@
      "kind": "fact",
      "audio": {
       "file": "voice-parts/s_006.mp3",
-      "start": 29.56,
-      "dur": 3.09
+      "start": 29.85,
+      "dur": 2.81
      },
      "evidence": [
       "e70"
@@ -577,7 +637,7 @@
      "labels": {},
      "lands": [
       {
-       "at": 29.56,
+       "at": 29.85,
        "w": 900,
        "dx": 0,
        "same_row": false,
@@ -610,10 +670,10 @@
        "keyword": "tối đa",
        "at": "keyword",
        "keyword_time": 30.7,
-       "start": 30.6,
-       "timing": "words",
+       "start": 30.69,
+       "timing": "aligned",
        "gloss": "tối đa đến 31.12.2020",
-       "keyword_est": 31.1,
+       "keyword_est": 30.99,
        "box": [
         [
          0.76,
@@ -635,15 +695,16 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 29.56
+       "at": 29.85
       },
       {
        "sound": "pen",
-       "at": 30.6
+       "at": 30.69
       }
      ],
      "flags": [
-      "e70 là Ziff. 4 của Dispositiv 16.12.2019: hiệu lực \"längstens für die Dauer des Verfahrens … höchstens aber bis zum 31. Dezember 2020\"; đóng khoảng trống c18 (thời hạn)"
+      "e70 là Ziff. 4 của Dispositiv 16.12.2019: hiệu lực \"längstens für die Dauer des Verfahrens … höchstens aber bis zum 31. Dezember 2020\"; đóng khoảng trống c18 (thời hạn)",
+      "căn từ ASR (mlx-whisper)"
      ],
      "trace_row": "2.3",
      "frame": [
@@ -660,8 +721,8 @@
      "kind": "fact",
      "audio": {
       "file": "voice-parts/s_007.mp3",
-      "start": 33.04,
-      "dur": 8.51
+      "start": 33.06,
+      "dur": 8.83
      },
      "evidence": [
       "e11"
@@ -670,7 +731,7 @@
      "labels": {},
      "lands": [
       {
-       "at": 33.04,
+       "at": 33.06,
        "w": 900,
        "dx": 0,
        "same_row": false,
@@ -681,17 +742,17 @@
      "clear": [
       {
        "evidence": "e38",
-       "at": 33.04,
+       "at": 33.06,
        "how": "fade"
       },
       {
        "evidence": "e06",
-       "at": 33.04,
+       "at": 33.06,
        "how": "fade"
       },
       {
        "evidence": "e07",
-       "at": 33.04,
+       "at": 33.06,
        "how": "fade"
       }
      ],
@@ -714,10 +775,10 @@
        "keyword": "sợ",
        "at": "keyword",
        "keyword_time": 33.4,
-       "start": 33.04,
-       "timing": "words",
+       "start": 33.14,
+       "timing": "aligned",
        "gloss": "có thể gây tác động tiêu cực",
-       "keyword_est": 33.45,
+       "keyword_est": 33.44,
        "box": [
         [
          0.04,
@@ -733,14 +794,16 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 33.04
+       "at": 33.06
       },
       {
        "sound": "pen",
-       "at": 33.04
+       "at": 33.14
       }
      ],
-     "flags": [],
+     "flags": [
+      "căn từ ASR (mlx-whisper)"
+     ],
      "trace_row": "3.1",
      "frame": [
       "e11"
@@ -756,8 +819,8 @@
      "kind": "fact",
      "audio": {
       "file": "voice-parts/s_008.mp3",
-      "start": 41.95,
-      "dur": 1.82
+      "start": 42.29,
+      "dur": 1.83
      },
      "evidence": [],
      "label": null,
@@ -783,10 +846,10 @@
        "keyword": "chưa",
        "at": "keyword",
        "keyword_time": 42.37,
-       "start": 41.95,
-       "timing": "words",
+       "start": 42.41,
+       "timing": "aligned",
        "gloss": "chỉ có hiệu lực trong thời gian thủ tục (chưa có phán quyết cuối)",
-       "keyword_est": 42.29,
+       "keyword_est": 42.71,
        "box": [
         [
          0.06,
@@ -802,11 +865,12 @@
      "sfx": [
       {
        "sound": "pen",
-       "at": 41.95
+       "at": 42.41
       }
      ],
      "flags": [
-      "e70 (Ziff. 4: hiệu lực chỉ \"für die Dauer des Verfahrens\") là chữ gần nhất cho \"chưa phán quyết cuối cùng\"; ảnh không dùng đúng chữ \"chưa phán quyết cuối\""
+      "e70 (Ziff. 4: hiệu lực chỉ \"für die Dauer des Verfahrens\") là chữ gần nhất cho \"chưa phán quyết cuối cùng\"; ảnh không dùng đúng chữ \"chưa phán quyết cuối\"",
+      "căn từ ASR (mlx-whisper)"
      ],
      "trace_row": "3.2",
      "frame": [
@@ -823,8 +887,8 @@
      "kind": "fact",
      "audio": {
       "file": "voice-parts/s_009.mp3",
-      "start": 44.17,
-      "dur": 3.47
+      "start": 44.52,
+      "dur": 3.53
      },
      "evidence": [
       "e39"
@@ -833,7 +897,7 @@
      "labels": {},
      "lands": [
       {
-       "at": 44.17,
+       "at": 44.52,
        "w": 900,
        "dx": 0,
        "same_row": false,
@@ -844,12 +908,12 @@
      "clear": [
       {
        "evidence": "e11",
-       "at": 44.17,
+       "at": 44.52,
        "how": "fade"
       },
       {
        "evidence": "e70",
-       "at": 44.17,
+       "at": 44.52,
        "how": "fade"
       }
      ],
@@ -871,10 +935,10 @@
        "keyword": "khó",
        "at": "keyword",
        "keyword_time": 45.41,
-       "start": 45.19,
-       "timing": "words",
+       "start": 45.7,
+       "timing": "aligned",
        "gloss": "khó hiểu và không thể chấp nhận",
-       "keyword_est": 45.69,
+       "keyword_est": 46.0,
        "box": [
         [
          0.08,
@@ -890,14 +954,16 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 44.17
+       "at": 44.52
       },
       {
        "sound": "pen",
-       "at": 45.19
+       "at": 45.7
       }
      ],
-     "flags": [],
+     "flags": [
+      "căn từ ASR (mlx-whisper)"
+     ],
      "trace_row": "4.1",
      "frame": [
       "e39"
@@ -914,8 +980,8 @@
      "kind": "fact",
      "audio": {
       "file": "voice-parts/s_010.mp3",
-      "start": 48.04,
-      "dur": 7.81
+      "start": 48.44,
+      "dur": 7.73
      },
      "evidence": [
       "e48",
@@ -925,7 +991,7 @@
      "labels": {},
      "lands": [
       {
-       "at": 48.04,
+       "at": 48.44,
        "w": 900,
        "dx": 0,
        "same_row": false,
@@ -955,10 +1021,10 @@
        "keyword": "thực",
        "at": "keyword",
        "keyword_time": 50.3,
-       "start": 49.97,
-       "timing": "words",
+       "start": 50.44,
+       "timing": "aligned",
        "gloss": "trên thực tế là bất khả thi",
-       "keyword_est": 50.47,
+       "keyword_est": 50.74,
        "box": [
         [
          0.34,
@@ -976,10 +1042,10 @@
        "keyword": "Sellita",
        "at": "keyword",
        "keyword_time": 54.0,
-       "start": 53.43,
-       "timing": "words",
+       "start": 53.96,
+       "timing": "aligned-approx",
        "gloss": "củng cố vị thế của một bên thống lĩnh mới [Sellita]",
-       "keyword_est": 53.93,
+       "keyword_est": 54.26,
        "box": [
         [
          0.11,
@@ -995,18 +1061,20 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 48.04
+       "at": 48.44
       },
       {
        "sound": "pen",
-       "at": 49.97
+       "at": 50.44
       },
       {
        "sound": "pen",
-       "at": 53.43
+       "at": 53.96
       }
      ],
-     "flags": [],
+     "flags": [
+      "căn từ ASR (mlx-whisper)"
+     ],
      "trace_row": "4.2",
      "frame": [
       "e48",
@@ -1023,8 +1091,8 @@
      "kind": "fact",
      "audio": {
       "file": "voice-parts/s_011.mp3",
-      "start": 56.24,
-      "dur": 2.55
+      "start": 56.57,
+      "dur": 2.47
      },
      "evidence": [],
      "label": null,
@@ -1046,32 +1114,48 @@
      "sfx": [
       {
        "sound": "pen",
-       "at": 56.44,
+       "at": 56.77,
        "dur": 1.12,
        "ink": true
       },
       {
        "sound": "pen",
-       "at": 57.24,
+       "at": 57.57,
        "dur": 1.33,
        "ink": true
       },
       {
        "sound": "pen",
-       "at": 58.14,
+       "at": 57.57,
+       "dur": 0.8,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 58.47,
        "dur": 0.5,
        "ink": true
       }
      ],
      "flags": [
       "thiếu ảnh: vế \"cân nhắc kiện đòi bồi thường\" (c22) chưa có vết cắt; không dùng e49 vì chứa số \"một triệu, gấp đôi ETA\" đã bỏ khỏi lời (outline)",
+      "nét vẽ thêm (ý chủ kênh 2026-12-21): document; doodles.py chưa có, bước dựng thêm",
       "nét vẽ: nhóm i03_011 (mực độc lập trên giấy)"
      ],
      "trace_row": "4.3",
+     "draw": [
+      {
+       "kind": "document",
+       "what": "đơn kiện (hình phác)",
+       "ink": "black",
+       "keyword": "kiện",
+       "at_s": null
+      }
+     ],
      "ink": [
       {
        "id": "i03_011",
-       "start": 56.24,
+       "start": 56.57,
        "w": 960,
        "h": 260,
        "items": [
@@ -1084,8 +1168,8 @@
          "c": "black",
          "a": "center",
          "r": 0,
-         "t0": 56.44,
-         "t1": 57.56
+         "t0": 56.77,
+         "t1": 57.89
         },
         {
          "k": "text",
@@ -1096,8 +1180,19 @@
          "c": "black",
          "a": "center",
          "r": 0,
-         "t0": 57.24,
-         "t1": 58.57
+         "t0": 57.57,
+         "t1": 58.9
+        },
+        {
+         "k": "document",
+         "c": "black",
+         "ctr": [
+          410,
+          0
+         ],
+         "sc": 0.6,
+         "t0": 57.57,
+         "t1": 58.37
         },
         {
          "k": "wave",
@@ -1110,8 +1205,8 @@
           260,
           76
          ],
-         "t0": 58.14,
-         "t1": 58.64
+         "t0": 58.47,
+         "t1": 58.97
         }
        ]
       }
@@ -1131,8 +1226,8 @@
      "kind": "fact",
      "audio": {
       "file": "voice-parts/s_012.mp3",
-      "start": 59.19,
-      "dur": 4.62
+      "start": 59.44,
+      "dur": 5.05
      },
      "evidence": [
       "e12"
@@ -1141,7 +1236,7 @@
      "labels": {},
      "lands": [
       {
-       "at": 59.19,
+       "at": 59.44,
        "w": 900,
        "dx": 0,
        "same_row": false,
@@ -1152,17 +1247,17 @@
      "clear": [
       {
        "evidence": "e39",
-       "at": 59.19,
+       "at": 59.44,
        "how": "fade"
       },
       {
        "evidence": "e48",
-       "at": 59.19,
+       "at": 59.44,
        "how": "fade"
       },
       {
        "evidence": "i03_011",
-       "at": 59.19,
+       "at": 59.44,
        "how": "fade",
        "ink": true
       }
@@ -1180,50 +1275,83 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 59.19
+       "at": 59.44
       },
       {
        "sound": "pen",
-       "at": 59.49,
+       "at": 59.64,
+       "dur": 0.8,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 59.94,
        "dur": 0.63,
        "ink": true
       },
       {
        "sound": "pen",
-       "at": 62.29,
+       "at": 62.54,
        "dur": 1.54,
        "ink": true
       },
       {
        "sound": "pen",
-       "at": 63.39,
+       "at": 63.64,
        "dur": 0.4,
        "ink": true
       }
      ],
      "flags": [
       "e12 hạ cánh sớm một câu so với pick (13, 14); ảnh dùng lần hai ở 03-29 là e12@2",
+      "nét vẽ thêm (ý chủ kênh 2026-12-21): timeline; doodles.py chưa có, bước dựng thêm",
       "nét vẽ: nhóm i03_012 (mực độc lập trên giấy)"
      ],
      "trace_row": "5.1",
+     "draw": [
+      {
+       "kind": "timeline",
+       "what": "trục thời gian: 13.7.2020 = quyết định kết thúc",
+       "ink": "black",
+       "keyword": "Ngày",
+       "at_s": null
+      }
+     ],
      "ink": [
       {
        "id": "i03_012",
-       "start": 59.19,
+       "start": 59.44,
        "w": 960,
-       "h": 260,
+       "h": 330,
        "items": [
+        {
+         "k": "timeline",
+         "c": "black",
+         "from": [
+          -330,
+          -125
+         ],
+         "to": [
+          330,
+          -125
+         ],
+         "ticks": [
+          0.8
+         ],
+         "t0": 59.64,
+         "t1": 60.44
+        },
         {
          "k": "text",
          "text": "13.7.2020",
-         "x": -150,
-         "y": -35,
-         "s": 78,
+         "x": 200,
+         "y": -55,
+         "s": 70,
          "c": "black",
          "a": "center",
          "r": 0,
-         "t0": 59.49,
-         "t1": 60.12
+         "t0": 59.94,
+         "t1": 60.57
         },
         {
          "k": "text",
@@ -1234,8 +1362,8 @@
          "c": "black",
          "a": "center",
          "r": 0,
-         "t0": 62.29,
-         "t1": 63.83
+         "t0": 62.54,
+         "t1": 64.08
         },
         {
          "k": "wave",
@@ -1248,8 +1376,8 @@
           300,
           96
          ],
-         "t0": 63.39,
-         "t1": 63.79
+         "t0": 63.64,
+         "t1": 64.04
         }
        ]
       }
@@ -1269,8 +1397,8 @@
      "kind": "fact",
      "audio": {
       "file": "voice-parts/s_013.mp3",
-      "start": 64.21,
-      "dur": 4.68
+      "start": 64.88,
+      "dur": 4.52
      },
      "evidence": [
       "e12",
@@ -1280,7 +1408,7 @@
      "labels": {},
      "lands": [
       {
-       "at": 64.21,
+       "at": 64.88,
        "w": 900,
        "dx": 0,
        "same_row": false,
@@ -1291,7 +1419,7 @@
      "clear": [
       {
        "evidence": "i03_012",
-       "at": 64.21,
+       "at": 64.88,
        "how": "fade",
        "ink": true
       }
@@ -1317,10 +1445,10 @@
        "keyword": "kết",
        "at": "keyword",
        "keyword_time": 64.45,
-       "start": 64.21,
-       "timing": "words",
+       "start": 64.88,
+       "timing": "aligned",
        "gloss": "do đó được phép hết hạn",
-       "keyword_est": 64.39,
+       "keyword_est": 65.1,
        "box": [
         [
          0.59,
@@ -1338,10 +1466,10 @@
        "keyword": "khan hiếm",
        "at": "keyword",
        "keyword_time": 67.41,
-       "start": 67.04,
-       "timing": "words",
+       "start": 67.68,
+       "timing": "aligned-approx",
        "gloss": "tình trạng khan hiếm bộ máy cơ dịu đi vì nhu cầu giảm",
-       "keyword_est": 67.54,
+       "keyword_est": 67.98,
        "box": [
         [
          0.43,
@@ -1363,19 +1491,20 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 64.21
+       "at": 64.88
       },
       {
        "sound": "pen",
-       "at": 64.21
+       "at": 64.88
       },
       {
        "sound": "pen",
-       "at": 67.04
+       "at": 67.68
       }
      ],
      "flags": [
-      "e75 là đuôi của Rz 135 (quyết định 13.7.2020): \"die Knappheit von mechanischen Uhrwerken aufgrund der sinkenden Nachfrage entschärfte\"; ảnh bắt đầu giữa câu (\"Uhrwerken ausgearbeitet und genehmigt wurde, während …\") vì Rz 135 nằm vắt qua hai trang; đóng nửa câu còn thiếu ở 03-13"
+      "e75 là đuôi của Rz 135 (quyết định 13.7.2020): \"die Knappheit von mechanischen Uhrwerken aufgrund der sinkenden Nachfrage entschärfte\"; ảnh bắt đầu giữa câu (\"Uhrwerken ausgearbeitet und genehmigt wurde, während …\") vì Rz 135 nằm vắt qua hai trang; đóng nửa câu còn thiếu ở 03-13",
+      "căn từ ASR (mlx-whisper)"
      ],
      "trace_row": "5.2",
      "frame": [
@@ -1394,8 +1523,8 @@
      "kind": "fact",
      "audio": {
       "file": "voice-parts/s_014.mp3",
-      "start": 69.29,
-      "dur": 8.73
+      "start": 69.8,
+      "dur": 8.85
      },
      "evidence": [
       "e12"
@@ -1423,10 +1552,10 @@
        "keyword": "kế",
        "at": "keyword",
        "keyword_time": 72.53,
-       "start": 72.35,
-       "timing": "words",
+       "start": 72.98,
+       "timing": "aligned",
        "gloss": "nay được thực hiện kế hoạch ban đầu: ngừng giao cho khách bên thứ ba",
-       "keyword_est": 72.85,
+       "keyword_est": 73.28,
        "box": [
         [
          0.27,
@@ -1448,10 +1577,12 @@
      "sfx": [
       {
        "sound": "pen",
-       "at": 72.35
+       "at": 72.98
       }
      ],
-     "flags": [],
+     "flags": [
+      "căn từ ASR (mlx-whisper)"
+     ],
      "trace_row": "5.3",
      "frame": [
       "e12"
@@ -1467,8 +1598,8 @@
      "kind": "fact",
      "audio": {
       "file": "voice-parts/s_015.mp3",
-      "start": 78.42,
-      "dur": 6.88
+      "start": 79.05,
+      "dur": 6.76
      },
      "evidence": [
       "e40"
@@ -1477,7 +1608,7 @@
      "labels": {},
      "lands": [
       {
-       "at": 78.42,
+       "at": 79.05,
        "w": 900,
        "dx": 0,
        "same_row": false,
@@ -1488,12 +1619,12 @@
      "clear": [
       {
        "evidence": "e12",
-       "at": 78.42,
+       "at": 79.05,
        "how": "fade"
       },
       {
        "evidence": "e75",
-       "at": 78.42,
+       "at": 79.05,
        "how": "fade"
       }
      ],
@@ -1515,10 +1646,10 @@
        "keyword": "chiếm",
        "at": "keyword",
        "keyword_time": 84.14,
-       "start": 83.42,
-       "timing": "words",
+       "start": 84.37,
+       "timing": "aligned",
        "gloss": "các nhà cung cấp thay thế bộ máy cơ Thụy Sĩ đã thực sự chiếm được chỗ đứng",
-       "keyword_est": 83.92,
+       "keyword_est": 84.67,
        "box": [
         [
          0.08,
@@ -1540,14 +1671,16 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 78.42
+       "at": 79.05
       },
       {
        "sound": "pen",
-       "at": 83.42
+       "at": 84.37
       }
      ],
-     "flags": [],
+     "flags": [
+      "căn từ ASR (mlx-whisper)"
+     ],
      "trace_row": "6.1",
      "frame": [
       "e40"
@@ -1564,8 +1697,8 @@
      "kind": "fact",
      "audio": {
       "file": "voice-parts/s_016.mp3",
-      "start": 85.7,
-      "dur": 8.07
+      "start": 86.21,
+      "dur": 8.26
      },
      "evidence": [],
      "label": null,
@@ -1585,38 +1718,54 @@
      "sfx": [
       {
        "sound": "pen",
-       "at": 86.1,
+       "at": 86.61,
        "dur": 2.03,
        "ink": true
       },
       {
        "sound": "pen",
-       "at": 90.2,
+       "at": 90.51,
+       "dur": 1.0,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 90.71,
        "dur": 1.47,
        "ink": true
       },
       {
        "sound": "pen",
-       "at": 92.4,
+       "at": 92.91,
        "dur": 1.47,
        "ink": true
       },
       {
        "sound": "pen",
-       "at": 92.9,
+       "at": 93.41,
        "dur": 0.6,
        "ink": true
       }
      ],
      "flags": [
       "câu tổng hợp của người kể (\"Gộp các quyết định lại\"): kind fact theo trace; chỉ có chữ viết tay đen, không pick ảnh",
+      "nét vẽ thêm (ý chủ kênh 2026-12-21): scales; doodles.py chưa có, bước dựng thêm",
       "nét vẽ: nhóm i03_016 (mực độc lập trên giấy)"
      ],
      "trace_row": "6.2",
+     "draw": [
+      {
+       "kind": "scales",
+       "what": "cân nghiêng: không tự do ngừng bán, nhưng cuối cùng được",
+       "ink": "black",
+       "keyword": "Gộp",
+       "at_s": null
+      }
+     ],
      "ink": [
       {
        "id": "i03_016",
-       "start": 85.7,
+       "start": 86.21,
        "w": 960,
        "h": 330,
        "items": [
@@ -1629,8 +1778,8 @@
          "c": "black",
          "a": "center",
          "r": 0,
-         "t0": 86.1,
-         "t1": 88.13
+         "t0": 86.61,
+         "t1": 88.64
         },
         {
          "k": "text",
@@ -1641,8 +1790,8 @@
          "c": "black",
          "a": "center",
          "r": 0,
-         "t0": 90.2,
-         "t1": 91.67
+         "t0": 90.71,
+         "t1": 92.18
         },
         {
          "k": "text",
@@ -1653,8 +1802,20 @@
          "c": "black",
          "a": "center",
          "r": 0,
-         "t0": 92.4,
-         "t1": 93.87
+         "t0": 92.91,
+         "t1": 94.38
+        },
+        {
+         "k": "scales",
+         "c": "black",
+         "ctr": [
+          400,
+          -20
+         ],
+         "sc": 0.8,
+         "tilt": 0,
+         "t0": 90.51,
+         "t1": 91.51
         },
         {
          "k": "wave",
@@ -1667,8 +1828,8 @@
           320,
           120
          ],
-         "t0": 92.9,
-         "t1": 93.5
+         "t0": 93.41,
+         "t1": 94.01
         }
        ]
       }
@@ -1688,8 +1849,8 @@
      "kind": "fact",
      "audio": {
       "file": "voice-parts/s_017.mp3",
-      "start": 94.17,
-      "dur": 4.52
+      "start": 94.87,
+      "dur": 4.19
      },
      "evidence": [
       "e02"
@@ -1698,7 +1859,7 @@
      "labels": {},
      "lands": [
       {
-       "at": 94.17,
+       "at": 94.87,
        "w": 900,
        "dx": 0,
        "same_row": false,
@@ -1709,12 +1870,12 @@
      "clear": [
       {
        "evidence": "e40",
-       "at": 94.17,
+       "at": 94.87,
        "how": "fade"
       },
       {
        "evidence": "i03_016",
-       "at": 94.17,
+       "at": 94.87,
        "how": "fade",
        "ink": true
       }
@@ -1737,10 +1898,10 @@
        "keyword": "thống",
        "at": "keyword",
        "keyword_time": 96.41,
-       "start": 95.36,
-       "timing": "words",
+       "start": 96.13,
+       "timing": "aligned",
        "gloss": "thống lĩnh thị trường",
-       "keyword_est": 95.86,
+       "keyword_est": 96.43,
        "box": [
         [
          0.37,
@@ -1756,14 +1917,16 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 94.17
+       "at": 94.87
       },
       {
        "sound": "pen",
-       "at": 95.36
+       "at": 96.13
       }
      ],
-     "flags": [],
+     "flags": [
+      "căn từ ASR (mlx-whisper)"
+     ],
      "trace_row": "7.1",
      "frame": [
       "e02"
@@ -1779,8 +1942,8 @@
      "kind": "fact",
      "audio": {
       "file": "voice-parts/s_018.mp3",
-      "start": 99.09,
-      "dur": 1.4
+      "start": 99.46,
+      "dur": 1.3
      },
      "evidence": [
       "e41"
@@ -1789,7 +1952,7 @@
      "labels": {},
      "lands": [
       {
-       "at": 99.09,
+       "at": 99.46,
        "w": 900,
        "dx": 0,
        "same_row": false,
@@ -1818,11 +1981,11 @@
        "keyword": "Đứng",
        "at": "keyword",
        "keyword_time": 99.09,
-       "start": 99.09,
-       "timing": "words",
+       "start": 99.46,
+       "timing": "aligned",
        "clamped_to_landing": true,
        "gloss": "ETA vẫn thống lĩnh",
-       "keyword_est": 99.09,
+       "keyword_est": 99.46,
        "box": [
         [
          0.58,
@@ -1838,14 +2001,16 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 99.09
+       "at": 99.46
       },
       {
        "sound": "pen",
-       "at": 99.09
+       "at": 99.46
       }
      ],
-     "flags": [],
+     "flags": [
+      "căn từ ASR (mlx-whisper)"
+     ],
      "trace_row": "7.2",
      "frame": [
       "e41"
@@ -1861,8 +2026,8 @@
      "kind": "fact",
      "audio": {
       "file": "voice-parts/s_019.mp3",
-      "start": 100.89,
-      "dur": 3.24
+      "start": 101.17,
+      "dur": 2.98
      },
      "evidence": [
       "e41"
@@ -1891,10 +2056,10 @@
        "keyword": "ép",
        "at": "keyword",
        "keyword_time": 102.55,
-       "start": 101.98,
-       "timing": "words",
+       "start": 102.27,
+       "timing": "aligned",
        "gloss": "không được lạm dụng vị thế này",
-       "keyword_est": 102.48,
+       "keyword_est": 102.57,
        "box": [
         [
          0.47,
@@ -1910,10 +2075,12 @@
      "sfx": [
       {
        "sound": "pen",
-       "at": 101.98
+       "at": 102.27
       }
      ],
-     "flags": [],
+     "flags": [
+      "căn từ ASR (mlx-whisper)"
+     ],
      "trace_row": "7.3",
      "frame": [
       "e41"
@@ -1929,8 +2096,8 @@
      "kind": "fact",
      "audio": {
       "file": "voice-parts/s_020.mp3",
-      "start": 104.53,
-      "dur": 4.88
+      "start": 104.55,
+      "dur": 4.76
      },
      "evidence": [
       "e39@2",
@@ -1940,7 +2107,7 @@
      "labels": {},
      "lands": [
       {
-       "at": 104.53,
+       "at": 104.55,
        "w": 900,
        "dx": 0,
        "same_row": false,
@@ -1951,7 +2118,7 @@
      "clear": [
       {
        "evidence": "e41",
-       "at": 104.53,
+       "at": 104.55,
        "how": "fade"
       }
      ],
@@ -1969,14 +2136,14 @@
      "marks": [
       {
        "evidence": "e02",
-       "type": "circle",
+       "type": "highlight",
        "target": "marktbeherrschend",
        "ink": "black",
        "keyword": "Swatch",
        "at": "keyword",
        "keyword_time": 104.75,
-       "start": 104.53,
-       "timing": "words",
+       "start": 104.55,
+       "timing": "aligned-approx",
        "to": "e39@2",
        "to_target": "a new dominant player [Sellita]",
        "gloss": "thống lĩnh thị trường",
@@ -1988,7 +2155,8 @@
          0.62,
          0.385
         ]
-       ]
+       ],
+       "type_cu": "circle"
       }
      ],
      "density": "thưa",
@@ -1996,15 +2164,16 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 104.53
+       "at": 104.55
       },
       {
        "sound": "pen",
-       "at": 104.53
+       "at": 104.55
       }
      ],
      "flags": [
-      "e39@2 hạ cánh lần hai; link nối e02 (COMCO: thống lĩnh) với e39@2 (Swatch: kẻ thống lĩnh mới)"
+      "e39@2 hạ cánh lần hai; link nối e02 (COMCO: thống lĩnh) với e39@2 (Swatch: kẻ thống lĩnh mới)",
+      "căn từ ASR (mlx-whisper)"
      ],
      "trace_row": "8.1",
      "frame": [
@@ -2020,8 +2189,8 @@
      "kind": "transition",
      "audio": {
       "file": "voice-parts/s_021.mp3",
-      "start": 109.81,
-      "dur": 1.67
+      "start": 109.71,
+      "dur": 1.46
      },
      "evidence": [],
      "label": null,
@@ -2043,25 +2212,41 @@
      "sfx": [
       {
        "sound": "pen",
-       "at": 110.01,
+       "at": 109.91,
        "dur": 1.26,
        "ink": true
       },
       {
        "sound": "pen",
-       "at": 110.91,
+       "at": 110.01,
+       "dur": 0.9,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 110.81,
        "dur": 0.5,
        "ink": true
       }
      ],
      "flags": [
+      "nét vẽ thêm (ý chủ kênh 2026-12-21): magnifier; doodles.py chưa có, bước dựng thêm",
       "nét vẽ: nhóm i03_021 (mực độc lập trên giấy)"
      ],
      "trace_row": "8.2",
+     "draw": [
+      {
+       "kind": "magnifier",
+       "what": "kính lúp: hai bên đo cái gì",
+       "ink": "black",
+       "keyword": "đo",
+       "at_s": null
+      }
+     ],
      "ink": [
       {
        "id": "i03_021",
-       "start": 109.81,
+       "start": 109.71,
        "w": 960,
        "h": 240,
        "items": [
@@ -2074,8 +2259,19 @@
          "c": "red",
          "a": "center",
          "r": 0,
+         "t0": 109.91,
+         "t1": 111.17
+        },
+        {
+         "k": "magnifier",
+         "c": "black",
+         "ctr": [
+          410,
+          0
+         ],
+         "r": 40,
          "t0": 110.01,
-         "t1": 111.27
+         "t1": 110.91
         },
         {
          "k": "wave",
@@ -2088,8 +2284,8 @@
           290,
           50
          ],
-         "t0": 110.91,
-         "t1": 111.41
+         "t0": 110.81,
+         "t1": 111.31
         }
        ]
       }
@@ -2109,8 +2305,8 @@
      "kind": "fact",
      "audio": {
       "file": "voice-parts/s_022.mp3",
-      "start": 111.88,
-      "dur": 5.97
+      "start": 111.56,
+      "dur": 6.05
      },
      "evidence": [
       "e16"
@@ -2119,7 +2315,7 @@
      "labels": {},
      "lands": [
       {
-       "at": 111.88,
+       "at": 111.56,
        "w": 900,
        "dx": 0,
        "same_row": false,
@@ -2130,17 +2326,17 @@
      "clear": [
       {
        "evidence": "e02",
-       "at": 111.88,
+       "at": 111.56,
        "how": "fade"
       },
       {
        "evidence": "e39@2",
-       "at": 111.88,
+       "at": 111.56,
        "how": "fade"
       },
       {
        "evidence": "i03_021",
-       "at": 111.88,
+       "at": 111.56,
        "how": "fade",
        "ink": true
       }
@@ -2157,16 +2353,16 @@
      "marks": [
       {
        "evidence": "e16",
-       "type": "circle",
+       "type": "highlight",
        "target": "Sellita 2019: [50-60]%",
        "ink": "black",
        "keyword": "Sellita",
        "at": "keyword",
        "keyword_time": 116.66,
-       "start": 116.36,
-       "timing": "words",
+       "start": 115.7,
+       "timing": "aligned-approx",
        "gloss": null,
-       "keyword_est": 116.86,
+       "keyword_est": 116.0,
        "box": [
         [
          0.9,
@@ -2174,7 +2370,8 @@
          0.995,
          0.226
         ]
-       ]
+       ],
+       "type_cu": "circle"
       }
      ],
      "density": "thưa",
@@ -2182,14 +2379,16 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 111.88
+       "at": 111.56
       },
       {
        "sound": "pen",
-       "at": 116.36
+       "at": 115.7
       }
      ],
-     "flags": [],
+     "flags": [
+      "căn từ ASR (mlx-whisper)"
+     ],
      "trace_row": "9.1",
      "frame": [
       "e16"
@@ -2205,8 +2404,8 @@
      "kind": "fact",
      "audio": {
       "file": "voice-parts/s_023.mp3",
-      "start": 118.25,
-      "dur": 5.11
+      "start": 118.02,
+      "dur": 5.22
      },
      "evidence": [
       "e15"
@@ -2215,7 +2414,7 @@
      "labels": {},
      "lands": [
       {
-       "at": 118.25,
+       "at": 118.02,
        "w": 900,
        "dx": 0,
        "same_row": false,
@@ -2244,10 +2443,10 @@
        "keyword": "sáu",
        "at": "keyword",
        "keyword_time": 121.93,
-       "start": 121.42,
-       "timing": "words",
+       "start": 121.44,
+       "timing": "aligned-approx",
        "gloss": "60–70% tất cả bộ máy cơ sản xuất tại Thụy Sĩ",
-       "keyword_est": 121.92,
+       "keyword_est": 121.74,
        "box": [
         [
          0.565,
@@ -2269,14 +2468,16 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 118.25
+       "at": 118.02
       },
       {
        "sound": "pen",
-       "at": 121.42
+       "at": 121.44
       }
      ],
-     "flags": [],
+     "flags": [
+      "căn từ ASR (mlx-whisper)"
+     ],
      "trace_row": "9.2",
      "frame": [
       "e15"
@@ -2293,8 +2494,8 @@
      "kind": "fact",
      "audio": {
       "file": "voice-parts/s_024.mp3",
-      "start": 123.76,
-      "dur": 7.02
+      "start": 123.64,
+      "dur": 7.15
      },
      "evidence": [
       "e73",
@@ -2304,7 +2505,7 @@
      "labels": {},
      "lands": [
       {
-       "at": 123.76,
+       "at": 123.64,
        "w": 900,
        "dx": 0,
        "same_row": false,
@@ -2312,7 +2513,7 @@
        "evidence": "e73"
       },
       {
-       "at": 128.24,
+       "at": 128.12,
        "w": 900,
        "dx": 0,
        "same_row": false,
@@ -2346,10 +2547,10 @@
        "keyword": "chọn lọc",
        "at": "keyword",
        "keyword_time": 127.32,
-       "start": 127.03,
-       "timing": "words",
+       "start": 127.08,
+       "timing": "aligned",
        "gloss": "chọn lọc, gây thiệt cho Swatch Group",
-       "keyword_est": 127.53,
+       "keyword_est": 127.38,
        "box": [
         [
          0.28,
@@ -2367,8 +2568,8 @@
        "keyword": "như nhau",
        "at": "keyword",
        "keyword_time": 130.18,
-       "start": 129.68,
-       "timing": "words",
+       "start": 129.88,
+       "timing": "aligned",
        "gloss": "tính cho mọi bên tham gia thị trường theo cùng một cách",
        "keyword_est": 130.18,
        "box": [
@@ -2392,23 +2593,24 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 123.76
+       "at": 123.64
       },
       {
        "sound": "pen",
-       "at": 127.03
+       "at": 127.08
       },
       {
        "sound": "paper",
-       "at": 128.24
+       "at": 128.12
       },
       {
        "sound": "pen",
-       "at": 129.68
+       "at": 129.88
       }
      ],
      "flags": [
-      "e73 (Rz 152) là lời Swatch phản đối COMCO tính cả sản lượng tự dùng của ETA \"selektiv\"; e74 (Rz 154) là câu trả lời của COMCO (tính cho mọi bên như nhau); e74 hạ cánh theo lời \"COMCO đáp\" chứ không cách e73 0,7 s; chữ Đức cần gloss"
+      "e73 (Rz 152) là lời Swatch phản đối COMCO tính cả sản lượng tự dùng của ETA \"selektiv\"; e74 (Rz 154) là câu trả lời của COMCO (tính cho mọi bên như nhau); e74 hạ cánh theo lời \"COMCO đáp\" chứ không cách e73 0,7 s; chữ Đức cần gloss",
+      "căn từ ASR (mlx-whisper)"
      ],
      "trace_row": "9.3",
      "frame": [
@@ -2426,8 +2628,8 @@
      "kind": "fact",
      "audio": {
       "file": "voice-parts/s_025.mp3",
-      "start": 131.17,
-      "dur": 4.19
+      "start": 131.19,
+      "dur": 4.34
      },
      "evidence": [
       "e15"
@@ -2438,12 +2640,12 @@
      "clear": [
       {
        "evidence": "e73",
-       "at": 131.17,
+       "at": 131.19,
        "how": "fade"
       },
       {
        "evidence": "e74",
-       "at": 131.17,
+       "at": 131.19,
        "how": "fade"
       }
      ],
@@ -2467,10 +2669,10 @@
        "keyword": "khoản",
        "at": "keyword",
        "keyword_time": 132.19,
-       "start": 131.8,
+       "start": 131.86,
        "timing": "words",
        "gloss": null,
-       "keyword_est": 132.3,
+       "keyword_est": 132.36,
        "box": [
         [
          0.56,
@@ -2486,10 +2688,12 @@
      "sfx": [
       {
        "sound": "pen",
-       "at": 131.8
+       "at": 131.86
       }
      ],
-     "flags": [],
+     "flags": [
+      "căn từ ASR (mlx-whisper)"
+     ],
      "trace_row": "9.4",
      "frame": [
       "e15"
@@ -2506,8 +2710,8 @@
      "kind": "opinion",
      "audio": {
       "file": "voice-parts/s_026.mp3",
-      "start": 135.77,
-      "dur": 8.94
+      "start": 135.94,
+      "dur": 8.96
      },
      "evidence": [
       "e16",
@@ -2531,18 +2735,18 @@
      "marks": [
       {
        "evidence": "e16",
-       "type": "circle",
+       "type": "highlight",
        "target": "Sellita 2019: [50-60]%",
        "ink": "red",
        "keyword": "không",
        "at": "keyword",
        "keyword_time": 137.21,
-       "start": 136.68,
-       "timing": "words",
+       "start": 137.04,
+       "timing": "aligned",
        "to": "e15",
        "to_target": "[60–70] %",
        "gloss": null,
-       "keyword_est": 137.18,
+       "keyword_est": 137.34,
        "box": [
         [
          0.9,
@@ -2550,7 +2754,8 @@
          0.995,
          0.226
         ]
-       ]
+       ],
+       "type_cu": "circle"
       }
      ],
      "density": "thưa",
@@ -2558,10 +2763,12 @@
      "sfx": [
       {
        "sound": "pen",
-       "at": 136.68
+       "at": 137.04
       }
      ],
-     "flags": [],
+     "flags": [
+      "căn từ ASR (mlx-whisper)"
+     ],
      "trace_row": "10.1",
      "frame": [
       "e15",
@@ -2576,8 +2783,8 @@
      "kind": "opinion",
      "audio": {
       "file": "voice-parts/s_027.mp3",
-      "start": 145.11,
-      "dur": 2.71
+      "start": 145.3,
+      "dur": 2.6
      },
      "evidence": [],
      "label": null,
@@ -2586,12 +2793,12 @@
      "clear": [
       {
        "evidence": "e16",
-       "at": 145.11,
+       "at": 145.3,
        "how": "fade"
       },
       {
        "evidence": "e15",
-       "at": 145.11,
+       "at": 145.3,
        "how": "fade"
       }
      ],
@@ -2604,32 +2811,55 @@
      "sfx": [
       {
        "sound": "pen",
-       "at": 145.51,
+       "at": 145.5,
+       "dur": 1.0,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 145.7,
        "dur": 0.7,
        "ink": true
       },
       {
        "sound": "pen",
-       "at": 146.21,
+       "at": 146.4,
        "dur": 1.12,
        "ink": true
       },
       {
        "sound": "pen",
-       "at": 147.41,
+       "at": 147.6,
        "dur": 0.4,
        "ink": true
       }
      ],
      "flags": [
       "xoá ảnh trước phần nhận định; câu hỏi chính của tập, nét đỏ",
+      "nét vẽ thêm (ý chủ kênh 2026-12-21): scales, question; doodles.py chưa có, bước dựng thêm",
       "nét vẽ: nhóm i03_027 (mực độc lập trên giấy)"
      ],
      "trace_row": "11.1",
+     "draw": [
+      {
+       "kind": "scales",
+       "what": "cân hai bên: quyền ngừng bán (ý kiến)",
+       "ink": "red",
+       "keyword": "quyền",
+       "at_s": null
+      },
+      {
+       "kind": "question",
+       "what": "dấu hỏi",
+       "ink": "red",
+       "keyword": "ngừng",
+       "at_s": null
+      }
+     ],
      "ink": [
       {
        "id": "i03_027",
-       "start": 145.11,
+       "start": 145.3,
        "w": 960,
        "h": 300,
        "items": [
@@ -2642,20 +2872,31 @@
          "c": "red",
          "a": "center",
          "r": 0,
-         "t0": 145.51,
-         "t1": 146.21
+         "t0": 145.7,
+         "t1": 146.4
         },
         {
          "k": "text",
          "text": "quyền ngừng bán?",
          "x": 0,
          "y": 20,
-         "s": 88,
+         "s": 76,
          "c": "red",
          "a": "center",
          "r": 0,
-         "t0": 146.21,
-         "t1": 147.33
+         "t0": 146.4,
+         "t1": 147.52
+        },
+        {
+         "k": "scales",
+         "c": "red",
+         "ctr": [
+          410,
+          -10
+         ],
+         "sc": 0.6,
+         "t0": 145.5,
+         "t1": 146.5
         },
         {
          "k": "wave",
@@ -2668,8 +2909,8 @@
           330,
           76
          ],
-         "t0": 147.41,
-         "t1": 147.81
+         "t0": 147.6,
+         "t1": 148.0
         }
        ]
       }
@@ -2690,8 +2931,8 @@
      "kind": "opinion",
      "audio": {
       "file": "voice-parts/s_028.mp3",
-      "start": 148.22,
-      "dur": 5.66
+      "start": 148.3,
+      "dur": 5.85
      },
      "evidence": [
       "e20"
@@ -2700,7 +2941,7 @@
      "labels": {},
      "lands": [
       {
-       "at": 148.22,
+       "at": 148.3,
        "w": 900,
        "dx": 0,
        "same_row": false,
@@ -2711,7 +2952,7 @@
      "clear": [
       {
        "evidence": "i03_027",
-       "at": 148.22,
+       "at": 148.3,
        "how": "fade",
        "ink": true
       }
@@ -2734,10 +2975,10 @@
        "keyword": "cắt",
        "at": "keyword",
        "keyword_time": 151.9,
-       "start": 151.46,
-       "timing": "words",
+       "start": 151.72,
+       "timing": "aligned",
        "gloss": "75% … 65% … 55% lượng chuẩn",
-       "keyword_est": 151.96,
+       "keyword_est": 152.02,
        "box": [
         [
          0.27,
@@ -2765,15 +3006,16 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 148.22
+       "at": 148.3
       },
       {
        "sound": "pen",
-       "at": 151.46
+       "at": 151.72
       }
      ],
      "flags": [
-      "ý kiến thiếu \"theo mình\" (nằm trong khối mở ở 03-27 \"Vậy theo mình\")"
+      "ý kiến thiếu \"theo mình\" (nằm trong khối mở ở 03-27 \"Vậy theo mình\")",
+      "căn từ ASR (mlx-whisper)"
      ],
      "trace_row": "11.2",
      "frame": [
@@ -2791,8 +3033,8 @@
      "kind": "opinion",
      "audio": {
       "file": "voice-parts/s_029.mp3",
-      "start": 154.28,
-      "dur": 3.04
+      "start": 154.55,
+      "dur": 3.17
      },
      "evidence": [
       "e12@2"
@@ -2801,7 +3043,7 @@
      "labels": {},
      "lands": [
       {
-       "at": 154.28,
+       "at": 154.55,
        "w": 900,
        "dx": 0,
        "same_row": false,
@@ -2812,7 +3054,7 @@
      "clear": [
       {
        "evidence": "e20",
-       "at": 154.28,
+       "at": 154.55,
        "how": "fade"
       }
      ],
@@ -2834,10 +3076,10 @@
        "keyword": "quyền",
        "at": "keyword",
        "keyword_time": 155.02,
-       "start": 154.4,
-       "timing": "words",
+       "start": 155.09,
+       "timing": "aligned",
        "gloss": "được thực hiện kế hoạch ban đầu",
-       "keyword_est": 154.9,
+       "keyword_est": 155.39,
        "box": [
         [
          0.18,
@@ -2859,15 +3101,16 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 154.28
+       "at": 154.55
       },
       {
        "sound": "pen",
-       "at": 154.4
+       "at": 155.09
       }
      ],
      "flags": [
-      "ý kiến thiếu \"theo mình\" (khối mở ở 03-27)"
+      "ý kiến thiếu \"theo mình\" (khối mở ở 03-27)",
+      "căn từ ASR (mlx-whisper)"
      ],
      "trace_row": "11.3",
      "frame": [
@@ -2882,8 +3125,8 @@
      "kind": "opinion",
      "audio": {
       "file": "voice-parts/s_030.mp3",
-      "start": 157.72,
-      "dur": 5.26
+      "start": 158.12,
+      "dur": 4.81
      },
      "evidence": [],
      "label": null,
@@ -2892,7 +3135,7 @@
      "clear": [
       {
        "evidence": "e12@2",
-       "at": 157.72,
+       "at": 158.12,
        "how": "fade"
       }
      ],
@@ -2905,44 +3148,54 @@
      "sfx": [
       {
        "sound": "pen",
-       "at": 158.52,
+       "at": 158.92,
        "dur": 0.5,
        "ink": true
       },
       {
        "sound": "pen",
-       "at": 159.32,
+       "at": 159.72,
        "dur": 0.5,
        "ink": true
       },
       {
        "sound": "pen",
-       "at": 160.22,
+       "at": 160.62,
        "dur": 0.63,
        "ink": true
       },
       {
        "sound": "pen",
-       "at": 161.42,
+       "at": 161.82,
        "dur": 1.47,
        "ink": true
       },
       {
        "sound": "pen",
-       "at": 162.42,
+       "at": 162.82,
        "dur": 0.5,
        "ink": true
       }
      ],
      "flags": [
       "ý kiến thiếu \"theo mình\" (khối mở ở 03-27); câu nêu giới hạn",
+      "nét vẽ thêm (ý chủ kênh 2026-12-21): brace; doodles.py chưa có, bước dựng thêm",
       "nét vẽ: nhóm i03_030 (mực độc lập trên giấy)"
      ],
      "trace_row": "11.4",
+     "draw": [
+      {
+       "kind": "brace",
+       "what": "ngoặc gộp: 1 vụ, 1 hãng, 1 cơ quan",
+       "ink": "red",
+       "keyword": "một",
+       "at_s": null
+      }
+     ],
      "ink": [
       {
        "id": "i03_030",
-       "start": 157.72,
+       "start": 158.12,
        "w": 960,
        "h": 420,
        "items": [
@@ -2955,8 +3208,8 @@
          "c": "red",
          "a": "center",
          "r": 0,
-         "t0": 158.52,
-         "t1": 159.02
+         "t0": 158.92,
+         "t1": 159.42
         },
         {
          "k": "text",
@@ -2967,8 +3220,8 @@
          "c": "red",
          "a": "center",
          "r": 0,
-         "t0": 159.32,
-         "t1": 159.82
+         "t0": 159.72,
+         "t1": 160.22
         },
         {
          "k": "text",
@@ -2979,8 +3232,8 @@
          "c": "red",
          "a": "center",
          "r": 0,
-         "t0": 160.22,
-         "t1": 160.85
+         "t0": 160.62,
+         "t1": 161.25
         },
         {
          "k": "text",
@@ -2991,8 +3244,8 @@
          "c": "red",
          "a": "center",
          "r": 0,
-         "t0": 161.42,
-         "t1": 162.89
+         "t0": 161.82,
+         "t1": 163.29
         },
         {
          "k": "wave",
@@ -3005,8 +3258,8 @@
           360,
           96
          ],
-         "t0": 162.42,
-         "t1": 162.92
+         "t0": 162.82,
+         "t1": 163.32
         }
        ]
       }
@@ -3023,8 +3276,8 @@
      "kind": "transition",
      "audio": {
       "file": "voice-parts/s_031.mp3",
-      "start": 163.37,
-      "dur": 3.68
+      "start": 163.33,
+      "dur": 3.69
      },
      "evidence": [
       "e56"
@@ -3035,7 +3288,7 @@
      },
      "lands": [
       {
-       "at": 163.37,
+       "at": 163.33,
        "w": 380,
        "dx": 0,
        "same_row": false,
@@ -3046,7 +3299,7 @@
      "clear": [
       {
        "evidence": "i03_030",
-       "at": 163.37,
+       "at": 163.33,
        "how": "fade",
        "ink": true
       }
@@ -3064,7 +3317,7 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 163.37
+       "at": 163.33
       }
      ],
      "flags": [
@@ -3086,8 +3339,8 @@
      "kind": "fact",
      "audio": {
       "file": "voice-parts/s_032.mp3",
-      "start": 167.45,
-      "dur": 7.7
+      "start": 167.42,
+      "dur": 7.66
      },
      "evidence": [
       "e47",
@@ -3097,7 +3350,7 @@
      "labels": {},
      "lands": [
       {
-       "at": 167.45,
+       "at": 167.42,
        "w": 900,
        "dx": 0,
        "same_row": false,
@@ -3105,7 +3358,7 @@
        "evidence": "e47"
       },
       {
-       "at": 168.15,
+       "at": 168.12,
        "w": 900,
        "dx": 0,
        "same_row": false,
@@ -3137,10 +3390,10 @@
        "keyword": "lò",
        "at": "keyword",
        "keyword_time": 167.81,
-       "start": 167.45,
-       "timing": "words",
+       "start": 167.56,
+       "timing": "aligned",
        "gloss": "bánh cân bằng, dây tóc, bánh thoát, cần thoát",
-       "keyword_est": 167.82,
+       "keyword_est": 167.86,
        "box": [
         [
          0.17,
@@ -3158,10 +3411,10 @@
        "keyword": "thiếu",
        "at": "keyword",
        "keyword_time": 172.57,
-       "start": 171.72,
-       "timing": "words",
+       "start": 171.88,
+       "timing": "aligned",
        "gloss": "có bộ phận điều chỉnh (assortiment) thì bộ máy cơ mới chạy",
-       "keyword_est": 172.22,
+       "keyword_est": 172.18,
        "box": [
         [
          0.92,
@@ -3183,22 +3436,24 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 167.45
+       "at": 167.42
       },
       {
        "sound": "pen",
-       "at": 167.45
+       "at": 167.56
       },
       {
        "sound": "paper",
-       "at": 168.15
+       "at": 168.12
       },
       {
        "sound": "pen",
-       "at": 171.72
+       "at": 171.88
       }
      ],
-     "flags": [],
+     "flags": [
+      "căn từ ASR (mlx-whisper)"
+     ],
      "trace_row": "12.2",
      "frame": [
       "e47",
@@ -3216,8 +3471,8 @@
      "kind": "fact",
      "audio": {
       "file": "voice-parts/s_033.mp3",
-      "start": 175.56,
-      "dur": 4.64
+      "start": 175.48,
+      "dur": 4.68
      },
      "evidence": [
       "e71"
@@ -3226,7 +3481,7 @@
      "labels": {},
      "lands": [
       {
-       "at": 175.56,
+       "at": 175.48,
        "w": 900,
        "dx": 0,
        "same_row": false,
@@ -3259,10 +3514,10 @@
        "keyword": "không nằm",
        "at": "keyword",
        "keyword_time": 175.96,
-       "start": 175.56,
-       "timing": "words",
+       "start": 175.48,
+       "timing": "aligned",
        "gloss": "hành vi của Swatch/Nivarox về assortiments không thuộc đối tượng thủ tục này",
-       "keyword_est": 175.75,
+       "keyword_est": 175.7,
        "box": [
         [
          0.6,
@@ -3290,15 +3545,16 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 175.56
+       "at": 175.48
       },
       {
        "sound": "pen",
-       "at": 175.56
+       "at": 175.48
       }
      ],
      "flags": [
-      "e71 là Rz 68 quyết định 13.7.2020: hành vi của Swatch/Nivarox về assortiments \"nicht von Bedeutung\" cho thủ tục xem lại; không đúng từng chữ \"chỉ xét bộ máy của ETA\" (Rz 66 cắt qua hai trang, chưa ghép)"
+      "e71 là Rz 68 quyết định 13.7.2020: hành vi của Swatch/Nivarox về assortiments \"nicht von Bedeutung\" cho thủ tục xem lại; không đúng từng chữ \"chỉ xét bộ máy của ETA\" (Rz 66 cắt qua hai trang, chưa ghép)",
+      "căn từ ASR (mlx-whisper)"
      ],
      "trace_row": "12.3",
      "frame": [
@@ -3315,8 +3571,8 @@
      "kind": "fact",
      "audio": {
       "file": "voice-parts/s_034.mp3",
-      "start": 180.6,
-      "dur": 7.05
+      "start": 180.55,
+      "dur": 7.58
      },
      "evidence": [
       "e22"
@@ -3325,7 +3581,7 @@
      "labels": {},
      "lands": [
       {
-       "at": 180.6,
+       "at": 180.55,
        "w": 900,
        "dx": 0,
        "same_row": false,
@@ -3336,22 +3592,22 @@
      "clear": [
       {
        "evidence": "e47",
-       "at": 180.6,
+       "at": 180.55,
        "how": "fade"
       },
       {
        "evidence": "e14",
-       "at": 180.6,
+       "at": 180.55,
        "how": "fade"
       },
       {
        "evidence": "e56",
-       "at": 180.6,
+       "at": 180.55,
        "how": "fade"
       },
       {
        "evidence": "e71",
-       "at": 180.6,
+       "at": 180.55,
        "how": "fade"
       }
      ],
@@ -3373,10 +3629,10 @@
        "keyword": "sáu",
        "at": "keyword",
        "keyword_time": 180.8,
-       "start": 180.6,
-       "timing": "words",
+       "start": 180.55,
+       "timing": "aligned-approx",
        "gloss": "ngày 6.12.2022",
-       "keyword_est": 180.9,
+       "keyword_est": 180.79,
        "box": [
         [
          0.07,
@@ -3392,14 +3648,16 @@
      "sfx": [
       {
        "sound": "paper",
-       "at": 180.6
+       "at": 180.55
       },
       {
        "sound": "pen",
-       "at": 180.6
+       "at": 180.55
       }
      ],
-     "flags": [],
+     "flags": [
+      "căn từ ASR (mlx-whisper)"
+     ],
      "trace_row": "12.4",
      "frame": [
       "e22"
@@ -3415,8 +3673,8 @@
      "kind": "fact",
      "audio": {
       "file": "voice-parts/s_035.mp3",
-      "start": 188.04,
-      "dur": 7.03
+      "start": 188.54,
+      "dur": 6.91
      },
      "evidence": [
       "e22"
@@ -3443,10 +3701,10 @@
        "keyword": "không xin",
        "at": "keyword",
        "keyword_time": 190.5,
-       "start": 190.03,
-       "timing": "words",
+       "start": 190.74,
+       "timing": "aligned",
        "gloss": "vì lý do tương xứng",
-       "keyword_est": 190.53,
+       "keyword_est": 191.04,
        "box": [
         [
          0.82,
@@ -3468,11 +3726,12 @@
      "sfx": [
       {
        "sound": "pen",
-       "at": 190.03
+       "at": 190.74
       }
      ],
      "flags": [
-      "\"dấu hiệu vi phạm nhẹ\" (c45) chưa có vết cắt; e22 chỉ có phần \"không mở điều tra vì không tương xứng\""
+      "\"dấu hiệu vi phạm nhẹ\" (c45) chưa có vết cắt; e22 chỉ có phần \"không mở điều tra vì không tương xứng\"",
+      "căn từ ASR (mlx-whisper)"
      ],
      "trace_row": "12.5",
      "frame": [
@@ -3489,8 +3748,8 @@
      "kind": "fact",
      "audio": {
       "file": "voice-parts/s_036.mp3",
-      "start": 195.48,
-      "dur": 7.87
+      "start": 195.85,
+      "dur": 8.22
      },
      "evidence": [],
      "label": null,
@@ -3510,32 +3769,48 @@
      "sfx": [
       {
        "sound": "pen",
-       "at": 196.38,
+       "at": 196.75,
        "dur": 0.84,
        "ink": true
       },
       {
        "sound": "pen",
-       "at": 198.08,
+       "at": 196.75,
+       "dur": 0.9,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 198.45,
        "dur": 1.12,
        "ink": true
       },
       {
        "sound": "pen",
-       "at": 200.28,
+       "at": 200.65,
        "dur": 0.7,
        "ink": true
       }
      ],
      "flags": [
       "c47 `chưa kiểm chứng`: chỉ có nét đỏ \"chưa thấy gì mới\", không có ảnh nào khẳng định",
+      "nét vẽ thêm (ý chủ kênh 2026-12-21): magnifier; doodles.py chưa có, bước dựng thêm",
       "nét vẽ: nhóm i03_036 (mực độc lập trên giấy)"
      ],
      "trace_row": "12.6",
+     "draw": [
+      {
+       "kind": "magnifier",
+       "what": "kính lúp: không thấy diễn biến mới",
+       "ink": "black",
+       "keyword": "không",
+       "at_s": null
+      }
+     ],
      "ink": [
       {
        "id": "i03_036",
-       "start": 195.48,
+       "start": 195.85,
        "w": 960,
        "h": 300,
        "items": [
@@ -3548,8 +3823,8 @@
          "c": "red",
          "a": "center",
          "r": 0,
-         "t0": 196.38,
-         "t1": 197.22
+         "t0": 196.75,
+         "t1": 197.59
         },
         {
          "k": "text",
@@ -3560,8 +3835,19 @@
          "c": "red",
          "a": "center",
          "r": 0,
-         "t0": 198.08,
-         "t1": 199.2
+         "t0": 198.45,
+         "t1": 199.57
+        },
+        {
+         "k": "magnifier",
+         "c": "black",
+         "ctr": [
+          400,
+          0
+         ],
+         "r": 45,
+         "t0": 196.75,
+         "t1": 197.65
         },
         {
          "k": "text",
@@ -3572,8 +3858,8 @@
          "c": "red",
          "a": "center",
          "r": 0,
-         "t0": 200.28,
-         "t1": 200.98
+         "t0": 200.65,
+         "t1": 201.35
         }
        ]
       }
@@ -3591,8 +3877,8 @@
      "kind": "transition",
      "audio": {
       "file": "voice-parts/s_037.mp3",
-      "start": 203.75,
-      "dur": 4.68
+      "start": 204.47,
+      "dur": 4.94
      },
      "evidence": [],
      "label": null,
@@ -3601,7 +3887,7 @@
      "clear": [
       {
        "evidence": "i03_036",
-       "at": 203.75,
+       "at": 204.47,
        "how": "fade",
        "ink": true
       }
@@ -3619,25 +3905,47 @@
      "sfx": [
       {
        "sound": "pen",
-       "at": 204.15,
+       "at": 204.77,
+       "dur": 0.8,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 204.87,
        "dur": 1.61,
        "ink": true
       },
       {
        "sound": "pen",
-       "at": 207.55,
+       "at": 208.27,
        "dur": 0.77,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 208.37,
+       "dur": 0.7,
        "ink": true
       }
      ],
      "flags": [
+      "nét vẽ thêm (ý chủ kênh 2026-12-21): gear; doodles.py chưa có, bước dựng thêm",
       "nét vẽ: nhóm i03_037 (mực độc lập trên giấy)"
      ],
      "trace_row": "12.7",
+     "draw": [
+      {
+       "kind": "gear",
+       "what": "bánh răng nhỏ + dấu hỏi: chi tiết nhỏ quyết định bộ máy chạy",
+       "ink": "red",
+       "keyword": "chi",
+       "at_s": null
+      }
+     ],
      "ink": [
       {
        "id": "i03_037",
-       "start": 203.75,
+       "start": 204.47,
        "w": 960,
        "h": 260,
        "items": [
@@ -3650,8 +3958,8 @@
          "c": "red",
          "a": "center",
          "r": 0,
-         "t0": 204.15,
-         "t1": 205.76
+         "t0": 204.87,
+         "t1": 206.48
         },
         {
          "k": "text",
@@ -3662,8 +3970,30 @@
          "c": "red",
          "a": "center",
          "r": 0,
-         "t0": 207.55,
-         "t1": 208.32
+         "t0": 208.27,
+         "t1": 209.04
+        },
+        {
+         "k": "gear",
+         "c": "red",
+         "ctr": [
+          -410,
+          -60
+         ],
+         "r": 40,
+         "t0": 204.77,
+         "t1": 205.57
+        },
+        {
+         "k": "question",
+         "c": "red",
+         "ctr": [
+          400,
+          40
+         ],
+         "sc": 0.7,
+         "t0": 208.37,
+         "t1": 209.07
         }
        ]
       }
@@ -3673,7 +4003,8 @@
       "i03_037"
      ]
     }
-   ]
+   ],
+   "timing_note": "Giờ câu đã tính lại theo giọng thu lại (voice.mp3 và voice-parts mới, 2026-12-21). Thời điểm câu tính từ độ dài thật của voice-parts (ffprobe) + gap 0,522 s. Thời điểm nét mực căn bằng mlx-whisper (word timestamps, từng câu), nét bắt đầu 0.3 s trước từ khoá; 'aligned-approx' = whisper nghe từ khoá khác chữ (số, tên riêng) nên lấy theo từ whisper ở cùng vị trí."
   }
  ]
 }

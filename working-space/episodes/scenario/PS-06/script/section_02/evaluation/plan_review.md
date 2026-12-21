@@ -67,3 +67,24 @@ Giống chương 01: C1 giờ và độ dài của nhóm `ink` (kiểm nét cu�
 - Không mở lại bài swissinfo 2013 và 2016 gốc; chỉ đọc ảnh cắt.
 - Nhãn `minh hoạ` của e63 (02-3), e64: đã có nhãn, chưa kiểm giấy phép từng ảnh ngoài cột `ref`.
 - e72 chưa kiểm ở khung 9:16 thật (một cột hẹp của RPW, 790 px).
+
+
+## Vòng 2: sau ý kiến của chủ kênh về video (2026-12-21, chế độ review video)
+
+Giữ nguyên các mục A, B, C ở trên; chỉ đối chiếu phần plan đã đổi sau giọng thu lại và ý kiến render-prep.
+
+**B, đã sửa**
+- **B-giờ:** `audio_total` và `voice_mp3` ở đầu `chapters.json` vẫn là giờ giọng cũ, trong khi các câu đã tính lại. Đã đổi sang độ dài thật của `voice.mp3` (ffprobe): ch01 244,24 s, ch02 171,53 s, ch03 209,41 s; `diff_vs_voice` = 0. `timing_note` ghi thêm giờ đã tính lại theo giọng mới.
+
+**Đối chiếu ý kiến chủ kênh**
+- **Mở đầu 0–4 s:** nhóm `gOpen` bắt đầu 0,6 s, ảnh e17 rơi 3,24 s: màn hình không trống.
+- **1:06–1:12 (ý chủ kênh).** Đã đối chiếu: các câu 02-12 (65,0–68,9 s) và 02-13 (69,3–73,9 s) giờ dùng `highlight` trên e16 với hộp mỏng một dòng (cao 0,035), không còn vòng tròn. Đúng ý chủ kênh. 02-15 trước là `link`, nay là `highlight`.
+- Nhóm mực cuối chương kết thúc 171,37 s, giọng hết 171,53 s + 0,8 s giữ = 172,33 s: nét không kéo qua cuối chương.
+- **Vòng tròn trên ảnh dày chữ (R6.2):** đã kiểm cả chương; mọi mark trên ảnh `chữ` là `highlight` hoặc `underline`. Trường `type_cu` còn ghi loại cũ (`circle`/`link`) ở một số mark; chỉ để tham khảo, builder phải đọc `type`.
+
+**C, mới**
+- **C6** `check_plan.py` chưa biết các nhóm mực độc lập (`ink`): báo "clears gX which is not on the desk" và "N pen sounds for 0 marks" cho các câu có nhóm mực (id nhóm ở `clear`, `sfx` có `ink: true`). Đây là hai kiểu mục của nhóm mực, không phải ảnh, nên tôi để nguyên và không đưa id nhóm vào `desk` (sẽ làm sai `desk`/mật độ). Cần sửa script (ngoài phạm vi chạy tự động) cho bỏ qua `ink: true`. Kiểm tay: id nhóm được dọn đúng ở câu sau, và `sfx` `pen` kèm `ink: true` khớp từng nét.
+- **C7** `draw[].at_s` là `null` ở nhiều mục: bước dựng lấy giờ theo `keyword` trong `words.json`.
+- **C1 cũ đã đóng:** JSON giờ có `t0`/`t1` cho từng nét mực, kiểm được nét cuối chương (xem trên).
+
+**Chưa kiểm ở vòng này:** không nghe lại giọng mới; không dựng khung hình nên chưa thấy còn trắng hay không; `script-trace.md` vẫn lệch số câu, chờ chủ kênh (A1).

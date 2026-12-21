@@ -319,3 +319,41 @@ Verdict vòng 3: ch1, ch2, ch3 đều **đủ điều kiện G1**; không có kh
 | Mark 03-25 (e15), 03-34 (e22) trên ảnh dải mỏng | (a) giữ circle; (b) gạch chân | (b) | Vòng bị kẹp mép ảnh thành mảng đen che chữ; plan.md đã sửa |
 | Mark loại link ở 03-20 (e02), 03-26 (e16) | (a) giữ; (b) đổi circle | (b) | page.html không có nét link |
 | Mực ch.03 (doodles.py, 9 nhóm) | (a) chép nguyên câu draw; (b) từ khoá ngắn, bỏ ký tự ≠ | (b) | Font không có ≠; doodles.py tự giữ frame của plan vì Ink() xoá frame mọi câu |
+
+## Lập kế hoạch dựng, chạy lại theo review của chủ kênh (channel-video-plan, 2026-12-21)
+
+Chỉ dẫn của chủ kênh: các bước trước vừa sửa theo review; cập nhật phần plan cho khớp, giữ nguyên phần không ảnh hưởng. Ý kiến liên quan trong owner-review.md: voice (thu lại giọng), render-prep (chương 1 mở đầu trắng, chương 2 1:06–1:12 khoanh tròn bảng hẹp, thêm nét vẽ).
+
+| Vấn đề | Phương án | Đã chọn | Lý do |
+|---|---|---|---|
+| Giờ trong chapters.json lệch giọng mới (tổng ch1 243.56→244.24, ch2 167.95→171.53, ch3 208.42→209.41) | (a) để; (b) chạy retime.py + apply_alignment.py + doodles.py | (b) | Giọng đã thu lại; giờ cũ sai. **Thay thế** các giờ ghi ở mục "Lập kế hoạch dựng" trước (giờ nét mực lấy từ words.json cũ) |
+| Mở đầu ch1 trắng 0–4 s | (a) chèn ảnh; (b) vẽ nhà máy + bánh răng từ giây 0.2 | (b) | R2: không có ảnh đúng vật; luật R6.1. **Thay thế** quyết định cũ "01-1 bàn trống, chữ đỏ" |
+| `circle` trên ảnh dày chữ (ý kiến ch2 1:06–1:12) | (a) chỉ sửa 02-12/13; (b) mọi circle trên chữ dày → `highlight`; giữ circle cho e30 | (b) | Cùng lỗi ở mọi chương, cùng luật R6.2 mới. `link` (02-15) cũng đổi vì page.html không vẽ link |
+| Thêm nét vẽ tay | (a) sửa doodles.py ngay; (b) ghi `draw` trong chapters.json và plan.md | (b) | Skill: plan quyết "vẽ gì", dựng viết doodles.py. Chỉ đặt ở câu có giấy trống hoặc đã có nhóm mực (không cần đổi camera) |
+| Ba từ khoá W() trong doodles.py không còn khớp ASR mới | (a) bỏ; (b) đổi sang chữ ASR mới | (b) | Nếu không nét chữ rơi về 0.5 s; chỉ đổi từ khoá, không đổi nét |
+| Giọng 03-8 đọc như đùa; "cắt" đọc là "cất" | sửa ở plan | không làm | Việc của bước voice/pronounce, không phải kế hoạch dựng |
+
+## Review kế hoạch dựng, chạy lại theo ý kiến của chủ kênh về video (channel-video-plan-review, 2026-12-21)
+
+Chỉ dẫn của chủ kênh: các bước trước vừa sửa theo review; đọc phần đã đổi, cập nhật phần của bước này cho khớp, giữ nguyên phần không bị ảnh hưởng. Chỉ đối chiếu, không làm lại.
+
+| Vấn đề | Phương án | Đã chọn | Lý do |
+|---|---|---|---|
+| `audio_total` và `voice_mp3` trong chapters.json còn giờ giọng cũ (243,56 / 167,95 / 208,42) | (a) để; (b) đặt theo độ dài thật của voice.mp3 | (b): 244,24 / 171,53 / 209,41 | Lỗi B; **thay thế** giờ tổng ghi ở các mục review cũ. Giờ từng câu đã đúng từ bước dựng kế hoạch lần chạy lại |
+| `check_plan.py` báo "clears gX not on desk" và "pen sounds for 0 marks" cho nhóm mực | (a) đưa id nhóm vào `desk`; (b) để nguyên, ghi C6 | (b) | Nhóm mực không phải ảnh; đưa vào `desk` làm sai mật độ. Script nằm ngoài phạm vi sửa lúc chạy tự động |
+| Mở ch.01 0–4 s: `draw` đã có nhưng `doodles.py` còn bản cũ (nét đầu 4,6 s) | (a) tự viết doodles.py; (b) ghi để bước dựng làm | (b) | Skill: plan quyết "vẽ gì", dựng viết doodles.py |
+| Circle trên ảnh dày chữ (ch.02 1:06–1:12) | giữ / đổi | đã đổi ở bước plan (highlight, hộp một dòng); đã đối chiếu, không cần sửa thêm | Khớp ý chủ kênh R6.2 |
+| A cũ (trace lệch, 02-19, 01-37, ảnh minh hoạ, 03-35) | — | giữ nguyên, vẫn chờ chủ kênh | Không bị ý kiến lần này ảnh hưởng |
+
+## Dựng video, theo ý kiến chủ kênh về video (channel-video-render, 2026-12-21)
+
+Chỉ dẫn của chủ kênh (ưu tiên hơn khuyến nghị của agent): (1) mọi chương: thêm nhiều nét vẽ tay để diễn giải nội dung và thu hút hơn (tool vẽ đã cập nhật); (2) chương 1, 0:00–0:04: giấy trắng tinh, không có gì tương tác; (3) chương 2, 1:06–1:12: khoanh tròn trên bảng thông tin quá hẹp làm nhoè hết, evidence nhiều thông tin thì chỉ đánh dấu nhẹ hoặc gạch chân. Chế độ review: chỉ sửa đúng chỗ nêu và phần phụ thuộc.
+
+| Vấn đề | Phương án | Đã chọn | Lý do |
+|---|---|---|---|
+| Ch.1 0–4 s trắng. **Thay thế** quyết định cũ "01-1 bàn trống, chữ đỏ" (chữ đầu tiên rơi ở ~4,6 s) | (a) chèn ảnh; (b) vẽ nhà máy từ giây 0,2, bánh răng 1,4 s, dấu hỏi đỏ 2,5 s, chữ "ngừng bán = ?" như cũ | (b) | Không có ảnh đúng vật (R2); thư viện ink có sẵn factory/gear/question. Hình là hình phác, không ngụ ý số hay nơi chốn |
+| Ch.2 1:06–1:12 (02-12, 02-13, e16) khoanh tròn | (a) chỉ sửa 02-12/13; (b) mọi circle trên chữ dày | (b), đã đổi ở bước plan (chapters.json: `highlight`, `box` một dòng). Bước dựng đối chiếu: không còn `circle` nào trên ảnh dày chữ; chỉ còn circle ở 01-3 (chữ ETA cam trên mặt tiền, ảnh ít chữ) | R6.2 |
+| Thêm nét vẽ (mọi chương) | (a) viết mới; (b) bổ sung vào nhóm sẵn có, giữ nguyên nội dung chữ | (b) | Review video: không làm lại. Thêm: ch.1 timeline 2011-2013, tài liệu, cái cân, hai người, dấu hỏi, nhà máy (01-1, 01-20, 01-30, 01-34, 01-35, 01-42, 01-43); ch.2 hai người, nhà máy/nhà/bánh răng, trục thời gian, chồng xu (hình phác), cái cân, dấu tích, đồng hồ, dấu hỏi (02-1, 02-3, 02-16, 02-21, 02-23, 02-27, 02-31); ch.3 người, tài liệu, trục thời gian, cái cân, kính lúp, bánh răng, dấu hỏi (03-1, 03-11, 03-12, 03-16, 03-21, 03-27, 03-36, 03-37) |
+| 02-3: chữ "Swatch → ETA" dùng ký tự `→` mà font viết tay không có | (a) giữ; (b) đổi thành "Swatch, bộ máy ETA" | (b) | Bẫy glyph trong skill; nghĩa không đổi |
+| 01-40 cái cân (plan `draw`) và 03-30 ngoặc gộp | (a) nhét vào; (b) bỏ, báo | (b) | Nhóm 01-38..40 chật chữ, cái cân sẽ đè chữ; `brace` thư viện là ngoặc dọc, không gộp được ba chữ nằm ngang: `thiếu hình` ngoặc ngang |
+| Nét thêm mới có thể kết thúc sau giọng + TAIL | kiểm | đã kiểm nét cuối mỗi chương (xem báo cáo) | Luật chương không kết thúc khi mực còn vẽ |

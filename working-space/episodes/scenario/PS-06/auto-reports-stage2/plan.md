@@ -1,30 +1,32 @@
-# Báo cáo giai đoạn 2: bước plan (RESULT kind=ok turns=44 cost_usd=1.8287813000000004 secs=569)
+# Báo cáo giai đoạn 2: bước plan (RESULT kind=ok turns=44 cost_usd=0.8869032000000001 secs=211)
 
-Mình đã lập xong kế hoạch dựng cho cả 3 chương PS-06, mỗi chương một `chapters.json` và một `plan.md` trong thư mục `section_NN`. Chưa render, không sửa chữ kịch bản, và kế hoạch chưa được chủ kênh duyệt. Mình cũng chưa chạy kiểm tra tự động nào ngoài việc kiểm cấu trúc JSON và số câu khớp số file giọng.
+Tôi đã cập nhật kế hoạch dựng cho cả ba chương theo review của chủ kênh. Tôi chưa chạy `check_plan.py` sau lần sửa cuối. Lần chạy gần nhất thì còn 3 loại lỗi, cả ba có từ trước lần sửa này. Một là trace lệch số câu (29/43, 30/31, 34/37). Hai là nét mực thiếu mark ghép đôi. Ba là lệnh dọn nhóm nét mực chưa nằm trên bàn.
 
-Thời điểm các nét lấy từ `words.json` (ASR của giọng đã thu). Với tên riêng bị nhận sai (ví dụ "Celita"), mình thêm biến thể từ khoá để khớp. Kết quả: 0 nét phải ước lượng.
+Chương 1 mở đầu vẫn là hình vẽ chứ chưa có ảnh thật, vì chưa có ảnh nào đúng vật cho câu đó. Chủ kênh cần nghe lại voice mới và xem video đã dựng lại để kiểm tra các sửa này.
 
-| Chương | Câu / thời lượng | Ảnh dùng | Câu bàn trống | Nét trên ảnh (đen / đỏ) | Nét viết trên giấy (đen / đỏ) | Cờ |
-|---|---|---|---|---|---|---|
-| 01 "Siêu thị bộ máy" | 43 câu, 243,6 s, 6 đoạn dựng | 18 | 6 (dãy dài nhất 3 câu) | 23 / 0 | 9 / 11 | 14 |
-| 02 "75, 65, 55" | 31 câu, 168 s, 4 đoạn dựng | 12 | 6 (dãy dài nhất 3 câu) | 18 / 2 | 5 / 8 | 13 |
-| 03 "Hết hạn" | 37 câu, 208,4 s, 5 đoạn dựng | 20 | 3 (dãy dài nhất 1 câu) | 23 / 3 | 7 / 6 | 17 |
+**Đã sửa**
+- **Giờ theo giọng mới (voice vừa thu lại):** giờ câu, thời lượng các đoạn dựng và giờ từ khoá đã tính lại.
+  - Tổng thời lượng: chương 1 là 244.24 giây (trước 243.56), chương 2 là 171.53 (trước 167.95), chương 3 là 209.41 (trước 208.42). Cả ba khớp `voice.mp3`.
+  - Đoạn dựng vẫn nằm trong 30–60 giây.
+  - Tôi chạy `retime.py`, `apply_alignment.py` và `doodles.py`.
+- **Ch1, 01-1 (giây 0–4):** trước đây giấy trắng đến giây 4.5. Giờ giây 0.2 vẽ nhà máy, giây ~1.4 vẽ bánh răng, rồi chữ đỏ «ngừng bán = ?» và dấu hỏi đỏ.
+- **Ch2, 02-12 và 02-13 (1:06–1:12, bảng e16):** khoanh tròn đổi thành `highlight`, `box` giữ nguyên.
+  - Cùng lỗi ở các chỗ khác nên tôi đổi luôn mọi `circle` trên ảnh dày chữ ở cả ba chương. Còn đúng một `circle` là e30, vì đó là chữ ETA trên mặt tiền, đứng riêng.
+  - 02-15 đổi từ `link` sang `highlight`, vì trang dựng không vẽ nét `link`.
+- **Vẽ thêm:** thêm khoá `draw` vào `chapters.json` và mục «Sửa theo ý kiến chủ kênh» vào từng `plan.md`. Danh sách theo câu có trong plan.
+  - Ch1: 8 câu (01-1, 01-20, 01-30, 01-34, 01-35, 01-40, 01-42, 01-43).
+  - Ch2: 7 câu (02-1, 02-3, 02-16, 02-21, 02-23, 02-27, 02-31).
+  - Ch3: 9 câu (03-1, 03-11, 03-12, 03-16, 03-21, 03-27, 03-30, 03-36, 03-37).
+  - Hình dùng: nhà máy, bánh răng, cái cân, người, đồng hồ, kính lúp, tờ giấy.
+  - Tôi chỉ đặt hình ở câu có giấy trống hoặc đã có nhóm mực, nên không cần đổi camera.
+- **`doodles.py`:** chỉ đổi ba từ khoá mà nhận dạng giọng đọc ghi khác sau khi thu lại (Niverock, Solita, lý). Nếu không đổi, chữ sẽ hiện sai chỗ ở giây 0.5.
+- **Ghi lại:** `decision-log.md` có mục mới đánh dấu các quyết định cũ bị thay thế, và `LOG.md` có thêm một dòng.
 
-- **Khớp giọng:** số câu khớp số file `s_*.mp3` ở cả ba chương, và tổng thời lượng lệch `voice.mp3` 0,00 s.
-- **Các cờ:**
-  - `thiếu ảnh` ở khoảng 11 câu (cả ba chương), vì thiếu vết cắt cho c06, c15, c18, c22, c32, c34, c37, c40.
-  - `ý kiến thiếu "theo mình"`: các câu ý kiến nằm trong khối đã mở bằng "Theo mình".
-  - Cờ ghi chú cho các ảnh minh hoạ và ảnh chụp khác năm sự kiện.
-- **Ảnh đồng hồ:** chỉ có e03, e63, e64, e56, đều gắn nhãn tay "minh hoạ" và không đọc được chữ ETA hay Sellita. Mình không dùng e59 (chưa xác minh giấy phép), e49 và e42 (theo outline).
-- **Camera:** đổi chế độ khá nhiều (21 lần trong 43 câu ở chương 1) vì quy tắc "`in` không đi chung với ink".
+**Chưa làm**
+- **Hình mới chưa được vẽ:** chúng mới nằm ở khoá `draw` trong plan; bước dựng phải viết vào `doodles.py` (nhóm cũ được giữ nguyên).
+- **Ý kiến về giọng đọc:** chữ «cắt» bị đọc thành «cất», và câu 03-8 «COMCO chưa phán quyết cuối cùng» đọc như đùa. Hai việc này thuộc bước voice, không phải bước plan, nên tôi chưa sửa.
+- **Chưa có ảnh thật cho mở đầu chương 1:** chỉ có hình vẽ.
+- **Những điểm cũ vẫn mở:** các mục A1–A5 trong «Cần người xem» của `plan.md` (trace lệch số câu, 02-19, 01-37 và các mục khác).
+- **Cần agent khác review (R11.1):** kế hoạch vẫn chưa được chủ kênh duyệt.
 
-Cần chủ kênh quyết (kế hoạch chưa duyệt):
-- **Trace lệch:** `script-trace.md` có cột `evidence` trống ở cả ba chương và lệch số câu với lời đã sửa (chương 1 có 29 hàng cho 43 câu, chương 2 là 30/31, chương 3 là 34/37). Mình chọn ảnh theo cột `claim` của `evidence.md`. Claim và loại câu (fact/opinion/transition) ghi theo chữ của câu, không theo trace.
-- **Chữ trên ảnh hẹp hơn lời:** ở 02-8, ảnh nói "deteriorate dramatically" còn lời nói "khác hẳn dự kiến". Ở 02-19, lời nói "theo báo" nhưng ảnh là quyết định gốc của COMCO. Mình giữ pick và gắn cờ, việc sửa lời thuộc bước áp review.
-- **Nhãn năm chụp:** ảnh người và nơi chốn chụp khác năm sự kiện (e04, e30, e60, e62, e05) mang nhãn "chụp <năm>".
-- **Đoạn không ảnh:** 02-23 đến 02-29 và 03-27 đến 03-30 chỉ có chữ viết tay, vì chưa có ảnh đúng vật.
-- **Từ chương trước:** việc cắt thêm vết cắt cho c37, c40, c15 và c18 nằm ở bước evidence (đã ghi vào `gaps.md`).
-
-Đã ghi thêm: một dòng vào `LOG.md`, mục "Lập kế hoạch dựng" vào `decision-log.md`, và 3 dòng vào `gaps.md`.
-
-Còn mở: căn từ nét mực chính xác trước khi render (hiện dựa vào ASR). Một agent khác phải review kế hoạch này (R11.1), vì mình là người lập.
+Không có khoảng trống mới nên `gaps.md` không đổi.

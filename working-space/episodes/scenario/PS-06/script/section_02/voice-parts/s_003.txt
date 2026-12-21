@@ -1,2 +1,2 @@
-vbee|477828f933db4cb8875404730b3ca987_vc|0.75
-Mình nhắc cho ai mới nghe: Xoách Gờ-rúp là hãng làm bộ máy Ê-ta, Com-cô là cơ quan cạnh tranh của Thụy Sĩ, còn Xê-li-ta là đối thủ chính của Ê-ta ở bộ máy.
+vbee|s_hochiminh_female_vyquangcao_advertise_vc|0.75
+Mình nhắc cho ai mới nghe: X-quách G-rúp là hãng làm bộ máy Ê-ta, Com-cô là cơ quan cạnh tranh của Thụy Sĩ, còn Xê-li-ta là đối thủ chính của Ê-ta ở bộ máy.

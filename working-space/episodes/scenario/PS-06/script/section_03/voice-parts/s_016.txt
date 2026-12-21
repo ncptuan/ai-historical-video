@@ -1,2 +1,2 @@
-vbee|477828f933db4cb8875404730b3ca987_vc|0.75
-Gộp các quyết định của Com-cô lại, câu trả lời cho câu hỏi của tập này là: Xoách không được tự do ngừng bán, nhưng cuối cùng thì được.
+vbee|s_hochiminh_female_vyquangcao_advertise_vc|0.75
+Gộp các quyết định của Com-cô lại, câu trả lời cho câu hỏi của tập này là: X-quách không được tự do ngừng bán, nhưng cuối cùng thì được.

@@ -82,3 +82,23 @@ Khuyến nghị: (a), vì lời trích dẫn của COMCO là bằng chứng. Ch�
 - Ảnh e03, e04, e30, e62 đã đọc nhãn "chụp năm"; không kiểm giấy phép từng ảnh ngoài cột `ref` của `evidence.md`.
 - Vết cắt mới e67–e69 mở và đọc ở dạng ảnh; chưa kiểm ở khung 9:16 thật (chữ cỡ vừa, rộng 880–965 px).
 - Không mở lại bài swissinfo gốc cho e23–e28, e32, e33; chỉ đọc ảnh đã cắt.
+
+
+## Vòng 2: sau ý kiến của chủ kênh về video (2026-12-21, chế độ review video)
+
+Giữ nguyên các mục A, B, C ở trên; chỉ đối chiếu phần plan đã đổi sau giọng thu lại và ý kiến render-prep.
+
+**B, đã sửa**
+- **B-giờ:** `audio_total` và `voice_mp3` ở đầu `chapters.json` vẫn là giờ giọng cũ, trong khi các câu đã tính lại. Đã đổi sang độ dài thật của `voice.mp3` (ffprobe): ch01 244,24 s, ch02 171,53 s, ch03 209,41 s; `diff_vs_voice` = 0. `timing_note` ghi thêm giờ đã tính lại theo giọng mới.
+
+**Đối chiếu ý kiến chủ kênh**
+- **Mở đầu 0–4 s (ý chủ kênh render-prep).** `plan.md` đã ghi `draw` cho 01-1: nhà máy từ 0,2 s, bánh răng từ 1,4 s, dấu hỏi đỏ. Nhưng `doodles.py` và nhóm `gA` trong `chapters.json` vẫn là bản cũ: nét đầu tiên là chữ "ngừng bán = ?" lúc 4,6 s, ảnh đầu (e60) rơi 7,87 s. Nghĩa là nếu dựng ngay thì 0–4,6 s vẫn trắng. Đây là việc của bước dựng (viết lại `doodles.py` theo `draw`), không phải lỗi kế hoạch; ghi lại để bước dựng không bỏ sót. 13 mục `draw` có `at_s: null` (chưa có giờ): bước dựng lấy giờ từ `words.json` theo `keyword`.
+- **Chữ viết tay đã có ở 01-1, 01-9, 01-17, 01-20, 01-22, 01-30, 01-34, 01-35..43**; 8 câu có `draw`. Không còn câu nào dài hơn 5 s mà bàn trống và không có nét nào.
+- **Vòng tròn trên ảnh dày chữ (R6.2):** đã kiểm cả chương; mọi mark trên ảnh `chữ` là `highlight` hoặc `underline`. Trường `type_cu` còn ghi loại cũ (`circle`/`link`) ở một số mark; chỉ để tham khảo, builder phải đọc `type`.
+
+**C, mới**
+- **C6** `check_plan.py` chưa biết các nhóm mực độc lập (`ink`): báo "clears gX which is not on the desk" và "N pen sounds for 0 marks" cho các câu có nhóm mực (id nhóm ở `clear`, `sfx` có `ink: true`). Đây là hai kiểu mục của nhóm mực, không phải ảnh, nên tôi để nguyên và không đưa id nhóm vào `desk` (sẽ làm sai `desk`/mật độ). Cần sửa script (ngoài phạm vi chạy tự động) cho bỏ qua `ink: true`. Kiểm tay: id nhóm được dọn đúng ở câu sau, và `sfx` `pen` kèm `ink: true` khớp từng nét.
+- **C7** `draw[].at_s` là `null` ở nhiều mục: bước dựng lấy giờ theo `keyword` trong `words.json`.
+- **C1 cũ đã đóng:** JSON giờ có `t0`/`t1` cho từng nét mực, kiểm được nét cuối chương (xem trên).
+
+**Chưa kiểm ở vòng này:** không nghe lại giọng mới; không dựng khung hình nên chưa thấy còn trắng hay không; `script-trace.md` vẫn lệch số câu, chờ chủ kênh (A1).
