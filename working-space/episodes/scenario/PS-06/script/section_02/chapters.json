@@ -1,0 +1,3257 @@
+{
+ "chapters": [
+  {
+   "id": "02",
+   "title": "75, 65, 55",
+   "est_seconds": 171.53,
+   "plan_status": "chưa duyệt (G-gate: chờ chủ kênh)",
+   "timing_source": "words.json (ASR trên giọng đã thu); từ khoá không khớp thì timing=estimated",
+   "audio_total": 171.53,
+   "voice_mp3": 171.53,
+   "diff_vs_voice": 0.0,
+   "segments": [
+    {
+     "from": "02-1",
+     "to": "02-9",
+     "start": 0.0,
+     "dur": 50.78
+    },
+    {
+     "from": "02-10",
+     "to": "02-16",
+     "start": 51.19,
+     "dur": 41.59
+    },
+    {
+     "from": "02-17",
+     "to": "02-23",
+     "start": 93.18,
+     "dur": 40.32
+    },
+    {
+     "from": "02-24",
+     "to": "02-31",
+     "start": 133.9,
+     "dur": 37.63
+    }
+   ],
+   "lines": [
+    {
+     "id": "02-1",
+     "vi": "Cắt dần thì ai thắng, hãng cắt hay hãng bị cắt?",
+     "tag": "curious",
+     "claims": [],
+     "kind": "transition",
+     "audio": {
+      "file": "voice-parts/s_001.mp3",
+      "start": 0.0,
+      "dur": 2.84
+     },
+     "evidence": [],
+     "label": null,
+     "labels": {},
+     "lands": [],
+     "clear": [],
+     "desk": [],
+     "focus": [],
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 0.1,
+       "dur": 0.7,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 0.6,
+       "dur": 0.63,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 0.8,
+       "dur": 0.7,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 1.6,
+       "dur": 0.56,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 1.9,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 2.3,
+       "dur": 0.77,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "nét vẽ thêm (ý chủ kênh 2026-12-21): person, person; doodles.py chưa có, bước dựng thêm",
+      "nét vẽ: nhóm gOpen (mực độc lập trên giấy)"
+     ],
+     "trace_row": "1.1",
+     "draw": [
+      {
+       "kind": "person",
+       "what": "người bên trái = hãng cắt",
+       "ink": "black",
+       "keyword": "hãng",
+       "at_s": null
+      },
+      {
+       "kind": "person",
+       "what": "người bên phải = hãng bị cắt",
+       "ink": "black",
+       "keyword": "bị",
+       "at_s": null
+      }
+     ],
+     "ink": [
+      {
+       "id": "gOpen",
+       "start": 0.0,
+       "w": 960,
+       "h": 520,
+       "items": [
+        {
+         "k": "person",
+         "c": "black",
+         "ctr": [
+          -230,
+          -140
+         ],
+         "sc": 0.9,
+         "t0": 0.1,
+         "t1": 0.8
+        },
+        {
+         "k": "person",
+         "c": "black",
+         "ctr": [
+          230,
+          -140
+         ],
+         "sc": 0.9,
+         "t0": 0.8,
+         "t1": 1.5
+        },
+        {
+         "k": "text",
+         "text": "ai thắng?",
+         "x": 0,
+         "y": 30,
+         "s": 96,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 0.6,
+         "t1": 1.23
+        },
+        {
+         "k": "text",
+         "text": "hãng cắt",
+         "x": -230,
+         "y": 150,
+         "s": 56,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 1.6,
+         "t1": 2.16
+        },
+        {
+         "k": "text",
+         "text": "hãng bị cắt",
+         "x": 200,
+         "y": 150,
+         "s": 56,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 2.3,
+         "t1": 3.07
+        },
+        {
+         "k": "wave",
+         "c": "black",
+         "from": [
+          -330,
+          185
+         ],
+         "to": [
+          -130,
+          185
+         ],
+         "t0": 1.9,
+         "t1": 2.4
+        }
+       ]
+      }
+     ],
+     "frame": [
+      "gOpen"
+     ]
+    },
+    {
+     "id": "02-2",
+     "vi": "Ngày hai mươi mốt tháng mười năm hai nghìn không trăm mười ba, COMCO duyệt thoả thuận mới mà Swatch thương lượng lại, sau khi bản đầu bị bác.",
+     "tag": "curious",
+     "claims": [
+      "c10"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_002.mp3",
+      "start": 3.24,
+      "dur": 8.31
+     },
+     "evidence": [
+      "e17",
+      "e18"
+     ],
+     "label": null,
+     "labels": {},
+     "lands": [
+      {
+       "at": 3.24,
+       "w": 700,
+       "dx": 0,
+       "same_row": false,
+       "pos": "trên",
+       "evidence": "e17"
+      },
+      {
+       "at": 3.94,
+       "w": 900,
+       "dx": 0,
+       "same_row": false,
+       "pos": "dưới e17",
+       "evidence": "e18"
+      }
+     ],
+     "clear": [
+      {
+       "evidence": "gOpen",
+       "at": 3.24,
+       "how": "fade",
+       "ink": true
+      }
+     ],
+     "desk": [
+      "e17",
+      "e18"
+     ],
+     "focus": [
+      "e17",
+      "e18"
+     ],
+     "refs": {
+      "e17": "ref: WEKO/COMCO, Verfügung 21.10.2013",
+      "e18": "ref: WEKO/COMCO, Verfügung 21.10.2013"
+     },
+     "marks": [
+      {
+       "evidence": "e17",
+       "type": "highlight",
+       "target": "21.10.2013",
+       "ink": "black",
+       "keyword": "hai",
+       "at": "keyword",
+       "keyword_time": 3.56,
+       "start": 3.24,
+       "timing": "aligned-approx",
+       "gloss": null,
+       "keyword_est": 3.54,
+       "box": [
+        [
+         0.415,
+         0.4,
+         0.615,
+         0.51
+        ]
+       ],
+       "type_cu": "circle"
+      },
+      {
+       "evidence": "e18",
+       "type": "underline",
+       "target": "genehmigt",
+       "ink": "black",
+       "keyword": "duyệt",
+       "at": "keyword",
+       "keyword_time": 6.94,
+       "start": 7.02,
+       "timing": "aligned",
+       "gloss": "đã duyệt",
+       "keyword_est": 7.32,
+       "box": [
+        [
+         0.443,
+         0.02,
+         0.518,
+         0.32
+        ]
+       ]
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 3.24
+      },
+      {
+       "sound": "pen",
+       "at": 3.24
+      },
+      {
+       "sound": "paper",
+       "at": 3.94
+      },
+      {
+       "sound": "pen",
+       "at": 7.02
+      }
+     ],
+     "flags": [
+      "căn từ ASR (mlx-whisper)"
+     ],
+     "trace_row": "1.2",
+     "frame": [
+      "e17",
+      "e18"
+     ]
+    },
+    {
+     "id": "02-3",
+     "vi": "Mình nhắc cho ai mới nghe: Swatch Group là hãng làm bộ máy ETA, COMCO là cơ quan cạnh tranh của Thụy Sĩ, còn Sellita là đối thủ chính của ETA ở bộ máy.",
+     "tag": "steady",
+     "claims": [
+      "c26",
+      "c33"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_003.mp3",
+      "start": 11.96,
+      "dur": 9.94
+     },
+     "evidence": [
+      "e63"
+     ],
+     "label": "minh hoạ",
+     "labels": {
+      "e63": "minh hoạ"
+     },
+     "lands": [
+      {
+       "at": 11.96,
+       "w": 380,
+       "dx": 0,
+       "same_row": false,
+       "pos": null,
+       "evidence": "e63"
+      }
+     ],
+     "clear": [
+      {
+       "evidence": "e17",
+       "at": 11.96,
+       "how": "fade"
+      },
+      {
+       "evidence": "e18",
+       "at": 11.96,
+       "how": "fade"
+      }
+     ],
+     "desk": [
+      "e63"
+     ],
+     "focus": [],
+     "refs": {
+      "e63": "ref: fitm, 2008, CC BY-SA 3.0"
+     },
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 11.96
+      },
+      {
+       "sound": "pen",
+       "at": 12.36,
+       "dur": 0.9,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 12.66,
+       "dur": 1.26,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 15.66,
+       "dur": 0.8,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 15.96,
+       "dur": 1.82,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 18.96,
+       "dur": 0.8,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 19.26,
+       "dur": 1.75,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "nét vẽ thêm (ý chủ kênh 2026-12-21): factory, house, gear; doodles.py chưa có, bước dựng thêm",
+      "nét vẽ: nhóm gCast (mực độc lập trên giấy)"
+     ],
+     "trace_row": "2.1",
+     "draw": [
+      {
+       "kind": "factory",
+       "what": "Swatch/ETA",
+       "ink": "black",
+       "keyword": "Swatch",
+       "at_s": null
+      },
+      {
+       "kind": "house",
+       "what": "COMCO (cơ quan)",
+       "ink": "black",
+       "keyword": "COMCO",
+       "at_s": null
+      },
+      {
+       "kind": "gear",
+       "what": "Sellita: bộ máy",
+       "ink": "black",
+       "keyword": "Sellita",
+       "at_s": null
+      }
+     ],
+     "ink": [
+      {
+       "id": "gCast",
+       "start": 11.96,
+       "w": 960,
+       "h": 470,
+       "items": [
+        {
+         "k": "factory",
+         "c": "black",
+         "ctr": [
+          -410,
+          -150
+         ],
+         "sc": 0.7,
+         "t0": 12.36,
+         "t1": 13.26
+        },
+        {
+         "k": "text",
+         "text": "Swatch, bộ máy ETA",
+         "x": 0,
+         "y": -150,
+         "s": 48,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 12.66,
+         "t1": 13.92
+        },
+        {
+         "k": "house",
+         "c": "black",
+         "ctr": [
+          -410,
+          0
+         ],
+         "sc": 0.7,
+         "t0": 15.66,
+         "t1": 16.46
+        },
+        {
+         "k": "text",
+         "text": "COMCO = cơ quan cạnh tranh",
+         "x": 0,
+         "y": 0,
+         "s": 48,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 15.96,
+         "t1": 17.78
+        },
+        {
+         "k": "gear",
+         "c": "black",
+         "ctr": [
+          -410,
+          150
+         ],
+         "r": 40,
+         "t0": 18.96,
+         "t1": 19.76
+        },
+        {
+         "k": "text",
+         "text": "Sellita = đối thủ của ETA",
+         "x": 0,
+         "y": 150,
+         "s": 48,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 19.26,
+         "t1": 21.01
+        }
+       ]
+      }
+     ],
+     "frame": [
+      "e63",
+      "gCast"
+     ]
+    },
+    {
+     "id": "02-4",
+     "vi": "Thoả thuận mới đặt ra một lộ trình.",
+     "tag": "steady",
+     "claims": [
+      "c12"
+     ],
+     "kind": "transition",
+     "audio": {
+      "file": "voice-parts/s_004.mp3",
+      "start": 22.29,
+      "dur": 2.28
+     },
+     "evidence": [
+      "e20"
+     ],
+     "label": null,
+     "labels": {},
+     "lands": [
+      {
+       "at": 22.29,
+       "w": 900,
+       "dx": 0,
+       "same_row": false,
+       "pos": null,
+       "evidence": "e20"
+      }
+     ],
+     "clear": [
+      {
+       "evidence": "e63",
+       "at": 22.29,
+       "how": "fade"
+      },
+      {
+       "evidence": "gCast",
+       "at": 22.29,
+       "how": "fade",
+       "ink": true
+      }
+     ],
+     "desk": [
+      "e20"
+     ],
+     "focus": [],
+     "refs": {
+      "e20": "ref: WEKO/COMCO, Verfügung 21.10.2013"
+     },
+     "marks": [],
+     "density": "thưa",
+     "camera": "hold",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 22.29
+      }
+     ],
+     "flags": [],
+     "trace_row": "2.2",
+     "frame": [
+      "e20"
+     ]
+    },
+    {
+     "id": "02-5",
+     "vi": "Swatch phải giao ít dần: bảy mươi lăm phần trăm so với mức trung bình các năm hai nghìn không trăm linh chín đến mười một trong hai năm đầu, rồi sáu mươi lăm, rồi năm mươi lăm.",
+     "tag": "steady",
+     "claims": [
+      "c12"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_005.mp3",
+      "start": 24.97,
+      "dur": 10.29
+     },
+     "evidence": [
+      "e20"
+     ],
+     "label": null,
+     "labels": {},
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e20"
+     ],
+     "focus": [
+      "e20"
+     ],
+     "refs": {
+      "e20": "ref: WEKO/COMCO, Verfügung 21.10.2013"
+     },
+     "marks": [
+      {
+       "evidence": "e20",
+       "type": "highlight",
+       "target": "2014 und 2015: 75% der Referenzmenge",
+       "ink": "black",
+       "keyword": "bảy mươi lăm",
+       "at": "keyword",
+       "keyword_time": 25.8,
+       "start": 26.23,
+       "timing": "aligned-approx",
+       "gloss": "2014–2015: 75% lượng chuẩn",
+       "keyword_est": 26.53,
+       "box": [
+        [
+         0.28,
+         0.0,
+         0.37,
+         0.17
+        ]
+       ],
+       "type_cu": "circle"
+      },
+      {
+       "evidence": "e20",
+       "type": "highlight",
+       "target": "2016 und 2017: 65% der Referenzmenge",
+       "ink": "black",
+       "keyword": "sáu mươi lăm",
+       "at": "keyword",
+       "keyword_time": 32.02,
+       "start": 33.01,
+       "timing": "aligned-approx",
+       "gloss": "2016–2017: 65% lượng chuẩn",
+       "keyword_est": 33.31,
+       "box": [
+        [
+         0.28,
+         0.27,
+         0.37,
+         0.44
+        ]
+       ],
+       "type_cu": "circle"
+      },
+      {
+       "evidence": "e20",
+       "type": "highlight",
+       "target": "2018 und 2019: 55% der Referenzmenge",
+       "ink": "black",
+       "keyword": "năm mươi lăm",
+       "at": "keyword",
+       "keyword_time": 33.04,
+       "start": 34.21,
+       "timing": "aligned-approx",
+       "gloss": "2018–2019: 55% lượng chuẩn",
+       "keyword_est": 34.51,
+       "box": [
+        [
+         0.28,
+         0.55,
+         0.37,
+         0.72
+        ]
+       ],
+       "type_cu": "circle"
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 26.23
+      },
+      {
+       "sound": "pen",
+       "at": 33.01
+      },
+      {
+       "sound": "pen",
+       "at": 34.21
+      }
+     ],
+     "flags": [
+      "căn từ ASR (mlx-whisper)"
+     ],
+     "trace_row": "3.1",
+     "frame": [
+      "e20"
+     ]
+    },
+    {
+     "id": "02-6",
+     "vi": "Hết năm hai nghìn không trăm mười chín thì hết nghĩa vụ.",
+     "tag": "steady",
+     "claims": [
+      "c11",
+      "c12"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_006.mp3",
+      "start": 35.66,
+      "dur": 2.92
+     },
+     "evidence": [
+      "e20"
+     ],
+     "label": null,
+     "labels": {},
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e20"
+     ],
+     "focus": [
+      "e20"
+     ],
+     "refs": {
+      "e20": "ref: WEKO/COMCO, Verfügung 21.10.2013"
+     },
+     "marks": [
+      {
+       "evidence": "e20",
+       "type": "underline",
+       "target": "Nach dem 31.12.2019 besteht keine Lieferverpflichtung mehr",
+       "ink": "black",
+       "keyword": "hết",
+       "at": "keyword",
+       "keyword_time": 34.41,
+       "start": 35.66,
+       "timing": "aligned",
+       "clamped_to_landing": true,
+       "gloss": "sau 31.12.2019 không còn nghĩa vụ giao hàng",
+       "keyword_est": 35.66,
+       "box": [
+        [
+         0.0,
+         0.82,
+         1.0,
+         0.99
+        ]
+       ]
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 35.66
+      }
+     ],
+     "flags": [
+      "căn từ ASR (mlx-whisper)"
+     ],
+     "trace_row": "3.2",
+     "frame": [
+      "e20"
+     ]
+    },
+    {
+     "id": "02-7",
+     "vi": "Lộ trình không cứng hoàn toàn.",
+     "tag": "steady",
+     "claims": [
+      "c13"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_007.mp3",
+      "start": 38.98,
+      "dur": 1.7
+     },
+     "evidence": [
+      "e36"
+     ],
+     "label": null,
+     "labels": {},
+     "lands": [
+      {
+       "at": 38.98,
+       "w": 900,
+       "dx": 0,
+       "same_row": false,
+       "pos": null,
+       "evidence": "e36"
+      }
+     ],
+     "clear": [
+      {
+       "evidence": "e20",
+       "at": 38.98,
+       "how": "fade"
+      }
+     ],
+     "desk": [
+      "e36"
+     ],
+     "focus": [],
+     "refs": {
+      "e36": "ref: swissinfo.ch, 25.10.2013"
+     },
+     "marks": [],
+     "density": "thưa",
+     "camera": "hold",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 38.98
+      }
+     ],
+     "flags": [],
+     "trace_row": "4.1",
+     "frame": [
+      "e36"
+     ]
+    },
+    {
+     "id": "02-8",
+     "vi": "COMCO nói có thể xét lại nếu thị trường diễn ra khác hẳn dự kiến.",
+     "tag": "steady",
+     "claims": [
+      "c13"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_008.mp3",
+      "start": 41.08,
+      "dur": 4.43
+     },
+     "evidence": [
+      "e36",
+      "e55"
+     ],
+     "label": null,
+     "labels": {},
+     "lands": [
+      {
+       "at": 41.08,
+       "w": 900,
+       "dx": 0,
+       "same_row": false,
+       "pos": "dưới e36",
+       "evidence": "e55"
+      }
+     ],
+     "clear": [],
+     "desk": [
+      "e36",
+      "e55"
+     ],
+     "focus": [
+      "e55"
+     ],
+     "refs": {
+      "e36": "ref: swissinfo.ch, 25.10.2013",
+      "e55": "ref: WEKO/COMCO, Medienmitteilung 15.7.2020"
+     },
+     "marks": [
+      {
+       "evidence": "e55",
+       "type": "underline",
+       "target": "falls sich die Marktverhältnisse nicht wie 2013 angenommen entwickeln würden",
+       "ink": "black",
+       "keyword": "khác hẳn",
+       "at": "keyword",
+       "keyword_time": 43.38,
+       "start": 43.94,
+       "timing": "aligned",
+       "gloss": "nếu thị trường không phát triển như dự kiến năm 2013",
+       "keyword_est": 44.24,
+       "box": [
+        [
+         0.08,
+         0.12,
+         0.86,
+         0.32
+        ]
+       ]
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 41.08
+      },
+      {
+       "sound": "pen",
+       "at": 43.94
+      }
+     ],
+     "flags": [
+      "e36 (swissinfo) nói \"deteriorate dramatically\" (xấu đi mạnh), hẹp hơn lời \"khác hẳn dự kiến\"; đổi pick sang e55 (thông cáo COMCO 15.7.2020 nhắc lại bảo lưu 2013: \"falls sich die Marktverhältnisse nicht wie 2013 angenommen entwickeln würden\"). e55 là thông cáo 2020, không phải văn bản 2013; e53 (thông cáo 25.10.2013) không có vế này trong đoạn đã cắt",
+      "căn từ ASR (mlx-whisper)"
+     ],
+     "trace_row": "4.2",
+     "frame": [
+      "e55"
+     ]
+    },
+    {
+     "id": "02-9",
+     "vi": "Theo báo swissinfo, còn có chỗ đệm cho hãng nhỏ lâm cảnh khó khăn tột độ.",
+     "tag": "steady",
+     "claims": [
+      "c13"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_009.mp3",
+      "start": 45.91,
+      "dur": 4.87
+     },
+     "evidence": [
+      "e36"
+     ],
+     "label": null,
+     "labels": {},
+     "lands": [],
+     "clear": [
+      {
+       "evidence": "e55",
+       "at": 45.91,
+       "how": "fade"
+      }
+     ],
+     "desk": [
+      "e36"
+     ],
+     "focus": [
+      "e36"
+     ],
+     "refs": {
+      "e36": "ref: swissinfo.ch, 25.10.2013"
+     },
+     "marks": [
+      {
+       "evidence": "e36",
+       "type": "underline",
+       "target": "cushion the blow for smaller watch makers in the case of them suffering extreme hardship",
+       "ink": "black",
+       "keyword": "đệm",
+       "at": "keyword",
+       "keyword_time": 47.38,
+       "start": 47.77,
+       "timing": "aligned-approx",
+       "gloss": "giảm nhẹ cú sốc cho hãng nhỏ nếu rơi vào cảnh khó khăn tột độ",
+       "keyword_est": 48.07,
+       "box": [
+        [
+         0.4,
+         0.46,
+         0.89,
+         0.57
+        ],
+        [
+         0.085,
+         0.57,
+         0.64,
+         0.68
+        ]
+       ]
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 47.77
+      }
+     ],
+     "flags": [
+      "căn từ ASR (mlx-whisper)"
+     ],
+     "trace_row": "4.3",
+     "frame": [
+      "e36"
+     ]
+    },
+    {
+     "id": "02-10",
+     "vi": "Trong lúc ETA giao ít dần, vị trí của ETA và Sellita đổi chỗ cho nhau.",
+     "tag": "steady",
+     "claims": [],
+     "kind": "transition",
+     "audio": {
+      "file": "voice-parts/s_010.mp3",
+      "start": 51.19,
+      "dur": 5.0
+     },
+     "evidence": [
+      "e64"
+     ],
+     "label": "minh hoạ",
+     "labels": {
+      "e64": "minh hoạ"
+     },
+     "lands": [
+      {
+       "at": 51.19,
+       "w": 380,
+       "dx": 0,
+       "same_row": false,
+       "pos": null,
+       "evidence": "e64"
+      }
+     ],
+     "clear": [
+      {
+       "evidence": "e36",
+       "at": 51.19,
+       "how": "fade"
+      }
+     ],
+     "desk": [
+      "e64"
+     ],
+     "focus": [],
+     "refs": {
+      "e64": "ref: Ofbarea, 2009, CC0"
+     },
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 51.19
+      },
+      {
+       "sound": "pen",
+       "at": 51.49,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 52.89,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 53.99,
+       "dur": 0.6,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 54.49,
+       "dur": 0.6,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 54.89,
+       "dur": 0.5,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "không có ảnh cho câu chuyển; e64 là minh hoạ (bộ máy ETA theo chú thích người đăng, không đọc được chữ trong ảnh)",
+      "nét vẽ: nhóm gSwap (mực độc lập trên giấy)"
+     ],
+     "trace_row": "5.1",
+     "ink": [
+      {
+       "id": "gSwap",
+       "start": 51.19,
+       "w": 960,
+       "h": 330,
+       "items": [
+        {
+         "k": "text",
+         "text": "ETA",
+         "x": -250,
+         "y": -80,
+         "s": 80,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 51.49,
+         "t1": 51.99
+        },
+        {
+         "k": "text",
+         "text": "Sellita",
+         "x": 250,
+         "y": -80,
+         "s": 80,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 52.89,
+         "t1": 53.39
+        },
+        {
+         "k": "arrow",
+         "c": "black",
+         "from": [
+          -120,
+          -20
+         ],
+         "to": [
+          120,
+          50
+         ],
+         "t0": 53.99,
+         "t1": 54.59
+        },
+        {
+         "k": "arrow",
+         "c": "black",
+         "from": [
+          120,
+          -20
+         ],
+         "to": [
+          -120,
+          50
+         ],
+         "t0": 54.49,
+         "t1": 55.09
+        },
+        {
+         "k": "text",
+         "text": "đổi chỗ",
+         "x": 0,
+         "y": 130,
+         "s": 56,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 54.89,
+         "t1": 55.39
+        }
+       ]
+      }
+     ],
+     "frame": [
+      "e64",
+      "gSwap"
+     ]
+    },
+    {
+     "id": "02-11",
+     "vi": "Theo số COMCO công bố, năm hai nghìn không trăm mười, ETA chiếm khoảng tám đến chín phần mười số bộ máy cơ bán cho bên thứ ba.",
+     "tag": "steady",
+     "claims": [
+      "c30"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_011.mp3",
+      "start": 56.59,
+      "dur": 8.0
+     },
+     "evidence": [
+      "e10"
+     ],
+     "label": null,
+     "labels": {},
+     "lands": [
+      {
+       "at": 56.59,
+       "w": 900,
+       "dx": 0,
+       "same_row": false,
+       "pos": null,
+       "evidence": "e10"
+      }
+     ],
+     "clear": [
+      {
+       "evidence": "e64",
+       "at": 56.59,
+       "how": "fade"
+      },
+      {
+       "evidence": "gSwap",
+       "at": 56.59,
+       "how": "fade",
+       "ink": true
+      }
+     ],
+     "desk": [
+      "e10"
+     ],
+     "focus": [
+      "e10"
+     ],
+     "refs": {
+      "e10": "ref: WEKO/COMCO, Verfügung 16.12.2019, Rz 111"
+     },
+     "marks": [
+      {
+       "evidence": "e10",
+       "type": "underline",
+       "target": "[80–90] % aller an Drittkunden verkaufte mechanischen Uhrwerke",
+       "ink": "black",
+       "keyword": "tám",
+       "at": "keyword",
+       "keyword_time": 59.99,
+       "start": 60.71,
+       "timing": "aligned-approx",
+       "gloss": "80–90% số bộ máy cơ bán cho khách bên thứ ba",
+       "keyword_est": 61.01,
+       "box": [
+        [
+         0.635,
+         0.36,
+         1.0,
+         0.64
+        ],
+        [
+         0.0,
+         0.7,
+         0.36,
+         0.97
+        ]
+       ]
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 56.59
+      },
+      {
+       "sound": "pen",
+       "at": 60.71
+      }
+     ],
+     "flags": [
+      "thị phần 2010 lấy từ e10 (Rz 111, đại lượng bán cho bên thứ ba): khớp lời; số 2011–2019 trong e16",
+      "căn từ ASR (mlx-whisper)"
+     ],
+     "trace_row": "5.2",
+     "frame": [
+      "e10"
+     ]
+    },
+    {
+     "id": "02-12",
+     "vi": "Đến năm hai nghìn không trăm mười chín chỉ còn ba đến bốn phần mười.",
+     "tag": "steady",
+     "claims": [
+      "c28"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_012.mp3",
+      "start": 64.98,
+      "dur": 3.89
+     },
+     "evidence": [
+      "e16"
+     ],
+     "label": null,
+     "labels": {},
+     "lands": [
+      {
+       "at": 64.98,
+       "w": 900,
+       "dx": 0,
+       "same_row": false,
+       "pos": null,
+       "evidence": "e16"
+      }
+     ],
+     "clear": [],
+     "desk": [
+      "e10",
+      "e16"
+     ],
+     "focus": [
+      "e16"
+     ],
+     "refs": {
+      "e10": "ref: WEKO/COMCO, Verfügung 16.12.2019, Rz 111",
+      "e16": "ref: WEKO/COMCO, Verfügung 13.7.2020, Tabelle 3"
+     },
+     "marks": [
+      {
+       "evidence": "e16",
+       "type": "highlight",
+       "target": "ETA 2019: [30-40]%",
+       "ink": "black",
+       "keyword": "chỉ còn",
+       "at": "keyword",
+       "keyword_time": 65.72,
+       "start": 66.7,
+       "timing": "aligned",
+       "gloss": null,
+       "keyword_est": 67.0,
+       "box": [
+        [
+         0.9,
+         0.165,
+         0.997,
+         0.2
+        ]
+       ],
+       "type_cu": "circle"
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 64.98
+      },
+      {
+       "sound": "pen",
+       "at": 66.7
+      }
+     ],
+     "flags": [
+      "căn từ ASR (mlx-whisper)"
+     ],
+     "trace_row": "5.3",
+     "frame": [
+      "e16"
+     ]
+    },
+    {
+     "id": "02-13",
+     "vi": "Sellita thì từ khoảng một đến hai phần mười lên khoảng năm đến sáu phần mười.",
+     "tag": "steady",
+     "claims": [
+      "c28",
+      "c30"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_013.mp3",
+      "start": 69.28,
+      "dur": 4.59
+     },
+     "evidence": [
+      "e16"
+     ],
+     "label": null,
+     "labels": {},
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e10",
+      "e16"
+     ],
+     "focus": [
+      "e16"
+     ],
+     "refs": {
+      "e10": "ref: WEKO/COMCO, Verfügung 16.12.2019, Rz 111",
+      "e16": "ref: WEKO/COMCO, Verfügung 13.7.2020, Tabelle 3"
+     },
+     "marks": [
+      {
+       "evidence": "e16",
+       "type": "highlight",
+       "target": "(2010: [10–20] %)",
+       "ink": "black",
+       "keyword": "một",
+       "at": "keyword",
+       "keyword_time": 69.62,
+       "start": 70.24,
+       "timing": "aligned-approx",
+       "gloss": null,
+       "keyword_est": 70.54,
+       "box": [
+        [
+         0.59,
+         0.64,
+         0.8,
+         0.68
+        ]
+       ],
+       "type_cu": "circle"
+      },
+      {
+       "evidence": "e16",
+       "type": "highlight",
+       "target": "Sellita 2019: [50-60]%",
+       "ink": "black",
+       "keyword": "lên",
+       "at": "keyword",
+       "keyword_time": 70.76,
+       "start": 71.54,
+       "timing": "aligned",
+       "gloss": null,
+       "keyword_est": 71.84,
+       "box": [
+        [
+         0.9,
+         0.195,
+         0.997,
+         0.23
+        ]
+       ],
+       "type_cu": "circle"
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 70.24
+      },
+      {
+       "sound": "pen",
+       "at": 71.54
+      }
+     ],
+     "flags": [
+      "căn từ ASR (mlx-whisper)"
+     ],
+     "trace_row": "5.4",
+     "frame": [
+      "e16"
+     ]
+    },
+    {
+     "id": "02-14",
+     "vi": "COMCO chỉ công bố khoảng, vì số đơn là bí mật kinh doanh.",
+     "tag": "steady",
+     "claims": [
+      "c28"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_014.mp3",
+      "start": 74.27,
+      "dur": 3.81
+     },
+     "evidence": [
+      "e16"
+     ],
+     "label": null,
+     "labels": {},
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e10",
+      "e16"
+     ],
+     "focus": [
+      "e16"
+     ],
+     "refs": {
+      "e10": "ref: WEKO/COMCO, Verfügung 16.12.2019, Rz 111",
+      "e16": "ref: WEKO/COMCO, Verfügung 13.7.2020, Tabelle 3"
+     },
+     "marks": [
+      {
+       "evidence": "e16",
+       "type": "highlight",
+       "target": "các dải [30-40]%, [50-60]% trong Tabelle 3",
+       "ink": "black",
+       "keyword": "khoản",
+       "at": "keyword",
+       "keyword_time": 74.11,
+       "start": 74.97,
+       "timing": "words",
+       "gloss": "Bảng 3: các dải 30–40% và 50–60%",
+       "keyword_est": 75.47,
+       "box": [
+        [
+         0.9,
+         0.165,
+         0.997,
+         0.2
+        ],
+        [
+         0.9,
+         0.195,
+         0.997,
+         0.23
+        ]
+       ],
+       "type_cu": "circle"
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 74.97
+      }
+     ],
+     "flags": [
+      "căn từ ASR (mlx-whisper)"
+     ],
+     "trace_row": "5.5",
+     "frame": [
+      "e16"
+     ]
+    },
+    {
+     "id": "02-15",
+     "vi": "Theo mình, con số này cho thấy lộ trình có tác dụng: ETA giao ít đi thì Sellita lớn lên, và ngành bớt phụ thuộc vào một nguồn.",
+     "tag": "steady",
+     "claims": [
+      "c28"
+     ],
+     "kind": "opinion",
+     "audio": {
+      "file": "voice-parts/s_015.mp3",
+      "start": 78.48,
+      "dur": 8.33
+     },
+     "evidence": [
+      "e10",
+      "e16"
+     ],
+     "label": null,
+     "labels": {},
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e10",
+      "e16"
+     ],
+     "focus": [
+      "e10"
+     ],
+     "refs": {
+      "e10": "ref: WEKO/COMCO, Verfügung 16.12.2019, Rz 111",
+      "e16": "ref: WEKO/COMCO, Verfügung 13.7.2020, Tabelle 3"
+     },
+     "marks": [
+      {
+       "evidence": "e10",
+       "type": "highlight",
+       "target": "[80–90] %",
+       "ink": "red",
+       "keyword": "ETA",
+       "at": "keyword",
+       "keyword_time": 80.67,
+       "start": 81.88,
+       "timing": "aligned",
+       "to": "e16",
+       "to_target": "ETA 2019 [30-40]%",
+       "gloss": null,
+       "keyword_est": 82.18,
+       "box": [
+        [
+         0.66,
+         0.36,
+         0.752,
+         0.64
+        ]
+       ],
+       "type_cu": "link"
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 81.88
+      }
+     ],
+     "flags": [
+      "link đỏ nối hai ảnh e10 và e16; hai ảnh ở hai quyết định khác nhau (2019 và 2020): nguồn hiện ở dòng ref từng ảnh",
+      "căn từ ASR (mlx-whisper)"
+     ],
+     "trace_row": "6.1",
+     "frame": [
+      "e16",
+      "e10"
+     ]
+    },
+    {
+     "id": "02-16",
+     "vi": "Nhưng mình chỉ nói hai việc xảy ra cùng thời gian, không nói chắc cắt dần là nguyên nhân duy nhất.",
+     "tag": "steady",
+     "claims": [
+      "c28"
+     ],
+     "kind": "opinion",
+     "audio": {
+      "file": "voice-parts/s_016.mp3",
+      "start": 87.2,
+      "dur": 5.58
+     },
+     "evidence": [],
+     "label": null,
+     "labels": {},
+     "lands": [],
+     "clear": [
+      {
+       "evidence": "e10",
+       "at": 87.2,
+       "how": "fade"
+      },
+      {
+       "evidence": "e16",
+       "at": 87.2,
+       "how": "fade"
+      }
+     ],
+     "desk": [],
+     "focus": [],
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 87.4,
+       "dur": 0.8,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 88.1,
+       "dur": 1.19,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 90.2,
+       "dur": 1.68,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 91.8,
+       "dur": 0.6,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "ý kiến thiếu \"theo mình\": hedge nằm trong khối ý kiến mở ở 02-15",
+      "nét vẽ thêm (ý chủ kênh 2026-12-21): timeline; doodles.py chưa có, bước dựng thêm",
+      "nét vẽ: nhóm gCause (mực độc lập trên giấy)"
+     ],
+     "trace_row": "6.2",
+     "draw": [
+      {
+       "kind": "timeline",
+       "what": "hai việc cùng một đoạn thời gian (không số)",
+       "ink": "black",
+       "keyword": "cùng",
+       "at_s": null
+      }
+     ],
+     "ink": [
+      {
+       "id": "gCause",
+       "start": 87.2,
+       "w": 960,
+       "h": 420,
+       "items": [
+        {
+         "k": "timeline",
+         "c": "black",
+         "from": [
+          -330,
+          -165
+         ],
+         "to": [
+          330,
+          -165
+         ],
+         "ticks": [
+          0.3,
+          0.7
+         ],
+         "t0": 87.4,
+         "t1": 88.2
+        },
+        {
+         "k": "text",
+         "text": "hai việc cùng lúc",
+         "x": 0,
+         "y": -80,
+         "s": 70,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 88.1,
+         "t1": 89.29
+        },
+        {
+         "k": "text",
+         "text": "chưa chắc là nguyên nhân",
+         "x": 0,
+         "y": 50,
+         "s": 56,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 90.2,
+         "t1": 91.88
+        },
+        {
+         "k": "wave",
+         "c": "red",
+         "from": [
+          -300,
+          85
+         ],
+         "to": [
+          300,
+          85
+         ],
+         "t0": 91.8,
+         "t1": 92.4
+        }
+       ]
+      }
+     ],
+     "frame": [
+      "gCause"
+     ]
+    },
+    {
+     "id": "02-17",
+     "vi": "Swatch xin COMCO sửa thoả thuận: cho ETA được bán tự do phần hạn mức mà khách không đặt tới.",
+     "tag": "tense",
+     "claims": [
+      "c15"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_017.mp3",
+      "start": 93.18,
+      "dur": 6.09
+     },
+     "evidence": [
+      "e72"
+     ],
+     "label": null,
+     "labels": {},
+     "lands": [
+      {
+       "at": 93.18,
+       "w": 900,
+       "dx": 0,
+       "same_row": false,
+       "pos": null,
+       "evidence": "e72"
+      }
+     ],
+     "clear": [
+      {
+       "evidence": "gCause",
+       "at": 93.18,
+       "how": "fade",
+       "ink": true
+      }
+     ],
+     "desk": [
+      "e72"
+     ],
+     "focus": [
+      "e72"
+     ],
+     "refs": {
+      "e72": "ref: WEKO/COMCO, Verfügung 24.10.2016, Rz 2"
+     },
+     "marks": [
+      {
+       "evidence": "e72",
+       "type": "underline",
+       "target": "Der ETA ist … zu erlauben, über die nicht ausgeschöpfte Jahresmenge frei verfügen zu können",
+       "ink": "black",
+       "keyword": "tự do",
+       "at": "keyword",
+       "keyword_time": 95.23,
+       "start": 96.14,
+       "timing": "aligned",
+       "gloss": "cho phép ETA tự do bán phần số lượng chưa dùng hết",
+       "keyword_est": 96.44,
+       "box": [
+        [
+         0.03,
+         0.38,
+         1.0,
+         0.46
+        ],
+        [
+         0.0,
+         0.48,
+         1.0,
+         0.56
+        ],
+        [
+         0.0,
+         0.58,
+         0.42,
+         0.66
+        ]
+       ]
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 93.18
+      },
+      {
+       "sound": "pen",
+       "at": 96.14
+      }
+     ],
+     "flags": [
+      "e72 là lời đơn của Swatch (4.3.2016) do COMCO chép lại trong quyết định 24.10.2016, Rz 2; đóng khoảng trống c15 (nội dung đơn)",
+      "căn từ ASR (mlx-whisper)"
+     ],
+     "trace_row": "7.1",
+     "frame": [
+      "e72"
+     ]
+    },
+    {
+     "id": "02-18",
+     "vi": "Ngày hai mươi bốn tháng mười năm hai nghìn không trăm mười sáu, COMCO từ chối, dù Swatch viện lý do nhu cầu thế giới yếu.",
+     "tag": "tense",
+     "claims": [
+      "c15"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_018.mp3",
+      "start": 99.67,
+      "dur": 7.56
+     },
+     "evidence": [
+      "e44"
+     ],
+     "label": null,
+     "labels": {},
+     "lands": [
+      {
+       "at": 99.67,
+       "w": 900,
+       "dx": 0,
+       "same_row": false,
+       "pos": null,
+       "evidence": "e44"
+      }
+     ],
+     "clear": [
+      {
+       "evidence": "e72",
+       "at": 99.67,
+       "how": "fade"
+      }
+     ],
+     "desk": [
+      "e44"
+     ],
+     "focus": [
+      "e44"
+     ],
+     "refs": {
+      "e44": "ref: WEKO/COMCO, Verfügung 24.10.2016"
+     },
+     "marks": [
+      {
+       "evidence": "e44",
+       "type": "highlight",
+       "target": "Das Wiedererwägungsgesuch wird abgewiesen",
+       "ink": "black",
+       "keyword": "từ",
+       "at": "keyword",
+       "keyword_time": 102.24,
+       "start": 103.63,
+       "timing": "aligned",
+       "gloss": "Đơn xin xem xét lại bị bác",
+       "keyword_est": 103.93,
+       "box": [
+        [
+         0.12,
+         0.46,
+         0.96,
+         0.6
+        ]
+       ],
+       "type_cu": "circle"
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 99.67
+      },
+      {
+       "sound": "pen",
+       "at": 103.63
+      }
+     ],
+     "flags": [
+      "căn từ ASR (mlx-whisper)"
+     ],
+     "trace_row": "7.2",
+     "frame": [
+      "e44"
+     ]
+    },
+    {
+     "id": "02-19",
+     "vi": "Theo báo, lý do của COMCO là sửa lúc này sẽ đe doạ dự án của đối thủ.",
+     "tag": "tense",
+     "claims": [
+      "c15"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_019.mp3",
+      "start": 107.63,
+      "dur": 5.11
+     },
+     "evidence": [
+      "e43"
+     ],
+     "label": null,
+     "labels": {},
+     "lands": [
+      {
+       "at": 107.63,
+       "w": 900,
+       "dx": 0,
+       "same_row": false,
+       "pos": null,
+       "evidence": "e43"
+      }
+     ],
+     "clear": [],
+     "desk": [
+      "e44",
+      "e43"
+     ],
+     "focus": [
+      "e43"
+     ],
+     "refs": {
+      "e44": "ref: WEKO/COMCO, Verfügung 24.10.2016",
+      "e43": "ref: WEKO/COMCO, Verfügung 24.10.2016"
+     },
+     "marks": [
+      {
+       "evidence": "e43",
+       "type": "underline",
+       "target": "das öffentliche Interesse (der Marktteilnehmer) an der unveränderten Beibehaltung",
+       "ink": "black",
+       "keyword": "lý",
+       "at": "keyword",
+       "keyword_time": 106.96,
+       "start": 108.21,
+       "timing": "aligned",
+       "gloss": "lợi ích chung (của các bên trên thị trường) trong việc giữ nguyên thoả thuận",
+       "keyword_est": 108.51,
+       "box": [
+        [
+         0.34,
+         0.145,
+         1.0,
+         0.24
+        ],
+        [
+         0.0,
+         0.265,
+         0.84,
+         0.36
+        ]
+       ]
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 107.63
+      },
+      {
+       "sound": "pen",
+       "at": 108.21
+      }
+     ],
+     "flags": [
+      "lời nói \"theo báo\", ảnh e43 là quyết định gốc của COMCO (cùng ý \"lợi ích chung\", không cùng chữ với bài báo bị banner cookie che): cần người xem quyết đổi lời hay giữ ảnh gốc",
+      "căn từ ASR (mlx-whisper)"
+     ],
+     "trace_row": "7.3",
+     "frame": [
+      "e43"
+     ]
+    },
+    {
+     "id": "02-20",
+     "vi": "Theo lời Swatch, khách như Sellita và Tudor đặt cho năm sau ít hơn năm nay bảy trăm nghìn bộ máy.",
+     "tag": "steady",
+     "claims": [
+      "c16"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_020.mp3",
+      "start": 113.15,
+      "dur": 6.14
+     },
+     "evidence": [
+      "e31"
+     ],
+     "label": null,
+     "labels": {},
+     "lands": [
+      {
+       "at": 113.15,
+       "w": 900,
+       "dx": 0,
+       "same_row": false,
+       "pos": null,
+       "evidence": "e31"
+      }
+     ],
+     "clear": [
+      {
+       "evidence": "e44",
+       "at": 113.15,
+       "how": "fade"
+      },
+      {
+       "evidence": "e43",
+       "at": 113.15,
+       "how": "fade"
+      }
+     ],
+     "desk": [
+      "e31"
+     ],
+     "focus": [
+      "e31"
+     ],
+     "refs": {
+      "e31": "ref: swissinfo.ch, 27.10.2016"
+     },
+     "marks": [
+      {
+       "evidence": "e31",
+       "type": "underline",
+       "target": "700,000 fewer movements for 2017 than for this year",
+       "ink": "black",
+       "keyword": "bảy",
+       "at": "keyword",
+       "keyword_time": 115.74,
+       "start": 117.59,
+       "timing": "aligned-approx",
+       "gloss": "ít hơn 700.000 bộ máy cho năm 2017 so với năm nay",
+       "keyword_est": 117.89,
+       "box": [
+        [
+         0.19,
+         0.55,
+         0.85,
+         0.66
+        ]
+       ]
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 113.15
+      },
+      {
+       "sound": "pen",
+       "at": 117.59
+      }
+     ],
+     "flags": [
+      "căn từ ASR (mlx-whisper)"
+     ],
+     "trace_row": "8.1",
+     "frame": [
+      "e31"
+     ]
+    },
+    {
+     "id": "02-21",
+     "vi": "Khách đặt ít đi thì ETA ít đơn hơn, mà dây chuyền thì vẫn phải giữ sẵn.",
+     "tag": "steady",
+     "claims": [
+      "c17"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_021.mp3",
+      "start": 119.69,
+      "dur": 4.73
+     },
+     "evidence": [
+      "e64@2"
+     ],
+     "label": "minh hoạ",
+     "labels": {
+      "e64@2": "minh hoạ"
+     },
+     "lands": [
+      {
+       "at": 119.69,
+       "w": 380,
+       "dx": 0,
+       "same_row": false,
+       "pos": null,
+       "evidence": "e64@2"
+      }
+     ],
+     "clear": [],
+     "desk": [
+      "e31",
+      "e64@2"
+     ],
+     "focus": [],
+     "refs": {
+      "e31": "ref: swissinfo.ch, 27.10.2016",
+      "e64@2": "ref: Ofbarea, 2009, CC0"
+     },
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 119.69
+      },
+      {
+       "sound": "pen",
+       "at": 120.39,
+       "dur": 0.63,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 121.29,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 122.19,
+       "dur": 1.26,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 122.69,
+       "dur": 0.8,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 123.39,
+       "dur": 0.63,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "nét vẽ thêm (ý chủ kênh 2026-12-21): stack; doodles.py chưa có, bước dựng thêm",
+      "nét vẽ: nhóm gCost (mực độc lập trên giấy)"
+     ],
+     "trace_row": "8.2",
+     "draw": [
+      {
+       "kind": "stack",
+       "what": "chồng xu: chi phí giữ dây chuyền (hình phác, không số)",
+       "ink": "black",
+       "keyword": "dây",
+       "at_s": null
+      }
+     ],
+     "ink": [
+      {
+       "id": "gCost",
+       "start": 119.69,
+       "w": 960,
+       "h": 300,
+       "items": [
+        {
+         "k": "text",
+         "text": "đơn ít đi",
+         "x": -240,
+         "y": -60,
+         "s": 60,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 120.39,
+         "t1": 121.02
+        },
+        {
+         "k": "arrow",
+         "c": "black",
+         "from": [
+          -240,
+          -20
+         ],
+         "to": [
+          -240,
+          60
+         ],
+         "t0": 121.29,
+         "t1": 121.79
+        },
+        {
+         "k": "text",
+         "text": "dây chuyền vẫn giữ",
+         "x": 200,
+         "y": -60,
+         "s": 56,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 122.19,
+         "t1": 123.45
+        },
+        {
+         "k": "stack",
+         "c": "black",
+         "ctr": [
+          200,
+          70
+         ],
+         "r": 28,
+         "n": 4,
+         "t0": 122.69,
+         "t1": 123.49
+        },
+        {
+         "k": "text",
+         "text": "hình phác",
+         "x": 200,
+         "y": 135,
+         "s": 36,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 123.39,
+         "t1": 124.02
+        }
+       ]
+      }
+     ],
+     "frame": [
+      "e31",
+      "e64@2",
+      "gCost"
+     ]
+    },
+    {
+     "id": "02-22",
+     "vi": "Nên Swatch nói có thể phải tăng giá rất mạnh để bù chi phí giữ năng lực đó.",
+     "tag": "steady",
+     "claims": [
+      "c17"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_022.mp3",
+      "start": 124.82,
+      "dur": 5.0
+     },
+     "evidence": [
+      "e31"
+     ],
+     "label": null,
+     "labels": {},
+     "lands": [],
+     "clear": [
+      {
+       "evidence": "e64@2",
+       "at": 124.82,
+       "how": "fade"
+      },
+      {
+       "evidence": "gCost",
+       "at": 124.82,
+       "how": "fade",
+       "ink": true
+      }
+     ],
+     "desk": [
+      "e31"
+     ],
+     "focus": [
+      "e31"
+     ],
+     "refs": {
+      "e31": "ref: swissinfo.ch, 27.10.2016"
+     },
+     "marks": [
+      {
+       "evidence": "e31",
+       "type": "underline",
+       "target": "consider massive price hikes",
+       "ink": "black",
+       "keyword": "tăng",
+       "at": "keyword",
+       "keyword_time": 123.91,
+       "start": 126.1,
+       "timing": "aligned",
+       "gloss": "cân nhắc tăng giá rất mạnh",
+       "keyword_est": 126.4,
+       "box": [
+        [
+         0.75,
+         0.23,
+         0.87,
+         0.35
+        ],
+        [
+         0.085,
+         0.34,
+         0.34,
+         0.45
+        ]
+       ]
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 126.1
+      }
+     ],
+     "flags": [
+      "căn từ ASR (mlx-whisper)"
+     ],
+     "trace_row": "8.3",
+     "frame": [
+      "e31"
+     ]
+    },
+    {
+     "id": "02-23",
+     "vi": "Vậy COMCO từ chối sửa như thế, đúng hay sai?",
+     "tag": "curious",
+     "claims": [
+      "c15",
+      "c16"
+     ],
+     "kind": "transition",
+     "audio": {
+      "file": "voice-parts/s_023.mp3",
+      "start": 130.22,
+      "dur": 3.28
+     },
+     "evidence": [],
+     "label": null,
+     "labels": {},
+     "lands": [],
+     "clear": [
+      {
+       "evidence": "e31",
+       "at": 130.22,
+       "how": "fade"
+      }
+     ],
+     "desk": [],
+     "focus": [],
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 130.52,
+       "dur": 1.0,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 130.52,
+       "dur": 1.19,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 131.92,
+       "dur": 0.91,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "nét vẽ thêm (ý chủ kênh 2026-12-21): scales; doodles.py chưa có, bước dựng thêm",
+      "nét vẽ: nhóm gSides (mực độc lập trên giấy)"
+     ],
+     "trace_row": "9.1",
+     "draw": [
+      {
+       "kind": "scales",
+       "what": "cái cân cân bằng: hai phía đều có lý",
+       "ink": "black",
+       "keyword": "Vậy",
+       "at_s": null
+      }
+     ],
+     "ink": [
+      {
+       "id": "gSides",
+       "start": 130.22,
+       "w": 960,
+       "h": 560,
+       "items": [
+        {
+         "k": "scales",
+         "c": "black",
+         "ctr": [
+          390,
+          -170
+         ],
+         "sc": 0.8,
+         "tilt": 0,
+         "t0": 130.52,
+         "t1": 131.52
+        },
+        {
+         "k": "text",
+         "text": "COMCO từ chối sửa",
+         "x": 0,
+         "y": -210,
+         "s": 56,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 130.52,
+         "t1": 131.71
+        },
+        {
+         "k": "text",
+         "text": "đúng hay sai?",
+         "x": 0,
+         "y": -130,
+         "s": 80,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 131.92,
+         "t1": 132.83
+        },
+        {
+         "k": "text",
+         "text": "Swatch",
+         "x": -230,
+         "y": -10,
+         "s": 60,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 134.2,
+         "t1": 134.7
+        },
+        {
+         "k": "text",
+         "text": "gánh chi phí",
+         "x": -230,
+         "y": 60,
+         "s": 48,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 135.4,
+         "t1": 136.24
+        },
+        {
+         "k": "text",
+         "text": "giữ máy chạy",
+         "x": -230,
+         "y": 115,
+         "s": 48,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 136.1,
+         "t1": 136.94
+        },
+        {
+         "k": "text",
+         "text": "hãng khác",
+         "x": 230,
+         "y": -10,
+         "s": 60,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 138.55,
+         "t1": 139.18
+        },
+        {
+         "k": "text",
+         "text": "nguồn riêng",
+         "x": 230,
+         "y": 60,
+         "s": 48,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 139.75,
+         "t1": 140.52
+        },
+        {
+         "k": "text",
+         "text": "chưa vững",
+         "x": 230,
+         "y": 115,
+         "s": 48,
+         "c": "black",
+         "a": "center",
+         "r": 0,
+         "t0": 140.75,
+         "t1": 141.38
+        },
+        {
+         "k": "line",
+         "c": "black",
+         "from": [
+          0,
+          -20
+         ],
+         "to": [
+          0,
+          150
+         ],
+         "t0": 138.35,
+         "t1": 138.75
+        }
+       ]
+      }
+     ],
+     "frame": [
+      "gSides"
+     ]
+    },
+    {
+     "id": "02-24",
+     "vi": "Một bên là hãng gánh chi phí giữ máy móc không chạy hết công suất.",
+     "tag": "curious",
+     "claims": [
+      "c16",
+      "c17"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_024.mp3",
+      "start": 133.9,
+      "dur": 3.95
+     },
+     "evidence": [],
+     "label": null,
+     "labels": {},
+     "lands": [],
+     "clear": [],
+     "desk": [],
+     "focus": [],
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 134.2,
+       "dur": 0.5,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 135.4,
+       "dur": 0.84,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 136.1,
+       "dur": 0.84,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "thiếu ảnh: chi phí giữ máy chỉ có lời hãng (c16, c17), chưa có ảnh riêng ngoài e31 đã rời bàn"
+     ],
+     "trace_row": "9.2",
+     "frame": [
+      "gSides"
+     ]
+    },
+    {
+     "id": "02-25",
+     "vi": "Bên kia là các hãng đang dựng nguồn cung riêng, mà chưa kịp đứng vững.",
+     "tag": "curious",
+     "claims": [
+      "c15",
+      "c28"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_025.mp3",
+      "start": 138.25,
+      "dur": 4.16
+     },
+     "evidence": [],
+     "label": null,
+     "labels": {},
+     "lands": [],
+     "clear": [],
+     "desk": [],
+     "focus": [],
+     "refs": {},
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 138.35,
+       "dur": 0.4,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 138.55,
+       "dur": 0.63,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 139.75,
+       "dur": 0.77,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 140.75,
+       "dur": 0.63,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "thiếu ảnh: các hãng dựng nguồn riêng (Sellita) chưa có ảnh đúng vật; chỉ có chữ viết tay"
+     ],
+     "trace_row": "9.3",
+     "frame": [
+      "gSides"
+     ]
+    },
+    {
+     "id": "02-26",
+     "vi": "Theo mình, quyết định ấy nhất quán với điều COMCO làm từ năm hai nghìn không trăm mười ba: giữ nhịp để đối thủ kịp lớn.",
+     "tag": "unsure",
+     "claims": [
+      "c15",
+      "c26"
+     ],
+     "kind": "opinion",
+     "audio": {
+      "file": "voice-parts/s_026.mp3",
+      "start": 142.81,
+      "dur": 7.59
+     },
+     "evidence": [
+      "e44@2"
+     ],
+     "label": null,
+     "labels": {},
+     "lands": [
+      {
+       "at": 142.81,
+       "w": 900,
+       "dx": 0,
+       "same_row": false,
+       "pos": null,
+       "evidence": "e44@2"
+      }
+     ],
+     "clear": [
+      {
+       "evidence": "gSides",
+       "at": 142.81,
+       "how": "fade",
+       "ink": true
+      }
+     ],
+     "desk": [
+      "e44@2"
+     ],
+     "focus": [
+      "e44@2"
+     ],
+     "refs": {
+      "e44@2": "ref: WEKO/COMCO, Verfügung 24.10.2016"
+     },
+     "marks": [
+      {
+       "evidence": "e44@2",
+       "type": "highlight",
+       "target": "abgewiesen",
+       "ink": "red",
+       "keyword": "quyết",
+       "at": "keyword",
+       "keyword_time": 140.75,
+       "start": 143.35,
+       "timing": "aligned",
+       "gloss": "bị bác",
+       "keyword_est": 143.65,
+       "box": [
+        [
+         0.75,
+         0.46,
+         0.955,
+         0.6
+        ]
+       ],
+       "type_cu": "circle"
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 142.81
+      },
+      {
+       "sound": "pen",
+       "at": 143.35
+      }
+     ],
+     "flags": [
+      "e44@2: ảnh e44 hạ cánh lần hai",
+      "căn từ ASR (mlx-whisper)"
+     ],
+     "trace_row": "10.1",
+     "frame": [
+      "e44@2"
+     ]
+    },
+    {
+     "id": "02-27",
+     "vi": "Nhưng mình cũng thấy phần của Swatch.",
+     "tag": "unsure",
+     "claims": [
+      "c16"
+     ],
+     "kind": "opinion",
+     "audio": {
+      "file": "voice-parts/s_027.mp3",
+      "start": 150.8,
+      "dur": 1.94
+     },
+     "evidence": [],
+     "label": null,
+     "labels": {},
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e44@2"
+     ],
+     "focus": [],
+     "refs": {
+      "e44@2": "ref: WEKO/COMCO, Verfügung 24.10.2016"
+     },
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 151.7,
+       "dur": 1.05,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 151.8,
+       "dur": 0.8,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "ý kiến thiếu \"theo mình\" (khối mở ở 02-26)",
+      "nét vẽ thêm (ý chủ kênh 2026-12-21): check; doodles.py chưa có, bước dựng thêm",
+      "nét vẽ: nhóm gMine (mực độc lập trên giấy)"
+     ],
+     "trace_row": "10.2",
+     "draw": [
+      {
+       "kind": "check",
+       "what": "dấu tích đỏ: phần của Swatch có thật",
+       "ink": "red",
+       "keyword": "thấy",
+       "at_s": null
+      }
+     ],
+     "ink": [
+      {
+       "id": "gMine",
+       "start": 150.8,
+       "w": 960,
+       "h": 480,
+       "items": [
+        {
+         "k": "text",
+         "text": "phần của Swatch",
+         "x": 0,
+         "y": -170,
+         "s": 64,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 151.7,
+         "t1": 152.75
+        },
+        {
+         "k": "check",
+         "c": "red",
+         "ctr": [
+          340,
+          -170
+         ],
+         "sc": 0.8,
+         "t0": 151.8,
+         "t1": 152.6
+        },
+        {
+         "k": "text",
+         "text": "chi phí giữ năng lực: có thật",
+         "x": 0,
+         "y": -60,
+         "s": 52,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 154.04,
+         "t1": 156.07
+        },
+        {
+         "k": "text",
+         "text": "chỉ có lời hãng",
+         "x": 0,
+         "y": 50,
+         "s": 54,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 158.64,
+         "t1": 159.69
+        },
+        {
+         "k": "text",
+         "text": "chưa đo được",
+         "x": 0,
+         "y": 125,
+         "s": 54,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 160.74,
+         "t1": 161.58
+        }
+       ]
+      }
+     ],
+     "frame": [
+      "e44@2",
+      "gMine"
+     ]
+    },
+    {
+     "id": "02-28",
+     "vi": "Chi phí ấy là thật: dây chuyền vẫn phải giữ sẵn dù khách đặt ít đi.",
+     "tag": "unsure",
+     "claims": [
+      "c17"
+     ],
+     "kind": "opinion",
+     "audio": {
+      "file": "voice-parts/s_028.mp3",
+      "start": 153.14,
+      "dur": 4.2
+     },
+     "evidence": [],
+     "label": null,
+     "labels": {},
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e44@2"
+     ],
+     "focus": [],
+     "refs": {
+      "e44@2": "ref: WEKO/COMCO, Verfügung 24.10.2016"
+     },
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 154.04,
+       "dur": 2.03,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "ý kiến thiếu \"theo mình\" (khối mở ở 02-26); câu chỉ có lời hãng, không có số"
+     ],
+     "trace_row": "10.3",
+     "frame": [
+      "e44@2",
+      "gMine"
+     ]
+    },
+    {
+     "id": "02-29",
+     "vi": "Mình chỉ có lời của hãng về con số này, nên chưa đo được nó nặng bao nhiêu.",
+     "tag": "unsure",
+     "claims": [],
+     "kind": "opinion",
+     "audio": {
+      "file": "voice-parts/s_029.mp3",
+      "start": 157.74,
+      "dur": 4.85
+     },
+     "evidence": [],
+     "label": null,
+     "labels": {},
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e44@2"
+     ],
+     "focus": [],
+     "refs": {
+      "e44@2": "ref: WEKO/COMCO, Verfügung 24.10.2016"
+     },
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 158.64,
+       "dur": 1.05,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 160.74,
+       "dur": 0.84,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "ý kiến thiếu \"theo mình\" (khối mở ở 02-26); câu nói rõ giới hạn nguồn"
+     ],
+     "trace_row": "10.4",
+     "frame": [
+      "e44@2",
+      "gMine"
+     ]
+    },
+    {
+     "id": "02-30",
+     "vi": "Rồi đến cuối năm hai nghìn không trăm mười chín, nghĩa vụ hết hạn.",
+     "tag": "curious",
+     "claims": [
+      "c11"
+     ],
+     "kind": "fact",
+     "audio": {
+      "file": "voice-parts/s_030.mp3",
+      "start": 162.99,
+      "dur": 3.89
+     },
+     "evidence": [
+      "e34"
+     ],
+     "label": null,
+     "labels": {},
+     "lands": [
+      {
+       "at": 162.99,
+       "w": 900,
+       "dx": 0,
+       "same_row": false,
+       "pos": null,
+       "evidence": "e34"
+      }
+     ],
+     "clear": [
+      {
+       "evidence": "e44@2",
+       "at": 162.99,
+       "how": "fade"
+      },
+      {
+       "evidence": "gMine",
+       "at": 162.99,
+       "how": "fade",
+       "ink": true
+      }
+     ],
+     "desk": [
+      "e34"
+     ],
+     "focus": [
+      "e34"
+     ],
+     "refs": {
+      "e34": "ref: swissinfo.ch, 25.10.2013"
+     },
+     "marks": [
+      {
+       "evidence": "e34",
+       "type": "highlight",
+       "target": "From December 31, 2019",
+       "ink": "black",
+       "keyword": "cuối",
+       "at": "keyword",
+       "keyword_time": 160.03,
+       "start": 163.17,
+       "timing": "aligned",
+       "gloss": "từ 31.12.2019",
+       "keyword_est": 163.47,
+       "box": [
+        [
+         0.085,
+         0.3,
+         0.375,
+         0.44
+        ]
+       ],
+       "type_cu": "circle"
+      }
+     ],
+     "density": "thưa",
+     "camera": "in",
+     "sfx": [
+      {
+       "sound": "paper",
+       "at": 162.99
+      },
+      {
+       "sound": "pen",
+       "at": 163.17
+      }
+     ],
+     "flags": [
+      "căn từ ASR (mlx-whisper)"
+     ],
+     "trace_row": "11.1",
+     "frame": [
+      "e34"
+     ]
+    },
+    {
+     "id": "02-31",
+     "vi": "Khi đó Swatch có được ngừng bán thật không, và cuộc chơi sẽ ra sao?",
+     "tag": "curious",
+     "claims": [],
+     "kind": "transition",
+     "audio": {
+      "file": "voice-parts/s_031.mp3",
+      "start": 167.28,
+      "dur": 4.25
+     },
+     "evidence": [],
+     "label": null,
+     "labels": {},
+     "lands": [],
+     "clear": [],
+     "desk": [
+      "e34"
+     ],
+     "focus": [],
+     "refs": {
+      "e34": "ref: swissinfo.ch, 25.10.2013"
+     },
+     "marks": [],
+     "density": "thưa",
+     "camera": "ink",
+     "sfx": [
+      {
+       "sound": "pen",
+       "at": 167.48,
+       "dur": 0.9,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 168.78,
+       "dur": 1.05,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 170.18,
+       "dur": 1.19,
+       "ink": true
+      },
+      {
+       "sound": "pen",
+       "at": 170.48,
+       "dur": 0.8,
+       "ink": true
+      }
+     ],
+     "flags": [
+      "nét vẽ thêm (ý chủ kênh 2026-12-21): clock, question; doodles.py chưa có, bước dựng thêm",
+      "nét vẽ: nhóm gNext (mực độc lập trên giấy)"
+     ],
+     "trace_row": "11.2",
+     "draw": [
+      {
+       "kind": "clock",
+       "what": "đồng hồ cuối 2019: mốc hết hạn (hình phác)",
+       "ink": "black",
+       "keyword": "cuối",
+       "at_s": null
+      },
+      {
+       "kind": "question",
+       "what": "dấu hỏi",
+       "ink": "red",
+       "keyword": "sao",
+       "at_s": null
+      }
+     ],
+     "ink": [
+      {
+       "id": "gNext",
+       "start": 167.28,
+       "w": 960,
+       "h": 330,
+       "items": [
+        {
+         "k": "text",
+         "text": "ngừng bán thật?",
+         "x": 0,
+         "y": -60,
+         "s": 76,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 168.78,
+         "t1": 169.83
+        },
+        {
+         "k": "text",
+         "text": "cuộc chơi ra sao?",
+         "x": 0,
+         "y": 60,
+         "s": 56,
+         "c": "red",
+         "a": "center",
+         "r": 0,
+         "t0": 170.18,
+         "t1": 171.37
+        },
+        {
+         "k": "clock",
+         "c": "black",
+         "ctr": [
+          -400,
+          0
+         ],
+         "r": 50,
+         "hour": 12,
+         "min": 0,
+         "t0": 167.48,
+         "t1": 168.38
+        },
+        {
+         "k": "question",
+         "c": "red",
+         "ctr": [
+          400,
+          0
+         ],
+         "sc": 0.8,
+         "t0": 170.48,
+         "t1": 171.28
+        }
+       ]
+      }
+     ],
+     "frame": [
+      "e34",
+      "gNext"
+     ]
+    }
+   ],
+   "timing_note": "Giờ câu đã tính lại theo giọng thu lại (voice.mp3 và voice-parts mới, 2026-12-21). Thời điểm câu tính từ độ dài thật của voice-parts (ffprobe) + gap 0,522 s. Thời điểm nét mực căn bằng mlx-whisper (word timestamps, từng câu), nét bắt đầu 0.3 s trước từ khoá; 'aligned-approx' = whisper nghe từ khoá khác chữ (số, tên riêng) nên lấy theo từ whisper ở cùng vị trí."
+  }
+ ]
+}
