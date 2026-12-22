@@ -71,3 +71,7 @@ Nếu bạn muốn yên tâm hơn nữa, có thể làm cả **A** (giữ nguyê
 - **A:** không cần làm gì.
 - **B hoặc D:** bạn tạo fork hoặc repo, mình đổi `LEMO_REPO` trong `working-space/tools/ci/lemo.pin` và hướng dẫn cấp quyền cho runner nếu là repo riêng.
 - **C:** mình thêm vào `setup-env.sh` bước dự phòng (tải file nén từ R2 khi GitHub không tải được) và hướng dẫn cách tạo và tải file nén lên R2.
+
+### Sửa sau khi xem commit 65a9bb6 (2026-12-22)
+
+`setup-env.sh`: bước `git checkout --detach FETCH_HEAD` trước đây chạy không kèm token. Vì clone dùng `--filter=blob:none`, checkout còn phải tải nội dung file từ repo riêng tư, nên sẽ bị từ chối khi không có đăng nhập sẵn (trên runner). Đã đổi sang `lemo_git`. Chưa thử trên GitHub: chạy `env-test` để xác nhận.

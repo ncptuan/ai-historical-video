@@ -59,7 +59,8 @@ step_lemo() {
     lemo_git -C "$LEMO_HOME" fetch --quiet --depth 1 origin "$LEMO_SHA"
     # Bỏ phần demo và ảnh lớn, như script cài của chính dự án này (cùng danh sách mẫu loại trừ).
     git -C "$LEMO_HOME" sparse-checkout set --no-cone '/*' '!/styles/*/demo/' '!/styleboard/' '!/docs/readme/' '!/docs/cover.jpg' '!/styles/*/poster.jpg'
-    git -C "$LEMO_HOME" checkout --quiet --detach FETCH_HEAD
+    # clone dùng --filter=blob:none nên checkout còn tải file lúc này: cũng cần token với repo riêng tư
+    lemo_git -C "$LEMO_HOME" checkout --quiet --detach FETCH_HEAD
     [ "$(git -C "$LEMO_HOME" rev-parse HEAD)" = "$LEMO_SHA" ] || die "Sau khi checkout, commit không khớp bản ghim."
   fi
   cd "$LEMO_HOME"
