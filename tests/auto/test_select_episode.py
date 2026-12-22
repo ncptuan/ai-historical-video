@@ -81,6 +81,18 @@ class SelectEpisodeTest(unittest.TestCase):
         code, res = self.m.select([self.f1], episode="PS-10", branches=["ps-06/stage-1-script"])
         self.assertEqual(code, 0)
 
+    def test_merged_branches_are_not_open(self):
+        import subprocess, unittest.mock as mock
+        ls = "aaa\trefs/heads/ps-06/stage-1-script\nbbb\trefs/heads/ps-06/stage-3-publish\nccc\trefs/heads/ps-10/stage-1-script\n"
+        with mock.patch.object(subprocess, "run", return_value=subprocess.CompletedProcess([], 0, ls, "")):
+            got = self.m.open_branches(".", merged=lambda b, root: b.startswith("ps-06/"))
+        self.assertEqual(got, ["ps-10/stage-1-script"])
+
+    def test_unknown_merge_state_counts_as_open(self):
+        import subprocess, unittest.mock as mock
+        with mock.patch.object(subprocess, "run", side_effect=FileNotFoundError("gh")):
+            self.assertFalse(self.m.pr_merged("ps-06/stage-1-script"))
+
     def test_missing_file_raises(self):
         with self.assertRaises(FileNotFoundError):
             self.m.select([self.dir / "nope.md"])
@@ -90,7 +102,7 @@ class SelectEpisodeTest(unittest.TestCase):
         files = [ROOT / f for f in cfg["planning_files"]]
         code, res = self.m.select(files)
         self.assertEqual(code, 0)
-        self.assertIn(res["id"], {"PS-06", "PS-10"})
+        self.assertIn(res["id"], {"PS-06", "PS-10", "PS-34", "PS-52", "PS-42", "PS-28"})
 
 
 if __name__ == "__main__":

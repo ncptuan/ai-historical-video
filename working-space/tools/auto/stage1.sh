@@ -35,7 +35,9 @@ sel=$(python3 $A/select_episode.py "${sel_args[@]}"); rc=$?
 case $rc in
   0) ;;
   3) die "không còn tập nào ở trạng thái ⬜ (hết tập hoặc đều ⏸). Thêm tập vào bảng hoặc chạy tay với episode_id." ;;
-  4) die "đang có nhánh giai đoạn mở dở: $sel. Merge hoặc đóng PR đó trước." ;;
+  4) # Chạy theo lịch (cron): còn tập chưa xong thì bỏ qua êm, không báo đỏ. Chạy tay thì dừng như cũ.
+     if [ "${CRON_RUN:-0}" = 1 ]; then summary "**Bỏ qua lượt chạy theo lịch:** đang có tập chưa xong ($sel). Merge hoặc đóng PR của tập đó, lượt sau sẽ chạy tiếp. Không có gì sai."; exit 0; fi
+     die "đang có nhánh giai đoạn mở dở: $sel. Merge hoặc đóng PR đó trước." ;;
   *) die "chọn tập lỗi (mã $rc): $sel" ;;
 esac
 ID=$(printf '%s' "$sel" | python3 -c 'import json,sys; print(json.load(sys.stdin)["id"])')

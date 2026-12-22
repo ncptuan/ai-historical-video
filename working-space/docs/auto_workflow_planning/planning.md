@@ -491,3 +491,32 @@ Thêm `.github/workflows/stage-3-close.yml` + `working-space/tools/auto/close_st
 ## Xác nhận 2026-12-22
 
 `env-test` và `render-test` đạt với repo lemo riêng tư (token `LEMO_TOKEN`). Merge PR giai đoạn 3 của PS-06 làm `stage-3-close` tự chạy và đạt (38 s); `stage-2-video` và `stage-3-publish` cũng được kích hoạt bởi sự kiện đóng PR nhưng bị bỏ qua (đúng: nhánh không khớp điều kiện). Fork lemo-opuscar: xong. Giai đoạn 3 của PS-06: đã chốt.
+
+## Thiết kế cron hàng tuần cho giai đoạn 1 (đề xuất 2026-12-22, chưa làm)
+
+**Lịch:** `schedule: cron: "0 16 * * 1"` = 16:00 UTC thứ 2 = 23:00 thứ 2 giờ Việt Nam. Sáng thứ 3 PR kịch bản đã sẵn để duyệt. GitHub có thể trễ vài chục phút; lịch chỉ chạy từ workflow trên `main`.
+
+**Chỉ giai đoạn 1 chạy theo lịch.** Giai đoạn 2 và 3 chạy sau khi chủ kênh merge PR, nên cả chuỗi vẫn theo nhịp duyệt của người, không tự tốn Vbee hay giờ render.
+
+**Cần sửa trước khi bật:**
+1. **Nhánh đã merge không được tính là "dở dang".** `select_episode.py --check-open` (cron dùng khi không ép tập) đang coi mọi nhánh `ps-*/stage-*` còn trên remote là dở dang; hiện `ps-06/stage-1-script`, `stage-2-video`, `stage-3-publish` còn nguyên sau khi merge, nên cron sẽ từ chối mãi (mã 4). Sửa: nhánh chỉ tính là dở dang nếu chưa nằm trong `main` (`git merge-base --is-ancestor`, đúng với PR merge bằng "Merge pull request"); và nên bật Settings > General > "Automatically delete head branches".
+2. **Thêm `phrase_02_planning.md`** vào `planning_files` trong `auto-workflow.config.json` (sau `phrase_01`). Hiện cron hết tập sau PS-10; `phrase_02` có 5 dòng ⬜.
+3. **Công tắc tắt/bật:** biến repo `AUTO_CRON` (Settings > Variables); job theo lịch chỉ chạy khi `vars.AUTO_CRON == '1'`. Mặc định tắt cho tới khi bạn bật.
+
+**Khi cron bị chặn:** còn tập chưa xong (mã 4) = bỏ qua êm, ghi vào Summary (chưa tới lượt, không có gì sai). Hết tập khả dụng (mã 3) hoặc lỗi hệ thống = để job đỏ để GitHub gửi email báo. Telegram để sau.
+
+**Khi cron chạy:** không có đầu vào `inputs` nên `dry_run` coi như tắt = chạy thật, tốn token gói Pro (một tập giai đoạn 1 vài USD tương đương theo số lượt đã đo ở PS-06). Mỗi tuần một tập tối đa vì còn nhánh dở dang thì không mở tập mới.
+
+**Khuyến nghị bật:** sau khi chạy tay thêm một tập nữa (ví dụ PS-10) để xem giai đoạn 1 có ổn với tập khác không.
+
+## Cron giai đoạn 1: đã làm, mặc định TẮT (2026-12-22)
+
+Chủ kênh chọn: chạy rạng sáng thứ 2 (02:00 giờ Việt Nam = `0 19 * * 0`, tức 19:00 UTC chủ nhật), có công tắc, và dùng chính cron để thử với PS-10 (không chạy tay trước).
+
+- `.github/workflows/stage-1-script.yml`: thêm `schedule`; job chỉ chạy theo lịch khi biến repo `AUTO_CRON` = `1` (chạy tay luôn được). Lượt theo lịch không có `inputs` nên chạy thật, bảng và tập tự chọn.
+- Chọn tập: dòng `⬜` đầu tiên theo thứ tự `planning_files`. Đã thêm `phrase_02_planning.md` sau `phrase_01` trong `auto-workflow.config.json`. Tập đã làm có Status khác `⬜` nên cron không bao giờ chọn lại tập cũ. Tập kế tiếp hiện là **PS-10**, sau đó PS-34, PS-52, PS-42, PS-28.
+- Cổng "không mở tập mới khi tập trước chưa xong" (`--check-open`) là một lớp riêng với việc chọn tập: nó chặn khi còn nhánh `ps-*/stage-*` chưa merge. Đã sửa để nhánh đã có PR merge (`gh pr list --state merged`) không còn tính là dở dang; không hỏi được thì coi là còn mở (thận trọng). Nghĩa là cron chỉ mở tập mới khi tập trước đã merge đủ cả 3 PR. Có test.
+- Lượt theo lịch gặp tập chưa xong thì thoát êm (exit 0, ghi Summary); hết tập hoặc lỗi hệ thống thì đỏ để GitHub gửi email.
+
+**Cách bật và thử PS-10:** push `main`; Settings > Secrets and variables > Actions > Variables > New repository variable: `AUTO_CRON` = `1`. Lượt tự chạy kế tiếp: 02:00 thứ 2 28/12/2026. Muốn thử ngay không chờ: chạy tay stage-1-script với `dry_run` tắt và bỏ trống `episode_id` (cùng đường chọn tập và cổng như cron). Tắt cron: xoá biến hoặc đặt khác `1`.
+**Chưa thử:** lần chạy theo lịch thật trên GitHub.

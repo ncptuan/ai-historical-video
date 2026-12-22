@@ -53,11 +53,23 @@ def read_rows(path):
     return parse_table(p.read_text(encoding="utf-8"))
 
 
-def open_branches(root):
+def pr_merged(branch, root="."):
+    """True nếu nhánh có PR đã merge (gh pr list). Không hỏi được (không có gh, không có token) thì trả False: coi nhánh là còn mở."""
+    try:
+        r = subprocess.run(["gh", "pr", "list", "--head", branch, "--state", "merged", "--json", "number", "--jq", "length"],
+                           cwd=root, capture_output=True, text=True, timeout=60)
+        return r.returncode == 0 and int(r.stdout.strip() or 0) > 0
+    except (OSError, ValueError, subprocess.SubprocessError):
+        return False
+
+
+def open_branches(root, merged=pr_merged):
+    """Nhánh ps-*/stage-* còn trên remote và CHƯA được merge. Nhánh đã merge (còn sót vì không tự xoá) không tính là dở dang."""
     out = subprocess.run(["git", "ls-remote", "--heads", "origin", "refs/heads/ps-*/stage-*"], cwd=root,
                          capture_output=True, text=True)
     if out.returncode: raise RuntimeError(f"git ls-remote lỗi: {out.stderr.strip()}")
-    return [ln.split("refs/heads/")[-1] for ln in out.stdout.splitlines() if "refs/heads/" in ln]
+    names = [ln.split("refs/heads/")[-1] for ln in out.stdout.splitlines() if "refs/heads/" in ln]
+    return [b for b in names if not merged(b, root)]
 
 
 def select(planning_files, episode=None, branches=None):
