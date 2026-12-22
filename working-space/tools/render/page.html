@@ -237,12 +237,12 @@ function buildStrokes() {
     boxes.forEach((b, bi) => {
       const [x0, y0] = frac(p, b[0], b[1]), [x1, y1] = frac(p, b[2], b[3]);
       const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2, bw = x1 - x0, bh = y1 - y0, seed = li * 7 + mi * 3 + bi;
-      const hl = m.type === 'highlight';   // đánh dấu nhẹ cho ảnh/bảng dày chữ: dải mảnh nửa trong suốt dọc theo dòng cần pick, không che chữ
+      const hl = m.type === 'highlight';   // đánh dấu nhẹ cho ảnh/bảng dày chữ: tô mờ: dải nửa trong suốt phủ đúng ô/dòng cần pick (cao bằng box), không che chữ
       const pts = hl ? [[x0 - 4, cy], [x1 + 4, cy]] : m.type === 'underline'
         ? line([x0 - 4, y1 + 6], [x1 + 4, y1 + 6], 2.5, seed)
         : ellipse(cx, cy, bw / 2 * 1.12 + 16, bh / 2 * 1.45 + 10, 1.12, -1.9, seed)
             .map(([x, y]) => [clamp(x, -p.w / 2 + 8, p.w / 2 - 8), clamp(y, -p.h / 2 + 6, p.h / 2 - 6)]);   // nét không ra khỏi mép ảnh
-      strokes.push({ item: m.evidence, pts, t0: m.start + bi * per, t1: m.start + (bi + 1) * per, color: col, w: hl ? clamp(bh * 0.95, 14, 46) : 6.5, hl, seed: seed * 7.13 });
+      strokes.push({ item: m.evidence, pts, t0: m.start + bi * per, t1: m.start + (bi + 1) * per, color: col, w: hl ? Math.max(bh + 8, 14) : 6.5, hl, seed: seed * 7.13 });
     });
   }));
 }
