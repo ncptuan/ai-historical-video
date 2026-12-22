@@ -52,7 +52,7 @@ Các file nằm ở [working-space/tools/ci/](../../tools/ci/):
 
 | File | Nội dung |
 |---|---|
-| `lemo.pin` | Địa chỉ repo và **mã commit ghim** của `lemo-opuscar`: `439b98af08b04400f8fd8a8dd19cd773c0c96532`. Runner clone repo rồi checkout đúng commit này. |
+| `lemo.pin` | Địa chỉ repo (từ 2026-12-22: bản sao riêng tư `ncptuan/lemo-opuscar`, runner cần `LEMO_TOKEN`) và **mã commit ghim** của `lemo-opuscar`: `439b98af08b04400f8fd8a8dd19cd773c0c96532`. Runner clone repo rồi checkout đúng commit này. |
 | `requirements-render.txt` | Python cho trộn tiếng, ghim `numpy 2.5.5`, `scipy 1.18.1`, `soundfile 0.14.0`, `soxr 1.2.0`, `pillow 13.0.0`, `fonttools 4.69.1` (lấy đúng phiên bản trong venv của `lemo-opuscar` trên máy bạn). |
 | `requirements-align-linux.txt` | Căn từ trên Linux: `faster-whisper 1.2.1`, `ctranslate2 4.9.3`, `numpy 2.5.5`. Chưa kiểm chứng. |
 | `setup-env.sh` | Script cài và kiểm tra, các bước `system`, `lemo`, `align`, `rclone`, `check`. |
@@ -147,7 +147,7 @@ Chưa thử:
 
 - [x] Tạo file yêu cầu cài đặt ghim phiên bản.
 - [x] Viết script cài môi trường (ghim commit `lemo-opuscar`).
-- [ ] Quyết định phương án dự phòng cho `lemo-opuscar` (giữ nguyên, fork, bản nén ở R2, hay repo riêng): giải thích và khuyến nghị ở [../lemo-opuscar-fork.md](../lemo-opuscar-fork.md). Chủ kênh sẽ tìm hiểu rồi quyết định sau.
+- [x] Đã chọn repo riêng tư (2026-12-22). Còn cấp `LEMO_TOKEN` cho runner: xem [../lemo-opuscar-fork.md](../lemo-opuscar-fork.md).
 - [ ] Dùng cache của Actions (khoảng 10 GB mỗi repo, tính riêng với artifact) cho `node_modules`, trình duyệt Playwright và venv, khoá theo hash của `lemo.pin` và các file yêu cầu, để mỗi lượt không phải cài lại từ đầu.
 - [x] Workflow tạm [.github/workflows/env-test.yml](../../../.github/workflows/env-test.yml) (2026-12-18, **đã chạy thành công**, kết quả ở mục trên): chạy `setup-env.sh` trên `ubuntu-latest`, ghi thời gian cài, kết quả `check`, kiểm filter ffmpeg (`geq`, `libmp3lame`, `libx264`), font tiếng Việt và nạp thử model `faster-whisper`. Không gọi Claude, không dùng R2, không ghi vào repo. Chạy tay trên tab Actions của GitHub (máy này không có `gh`).
 - [x] Adapter căn từ: [whisper_backend.py](../../tools/align/whisper_backend.py), nối vào `transcribe_words.py` và `align_longtake.py` (2026-12-18). Mac dùng `mlx-whisper` như cũ; kiểm trên Mac với một câu của PS-02: kết quả giống hệt gọi `mlx_whisper` trực tiếp. Nhánh Linux (`faster-whisper`) chưa chạy.

@@ -157,6 +157,7 @@ jobs:
       - uses: ./.github/actions/setup-stage2
         with:
           parts: "system lemo rclone"
+          lemo-token: ${{ secrets.LEMO_TOKEN }}
           claude: "true"
       - name: Gói đăng, hình rìa, tagline (Claude)
         env:
@@ -196,6 +197,7 @@ jobs:
       - uses: ./.github/actions/setup-stage2
         with:
           parts: "system lemo rclone"
+          lemo-token: ${{ secrets.LEMO_TOKEN }}
       - name: Ghép short
         env:
           R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
@@ -233,6 +235,7 @@ jobs:
       - uses: ./.github/actions/setup-stage2
         with:
           parts: "system lemo rclone"
+          lemo-token: ${{ secrets.LEMO_TOKEN }}
       - name: Dựng video dài
         env:
           R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}

@@ -37,6 +37,15 @@ step_system() {
   $SUDO apt-get install -y -qq ffmpeg libsndfile1 python3-venv git curl fonts-noto-core fonts-noto-color-emoji poppler-utils
 }
 
+# Repo riêng tư: nếu có LEMO_TOKEN thì gửi kèm qua header (không đưa token vào URL, không in ra log).
+lemo_git() {
+  if [ -n "${LEMO_TOKEN:-}" ]; then
+    git -c "http.https://github.com/.extraheader=Authorization: basic $(printf 'x-access-token:%s' "$LEMO_TOKEN" | base64 | tr -d '\n')" "$@"
+  else
+    git "$@"
+  fi
+}
+
 step_lemo() {
   log "lemo-opuscar @ $LEMO_SHA"
   need_node
@@ -46,8 +55,8 @@ step_lemo() {
     echo "đã có đúng commit ghim"
   else
     [ ! -e "$LEMO_HOME" ] || [ -z "$(ls -A "$LEMO_HOME" 2>/dev/null)" ] || die "$LEMO_HOME tồn tại nhưng không phải bản clone git. Đặt LEMO_HOME khác."
-    git clone --quiet --no-checkout --depth 1 --filter=blob:none "$LEMO_REPO" "$LEMO_HOME"
-    git -C "$LEMO_HOME" fetch --quiet --depth 1 origin "$LEMO_SHA"
+    lemo_git clone --quiet --no-checkout --depth 1 --filter=blob:none "$LEMO_REPO" "$LEMO_HOME"
+    lemo_git -C "$LEMO_HOME" fetch --quiet --depth 1 origin "$LEMO_SHA"
     # Bỏ phần demo và ảnh lớn, như script cài của chính dự án này (cùng danh sách mẫu loại trừ).
     git -C "$LEMO_HOME" sparse-checkout set --no-cone '/*' '!/styles/*/demo/' '!/styleboard/' '!/docs/readme/' '!/docs/cover.jpg' '!/styles/*/poster.jpg'
     git -C "$LEMO_HOME" checkout --quiet --detach FETCH_HEAD

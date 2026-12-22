@@ -1,6 +1,6 @@
 # Có nên fork lemo-opuscar không? (giải thích để bạn tìm hiểu rồi quyết định)
 
-Ngày lập: 2026-12-18. Trạng thái: **chưa quyết định, chưa làm gì**. Các điểm về GitHub và giấy phép dưới đây là hiểu biết chung, chưa kiểm chứng kỹ cho trường hợp của bạn.
+Ngày lập: 2026-12-18. Trạng thái (2026-12-22): **đã chọn phương án D (repo riêng tư), đã đẩy bản sao và đổi `lemo.pin`; còn cấp token cho runner** (xem mục "Kết quả đã làm"). Các điểm về GitHub và giấy phép dưới đây là hiểu biết chung, chưa kiểm chứng kỹ cho trường hợp của bạn.
 
 Thuộc kế hoạch tự động hoá: [auto_workflow_planning/planning.md](auto_workflow_planning/planning.md).
 
@@ -38,7 +38,20 @@ Vì vậy một **bản fork công khai** có thể bị xem là chia sẻ lại
 - Lựa chọn **C** (bản nén riêng ở R2 của bạn) hoặc **D** (repo riêng tư) ít vướng vấn đề này hơn.
 - Nếu bạn vẫn muốn fork công khai, nên hỏi tác giả (`lemomo.studio@gmail.com` có trong `LICENSE`) hoặc đọc kỹ giấy phép trước.
 
-## Mình khuyến nghị
+## Kết quả đã làm (2026-12-22)
+
+Chủ kênh chọn **D**: repo riêng tư `https://github.com/ncptuan/lemo-opuscar` (không chọn fork công khai vì giấy phép phần `.md`).
+
+- [x] Tạo repo riêng tư, đẩy đúng commit ghim `439b98a` vào nhánh `pinned` (từ bản clone lại repo gốc, vì thư mục cũ `~/lemo-opuscar` đã mất; commit vẫn lấy được từ repo gốc). Đã xem trên GitHub: 151 commit, `439b98a` là commit mới nhất của nhánh.
+- [x] Đổi `LEMO_REPO` trong `working-space/tools/ci/lemo.pin` sang repo riêng. `LEMO_SHA` giữ nguyên.
+- [x] `setup-env.sh` dùng biến `LEMO_TOKEN` (nếu có) khi clone, gửi qua header, không đưa token vào URL. Không có `LEMO_TOKEN` thì git chạy như cũ (máy có SSH hoặc đăng nhập sẵn).
+- [x] Chủ kênh tạo fine-grained token (chỉ repo `ncptuan/lemo-opuscar`, Contents: Read-only) và lưu thành secret `LEMO_TOKEN` (2026-12-22).
+- [x] Workflow truyền `LEMO_TOKEN` cho `setup-env.sh`: `env-test.yml`, `render-test.yml` (qua `env`), và `setup-stage2/action.yml` (qua input `lemo-token`; composite action không đọc được secrets, nên 6 job trong `stage-2-video.yml` và `stage-3-publish.yml` có `lemo` đều truyền `lemo-token: ${{ secrets.LEMO_TOKEN }}`). Token **không hết hạn** (chủ kênh chọn), chỉ đọc một repo. Nếu nghi lộ token: xoá ở GitHub → Settings → Developer settings, tạo cái mới và cập nhật secret.
+- [ ] Chạy lại `env-test` và `render-test` để xác nhận clone được.
+
+Cập nhật bản ghim về sau: `git pull origin main` ở bản clone, `git push mirror <SHA mới>:refs/heads/pinned` **trước**, rồi mới đổi `LEMO_SHA`.
+
+## Mình khuyến nghị (ý kiến ban đầu, trước khi chọn)
 
 Chọn **C** (bản nén dự phòng lên R2), vì:
 - không đụng đến vấn đề giấy phép tài liệu;

@@ -5,6 +5,9 @@ inputs:
   parts:
     description: "Các phần của setup-env.sh: system, lemo, align, rclone"
     default: "system rclone"
+  lemo-token:
+    description: "Token chỉ đọc repo riêng lemo-opuscar (secret LEMO_TOKEN). Chỉ cần khi parts có lemo"
+    default: ""
   claude:
     description: "Cài Claude Code (true/false)"
     default: "false"
@@ -19,6 +22,8 @@ runs:
         node-version: "20"
     - name: Cài công cụ (setup-env.sh)
       shell: bash
+      env:
+        LEMO_TOKEN: ${{ inputs.lemo-token }}
       run: sh working-space/tools/ci/setup-env.sh ${{ inputs.parts }}
     - uses: astral-sh/setup-uv@v5
     - name: Cài Claude Code

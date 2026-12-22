@@ -235,6 +235,7 @@ jobs:
       - uses: ./.github/actions/setup-stage2
         with:
           parts: "system lemo align rclone"
+          lemo-token: ${{ secrets.LEMO_TOKEN }}
           claude: "true"
       - name: Kế hoạch dựng (Claude)
         env:
@@ -271,6 +272,7 @@ jobs:
       - uses: ./.github/actions/setup-stage2
         with:
           parts: "system lemo align rclone"
+          lemo-token: ${{ secrets.LEMO_TOKEN }}
           claude: "true"
       - name: Chuẩn bị render chương ${{ matrix.section }} (Claude)
         env:
@@ -339,6 +341,7 @@ jobs:
       - uses: ./.github/actions/setup-stage2
         with:
           parts: "system lemo rclone"
+          lemo-token: ${{ secrets.LEMO_TOKEN }}
       - name: Render chương ${{ matrix.section }}
         env:
           SECTION: ${{ matrix.section }}

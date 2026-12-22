@@ -52,6 +52,8 @@ jobs:
           python-version: "3.12"
 
       - name: Cài môi trường render
+        env:
+          LEMO_TOKEN: ${{ secrets.LEMO_TOKEN }}
         run: |
           start=$(date +%s)
           sh working-space/tools/ci/setup-env.sh system lemo rclone

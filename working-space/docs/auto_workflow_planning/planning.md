@@ -110,7 +110,7 @@ Gói Pro: hết quota thì dừng, không cố thử tiếp.
 - [ ] Dọn lịch sử git theo hướng dẫn riêng: [git-history-cleanup.md](git-history-cleanup.md) (chủ repo tự chạy, làm trước khi bật branch protection).
 - [x] Kiểm kê phần mềm và thư viện (2026-12-18): xem [environment-inventory.md](environment-inventory.md). Phát hiện render phụ thuộc dự án ngoài repo `~/lemo-opuscar` (Node, trình duyệt không đầu, venv riêng) và `mlx-whisper` chỉ chạy trên Mac.
 - [x] Tạo file yêu cầu ghim phiên bản và script cài môi trường `working-space/tools/ci/setup-env.sh` (ghim commit `lemo-opuscar`). Đã chạy thử trên Mac (không đổi gì máy), **chưa thử trên Linux**. Chi tiết và việc còn lại: [environment-inventory.md](environment-inventory.md).
-- [ ] Quyết định phương án dự phòng cho `lemo-opuscar`: xem [../lemo-opuscar-fork.md](../lemo-opuscar-fork.md). Chủ kênh tự tìm hiểu rồi quyết định.
+- [x] Quyết định phương án dự phòng cho `lemo-opuscar` (2026-12-22): repo riêng tư `ncptuan/lemo-opuscar`, nhánh `pinned`, đã đổi `lemo.pin`. Đã có secret `LEMO_TOKEN` và workflow đã truyền token. **Còn**: chạy lại `env-test`/`render-test`. Chi tiết: [../lemo-opuscar-fork.md](../lemo-opuscar-fork.md).
 - [x] Adapter căn từ `whisper_backend.py` (Mac không đổi, Linux dùng `faster-whisper`) và workflow tạm `env-test.yml` (xem [environment-inventory.md](environment-inventory.md)). Đã chạy `env-test` trên Linux thành công (59 giây cài, 1 phút 47 giây cả lượt), xem kết quả trong [environment-inventory.md](environment-inventory.md). Căn từ và render thật trên Linux vẫn chưa thử.
 - [ ] Viết script cài môi trường dùng chung (chạy được trên runner và trên máy bạn).
 - [ ] Thay hoặc thích nghi bước căn từ nếu chọn runner Linux.
