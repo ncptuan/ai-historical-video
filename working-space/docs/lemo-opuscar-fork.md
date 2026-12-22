@@ -47,7 +47,7 @@ Chủ kênh chọn **D**: repo riêng tư `https://github.com/ncptuan/lemo-opusc
 - [x] `setup-env.sh` dùng biến `LEMO_TOKEN` (nếu có) khi clone, gửi qua header, không đưa token vào URL. Không có `LEMO_TOKEN` thì git chạy như cũ (máy có SSH hoặc đăng nhập sẵn).
 - [x] Chủ kênh tạo fine-grained token (chỉ repo `ncptuan/lemo-opuscar`, Contents: Read-only) và lưu thành secret `LEMO_TOKEN` (2026-12-22).
 - [x] Workflow truyền `LEMO_TOKEN` cho `setup-env.sh`: `env-test.yml`, `render-test.yml` (qua `env`), và `setup-stage2/action.yml` (qua input `lemo-token`; composite action không đọc được secrets, nên 6 job trong `stage-2-video.yml` và `stage-3-publish.yml` có `lemo` đều truyền `lemo-token: ${{ secrets.LEMO_TOKEN }}`). Token **không hết hạn** (chủ kênh chọn), chỉ đọc một repo. Nếu nghi lộ token: xoá ở GitHub → Settings → Developer settings, tạo cái mới và cập nhật secret.
-- [ ] Chạy lại `env-test` và `render-test` để xác nhận clone được.
+- [x] Chạy lại `env-test` (1m40s) và `render-test` (4m20s): cả hai đạt, runner clone được repo riêng qua `LEMO_TOKEN` (chủ kênh xác nhận 2026-12-22).
 
 Cập nhật bản ghim về sau: `git pull origin main` ở bản clone, `git push mirror <SHA mới>:refs/heads/pinned` **trước**, rồi mới đổi `LEMO_SHA`.
 

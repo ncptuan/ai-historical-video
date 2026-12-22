@@ -487,3 +487,7 @@ Giai đoạn 1, 2, 3 đều chạy thành công trên GitHub Actions; chủ kên
 ## Tự chốt giai đoạn 3 sau khi merge PR xuất bản (2026-12-22)
 
 Thêm `.github/workflows/stage-3-close.yml` + `working-space/tools/auto/close_stage3.sh`: khi PR nhánh `ps-NN/stage-3-publish` được merge, workflow đặt giai đoạn 3 = `done` trong `status.json` trên R2 (cần giai đoạn 2 đã `done`). Có chạy tay (`workflow_dispatch`, điền `episode_id`) cho trường hợp PR được merge trước khi workflow này có trên `main`. Chưa thử trên GitHub.
+
+## Xác nhận 2026-12-22
+
+`env-test` và `render-test` đạt với repo lemo riêng tư (token `LEMO_TOKEN`). Merge PR giai đoạn 3 của PS-06 làm `stage-3-close` tự chạy và đạt (38 s); `stage-2-video` và `stage-3-publish` cũng được kích hoạt bởi sự kiện đóng PR nhưng bị bỏ qua (đúng: nhánh không khớp điều kiện). Fork lemo-opuscar: xong. Giai đoạn 3 của PS-06: đã chốt.
