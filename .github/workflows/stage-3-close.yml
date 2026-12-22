@@ -1,0 +1,47 @@
+# Chốt giai đoạn 3 (status.json trên R2: giai đoạn 3 = done) sau khi PR xuất bản (nhánh ps-NN/stage-3-publish) được merge.
+# TỰ CHẠY khi PR được merge. CHẠY TAY: Actions > stage-3-close > Run workflow, điền episode_id (dùng khi đã merge trước khi workflow này có trên main).
+name: stage-3-close
+
+on:
+  pull_request:
+    types: [closed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      episode_id:
+        description: "Tập cần chốt, ví dụ PS-06 (PR xuất bản đã merge)"
+        default: ""
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  close:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.pull_request.merged == true && endsWith(github.event.pull_request.head.ref, '/stage-3-publish') && !startsWith(github.event.pull_request.head.ref, 'dryrun-'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: ./.github/actions/setup-stage2
+        with:
+          parts: "rclone"
+      - name: Chốt giai đoạn 3
+        env:
+          HEAD_REF: ${{ github.event.pull_request.head.ref }}
+          INPUT_ID: ${{ inputs.episode_id }}
+          MERGED: ${{ github.event_name == 'pull_request' && '1' || '0' }}
+          GH_TOKEN: ${{ github.token }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: |
+          if [ "$MERGED" = 1 ]; then ID=$(printf '%s' "${HEAD_REF%%/*}" | tr 'a-z' 'A-Z'); else ID="$INPUT_ID"; fi
+          printf '%s' "$ID" | grep -Eq '^[A-Z]+-[0-9]+$' || { echo "episode_id không hợp lệ: '$ID'"; exit 1; }
+          EPISODE_ID="$ID" bash working-space/tools/auto/close_stage3.sh

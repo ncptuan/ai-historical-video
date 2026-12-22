@@ -479,3 +479,11 @@ Chủ kênh yêu cầu (owner-review PS-06): vẽ tay nhiều hơn, ảnh đồn
 **Nguyên nhân:** ffprobe trên runner Linux (bản mới hơn bản trên Mac) in `width,height` kèm một dấu phẩy ở cuối (`1080,1920,`). Các script so sánh chuỗi với đúng `1080,1920` nên báo sai khổ dù video đúng 1080×1920 và độ dài khớp.
 **Sửa (tất cả là công cụ dùng chung, cũng chạy được trên Mac):** `working-space/tools/render/pillarbox.sh` (cắt dấu phẩy cuối), `.agents/skills/channel-publish-short-video/scripts/join_short.py` (`size()` cắt dấu phẩy), `.agents/skills/channel-publish-pack/scripts/check_pack.py` (cùng lỗi, sẽ gặp ở `finish`). `build_long.py` đọc ffprobe dạng JSON nên không bị.
 **Chưa thử lại trên GitHub.**
+
+## Mốc: cả 3 giai đoạn đã chạy thật trên PS-06 (2026-12-22)
+
+Giai đoạn 1, 2, 3 đều chạy thành công trên GitHub Actions; chủ kênh hài lòng với thành phẩm. Còn lại (chưa làm): merge PR giai đoạn 3 và đăng tay; tự chốt giai đoạn 3 (`status.py finish`) sau merge; bật cron hàng tuần (chưa bật, cần `phrase_02_planning`, cron chỉ nên mở tập mới khi tập trước đã qua duyệt); thông báo Telegram; quyết định fork lemo-opuscar; nhận biết lỗi Vbee/quota từ job song song trong bộ ngắt mạch; thử thêm các tập khác để tìm lỗi chỉ lộ ở tập khác.
+
+## Tự chốt giai đoạn 3 sau khi merge PR xuất bản (2026-12-22)
+
+Thêm `.github/workflows/stage-3-close.yml` + `working-space/tools/auto/close_stage3.sh`: khi PR nhánh `ps-NN/stage-3-publish` được merge, workflow đặt giai đoạn 3 = `done` trong `status.json` trên R2 (cần giai đoạn 2 đã `done`). Có chạy tay (`workflow_dispatch`, điền `episode_id`) cho trường hợp PR được merge trước khi workflow này có trên `main`. Chưa thử trên GitHub.
