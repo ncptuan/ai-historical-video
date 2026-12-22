@@ -1,0 +1,418 @@
+{
+ "long": {
+  "size": [
+   1280,
+   720
+  ],
+  "grid": 48,
+  "layers": [
+   {
+    "k": "card",
+    "file": "e30",
+    "x": 270,
+    "y": 370,
+    "w": 430,
+    "h": 390,
+    "rot": -4,
+    "border": 18
+   },
+   {
+    "k": "text",
+    "text": "Có quyền",
+    "x": 560,
+    "y": 250,
+    "s": 130,
+    "c": "ink",
+    "a": "left",
+    "r": 0,
+    "bold": 2,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "ngừng bán?",
+    "x": 560,
+    "y": 390,
+    "s": 130,
+    "c": "red",
+    "a": "left",
+    "r": 0,
+    "bold": 2,
+    "halo": 0
+   },
+   {
+    "k": "wave",
+    "from": [
+     570,
+     440
+    ],
+    "to": [
+     1150,
+     440
+    ],
+    "c": "red",
+    "w": 8
+   },
+   {
+    "k": "text",
+    "text": "Swatch Group và COMCO",
+    "x": 570,
+    "y": 540,
+    "s": 58,
+    "c": "ink",
+    "a": "left",
+    "r": 0,
+    "bold": 0,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "bộ máy ETA, 2011 đến 2020",
+    "x": 570,
+    "y": 610,
+    "s": 50,
+    "c": "ink",
+    "a": "left",
+    "r": 0,
+    "bold": 0,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "ảnh nhà máy ETA chụp 2009,",
+    "x": 570,
+    "y": 665,
+    "s": 30,
+    "c": "ink",
+    "a": "left",
+    "r": 0,
+    "bold": 0,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "không phải cảnh của sự kiện",
+    "x": 570,
+    "y": 700,
+    "s": 30,
+    "c": "ink",
+    "a": "left",
+    "r": 0,
+    "bold": 0,
+    "halo": 0
+   }
+  ]
+ },
+ "1": {
+  "size": [
+   1080,
+   1920
+  ],
+  "grid": 52,
+  "layers": [
+   {
+    "k": "text",
+    "text": "Chương 1/3",
+    "x": 80,
+    "y": 250,
+    "s": 52,
+    "c": "red",
+    "a": "left",
+    "r": -2,
+    "bold": 0,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "SIÊU THỊ",
+    "x": 70,
+    "y": 420,
+    "s": 160,
+    "c": "ink",
+    "a": "left",
+    "r": 0,
+    "bold": 3,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "BỘ MÁY?",
+    "x": 70,
+    "y": 590,
+    "s": 160,
+    "c": "red",
+    "a": "left",
+    "r": 0,
+    "bold": 3,
+    "halo": 0
+   },
+   {
+    "k": "wave",
+    "from": [
+     80,
+     640
+    ],
+    "to": [
+     700,
+     640
+    ],
+    "c": "ink",
+    "w": 8
+   },
+   {
+    "k": "text",
+    "text": "theo lời hãng: không làm siêu thị",
+    "x": 70,
+    "y": 760,
+    "s": 56,
+    "c": "red",
+    "a": "left",
+    "r": 0,
+    "bold": 1,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "Swatch, 2011 đến 2013",
+    "x": 70,
+    "y": 840,
+    "s": 44,
+    "c": "ink",
+    "a": "left",
+    "r": 0,
+    "bold": 0,
+    "halo": 0
+   },
+   {
+    "k": "card",
+    "file": "e30",
+    "x": 540,
+    "y": 1150,
+    "w": 700,
+    "h": 470,
+    "rot": -3,
+    "border": 18
+   },
+   {
+    "k": "text",
+    "text": "nhà máy ETA, chụp 2009",
+    "x": 540,
+    "y": 1450,
+    "s": 38,
+    "c": "ink",
+    "a": "center",
+    "r": 0,
+    "bold": 0,
+    "halo": 0
+   }
+  ]
+ },
+ "2": {
+  "size": [
+   1080,
+   1920
+  ],
+  "grid": 52,
+  "layers": [
+   {
+    "k": "text",
+    "text": "Chương 2/3",
+    "x": 80,
+    "y": 250,
+    "s": 52,
+    "c": "red",
+    "a": "left",
+    "r": -2,
+    "bold": 0,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "75, 65, 55",
+    "x": 70,
+    "y": 420,
+    "s": 160,
+    "c": "ink",
+    "a": "left",
+    "r": 0,
+    "bold": 3,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "AI THẮNG?",
+    "x": 70,
+    "y": 590,
+    "s": 160,
+    "c": "red",
+    "a": "left",
+    "r": 0,
+    "bold": 3,
+    "halo": 0
+   },
+   {
+    "k": "wave",
+    "from": [
+     80,
+     640
+    ],
+    "to": [
+     700,
+     640
+    ],
+    "c": "ink",
+    "w": 8
+   },
+   {
+    "k": "text",
+    "text": "2016: COMCO từ chối sửa",
+    "x": 70,
+    "y": 760,
+    "s": 56,
+    "c": "red",
+    "a": "left",
+    "r": 0,
+    "bold": 1,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "lộ trình cắt dần 2014 đến 2019",
+    "x": 70,
+    "y": 840,
+    "s": 44,
+    "c": "ink",
+    "a": "left",
+    "r": 0,
+    "bold": 0,
+    "halo": 0
+   },
+   {
+    "k": "card",
+    "file": "e64",
+    "x": 540,
+    "y": 1150,
+    "w": 700,
+    "h": 470,
+    "rot": 3,
+    "border": 18
+   },
+   {
+    "k": "text",
+    "text": "bộ máy cơ chụp 2009, chỉ để minh hoạ",
+    "x": 540,
+    "y": 1450,
+    "s": 38,
+    "c": "ink",
+    "a": "center",
+    "r": 0,
+    "bold": 0,
+    "halo": 0
+   }
+  ]
+ },
+ "3": {
+  "size": [
+   1080,
+   1920
+  ],
+  "grid": 52,
+  "layers": [
+   {
+    "k": "text",
+    "text": "Chương 3/3",
+    "x": 80,
+    "y": 250,
+    "s": 52,
+    "c": "red",
+    "a": "left",
+    "r": -2,
+    "bold": 0,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "HẾT HẠN",
+    "x": 70,
+    "y": 420,
+    "s": 160,
+    "c": "ink",
+    "a": "left",
+    "r": 0,
+    "bold": 3,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "NGỪNG BÁN?",
+    "x": 70,
+    "y": 590,
+    "s": 160,
+    "c": "red",
+    "a": "left",
+    "r": 0,
+    "bold": 3,
+    "halo": 0
+   },
+   {
+    "k": "wave",
+    "from": [
+     80,
+     640
+    ],
+    "to": [
+     700,
+     640
+    ],
+    "c": "ink",
+    "w": 8
+   },
+   {
+    "k": "text",
+    "text": "COMCO: ETA vẫn thống lĩnh",
+    "x": 70,
+    "y": 760,
+    "s": 56,
+    "c": "red",
+    "a": "left",
+    "r": 0,
+    "bold": 1,
+    "halo": 0
+   },
+   {
+    "k": "text",
+    "text": "Swatch nói: Sellita mới thống lĩnh",
+    "x": 70,
+    "y": 840,
+    "s": 44,
+    "c": "ink",
+    "a": "left",
+    "r": 0,
+    "bold": 0,
+    "halo": 0
+   },
+   {
+    "k": "card",
+    "file": "e60",
+    "x": 540,
+    "y": 1150,
+    "w": 700,
+    "h": 470,
+    "rot": -3,
+    "border": 18
+   },
+   {
+    "k": "text",
+    "text": "trụ sở COMCO, Bern, chụp 2021",
+    "x": 540,
+    "y": 1450,
+    "s": 38,
+    "c": "ink",
+    "a": "center",
+    "r": 0,
+    "bold": 0,
+    "halo": 0
+   }
+  ]
+ }
+}

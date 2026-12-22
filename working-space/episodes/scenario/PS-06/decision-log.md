@@ -361,3 +361,25 @@ Chỉ dẫn của chủ kênh (ưu tiên hơn khuyến nghị của agent): (1) 
 ### Kết quả dựng (channel-video-render, chạy lại 2026-12-21)
 
 Làm theo chỉ dẫn chủ kênh ở mục "Dựng video, theo ý kiến chủ kênh về video" phía trên; không có quyết định mới. Đã chạy lại `doodles.py` cả 3 chương rồi dựng lại toàn bộ đoạn và ghép. Kiểm: độ dài video = voice.mp3 + 0,8 s (ch1 245,03 / 244,24; ch2 172,33 / 171,53; ch3 210,20 / 209,40), −14,0 LUFS, có luồng AAC, khung cuối mỗi chương nét đã vẽ xong. Ch1 giây 2: nhà máy + bánh răng đã vẽ (không còn giấy trắng). Ch2 1:06–1:12: gạch chân + tô nhẹ ô 2019, không còn khoanh tròn.
+
+### Gói đăng (channel-publish-pack, 2026-12-21)
+
+| Vấn đề | Phương án | Đã chọn | Lý do |
+|---|---|---|---|
+| Hook tiêu đề dài | (a) "Swatch có quyền ngừng bán bộ máy ETA không?"; (b) nêu lộ trình 75/65/55 | (a) | Là câu hỏi slate và sợi dây xuyên tập; kết luận là của COMCO, kênh chỉ nói "theo mình" |
+| Ảnh thumbnail chương 2 | (a) e01 trang lộ trình COMCO; (b) e64 bộ máy cơ CC0 | (b) | Crop e01 ở 9:16 chỉ hiện chữ "Referenzmenge", không thấy 75/65/55; e64 rủi ro thấp, ghi "chỉ để minh hoạ" |
+| Ảnh e30 trên thumbnail | giữ kèm dòng "chụp 2009, không phải cảnh của sự kiện" | giữ | Chữ ETA đọc được, rủi ro thấp; dòng nhỏ chặn hiểu nhầm |
+| Description chạm trần 4.000 ký tự | (a) bỏ thông cáo Swatch 18.12.2019 và RPW 2016/4; (b) bỏ phần giới hạn | (a) | Không câu nào của script chỉ dựa hai nguồn này (lời Swatch có trong swissinfo 19.12.2019; lý do 2016 vốn "theo báo"). Link Nivarox đổi sang trang chỉ mục COMCO |
+
+### Hình rìa bản YouTube (channel-publish-long-video, 2026-12-21)
+
+| Vấn đề | Phương án | Đã chọn | Lý do |
+|---|---|---|---|
+| Số liệu mơ hồ trong hình rìa | (a) vẽ số như chắc chắn; (b) giữ "~", "khoảng", "theo lời Swatch", "theo một tờ báo 2011" | (b) | Luật kênh: số chỉ có từ một phía hoặc COMCO chỉ công bố khoảng thì giữ nguyên chú thích |
+| Hình cho ý "COMCO nghiêng về ai" | (a) vẽ cán cân nghiêng; (b) cán cân chỉ ghi "hai cách đếm" | (b) | Chương 3 nói hai con số không loại trừ nhau; không chọn một phía |
+
+## Giai đoạn 3 – taglines short
+- Vấn đề: chưa có taglines.json cho PS-06.
+- Phương án: (a) câu khẳng định; (b) giữ dạng câu hỏi hoặc "theo X" như title và thumbnail.
+- Đã chọn: (b).
+- Lý do: nội dung Swatch và COMCO còn tranh chấp, luật kênh yêu cầu giữ dạng câu hỏi hoặc "theo X"; mỗi dòng không quá 28 ký tự.
