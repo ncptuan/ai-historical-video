@@ -15,7 +15,7 @@ def read(f):
 def size(f):
     if not os.path.exists(f): bad.append(f'thiếu {os.path.relpath(f, p["ws"])}'); return None
     r = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'stream=width,height', '-of', 'csv=p=0', f], capture_output=True, text=True)
-    return tuple(map(int, r.stdout.strip().split(','))) if r.stdout.strip() else None
+    return tuple(map(int, r.stdout.strip().rstrip(',').split(',')[:2])) if r.stdout.strip() else None
 def title(f, where):
     t = read(f)
     if t and not 30 <= len(t) <= 50: bad.append(f'{where}: title {len(t)} ký tự (cần 30–50)')

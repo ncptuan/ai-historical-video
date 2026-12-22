@@ -13,7 +13,7 @@ def run(*a):
     if r.returncode: die(f"{' '.join(a)}\n{r.stdout}{r.stderr}")
     return r.stdout.strip()
 def dur(f): return float(run('ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f))
-def size(f): return run('ffprobe', '-v', 'error', '-select_streams', 'v', '-show_entries', 'stream=width,height', '-of', 'csv=p=0', f)
+def size(f): return run('ffprobe', '-v', 'error', '-select_streams', 'v', '-show_entries', 'stream=width,height', '-of', 'csv=p=0', f).rstrip(',')   # ffprobe bản mới in thêm dấu phẩy cuối
 
 ap = argparse.ArgumentParser(description=__doc__); ap.add_argument('episode'); a = ap.parse_args(); ID = a.episode
 media = f'{ROOT}/publish/media/{ID}'; mod = f'{ROOT}/publish/module'; script = f'{ROOT}/episodes/scenario/{ID}/script'

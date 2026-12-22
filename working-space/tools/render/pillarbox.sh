@@ -12,7 +12,7 @@ FEATHER=56                        # bề rộng mép mờ của ô ly (px)
 GLOW_A=175; GLOW_S=75             # quầng sáng: độ đục tối đa (0-255) và độ lan (sigma, px)
 # --------------------------------------------
 HERE=$(cd "$(dirname "$0")" && pwd)
-SZ=$(ffprobe -v error -select_streams v:0 -show_entries stream=width,height -of csv=p=0 "$1")
+SZ=$(ffprobe -v error -select_streams v:0 -show_entries stream=width,height -of csv=p=0 "$1" | sed 's/,*$//')   # ffprobe bản mới in thêm dấu phẩy cuối
 [ "$SZ" = "1080,1920" ] || { echo "pillarbox: $1 phải là 1080x1920 (đang $SZ)" >&2; exit 1; }
 D=$(mktemp -d)
 # quầng sáng: màu giấy, đục nhất sát hai mép tờ giấy rồi tan dần

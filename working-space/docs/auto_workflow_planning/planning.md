@@ -472,3 +472,10 @@ Chủ kênh yêu cầu (owner-review PS-06): vẽ tay nhiều hơn, ảnh đồn
 **Chỗ khác giai đoạn 2:** nhánh tạo thẳng từ `main` (giai đoạn 2 đã merge); short và long luôn dựng lại mỗi lần chạy (dấu hoàn tất theo mã lần chạy, tránh nhận nhầm file cũ); `stop_after` chỉ nhận `pack`, `side-scenes`, `taglines`; review qua `owner-review.md` trên nhánh giai đoạn 3, mục `pack, side-scenes, taglines, short, long, chung`, dây chuyền như giai đoạn 2.
 
 **Đã thử:** chạy giả PS-99 (`PHASE=all`; `claude` rồi `finish` với dấu giả trên R2 `_dryrun`), `close_stage2.sh`, test cấu hình. **Chưa thử:** Claude thật, `build_thumbnail`, ghép short và dựng video dài trên Linux (chưa biết tốc độ; `~/lemo-opuscar` và intro/outtro dựng bằng trình duyệt), `check_pack.py` trên runner. Chưa tự động: chốt giai đoạn 3 (`status.py finish`) sau khi merge PR giai đoạn 3.
+
+## Lần chạy giai đoạn 3 đầu tiên: job short và long lỗi cùng một nguyên nhân (2026-12-22)
+
+**Triệu chứng:** `short`: "LỆCH chuong_01: 255.2s (dự kiến 255.2s), 1080,1920," rồi "ghép short lỗi". `long`: "pillarbox: .../video.mp4 phải là 1080x1920 (đang 1080,1920,)". Hai job `prep` và `claude` đều xanh.
+**Nguyên nhân:** ffprobe trên runner Linux (bản mới hơn bản trên Mac) in `width,height` kèm một dấu phẩy ở cuối (`1080,1920,`). Các script so sánh chuỗi với đúng `1080,1920` nên báo sai khổ dù video đúng 1080×1920 và độ dài khớp.
+**Sửa (tất cả là công cụ dùng chung, cũng chạy được trên Mac):** `working-space/tools/render/pillarbox.sh` (cắt dấu phẩy cuối), `.agents/skills/channel-publish-short-video/scripts/join_short.py` (`size()` cắt dấu phẩy), `.agents/skills/channel-publish-pack/scripts/check_pack.py` (cùng lỗi, sẽ gặp ở `finish`). `build_long.py` đọc ffprobe dạng JSON nên không bị.
+**Chưa thử lại trên GitHub.**
