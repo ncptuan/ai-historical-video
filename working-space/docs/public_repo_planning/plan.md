@@ -1,6 +1,6 @@
 # Kế hoạch chuyển repo sang public
 
-Ngày lập: 2026-12-23. Trạng thái: **đang làm** (nhánh `chore/public-repo`, chưa commit).
+Ngày lập: 2026-12-23. Trạng thái: **đang làm** (nhánh `chore/public-repo` đã push, chưa mở PR).
 Bối cảnh: [../github-public-repo-actions.md](../github-public-repo-actions.md).
 
 ## Lý do
@@ -49,17 +49,17 @@ Các giai đoạn dưới đây viết theo các đề xuất trên.
 ## Giai đoạn 3: Rà phần nằm ngoài file trong git
 
 - [x] Quét lịch sử git, gồm mọi nhánh và ref PR 1–4 (2026-12-23): không thấy khoá theo các mẫu đã dùng, không thấy giá trị `VBEE_TOKEN`, `VBEE_APP_ID`, `ELEVENLABS_API_KEY` trong `.env`. Chưa so giá trị thật của khoá R2, Claude, Lemo. Không xem nội dung ảnh, video.
-- [ ] Quét log của mọi lần chạy Actions (cần `gh auth login`).
-- [ ] Đọc mô tả và bình luận của PR 1–4.
-- [ ] Xoá artifact còn lại, và log nào không muốn công khai.
+- [x] Quét log của mọi lần chạy Actions (cần `gh auth login`). **→ 2026-12-23: 138 file log của 54 lần chạy, không thấy khoá, token, email, đường dẫn máy. Không quét được phần Summary của từng lần chạy (sẽ công khai)**
+- [x] Đọc mô tả và bình luận của PR 1–4. **→ sạch, không có bình luận**
+- [x] Xoá artifact còn lại, và log nào không muốn công khai. **→ đã xoá 15 artifact (bản PS-06 đã có trên R2); giữ log**
 - [ ] Chấp nhận: email cá nhân trong thông tin commit sẽ công khai. Từ nay dùng email `noreply`.
 
 ## Giai đoạn 4: Công khai và kiểm tra
 
 - [ ] Xem lại lần cuối. **Đã public thì không thu hồi được**: người khác có thể đã clone hoặc fork, gồm cả lịch sử.
 - [ ] Chuyển repo sang public.
-- [ ] Kiểm ruleset "Protect main", bật secret scanning và push protection.
-- [ ] Settings > Actions: yêu cầu duyệt workflow cho mọi người đóng góp bên ngoài; token mặc định chỉ đọc; cho phép Actions tạo PR.
+- [ ] Kiểm ruleset "Protect main", bật secret scanning và push protection. **→ repo private gói Free không thực thi ruleset (API trả 403), kiểm lại ngay sau khi public**
+- [ ] Settings > Actions: yêu cầu duyệt workflow cho mọi người đóng góp bên ngoài; token mặc định chỉ đọc; cho phép Actions tạo PR. **→ hiện token mặc định đang là `write`**
 - [ ] Chạy `preflight`, rồi `stage-3-publish` với `dry_run`.
 - [ ] Sau vài lần chạy, xem Billing: compute tính tiền phải bằng $0.
 - [ ] Lưu ý: repo public không hoạt động 60 ngày thì cron tự tắt.
@@ -75,3 +75,4 @@ Mỗi repo cần tự quyết định public hay private và đi qua giai đoạ
 | 2026-12-23 | Lập kế hoạch |
 | 2026-12-23 | Chốt Q1–Q5 (Q1: đổi repo hiện tại). Quét lịch sử git |
 | 2026-12-23 | Xong giai đoạn 0; phần lớn giai đoạn 1 và 2 trên máy. Chưa commit, chưa chạy thử trên runner. Giai đoạn 3 chờ `gh` đăng nhập |
+| 2026-12-23 | Chủ kênh push nhánh và đăng nhập `gh`. Xong rà log, PR, artifact |
