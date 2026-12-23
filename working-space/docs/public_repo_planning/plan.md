@@ -76,3 +76,5 @@ Mỗi repo cần tự quyết định public hay private và đi qua giai đoạ
 | 2026-12-23 | Chốt Q1–Q5 (Q1: đổi repo hiện tại). Quét lịch sử git |
 | 2026-12-23 | Xong giai đoạn 0; phần lớn giai đoạn 1 và 2 trên máy. Chưa commit, chưa chạy thử trên runner. Giai đoạn 3 chờ `gh` đăng nhập |
 | 2026-12-23 | Chủ kênh push nhánh và đăng nhập `gh`. Xong rà log, PR, artifact |
+| 2026-12-23 | PR #5 đã merge vào `main`. Người có quyền chạy workflow: chỉ `ncptuan` (không có collaborator, deploy key). Chưa chạy `preflight`, `dry_run` |
+| 2026-12-23 | `preflight` (giai đoạn 3, PS-06, gọi thật Vbee và Claude) đạt. `stage-3-publish` dry_run lỗi ở preflight vì lỗi có sẵn (đọc sai đường dẫn status khi chạy thử); sửa trên nhánh `fix/preflight-dryrun`, chờ merge rồi chạy lại |

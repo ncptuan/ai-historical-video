@@ -102,7 +102,9 @@ if [ "$STAGE" != 1 ]; then
   if [ -z "${EPISODE:-}" ]; then bad "giai đoạn $STAGE cần EPISODE"
   elif [ "$fail" = 0 ]; then
     tmp=$(mktemp -d)
-    if sh working-space/tools/ci/r2.sh get "$EPISODE/status.json" "$tmp/status.json" >/dev/null 2>&1; then
+    key="$EPISODE/status.json"; [ "${DRY_RUN:-0}" = 1 ] && key="_dryrun/$key"
+    # r2.sh get trả mã 0 cả khi file không có trên R2, nên kiểm thêm file đã tải về
+    if sh working-space/tools/ci/r2.sh get "$key" "$tmp/status.json" >/dev/null 2>&1 && [ -s "$tmp/status.json" ]; then
       prev=$((STAGE-1))
       python3 - "$tmp/status.json" "$prev" "$STAGE" <<'PY' || fail=1
 import json, sys
@@ -115,7 +117,7 @@ if st[cur]["state"] == "blocked":
 print(f"ok   giai đoạn {prev} đã xong, giai đoạn {cur} chạy được")
 PY
     else
-      bad "không tải được $EPISODE/status.json từ R2"
+      bad "không tải được $key từ R2"
     fi
     rm -rf "$tmp"
   fi
