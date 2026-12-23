@@ -2,4 +2,4 @@
 
 | ID | # | Điểm | Câu chuyện | Thời kỳ | Cú ngoặt / bài học | Điểm tranh luận | Nguồn | Status | Link |
 |---|---|---|---|---|---|---|---|---|---|
-| PS-99 | 1 | 0 | **Tập giả để thử luồng** | - | - | - | - | ⬜ chưa làm | |
+| PS-99 | 1 | 0 | **Tập giả để thử luồng** | - | - | - | - | ✅ xong | |
