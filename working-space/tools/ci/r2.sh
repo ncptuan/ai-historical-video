@@ -15,6 +15,7 @@
 #   sh r2.sh get <đường_dẫn_trên_R2> <file_máy>   tải về MỘT file
 #   sh r2.sh put <file_máy> <đường_dẫn_trên_R2>   tải lên MỘT file
 #   sh r2.sh exists <đường_dẫn_trên_R2>   mã 0 có, 1 không có, 2 lỗi
+#   sh r2.sh review-links <ID> [hạn]   link tạm để nghe/xem voice và video (chỉ trên máy)
 #   sh r2.sh backup-episode <ID> [--go] [--with-parts]
 #       sao lưu một tập lên R2 theo cấu trúc: <ID>/evidence, <ID>/voice/chNN, <ID>/video/chNN, <ID>/publish.
 #       Mặc định chỉ HIỆN việc sẽ làm (dry-run). Thêm --go để tải lên thật.
@@ -84,6 +85,13 @@ case "$cmd" in
     [ -f "$1" ] || { echo "x  Không có file $1" >&2; exit 1; }
     # shellcheck disable=SC2086
     rclone copyto $RC_OPTS "$1" "$B/$2" ;;
+  review-links)
+    # Link tạm để nghe/xem (mặc định hết hạn sau 24 giờ). Chỉ chạy trên máy: log của repo public ai cũng đọc được.
+    [ -z "${GITHUB_ACTIONS:-}" ] || { echo "x  Không chạy review-links trên runner" >&2; exit 1; }
+    ID=${1:?Dùng: r2.sh review-links <ID> [hạn, ví dụ 24h]}
+    rclone lsf -R --files-only --include '/voice/*/voice.mp3' --include '/video/*/video.mp4' \
+      --include '/publish/**.mp4' --include '/publish/long/check-sheet.*' "$B/$ID" |
+    while read -r f; do echo "$f"; rclone link --expire "${2:-24h}" "$B/$ID/$f"; done ;;
   backup-episode)
     ID=${1:?Dùng: r2.sh backup-episode <ID> [--go] [--with-parts]}; shift
     GO=0; PARTS=0
@@ -112,5 +120,5 @@ case "$cmd" in
     [ "$GO" = 1 ] && { echo "== Xong. Dung lượng $ID trên R2:"; rclone size "$B/$ID"; } || true
     ;;
   *)
-    sed -n '2,23p' "$0" | sed 's/^# \{0,1\}//'; exit 1 ;;
+    sed -n '2,24p' "$0" | sed 's/^# \{0,1\}//'; exit 1 ;;
 esac

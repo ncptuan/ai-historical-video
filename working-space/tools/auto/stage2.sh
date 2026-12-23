@@ -86,6 +86,8 @@ overlay_tools() {
   git reset -q -- "${keep[@]}"
 }
 overlay_tools
+# Ảnh evidence nằm ở R2, không nằm trong git
+[ "$DRY" = 1 ] || sh working-space/tools/ci/assets.sh pull "$ID" "$PREFIX" >/dev/null 2>&1 || die "không tải được ảnh evidence từ R2"
 [ "$PHASE" = prep ] || { python3 $A/status.py start "$ST" --stage $STAGE --branch "$BRANCH" && push_status; }
 
 steps=$(python3 -c 'import json;print(" ".join(s["name"] for s in json.load(open("'$A'/stages.json"))["2"]["steps"]))')
@@ -212,6 +214,7 @@ $ORIG_NOTE}" ;; esac
     fi
     cat "$OUT" >> "$LOG"
     overlay_tools
+    [ "$DRY" = 1 ] || sh working-space/tools/ci/assets.sh push "$ID" "$PREFIX" >/dev/null 2>&1 || die "không đưa được ảnh evidence lên R2 sau bước $s"
     SUF=""; [ "$PHASE" = prep ] && SUF="-ch$SECTION"
     [ -s "$TRANSCRIPT" ] && sh working-space/tools/ci/r2.sh put "$TRANSCRIPT" "$PREFIX/logs/transcript-$s$SUF-$RUN_ID.jsonl" >/dev/null 2>&1
     res=$(grep '^RESULT ' "$OUT" | tail -1)
@@ -291,7 +294,7 @@ git push -q origin "$BRANCH" || die "không đẩy được nhánh $BRANCH"
 
 body="Giai đoạn 2 (video) của **$ID — $TITLE**.
 
-- Giọng và video nằm ở R2 \`$ID/voice/\`, \`$ID/video/\`; bản nghe/xem nhanh tải ở mục **Artifacts** của lần chạy (giữ 7 ngày). Git chỉ chứa văn bản (kế hoạch dựng, words.json, doodles.py).
+- Giọng và video nằm ở R2 \`$ID/voice/\`, \`$ID/video/\`; nghe/xem bằng link tạm: chạy \`sh working-space/tools/ci/r2.sh review-links $ID\` trên máy. Git chỉ chứa văn bản (kế hoạch dựng, words.json, doodles.py).
 - Merge PR này = duyệt video; giai đoạn 3 (xuất bản) bắt đầu sau đó (chưa có workflow).
 - Báo cáo từng bước: \`working-space/episodes/scenario/$ID/auto-reports-stage2/\`. Quyết định tự chọn của Claude: \`working-space/episodes/scenario/$ID/decision-log.md\`.
 - Chưa ưng: chép \`working-space/docs/templates/owner-review-video.md\` thành \`working-space/episodes/scenario/$ID/owner-review.md\` trên nhánh \`$BRANCH\`, viết ý kiến vào mục của từng bước (ghi rõ chương, câu), rồi chạy lại workflow stage-2-video với episode_id=$ID (không cần điền ô nào khác). Hoặc sửa thẳng chapters.json, doodles.py trên nhánh.

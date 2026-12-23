@@ -41,7 +41,7 @@ Bản 0.1.0 (monorepo Next.js, PostgreSQL, Redis/BullMQ, MinIO, ComfyUI, 8 worke
 
 ## 3. Bài học từ dự án cũ (`AI_voice_project`) và cách tái dùng
 
-Dự án cũ chạy tốt vì đơn giản. Đường dẫn gốc: `/Users/tuanngo/Documents/Work/github/ai_postcast_english_learning/AI_voice_project`.
+Dự án cũ chạy tốt vì đơn giản. Đường dẫn gốc: `~/Documents/Work/github/ai_postcast_english_learning/AI_voice_project`.
 
 | Thành phần dự án cũ | Làm gì | Dùng lại cho kênh lịch sử |
 |---|---|---|
@@ -279,5 +279,5 @@ Lemo có sẵn quy ước `FACTS.md` (mỗi claim kèm nguồn) cho phim dùng d
 | Build demo | `sh working-space/films/hoang-sa-demo/build.sh` |
 | Ảnh xem trước | `node ~/lemo-opuscar/core/render/still.mjs <thư mục> <giây…> --size 1080x1920 --out <thư mục ảnh>` |
 | Giọng edge-tts (thử) | `~/lemo-opuscar/.venv/bin/python ~/lemo-opuscar/core/tts/tts_zh.py lines.json out/voice` |
-| Dự án cũ | `/Users/tuanngo/Documents/Work/github/ai_postcast_english_learning/AI_voice_project` |
+| Dự án cũ | `~/Documents/Work/github/ai_postcast_english_learning/AI_voice_project` |
 | Tài liệu lemo | `~/lemo-opuscar/DIRECTOR.md`, `TECHNIQUE.md`, `core/README.md`, `styles/<style>/STYLE.md` |

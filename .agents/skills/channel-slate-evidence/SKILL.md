@@ -61,3 +61,5 @@ The channel needs attractive watch pictures, not only documents: they hold the v
 ## Before you finish
 
 Run `uv run "<directory of this file>/scripts/check_evidence.py" <evidence.md>`. It checks the columns, the purpose, the risk, the pick sentence on a `chữ` row, and that each file sits beside the markdown. The run is finished when the script exits 0. Then tell the owner the path, which claims have no picture, and which sources did not open.
+
+Images are not tracked by git (the repo is public). After a local run, upload them with `sh working-space/tools/ci/assets.sh push {ID}`; on a fresh clone, fetch them with `assets.sh pull {ID}`. In the automated workflow the stage scripts do both.

@@ -63,7 +63,7 @@ jobs:
     # Sự kiện PR: chỉ khi đã merge và là nhánh giai đoạn 1 thật (ps-NN/stage-1-script, không phải dryrun-)
     if: >-
       github.event_name == 'workflow_dispatch' ||
-      (github.event.pull_request.merged == true && endsWith(github.event.pull_request.head.ref, '/stage-1-script') && !startsWith(github.event.pull_request.head.ref, 'dryrun-'))
+      (github.event.pull_request.merged == true && github.event.pull_request.head.repo.full_name == github.repository && endsWith(github.event.pull_request.head.ref, '/stage-1-script') && !startsWith(github.event.pull_request.head.ref, 'dryrun-'))
     runs-on: ubuntu-latest
     timeout-minutes: 30
     outputs:
@@ -212,15 +212,6 @@ jobs:
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
           R2_BUCKET: ${{ secrets.R2_BUCKET }}
         run: bash working-space/tools/auto/s2_tools.sh audio "${{ needs.prep.outputs.id }}" 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"; exit "${PIPESTATUS[0]}"
-      - name: Giọng để nghe (giữ 7 ngày)
-        if: ${{ always() }}
-        uses: actions/upload-artifact@v4
-        with:
-          name: voice-ch${{ matrix.section }}
-          path: ${{ runner.temp }}/review-media
-          retention-days: 7
-          if-no-files-found: ignore
-
   # ---- Claude: kế hoạch dựng và review kế hoạch (một job cho mọi chương)
   claude:
     needs: [prep, audio]
@@ -350,15 +341,6 @@ jobs:
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
           R2_BUCKET: ${{ secrets.R2_BUCKET }}
         run: bash working-space/tools/auto/s2_tools.sh render "${{ needs.prep.outputs.id }}" 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"; exit "${PIPESTATUS[0]}"
-      - name: Video để xem (giữ 7 ngày)
-        if: ${{ always() }}
-        uses: actions/upload-artifact@v4
-        with:
-          name: video-ch${{ matrix.section }}
-          path: ${{ runner.temp }}/review-media
-          retention-days: 7
-          if-no-files-found: ignore
-
   # ---- Chốt và mở PR
   finish:
     needs: [prep, render]

@@ -15,3 +15,13 @@ __pycache__/
 
 # Giọng đọc từng câu: file lớn, lưu ở R2. Giữ lại .txt và .json (văn bản)
 working-space/episodes/scenario/*/script/*/voice-parts/*.mp3
+
+# Repo public: ảnh evidence (của bên thứ ba) và intro/outtro lưu ở R2, xem working-space/tools/ci/assets.sh
+working-space/episodes/evidences/**/*.jpg
+working-space/episodes/evidences/**/*.jpeg
+working-space/episodes/evidences/**/*.png
+working-space/episodes/evidences/**/*.webp
+working-space/publish/module/**/*.mp4
+working-space/publish/module/**/*.mp3
+# file dựng dở
+*.part.mp4

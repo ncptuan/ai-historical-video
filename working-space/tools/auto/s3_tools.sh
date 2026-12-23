@@ -21,6 +21,9 @@ for sec in "$SC"/section_*; do   # video chương từ R2 (không nằm trong gi
   [ -s "$sec/video.mp4" ] || $R2 get "$ID/video/ch$n/video.mp4" "$sec/video.mp4" >/dev/null 2>&1 || fail "chương $n chưa có video trên R2 ($ID/video/ch$n/video.mp4): giai đoạn 2 đã render chưa?"
 done
 
+sh working-space/tools/ci/assets.sh pull "$ID" >/dev/null 2>&1 || fail "không tải được ảnh evidence từ R2"
+sh working-space/tools/ci/assets.sh module-pull >/dev/null 2>&1 || fail "không tải được intro/outtro từ R2"
+
 case "$step" in
   short)
     [ -s "$MEDIA/taglines.json" ] || fail "thiếu $MEDIA/taglines.json (bước taglines chưa xong?)"
@@ -44,7 +47,7 @@ case "$step" in
     $R2 put "$out" "$ID/publish/long/report-$RUN_ID.json" >/dev/null 2>&1 || true
     cp "$f" "$REVIEW_MEDIA/long-video.mp4"
     cs=$(python3 -c 'import json,sys;print(json.load(open(sys.argv[1])).get("check_sheet",""))' "$out" 2>/dev/null || true)
-    [ -n "$cs" ] && [ -f "$cs" ] && cp "$cs" "$REVIEW_MEDIA/long-check-sheet.${cs##*.}"
+    [ -n "$cs" ] && [ -f "$cs" ] && $R2 put "$cs" "$ID/publish/long/check-sheet.${cs##*.}" >/dev/null 2>&1 || true
     head -c 1500 "$out" ;;
   *) fail "bước lạ: $step" ;;
 esac

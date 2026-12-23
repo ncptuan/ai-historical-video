@@ -20,7 +20,7 @@ jobs:
   close:
     if: >-
       github.event_name == 'workflow_dispatch' ||
-      (github.event.pull_request.merged == true && endsWith(github.event.pull_request.head.ref, '/stage-3-publish') && !startsWith(github.event.pull_request.head.ref, 'dryrun-'))
+      (github.event.pull_request.merged == true && github.event.pull_request.head.repo.full_name == github.repository && endsWith(github.event.pull_request.head.ref, '/stage-3-publish') && !startsWith(github.event.pull_request.head.ref, 'dryrun-'))
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
