@@ -77,6 +77,11 @@ overlay_tools() {
   git reset -q -- "${keep[@]}"
 }
 overlay_tools
+# Ảnh evidence và intro/outtro nằm ở R2, không nằm trong git
+if [ "$DRY" != 1 ]; then
+  sh working-space/tools/ci/assets.sh pull "$ID" >/dev/null 2>&1 || die "không tải được ảnh evidence từ R2"
+  sh working-space/tools/ci/assets.sh module-pull >/dev/null 2>&1 || die "không tải được intro/outtro từ R2"
+fi
 python3 $A/status.py start "$ST" --stage $STAGE --branch "$BRANCH" && push_status
 
 steps=$(python3 -c 'import json;print(" ".join(s["name"] for s in json.load(open("'$A'/stages.json"))["3"]["steps"]))')
@@ -245,7 +250,7 @@ git push -q origin "$BRANCH" || die "không đẩy được nhánh $BRANCH"
 
 body="Giai đoạn 3 (xuất bản) của **$ID — $TITLE**.
 
-- Gói đăng (tiêu đề, mô tả, thumbnail, caption) nằm trong \`working-space/publish/media/$ID/\` (xem README.md trong đó). Video short và video dài nằm ở R2 \`$ID/publish/\`; bản xem nhanh tải ở mục **Artifacts** của lần chạy (giữ 7 ngày).
+- Gói đăng (tiêu đề, mô tả, thumbnail, caption) nằm trong \`working-space/publish/media/$ID/\` (xem README.md trong đó). Video short và video dài nằm ở R2 \`$ID/publish/\`; xem bằng link tạm: chạy \`sh working-space/tools/ci/r2.sh review-links $ID\` trên máy.
 - Merge PR này = duyệt gói đăng. Việc đăng lên YouTube, TikTok, Reels do chủ kênh làm tay.
 - Báo cáo từng bước: \`working-space/episodes/scenario/$ID/auto-reports-stage3/\`. Quyết định tự chọn của Claude: \`working-space/episodes/scenario/$ID/decision-log.md\`.
 - Chưa ưng: chép \`working-space/docs/templates/owner-review-publish.md\` thành \`working-space/episodes/scenario/$ID/owner-review.md\` trên nhánh \`$BRANCH\`, viết ý kiến vào mục của từng bước, rồi chạy lại workflow stage-3-publish với episode_id=$ID. Hoặc sửa thẳng file trên nhánh.

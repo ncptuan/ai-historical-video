@@ -106,7 +106,8 @@ case "$step" in
   voice)  for sec in $sections; do do_voice "$sec"; done ;;
   align)  for sec in $sections; do ensure_voice "$sec" "ch${sec##*section_}"; do_align "$sec"; done ;;
   audio)  for sec in $sections; do do_voice "$sec"; [ "${SKIP_ALIGN:-0}" = 1 ] || do_align "$sec"; done ;;
-  render) for sec in $sections; do do_render "$sec"; done ;;
+  render) sh working-space/tools/ci/assets.sh pull "$ID" >/dev/null 2>&1 || fail "không tải được ảnh evidence từ R2"
+          for sec in $sections; do do_render "$sec"; done ;;
   *) fail "bước lạ: $step" ;;
 esac
 echo "RESULT kind=ok turns=0 cost_usd=0 secs=$(( $(date +%s) - t0 ))"

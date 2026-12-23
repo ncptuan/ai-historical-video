@@ -95,6 +95,10 @@ overlay_tools() {
   git reset -q -- "${keep[@]}"   # bỏ khỏi index: chỉ để trên đĩa, không commit
 }
 overlay_tools
+# Ảnh evidence nằm ở R2, không nằm trong git
+pull_images() { [ "$DRY" = 1 ] || sh working-space/tools/ci/assets.sh pull "$ID" "$PREFIX" >/dev/null 2>&1 || die "không tải được ảnh evidence từ R2"; }
+push_images() { [ "$DRY" = 1 ] || sh working-space/tools/ci/assets.sh push "$ID" "$PREFIX" >/dev/null 2>&1; }
+pull_images
 python3 $A/status.py start "$ST" --stage $STAGE --branch "$BRANCH" && push_status
 
 # Phạm vi chạy: full = cả 10 bước; review = chỉ evidence và kịch bản (không làm lại research, outline), theo owner-review.md.
@@ -164,6 +168,7 @@ git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 # Chỉ thêm đường dẫn đã tồn tại (git add dừng cả lệnh nếu một đường dẫn không có).
 add_paths() { for p in "$@"; do [ -e "$p" ] && git add -- "$p"; done; return 0; }
 save_wip() {
+  push_images || summary "(cảnh báo: không đưa được ảnh evidence lên R2)"
   add_paths "working-space/channel_planning" "working-space/episodes/scenario/$ID" "working-space/episodes/evidences/$ID" "working-space/tools/voice/pronounce.json"
   git diff --cached --quiet || git commit -q -m "${PRTAG}$ID giai đoạn 1: dở dang (run $RUN_ID)"
   git push -q origin "$BRANCH" 2>/dev/null || summary "(cảnh báo: không đẩy được phần dở dang lên $BRANCH)"
@@ -232,6 +237,7 @@ $ORIG_NOTE}" ;; esac
       die "bước $s lỗi (mã $src, loại $kind, $out). Xem log trên R2 $PREFIX/logs/."
     fi
     run_check "$s"
+    push_images || die "không đưa được ảnh evidence lên R2 sau bước $s"
     python3 $A/status.py step-done "$ST" --stage $STAGE --step "$s" && push_status
     summary "- $s: xong ${res:+($res)}"
     # Báo cáo của Claude cho bước này (để chủ kênh đọc ngay trong Summary, khỏi mở log trên R2)
