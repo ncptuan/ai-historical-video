@@ -56,10 +56,10 @@ Các giai đoạn dưới đây viết theo các đề xuất trên.
 
 ## Giai đoạn 4: Công khai và kiểm tra
 
-- [ ] Xem lại lần cuối. **Đã public thì không thu hồi được**: người khác có thể đã clone hoặc fork, gồm cả lịch sử.
-- [ ] Chuyển repo sang public.
-- [ ] Kiểm ruleset "Protect main", bật secret scanning và push protection. **→ repo private gói Free không thực thi ruleset (API trả 403), kiểm lại ngay sau khi public**
-- [ ] Settings > Actions: yêu cầu duyệt workflow cho mọi người đóng góp bên ngoài; token mặc định chỉ đọc; cho phép Actions tạo PR. **→ hiện token mặc định đang là `write`**
+- [x] Xem lại lần cuối. **Đã public thì không thu hồi được**: người khác có thể đã clone hoặc fork, gồm cả lịch sử. **→ chủ kênh đồng ý 2026-12-23**
+- [x] Chuyển repo sang public. **→ đã public, truy cập không đăng nhập trả 200**
+- [x] Kiểm ruleset "Protect main", bật secret scanning và push protection. **→ repo private gói Free không thực thi ruleset (API trả 403), kiểm lại ngay sau khi public** **→ active trên main (chặn xoá, force push, bắt PR; admin được bỏ qua); secret scanning và push protection bật, 0 cảnh báo**
+- [ ] Settings > Actions: yêu cầu duyệt workflow cho mọi người đóng góp bên ngoài; token mặc định chỉ đọc; cho phép Actions tạo PR. **→ hiện token mặc định đang là `write`** **→ đã bật duyệt cho mọi người ngoài; token mặc định vẫn `write`, cần đổi sang read**
 - [ ] Chạy `preflight`, rồi `stage-3-publish` với `dry_run`.
 - [ ] Sau vài lần chạy, xem Billing: compute tính tiền phải bằng $0.
 - [ ] Lưu ý: repo public không hoạt động 60 ngày thì cron tự tắt.
@@ -78,3 +78,5 @@ Mỗi repo cần tự quyết định public hay private và đi qua giai đoạ
 | 2026-12-23 | Chủ kênh push nhánh và đăng nhập `gh`. Xong rà log, PR, artifact |
 | 2026-12-23 | PR #5 đã merge vào `main`. Người có quyền chạy workflow: chỉ `ncptuan` (không có collaborator, deploy key). Chưa chạy `preflight`, `dry_run` |
 | 2026-12-23 | `preflight` (giai đoạn 3, PS-06, gọi thật Vbee và Claude) đạt. `stage-3-publish` dry_run lỗi ở preflight vì lỗi có sẵn (đọc sai đường dẫn status khi chạy thử); sửa trên nhánh `fix/preflight-dryrun`, chờ merge rồi chạy lại |
+| 2026-12-23 | Bản sửa preflight đã vào `main` (7cdb5a5). `stage-3-publish` dry_run đạt; đã đóng PR #6 và xoá nhánh chạy thử. Chờ chủ kênh xác nhận để chuyển public |
+| 2026-12-23 | Chuyển public. Còn: token mặc định read, chạy lại preflight và dry_run, kiểm Billing |
