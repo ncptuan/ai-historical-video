@@ -4,7 +4,7 @@
 #   ## script (hoặc ## write), ## viewer-review, ## honesty-check, ## apply-review  (nhánh kịch bản: sửa tối thiểu rồi chấm lại)
 #   Sau apply-review tự chạy thêm một vòng xác nhận (viewer-review-final, honesty-check-final) rồi CỔNG "sẵn sàng sang giai đoạn 2" (không dùng Claude).
 #   ## chung  (áp cho mọi bước chạy lại);  mục research/outline... bị bỏ qua.
-# TỐN TOKEN gói Pro (Sonnet 5.5, medium).
+# TỐN TOKEN gói Pro (model và effort lấy từ auto-workflow.config.json).
 name: Stage 1 review (evidence và kịch bản)
 
 on:

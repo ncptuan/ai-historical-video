@@ -128,7 +128,7 @@ def real_run(root, episode, step, stage):
         cfg = json.load(f).get("claude", {})
     c = sj["_claude"]
     cmd = ["claude", "-p", build_prompt(episode, step),
-           "--model", cfg.get("model", "claude-sonnet-5-5"), "--effort", cfg.get("effort", "medium"),
+           "--model", cfg["model"], "--effort", cfg["effort"],
            "--max-turns", str(step.get("max_turns", c["default_max_turns"])),
            "--permission-mode", "acceptEdits", "--output-format", "stream-json", "--verbose",
            "--add-dir", *c.get("add_dirs", []), "--allowedTools", *c["allowed_tools"], "--disallowedTools", *c["disallowed_tools"]]

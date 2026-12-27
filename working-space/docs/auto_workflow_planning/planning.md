@@ -180,9 +180,9 @@ Gói Pro: hết quota thì dừng, không cố thử tiếp.
 
 ## Cấu hình agent trên server (model, mức suy nghĩ)
 
-Chủ kênh muốn chạy **Sonnet 5.5, effort medium** (2026-12-19). Server không có "agent cấu hình sẵn" riêng: mỗi bước chạy là một lệnh `claude -p` (Claude Code dạng dòng lệnh), và model/effort đặt bằng cờ của lệnh đó.
+Model và mức suy nghĩ (effort) của agent do **`working-space/channel_planning/auto-workflow.config.json`**, mục `claude.model` và `claude.effort`, quyết định. Tài liệu và workflow không ghi tên model cụ thể; xem file config để biết đang dùng model nào. Khi nâng cấp model, chỉ sửa file config. Server không có "agent cấu hình sẵn" riêng: mỗi bước chạy là một lệnh `claude -p` (Claude Code dạng dòng lệnh), và model/effort đặt bằng cờ của lệnh đó.
 
-- `--model claude-sonnet-5-5` (dùng tên đầy đủ, không dùng bí danh `sonnet` vì bí danh trỏ tới "bản mới nhất" và có thể đổi dưới chân mình).
+- `--model` lấy từ `claude.model` trong config, dùng tên đầy đủ (không dùng bí danh như `sonnet`, vì bí danh trỏ tới "bản mới nhất" và có thể đổi dưới chân mình).
 - `--effort medium` (cờ có trong `claude --help` bản 2.1.126; mức: low, medium, high, xhigh, max).
 - Giới hạn: `--max-turns N` (preflight đã dùng được), `--max-budget-usd` (có trong help; chưa kiểm chứng có áp dụng khi đăng nhập bằng gói Pro).
 - Quyền công cụ: `--allowedTools` / `--disallowedTools` (chỉ cho phép đọc, ghi file, tìm web, git trong nhánh; chặn lệnh phá huỷ).

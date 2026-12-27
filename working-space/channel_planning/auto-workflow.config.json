@@ -5,7 +5,7 @@
     "working-space/channel_planning/phrase_02_planning.md"
   ],
   "claude": {
-    "model": "claude-sonnet-5-5",
+    "model": "claude-sonnet-5-6",
     "effort": "medium"
   },
   "voice": {
