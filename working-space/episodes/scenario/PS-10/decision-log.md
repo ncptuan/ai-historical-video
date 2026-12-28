@@ -125,3 +125,10 @@ Các mục thêm cho tập này mà cách đọc **chưa chắc**, cần nghe th
 | counterfeiting, laches | cao-tơ-phít-ting, lát-chịt | Thuật ngữ pháp lý |
 | bezel | be-zồ | Thuật ngữ đồng hồ |
 | Hamilton, Vortic | Ha-min-tơn, Vo-tích | Tên hãng |
+
+## Bước viewer-review vòng 2 (channel-script-viewer-review), 2026-12-28
+
+| # | Vấn đề | Phương án | Đã chọn | Lý do |
+|---|---|---|---|---|
+| V2-1 | Ch.4 dòng 9 và 17: câu sửa đúng ý nhưng còn gượng | (a) không tính; (b) ghi [Cứng], đề câu thay | b | Cả hai là dòng vừa sửa và nói được người nghe vướng gì; chương vẫn đạt chuẩn |
+| V2-2 | Ch.1 dòng 19 "Cũng đã có khiếu nại" và ch.3 dòng 4 "Vậy vì sao không còn gọi được là Rolex?" hơi cụt | (a) ghi lỗi; (b) không ghi | b | Người nghe vẫn hiểu từ câu liền trước; chỉ là chuyện ưa câu chữ |
