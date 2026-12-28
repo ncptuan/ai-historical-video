@@ -132,3 +132,11 @@ Các mục thêm cho tập này mà cách đọc **chưa chắc**, cần nghe th
 |---|---|---|---|---|
 | V2-1 | Ch.4 dòng 9 và 17: câu sửa đúng ý nhưng còn gượng | (a) không tính; (b) ghi [Cứng], đề câu thay | b | Cả hai là dòng vừa sửa và nói được người nghe vướng gì; chương vẫn đạt chuẩn |
 | V2-2 | Ch.1 dòng 19 "Cũng đã có khiếu nại" và ch.3 dòng 4 "Vậy vì sao không còn gọi được là Rolex?" hơi cụt | (a) ghi lỗi; (b) không ghi | b | Người nghe vẫn hiểu từ câu liền trước; chỉ là chuyện ưa câu chữ |
+
+## Bước kiểm trung thực vòng 2 (channel-script-honesty-check), 2026-12-28
+
+| # | Vấn đề | Phương án | Đã chọn | Lý do |
+|---|---|---|---|---|
+| H2-1 | Ba câu dựa vào ngày nộp đơn (ch.1 21.3; ch.2 4.1, 19.2): không claim nào chép ngày trong câu trích; vòng 1 ghi "chưa truy" | (a) vẫn chưa truy, chờ thêm claim; (b) truy về c53, vì trang nguồn của nó ([2] tr.23) ghi 24.9.2020 | b | Skill cho mở nguồn khi câu trích quá mỏng. Sự kiện khớp ở Doc 68, Doc 94 và phúc thẩm. Đây là chỗ phán đoán: đọc chặt (a) thì chương 1 và 2 ra "chưa". Chủ kênh xem khi duyệt PR |
+| H2-2 | Ch.1 "vì ba lẽ", "vì thế": cách nối của kịch bản, toà không đánh số và dùng "Further" | (a) tính lệch nguồn; (b) ghi chú | b | Không thêm sự kiện, số liệu hay ý ngoài đoạn Doc 94 tr.6 |
+| H2-3 | Ch.1 22.1 nối "Watch One" của toà với "Counterfeit Watch One" của đơn kiện | (a) tính lỗi; (b) chấp nhận, ghi vào gaps.md | b | Giữ như vòng 1; cùng cách đánh số và thứ tự giá |
