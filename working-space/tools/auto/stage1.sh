@@ -100,8 +100,11 @@ pull_images() { [ "$DRY" = 1 ] || sh working-space/tools/ci/assets.sh pull "$ID"
 push_images() { [ "$DRY" = 1 ] || sh working-space/tools/ci/assets.sh push "$ID" "$PREFIX" >/dev/null 2>&1; }
 pull_images
 python3 $A/status.py start "$ST" --stage $STAGE --branch "$BRANCH" && push_status
+# Tạo nhánh trên GitHub NGAY khi main chưa đổi. Nếu đợi tới cuối run mà main đã đổi .github/workflows/ trong lúc chạy,
+# GitHub từ chối đẩy nhánh mới ("without `workflows` permission") và mất kết quả. Nhánh đã có thì không bị.
+git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null 2>&1 || git push -q origin "$BRANCH" || die "không tạo được nhánh $BRANCH trên GitHub"
 
-# Phạm vi chạy: full = cả 10 bước; review = chỉ evidence và kịch bản (không làm lại research, outline), theo owner-review.md.
+# Phạm vi chạy: full = mọi bước trừ bước chỉ dùng ở review; review = chỉ evidence và kịch bản (không làm lại research, outline), theo owner-review.md.
 SCOPE="${SCOPE:-full}"
 case "$SCOPE" in full|review) ;; *) die "SCOPE phải là full hoặc review" ;; esac
 scope_steps=$(python3 $A/steps_for_scope.py "$SCOPE" names) || die "không đọc được danh sách bước"

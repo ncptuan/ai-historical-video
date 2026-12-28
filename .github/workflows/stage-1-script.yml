@@ -21,13 +21,13 @@ on:
         description: "Ép chạy một tập, ví dụ PS-03 (để trống = tự chọn)"
         default: ""
       redo_step:
-        description: "Làm lại bước đã xong, nhiều bước cách nhau bằng dấu phẩy. Các bước: research, research-review, evidence, evidence-review, outline, outline-review, write, viewer-review, honesty-check, apply-review. Để trống = không làm lại"
+        description: "Làm lại bước đã xong, nhiều bước cách nhau bằng dấu phẩy. Các bước: research, research-review, evidence, evidence-review, outline, outline-review, write, viewer-review, honesty-check, apply-review, pronounce, viewer-review-final, honesty-check-final. Để trống = không làm lại"
         default: ""
       mark_done:
-        description: "Đánh dấu bước ĐÃ XONG mà không chạy lại, dùng khi kết quả đã nằm trên nhánh. Các bước: research, research-review, evidence, evidence-review, outline, outline-review, write, viewer-review, honesty-check, apply-review"
+        description: "Đánh dấu bước ĐÃ XONG mà không chạy lại, dùng khi kết quả đã nằm trên nhánh. Các bước: research, research-review, evidence, evidence-review, outline, outline-review, write, viewer-review, honesty-check, apply-review, pronounce, viewer-review-final, honesty-check-final"
         default: ""
       stop_after:
-        description: "Dừng sau bước này rồi mở PR một phần; để trống = chạy đủ. Các bước theo thứ tự: research, research-review, evidence, evidence-review, outline, outline-review, write, viewer-review, honesty-check, apply-review"
+        description: "Dừng sau bước này rồi mở PR một phần; để trống = chạy đủ. Các bước theo thứ tự: research, research-review, evidence, evidence-review, outline, outline-review, write, viewer-review, honesty-check, apply-review, pronounce, viewer-review-final, honesty-check-final"
         default: ""
       owner_note:
         description: "Chỉ dẫn của chủ kênh cho các bước chạy lần này (ví dụ: đổi sợi dây xuyên tập thành ..., tìm ảnh đồng hồ cho chương 2). Ưu tiên hơn khuyến nghị của Claude"
@@ -46,7 +46,7 @@ jobs:
     # Theo lịch thì chỉ chạy khi chủ kênh đã bật công tắc AUTO_CRON=1; chạy tay luôn được.
     if: ${{ github.event_name != 'schedule' || vars.AUTO_CRON == '1' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
         with:

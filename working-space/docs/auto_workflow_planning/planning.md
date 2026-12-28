@@ -531,3 +531,15 @@ Chủ kênh chọn: chạy rạng sáng thứ 2 (02:00 giờ Việt Nam = `0 19 
   2. Dịch vụ cron bên ngoài gọi `workflow_dispatch`. Đúng giờ hơn, nhưng phải cấp token GitHub cho dịch vụ đó, và phải sửa workflow: `dry_run` mặc định là `true`, `CRON_RUN` và công tắc `AUTO_CRON` chỉ áp dụng cho sự kiện `schedule`.
 - Khuyến nghị: cách 1. Kịch bản chỉ cần có trước lúc duyệt, lệch vài giờ không hại gì.
 - Đã làm (2026-12-28): chủ kênh chọn cách 1, lịch đổi thành `17 17 * * 0` (00:17 thứ 2 giờ Việt Nam). Có hiệu lực sau khi vào `main` trên GitHub.
+
+## 2026-12-28: run PS-10 dừng, điểm review không lên 8
+
+**Vì sao run đỏ?** `git push` bị từ chối: main đổi file workflow (commit 721ed4a) khi run đang chạy, GitHub không cho token của Actions tạo nhánh mang bản workflow cũ. Sửa: `stage1.sh` tạo nhánh trên GitHub ngay đầu run.
+
+**Vì sao điểm không tới 8?** Chạy full chỉ có một vòng `viewer-review` và `honesty-check`, đều trước `apply-review`, nên cổng đọc điểm của kịch bản chưa sửa. Sửa:
+- `viewer-review-final` và `honesty-check-final` chạy cả ở chế độ full.
+- Skill viewer-review (tham khảo `narron-listener-review`, `recheck-listener-review` của repo podcast): vòng đầu soát từng câu và liệt kê đủ lỗi; Tổng tính theo bảng đếm lỗi; vòng sau chỉ chấm lỗi đã nêu và dòng đã sửa, trần 8.
+- Không lấy phần agent nghe lại thứ hai và `draft.py` của repo kia (tốn thêm token).
+
+Chưa chạy thử với Claude thật và chưa thử bước tạo nhánh sớm trên GitHub.
+

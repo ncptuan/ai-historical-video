@@ -71,16 +71,14 @@
       {
         "name": "viewer-review-final",
         "skill": "channel-script-viewer-review",
-        "review_only": true,
         "review_track": "script",
-        "extra": "VÒNG XÁC NHẬN SAU KHI ÁP REVIEW (chế độ review): kịch bản vừa được sửa bởi bước apply-review. Chấm/kiểm lại BẢN HIỆN TẠI thành một vòng mới (thêm một dòng vào bảng lịch sử, giữ nguyên các dòng cũ). KHÔNG sửa script.vi.txt ở bước này. Verdict phải phản ánh đúng bản hiện tại; hệ thống dựa vào dòng cuối của bảng để quyết định có sang giai đoạn 2 hay không."
+        "extra": "VÒNG XÁC NHẬN SAU KHI ÁP REVIEW: kịch bản vừa được sửa bởi bước apply-review. Chấm/kiểm lại BẢN HIỆN TẠI thành một vòng mới (thêm một dòng vào bảng lịch sử, giữ nguyên các dòng cũ). KHÔNG sửa script.vi.txt ở bước này. Verdict phải phản ánh đúng bản hiện tại; hệ thống dựa vào dòng cuối của bảng để quyết định có sang giai đoạn 2 hay không."
       },
       {
         "name": "honesty-check-final",
         "skill": "channel-script-honesty-check",
-        "review_only": true,
         "review_track": "script",
-        "extra": "VÒNG XÁC NHẬN SAU KHI ÁP REVIEW (chế độ review): kịch bản vừa được sửa bởi bước apply-review. Chấm/kiểm lại BẢN HIỆN TẠI thành một vòng mới (thêm một dòng vào bảng lịch sử, giữ nguyên các dòng cũ). KHÔNG sửa script.vi.txt ở bước này. Verdict phải phản ánh đúng bản hiện tại; hệ thống dựa vào dòng cuối của bảng để quyết định có sang giai đoạn 2 hay không."
+        "extra": "VÒNG XÁC NHẬN SAU KHI ÁP REVIEW: kịch bản vừa được sửa bởi bước apply-review. Chấm/kiểm lại BẢN HIỆN TẠI thành một vòng mới (thêm một dòng vào bảng lịch sử, giữ nguyên các dòng cũ). KHÔNG sửa script.vi.txt ở bước này. Verdict phải phản ánh đúng bản hiện tại; hệ thống dựa vào dòng cuối của bảng để quyết định có sang giai đoạn 2 hay không."
       }
     ]
   },

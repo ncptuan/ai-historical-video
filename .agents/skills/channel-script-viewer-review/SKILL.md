@@ -17,14 +17,13 @@ Two files you do read, because they change what counts as a fault: the previous 
 
 ## Second and later rounds
 
-When an earlier `evaluation/review.md` of the chapter exists, the file you write is a ledger, not a fresh sample. Before judging, sort each old fault by comparing its quoted line with the script now: **đã sửa** (line gone or replaced as proposed), **còn nguyên**, or **sửa xong lại hỏng** (the replacement itself broke something). Then:
+When an earlier `evaluation/review.md` of the chapter exists, this round is a recheck, not a fresh review. It answers two questions: is each listed fault closed, and did the edits break anything? Lines nobody edited were already judged. This is what lets the score settle.
 
-- Keep "còn nguyên" and "sửa xong lại hỏng" faults on the list, with the new quote.
-- Add a new **[Hỏng hiểu]** fault only if it is a real break the old review missed or a line the last fix introduced. Say which.
-- Do not re-raise a **[Cứng]** fault whose proposed replacement was applied as written. Do not ask for the reverse of an earlier fix (expanding a line you asked to compress); if the applied fix is still wrong, say it is "sửa xong lại hỏng" and why.
-- Do not add new **[Cứng]** faults on lines nobody touched, unless they stop the viewer from keeping up.
+1. **Listed faults.** Compare each with the script now: **đã sửa** (a listener no longer hits that complaint, whether or not the proposed wording was used), **còn nguyên**, or **sửa xong lại hỏng** (the replacement broke something). Also close, as "bỏ (trung thực)" or "chuyển nguyên liệu", a fault that cannot be fixed without breaking a spoken label `script-check.md` requires, or without material the script does not have.
+2. **Edited lines.** For each line that changed, check what the new words make true (who, where, when, how many) against every other line about the same person, thing or time, and that no pronoun or question lost what it pointed at. A new fault counts only when an edited line is part of it and you can say what the listener wrongly thinks or cannot tell. Give it a replacement.
+3. **Unedited lines** get no new fault, of either kind. If you happen to hear a real break there, put it in one line under "Ngoài phạm vi"; it does not change the score or the counts.
 
-The score may rise only because faults closed; it may not fall only because you looked harder.
+Do not re-raise a fault whose proposed replacement was applied as written, and do not ask for the reverse of an earlier fix.
 
 ## Hedges that must stay
 
@@ -33,6 +32,10 @@ A sentence that says whose figure it is, or that the narrator does not know, is 
 ## How to hear it
 
 Read once, in order, as a listener who cannot go back.
+
+The script is fixed once from this review and then rechecked, so a fault this round misses can never be scored later, and a replacement that breaks another line costs the chapter its pass. After the one hearing, on a first review, go through **every line** again and ask: Is each person, thing and event already introduced? Does every pronoun point at exactly one thing? Can it be true together with every other line (times, counts, places, who holds what)? Would a storyteller say it aloud? Does it have a job? Write down every hit, also the small ones and those in the best passage.
+
+**Keep only real faults.** A hit is a fault only if you can finish one of these: "the listener wrongly thinks ___", "the listener cannot tell ___", or "nobody would say this, because ___". "Could be shorter" or "another word is nicer" is a preference and is not listed. Lines that share one cause are one fault, listing every line it touches. A break of understanding is **[Hỏng hiểu]** only when the story, a reason, time, place or object cannot be followed or cannot be true, or the lesson leaves a false idea; a single line that trips while the story stands is **[Cứng]**.
 
 - **Hook.** Does the first 15 seconds say who, what is at stake, and why keep listening? Quote the line that carries it, or say there is none.
 - **Follow.** After one hearing, could the viewer retell: who the company or person is, what went wrong, what changed, how it ended? Name each place where a name, a date, a figure or a "he/she/it/they" cannot be placed from what was already said. Quote it.
@@ -57,7 +60,7 @@ Do not judge picture quality, licence or whether the picture is the right object
 
 ## The file
 
-Open with the title, then the history table (below), then a three-line summary of the story as you heard it, so the owner can see whether it matches what they meant. Then scores 0–10: overall, hook, clarity, pace, lesson and debate, voice, each by the scale below. Then the list of faults a writer can fix in the script, most damaging first. Each: the quoted line, what breaks, and the replacement in the narrator's voice (the turn, not a second script). Mark which faults break understanding (**[Hỏng hiểu]**) and which only stiffen a line (**[Cứng]**). From the second round, mark each fault's state (mới, còn nguyên, sửa xong lại hỏng) and list the closed ones in one line. Then the section "Cần nguyên liệu" (below), then "Cần ảnh / minh hoạ" (below), with one more score, **phần nhìn** (0–10), kept out of the overall. Close with what is working, only where a later cut might remove it, and why.
+Open with the title, then the history table (below), then a three-line summary of the story as you heard it, so the owner can see whether it matches what they meant. Then scores 0–10: overall (from the fault-count table below), hook, clarity, pace, lesson and debate, voice. Then the list of faults a writer can fix in the script, most damaging first. The list is complete: everything that stands between this script and the bar. Each: the quoted line, what breaks, and the replacement in the narrator's voice (the turn, not a second script). Before writing the file, read the whole chapter once with all replacements in place and repair any replacement that contradicts another line, loses a referent, drops a required hedge or adds a fact the script did not have. Mark which faults break understanding (**[Hỏng hiểu]**) and which only stiffen a line (**[Cứng]**). From the second round, mark each fault's state (mới, còn nguyên, sửa xong lại hỏng) and list the closed ones in one line. Then the section "Cần nguyên liệu" (below), then "Cần ảnh / minh hoạ" (below), with one more score, **phần nhìn** (0–10), kept out of the overall. Close with what is working, only where a later cut might remove it, and why.
 
 ### Bảng lịch sử các vòng
 
@@ -73,14 +76,21 @@ The skill runs on the same chapter many times, so the owner must see every round
 
 ### Scale
 
-Score each line by what the script does, not by how hard you looked:
+**The overall (`Tổng`) comes from the count of faults still open, never from judgment or an average:**
 
-- **5:** a listener cannot retell the story, or the line has several [Hỏng hiểu] faults.
-- **7:** retellable, with one or two places where a name or figure is not placed; the line is readable but stiff in spots.
-- **8:** no [Hỏng hiểu] fault left in that line; stiffness only in a few sentences.
-- **9–10:** a listener would repeat it to a friend; reserve for scripts that need no fix.
+| Faults open | Tổng |
+|---|---|
+| 3 or more [Hỏng hiểu] | 5 |
+| 2 [Hỏng hiểu] | 6 |
+| 1 [Hỏng hiểu] | 6.5 |
+| 0 [Hỏng hiểu], 9 or more [Cứng] | 7 |
+| 0 [Hỏng hiểu], 4–8 [Cứng] | 7.5 |
+| 0 [Hỏng hiểu], 1–3 [Cứng] | 8 |
+| no open fault | 9 first review; 8 on a recheck |
 
-The overall is a judgment anchored to these: **8 or more when no [Hỏng hiểu] fault remains and hook and lesson are 7 or more.** Write the overall's reason as the count of [Hỏng hiểu] faults left, and name which fixes move it. If only [Cứng] faults remain, say the script has reached the bar and further review rounds will not raise the score.
+A recheck stops at 8 (it did not judge the unedited lines again), and up to 3 open [Cứng] still reach 8. Never drop, merge or add a fault to reach a row. The bar is `Tổng` 8 or more with no [Hỏng hiểu] open; say so once it is reached, and that further rounds will not raise the score.
+
+The other scores are judgments: 5 the line fails the listener, 7 readable with a few weak places, 8 good, 9–10 worth repeating to a friend. They do not move `Tổng`. A hook or lesson under 7 must show up as a listed fault (when wording can fix it) or under "Cần nguyên liệu". On a recheck, move a score only when a fault tied to it changed, and say which.
 
 ### Cần nguyên liệu
 
