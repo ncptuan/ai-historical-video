@@ -1,13 +1,13 @@
 # Giai đoạn 1: chọn tập, chạy các bước kịch bản, mở PR. Chạy tay: Actions > stage-1-script > Run workflow.
 # dry_run=true: bảng giả (PS-99), file giả, không gọi Claude, không tốn token.
 # dry_run=false: gọi Claude thật (model và effort lấy từ auto-workflow.config.json), TỐN TOKEN gói Pro. Dùng stop_after để thử từng bước.
-# LỊCH: rạng sáng thứ 2 (02:00 giờ Việt Nam = 19:00 UTC chủ nhật), CHỈ chạy khi biến repo AUTO_CRON = 1 (Settings > Secrets and variables > Actions > Variables).
+# LỊCH: rạng sáng thứ 2 (00:17 giờ Việt Nam = 17:17 UTC chủ nhật; phút lẻ vì GitHub hay trễ ở đầu giờ), CHỈ chạy khi biến repo AUTO_CRON = 1 (Settings > Secrets and variables > Actions > Variables).
 # Lượt theo lịch chọn tập ⬜ kế tiếp trong bảng planning, chạy thật (tốn token gói Pro); còn tập chưa xong thì bỏ qua êm.
 name: stage-1-script
 
 on:
   schedule:
-    - cron: "0 19 * * 0"
+    - cron: "17 17 * * 0"
   workflow_dispatch:
     inputs:
       dry_run:

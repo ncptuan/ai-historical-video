@@ -520,3 +520,14 @@ Chủ kênh chọn: chạy rạng sáng thứ 2 (02:00 giờ Việt Nam = `0 19 
 
 **Cách bật và thử PS-10:** push `main`; Settings > Secrets and variables > Actions > Variables > New repository variable: `AUTO_CRON` = `1`. Lượt tự chạy kế tiếp: 02:00 thứ 2 28/12/2026. Muốn thử ngay không chờ: chạy tay stage-1-script với `dry_run` tắt và bỏ trống `episode_id` (cùng đường chọn tập và cổng như cron). Tắt cron: xoá biến hoặc đặt khác `1`.
 **Chưa thử:** lần chạy theo lịch thật trên GitHub.
+
+## Hỏi đáp: vì sao lượt cron đầu tiên chạy trễ (2026-12-28)
+
+- Lịch `0 19 * * 0` = 02:00 thứ 2 giờ Việt Nam: đúng.
+- Lượt `stage-1-script` #29 được GitHub tạo lúc 22:42:52 UTC chủ nhật 27/12 = 05:42 thứ 2 giờ Việt Nam, trễ 3 giờ 43 phút. Lượt đã bắt đầu ngay khi được tạo (`startedAt` = `createdAt`), nên chỗ trễ nằm ở bộ lập lịch của GitHub, trước khi có lượt chạy.
+- GitHub ghi trong tài liệu: sự kiện `schedule` có thể bị trễ khi tải cao, nhất là đầu mỗi giờ, và khi quá tải có thể bị bỏ luôn. Nguyên nhân cụ thể của riêng lượt này không xem được. Ước tính "vài phút / vài chục phút" ghi trước đây là quá lạc quan.
+- Cách giảm (chưa làm):
+  1. Đổi sang phút lẻ và đặt sớm hơn, ví dụ `17 17 * * 0` (00:17 thứ 2 giờ Việt Nam). Đơn giản, nhưng không đảm bảo đúng giờ.
+  2. Dịch vụ cron bên ngoài gọi `workflow_dispatch`. Đúng giờ hơn, nhưng phải cấp token GitHub cho dịch vụ đó, và phải sửa workflow: `dry_run` mặc định là `true`, `CRON_RUN` và công tắc `AUTO_CRON` chỉ áp dụng cho sự kiện `schedule`.
+- Khuyến nghị: cách 1. Kịch bản chỉ cần có trước lúc duyệt, lệch vài giờ không hại gì.
+- Đã làm (2026-12-28): chủ kênh chọn cách 1, lịch đổi thành `17 17 * * 0` (00:17 thứ 2 giờ Việt Nam). Có hiệu lực sau khi vào `main` trên GitHub.
