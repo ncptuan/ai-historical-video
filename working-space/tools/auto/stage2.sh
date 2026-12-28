@@ -89,6 +89,8 @@ overlay_tools
 # Ảnh evidence nằm ở R2, không nằm trong git
 [ "$DRY" = 1 ] || sh working-space/tools/ci/assets.sh pull "$ID" "$PREFIX" >/dev/null 2>&1 || die "không tải được ảnh evidence từ R2"
 [ "$PHASE" = prep ] || { python3 $A/status.py start "$ST" --stage $STAGE --branch "$BRANCH" && push_status; }
+. $A/git_save.sh
+[ "$PHASE" = prep ] || ensure_remote_branch
 
 steps=$(python3 -c 'import json;print(" ".join(s["name"] for s in json.load(open("'$A'/stages.json"))["2"]["steps"]))')
 if [ -n "${STOP_AFTER:-}" ]; then case " $steps " in *" $STOP_AFTER "*) ;; *) die "stop_after: không có bước '$STOP_AFTER'. Các bước: $steps" ;; esac; fi
@@ -150,8 +152,6 @@ elif [ "$PHASE" = join ]; then
       fi
     done
   done
-  python3 $A/status.py step-done "$ST" --stage $STAGE --step render-prep
-  push_status
   [ "${STOP_AFTER:-}" = render-prep ] && PARTIAL_JOIN=1
 elif [ "$PHASE" = finish ]; then
   for n in $(chapters_on_disk); do r2has "$PREFIX/video/ch$n/video.mp4" || die "chương $n chưa có video trên R2 (job render lỗi?)"; done
@@ -163,10 +163,11 @@ git config user.name  "github-actions[bot]"
 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 add_paths() { for p in "$@"; do [ -e "$p" ] && git add -- "$p"; done; return 0; }
 # Chỉ văn bản vào git (kế hoạch, words.json, doodles.py...). mp3/mp4/video-parts bị .gitignore chặn; media nằm trên R2.
+WIP_PATHS=("working-space/channel_planning" "working-space/episodes/scenario/$ID" "working-space/episodes/evidences/$ID")
 save_wip() {
-  add_paths "working-space/channel_planning" "working-space/episodes/scenario/$ID" "working-space/episodes/evidences/$ID"
+  add_paths "${WIP_PATHS[@]}"
   git diff --cached --quiet || git commit -q -m "${PRTAG}$ID giai đoạn 2: dở dang (run $RUN_ID)"
-  git push -q origin "$BRANCH" 2>/dev/null || summary "(cảnh báo: không đẩy được phần dở dang lên $BRANCH)"
+  push_or_backup "${WIP_PATHS[@]}"
 }
 
 # Runner mới thì voice-parts/*.mp3 không còn trên đĩa (không nằm trong git): lấy lại từ R2 trước mọi bước cần giọng.
@@ -227,7 +228,6 @@ $ORIG_NOTE}" ;; esac
       push_status; upload_log; save_wip
       die "bước $s lỗi (mã $src, loại $kind, $out): $(tail -n 4 "$OUT" | tr '\n' ' ')"
     fi
-    [ "$PHASE" = prep ] || { python3 $A/status.py step-done "$ST" --stage $STAGE --step "$s" && push_status; }
     summary "- $s${SUF:+ chương $SECTION}: xong ${res:+($res)}"
     if [ "$DRY" != 1 ]; then
       rd="working-space/episodes/scenario/$ID/auto-reports-stage2"; mkdir -p "$rd"
@@ -235,6 +235,10 @@ $ORIG_NOTE}" ;; esac
       { echo "<details><summary>Báo cáo: $s${SUF:+ chương $SECTION}</summary>"; echo; echo '```'; grep -v '^RESULT \|^PERMISSION_DENIALS \|^TOOL_ERROR ' "$OUT" | head -c 6000; echo '```'; echo "</details>"; } >> "${GITHUB_STEP_SUMMARY:-/dev/null}"
     fi
     den=$(grep '^PERMISSION_DENIALS ' "$OUT" | tail -1); [ -n "$den" ] && summary "  - **Bị từ chối quyền:** ${den#PERMISSION_DENIALS }"
+    if [ "$PHASE" != prep ]; then   # job song song không đụng git hay status.json
+      save_wip || die "bước $s: không lưu được lên $BRANCH"
+      python3 $A/status.py step-done "$ST" --stage $STAGE --step "$s" && push_status
+    fi
   fi
   if [ -n "${STOP_AFTER:-}" ] && [ "$s" = "$STOP_AFTER" ]; then PARTIAL=1; summary "- dừng sau bước $s theo yêu cầu (STOP_AFTER)"; break; fi
 done
@@ -265,9 +269,14 @@ if [ "$REVIEW_ACTIVE" = 1 ] && [ "$PARTIAL" != 1 ] && [ "$PHASE" != finish ] && 
   summary "- owner-review.md đã áp dụng, cất ở owner-reviews/review-video-$RUN_ID.md"
 fi
 
+if [ "$PHASE" = join ]; then   # chỉ đánh dấu render-prep xong khi phần gộp đã lên nhánh
+  save_wip || die "không lưu được phần gộp lên $BRANCH"
+  python3 $A/status.py step-done "$ST" --stage $STAGE --step render-prep && push_status
+fi
+
 # Pha claude xong mà không dừng giữa chừng: chỉ lưu văn bản lên nhánh, các job render song song sẽ lấy từ đó; PR do pha finish mở.
 if { [ "$PHASE" = claude ] || [ "$PHASE" = join ]; } && [ "$PARTIAL" != 1 ]; then
-  save_wip; summary "- đã lưu lên nhánh \`$BRANCH\` (pha $PHASE), chờ job kế tiếp"; exit 0
+  save_wip || die "không lưu được lên $BRANCH"; summary "- đã lưu lên nhánh \`$BRANCH\` (pha $PHASE), chờ job kế tiếp"; exit 0
 fi
 
 # Gom giọng và video để chủ kênh nghe/xem ngay (workflow tải lên Artifacts, giữ 7 ngày). Bản gốc nằm ở R2.
@@ -283,14 +292,13 @@ fi
 # ---- 5. Status trong bảng, commit, đẩy nhánh, mở PR
 [ "$PARTIAL" = 1 ] || python3 $A/set_status.py "$PLAN" "$ID" "$DONE_STATUS" || die "không đổi được cột Status của $ID trong $PLAN"
 add_paths "$PLAN" "working-space/channel_planning" "working-space/episodes/scenario/$ID" "working-space/episodes/evidences/$ID"
-if git diff --cached --quiet; then
-  if [ "$PARTIAL" = 1 ]; then summary "**Không có gì mới để commit.**"; exit 0; fi
-  # Pha finish: văn bản đã được pha claude commit từ trước (ví dụ chạy lại theo review, cột Status đã đúng) nên không còn gì để commit; vẫn mở/cập nhật PR.
-  [ "$PHASE" = finish ] || die "không có thay đổi nào để commit"
-else
+if ! git diff --cached --quiet; then
   git commit -q -m "${PRTAG}$ID giai đoạn 2: video (run $RUN_ID)" || die "commit lỗi"
+elif ! has_branch_commits; then
+  if [ "$PARTIAL" = 1 ]; then summary "**Không có gì mới để commit.**"; exit 0; fi
+  [ "$PHASE" = finish ] || die "không có thay đổi nào để commit"
 fi
-git push -q origin "$BRANCH" || die "không đẩy được nhánh $BRANCH"
+push_or_backup "${WIP_PATHS[@]}" || die "không đẩy được nhánh $BRANCH"
 
 body="Giai đoạn 2 (video) của **$ID — $TITLE**.
 

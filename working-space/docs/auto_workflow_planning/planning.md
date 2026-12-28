@@ -543,3 +543,15 @@ Chủ kênh chọn: chạy rạng sáng thứ 2 (02:00 giờ Việt Nam = `0 19 
 
 Chưa chạy thử với Claude thật và chưa thử bước tạo nhánh sớm trên GitHub.
 
+
+## 2026-12-28: run lỗi thì kết quả đã chạy phải còn lại
+
+**Vì sao PS-10 mất file?** `stage1.sh` chỉ đẩy nhánh khi một bước lỗi hoặc ở cuối run, trong khi `status.json` ghi bước đã xong ngay. Push cuối hỏng là mất hết.
+
+Cách mới, dùng chung cho giai đoạn 1, 2, 3 (`working-space/tools/auto/git_save.sh`):
+- Tạo nhánh trên GitHub ngay đầu run.
+- Commit và push sau mỗi bước; push được mới đánh dấu bước xong. Job bị huỷ hay hết giờ chỉ mất bước đang chạy.
+- Push hỏng thì dừng, gói file chữ lên R2 `<ID>/logs/wip-stage<N>-<run>.tgz`.
+- Nhánh không còn mà status ghi đã có bước xong thì dừng, không chạy tiếp.
+
+Đã giả lập trên máy (remote git giả, R2 giả, `DRY_RUN=1`): push bị từ chối giữa chừng rồi chạy lại, và chạy trọn giai đoạn 2, 3. Chưa chạy trên GitHub. Pha song song của giai đoạn 2 chưa được giả lập.

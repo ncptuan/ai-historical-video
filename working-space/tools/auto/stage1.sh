@@ -100,9 +100,8 @@ pull_images() { [ "$DRY" = 1 ] || sh working-space/tools/ci/assets.sh pull "$ID"
 push_images() { [ "$DRY" = 1 ] || sh working-space/tools/ci/assets.sh push "$ID" "$PREFIX" >/dev/null 2>&1; }
 pull_images
 python3 $A/status.py start "$ST" --stage $STAGE --branch "$BRANCH" && push_status
-# Tạo nhánh trên GitHub NGAY khi main chưa đổi. Nếu đợi tới cuối run mà main đã đổi .github/workflows/ trong lúc chạy,
-# GitHub từ chối đẩy nhánh mới ("without `workflows` permission") và mất kết quả. Nhánh đã có thì không bị.
-git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null 2>&1 || git push -q origin "$BRANCH" || die "không tạo được nhánh $BRANCH trên GitHub"
+. $A/git_save.sh
+ensure_remote_branch
 
 # Phạm vi chạy: full = mọi bước trừ bước chỉ dùng ở review; review = chỉ evidence và kịch bản (không làm lại research, outline), theo owner-review.md.
 SCOPE="${SCOPE:-full}"
@@ -170,11 +169,12 @@ git config user.name  "github-actions[bot]"
 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 # Chỉ thêm đường dẫn đã tồn tại (git add dừng cả lệnh nếu một đường dẫn không có).
 add_paths() { for p in "$@"; do [ -e "$p" ] && git add -- "$p"; done; return 0; }
+WIP_PATHS=("working-space/channel_planning" "working-space/episodes/scenario/$ID" "working-space/episodes/evidences/$ID" "working-space/tools/voice/pronounce.json")
 save_wip() {
   push_images || summary "(cảnh báo: không đưa được ảnh evidence lên R2)"
-  add_paths "working-space/channel_planning" "working-space/episodes/scenario/$ID" "working-space/episodes/evidences/$ID" "working-space/tools/voice/pronounce.json"
+  add_paths "${WIP_PATHS[@]}"
   git diff --cached --quiet || git commit -q -m "${PRTAG}$ID giai đoạn 1: dở dang (run $RUN_ID)"
-  git push -q origin "$BRANCH" 2>/dev/null || summary "(cảnh báo: không đẩy được phần dở dang lên $BRANCH)"
+  push_or_backup "${WIP_PATHS[@]}"
 }
 
 # ---- 4. Các bước AI, bỏ qua bước đã xong
@@ -241,7 +241,6 @@ $ORIG_NOTE}" ;; esac
     fi
     run_check "$s"
     push_images || die "không đưa được ảnh evidence lên R2 sau bước $s"
-    python3 $A/status.py step-done "$ST" --stage $STAGE --step "$s" && push_status
     summary "- $s: xong ${res:+($res)}"
     # Báo cáo của Claude cho bước này (để chủ kênh đọc ngay trong Summary, khỏi mở log trên R2)
     if [ "$DRY" != 1 ] && [ -n "${GITHUB_STEP_SUMMARY:-}" ]; then
@@ -255,6 +254,9 @@ $ORIG_NOTE}" ;; esac
     errs=$(grep '^TOOL_ERROR ' "$OUT" | head -8)
     if [ -n "$errs" ]; then { echo "<details><summary>Lệnh của Claude bị lỗi ($s)</summary>"; echo; echo '```'; echo "${errs//TOOL_ERROR /}"; echo '```'; echo "</details>"; } | tee -a "${GITHUB_STEP_SUMMARY:-/dev/null}" >/dev/null; fi
     den=$(grep '^PERMISSION_DENIALS ' "$OUT" | tail -1); [ -n "$den" ] && summary "  - **Bị từ chối quyền:** ${den#PERMISSION_DENIALS }"
+    # Lưu lên nhánh trước, lưu được mới đánh dấu xong (job bị huỷ hay hết giờ thì chỉ mất bước đang chạy)
+    save_wip || die "bước $s: không lưu được lên $BRANCH, dừng để khỏi tốn thêm token"
+    python3 $A/status.py step-done "$ST" --stage $STAGE --step "$s" && push_status
   fi
   if [ -n "${STOP_AFTER:-}" ] && [ "$s" = "$STOP_AFTER" ]; then PARTIAL=1; summary "- dừng sau bước $s theo yêu cầu (STOP_AFTER)"; break; fi
 done
@@ -291,12 +293,13 @@ fi
 # ---- 5. Cập nhật cột Status trong bảng, commit, đẩy nhánh, mở PR
 [ "$PARTIAL" = 1 ] || python3 $A/set_status.py "$PLAN" "$ID" "$DONE_STATUS" || die "không đổi được cột Status của $ID trong $PLAN"
 add_paths "$PLAN" "working-space/channel_planning" "working-space/episodes/scenario/$ID" "working-space/episodes/evidences/$ID" "working-space/tools/voice/pronounce.json"
-if git diff --cached --quiet; then
+if ! git diff --cached --quiet; then
+  git commit -q -m "${PRTAG}$ID giai đoạn 1: kịch bản (run $RUN_ID)" || die "commit lỗi"
+elif ! has_branch_commits; then
   if [ "$PARTIAL" = 1 ]; then summary "**Không có gì mới để commit** (các bước đã xong từ trước). Muốn làm lại một bước thì điền redo_step."; exit 0; fi
   die "không có thay đổi nào để commit"
 fi
-git commit -q -m "${PRTAG}$ID giai đoạn 1: kịch bản (run $RUN_ID)" || die "commit lỗi"
-git push -q origin "$BRANCH" || die "không đẩy được nhánh $BRANCH"
+push_or_backup "${WIP_PATHS[@]}" || die "không đẩy được nhánh $BRANCH"
 
 body="Giai đoạn 1 (kịch bản) của **$ID — $TITLE**.
 

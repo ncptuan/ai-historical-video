@@ -83,6 +83,8 @@ if [ "$DRY" != 1 ]; then
   sh working-space/tools/ci/assets.sh module-pull >/dev/null 2>&1 || die "không tải được intro/outtro từ R2"
 fi
 python3 $A/status.py start "$ST" --stage $STAGE --branch "$BRANCH" && push_status
+. $A/git_save.sh
+ensure_remote_branch
 
 steps=$(python3 -c 'import json;print(" ".join(s["name"] for s in json.load(open("'$A'/stages.json"))["3"]["steps"]))')
 if [ -n "${STOP_AFTER:-}" ]; then case " pack side-scenes taglines " in *" $STOP_AFTER "*) ;; *) die "stop_after chỉ nhận pack, side-scenes hoặc taglines (hai bước dựng short, long luôn chạy cùng nhau). Nhận: '$STOP_AFTER'" ;; esac; fi
@@ -147,10 +149,11 @@ git config user.name  "github-actions[bot]"
 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 add_paths() { for p in "$@"; do [ -e "$p" ] && git add -- "$p"; done; return 0; }
 # Chỉ văn bản và thumbnail (jpg) vào git; mp4 bị .gitignore chặn, nằm ở R2.
+WIP_PATHS=("working-space/channel_planning" "working-space/episodes/scenario/$ID" "working-space/publish/media/$ID")
 save_wip() {
-  add_paths "working-space/channel_planning" "working-space/episodes/scenario/$ID" "working-space/publish/media/$ID"
+  add_paths "${WIP_PATHS[@]}"
   git diff --cached --quiet || git commit -q -m "${PRTAG}$ID giai đoạn 3: dở dang (run $RUN_ID)"
-  git push -q origin "$BRANCH" 2>/dev/null || summary "(cảnh báo: không đẩy được phần dở dang lên $BRANCH)"
+  push_or_backup "${WIP_PATHS[@]}"
 }
 
 # ---- 4. Các bước
@@ -191,7 +194,6 @@ $ORIG_NOTE}" ;; esac
       push_status; upload_log; save_wip
       die "bước $s lỗi (mã $src, loại $kind, $out): $(tail -n 4 "$OUT" | tr '\n' ' ')"
     fi
-    python3 $A/status.py step-done "$ST" --stage $STAGE --step "$s" && push_status
     summary "- $s: xong ${res:+($res)}"
     if [ "$DRY" != 1 ]; then
       rd="working-space/episodes/scenario/$ID/auto-reports-stage3"; mkdir -p "$rd"
@@ -199,6 +201,8 @@ $ORIG_NOTE}" ;; esac
       { echo "<details><summary>Báo cáo: $s</summary>"; echo; echo '```'; grep -v '^RESULT \|^PERMISSION_DENIALS \|^TOOL_ERROR ' "$OUT" | head -c 6000; echo '```'; echo "</details>"; } >> "${GITHUB_STEP_SUMMARY:-/dev/null}"
     fi
     den=$(grep '^PERMISSION_DENIALS ' "$OUT" | tail -1); [ -n "$den" ] && summary "  - **Bị từ chối quyền:** ${den#PERMISSION_DENIALS }"
+    save_wip || die "bước $s: không lưu được lên $BRANCH"
+    python3 $A/status.py step-done "$ST" --stage $STAGE --step "$s" && push_status
   fi
   if [ -n "${STOP_AFTER:-}" ] && [ "$s" = "$STOP_AFTER" ]; then PARTIAL=1; summary "- dừng sau bước $s theo yêu cầu (STOP_AFTER)"; break; fi
 done
@@ -212,7 +216,7 @@ fi
 
 # Pha claude xong: lưu văn bản và thumbnail lên nhánh, các job short/long song song lấy từ đó; PR do pha finish mở.
 if [ "$PHASE" = claude ] && [ "$PARTIAL" != 1 ]; then
-  save_wip; summary "- đã lưu gói đăng lên nhánh \`$BRANCH\`, chờ các job ghép short và dựng video dài"; exit 0
+  save_wip || die "không lưu được lên $BRANCH"; summary "- đã lưu gói đăng lên nhánh \`$BRANCH\`, chờ các job ghép short và dựng video dài"; exit 0
 fi
 
 # Pha finish: kiểm tra gói đăng bằng check_pack.py (lỗi không chặn PR nhưng được ghi vào mô tả PR để chủ kênh thấy)
@@ -240,13 +244,13 @@ fi
 # ---- 5. Status trong bảng, commit, đẩy nhánh, mở PR
 [ "$PARTIAL" = 1 ] || python3 $A/set_status.py "$PLAN" "$ID" "$DONE_STATUS" || die "không đổi được cột Status của $ID trong $PLAN"
 add_paths "$PLAN" "working-space/channel_planning" "working-space/episodes/scenario/$ID" "working-space/publish/media/$ID"
-if git diff --cached --quiet; then
+if ! git diff --cached --quiet; then
+  git commit -q -m "${PRTAG}$ID giai đoạn 3: xuất bản (run $RUN_ID)" || die "commit lỗi"
+elif ! has_branch_commits; then
   if [ "$PARTIAL" = 1 ]; then summary "**Không có gì mới để commit.**"; exit 0; fi
   [ "$PHASE" = finish ] || die "không có thay đổi nào để commit"
-else
-  git commit -q -m "${PRTAG}$ID giai đoạn 3: xuất bản (run $RUN_ID)" || die "commit lỗi"
 fi
-git push -q origin "$BRANCH" || die "không đẩy được nhánh $BRANCH"
+push_or_backup "${WIP_PATHS[@]}" || die "không đẩy được nhánh $BRANCH"
 
 body="Giai đoạn 3 (xuất bản) của **$ID — $TITLE**.
 
