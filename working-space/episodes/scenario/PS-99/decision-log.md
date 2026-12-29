@@ -10,3 +10,4 @@
 - [2026-12-29T04:18:25Z] (DRY-RUN) bước `viewer-review`: chưa có quyết định thật; mẫu dòng: vấn đề / phương án / đã chọn / lý do.
 - [2026-12-29T04:18:28Z] (DRY-RUN) bước `honesty-check`: chưa có quyết định thật; mẫu dòng: vấn đề / phương án / đã chọn / lý do.
 - [2026-12-29T04:18:30Z] (DRY-RUN) bước `apply-review`: chưa có quyết định thật; mẫu dòng: vấn đề / phương án / đã chọn / lý do.
+- [2026-12-29T04:18:33Z] (DRY-RUN) bước `pronounce`: chưa có quyết định thật; mẫu dòng: vấn đề / phương án / đã chọn / lý do.
