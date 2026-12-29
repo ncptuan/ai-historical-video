@@ -7,3 +7,4 @@
 - [2026-12-29T04:18:17Z] (DRY-RUN) bước `outline`: chưa có quyết định thật; mẫu dòng: vấn đề / phương án / đã chọn / lý do.
 - [2026-12-29T04:18:19Z] (DRY-RUN) bước `outline-review`: chưa có quyết định thật; mẫu dòng: vấn đề / phương án / đã chọn / lý do.
 - [2026-12-29T04:18:22Z] (DRY-RUN) bước `write`: chưa có quyết định thật; mẫu dòng: vấn đề / phương án / đã chọn / lý do.
+- [2026-12-29T04:18:25Z] (DRY-RUN) bước `viewer-review`: chưa có quyết định thật; mẫu dòng: vấn đề / phương án / đã chọn / lý do.
