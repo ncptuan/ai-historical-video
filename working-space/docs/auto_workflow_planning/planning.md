@@ -560,11 +560,12 @@ Cách mới, dùng chung cho giai đoạn 1, 2, 3 (`working-space/tools/auto/git
 
 **Vì sao?** Đổi sang phút lẻ là cách giảm trễ, không phải cách chữa. Lịch của GitHub trễ hàng giờ ở cả hai repo: repo này đặt 02:00 thứ 2 28/12, chạy 05:42; repo podcast đặt 00:17 thứ 3 29/12, chạy 08:06.
 
-**Cách làm:** lấy từ repo podcast (`working-space/tools/timer`). Một Cloudflare Worker thức dậy lúc 00:17, 00:32, 00:47 thứ 2 giờ Việt Nam: gọi `workflow_dispatch`, gọi lại nếu chưa có lượt, rồi nhắn kết quả vào điện thoại. Cài đặt và cách dùng: [tools/timer/README.md](../../tools/timer/README.md).
+**Cách làm:** lấy từ repo podcast (`working-space/tools/timer`). Một Cloudflare Worker thức dậy lúc 00:17, 00:32, 00:42 thứ 2 giờ Việt Nam: lần đầu gọi `workflow_dispatch`, hai lần sau chỉ gọi lại nếu chưa có lượt nào. Cài đặt và cách dùng: [tools/timer/README.md](../../tools/timer/README.md).
 
 **Khác với repo podcast:**
 - Thêm ô `cron_run` cho `stage-1-script`. Trước đây `CRON_RUN` nhận biết qua sự kiện `schedule`; lượt Cloudflare gọi là `workflow_dispatch`, không có ô này thì gặp tập chưa xong sẽ báo đỏ thay vì bỏ qua êm.
-- Lịch là `SUN` theo UTC (rạng sáng thứ 2 ở Việt Nam), tin nhắn có chữ "Kênh đồng hồ" để phân biệt hai kênh.
+- Lịch là `SUN` theo UTC (rạng sáng thứ 2 ở Việt Nam).
+- Không nhắn tin qua ntfy: chủ kênh bỏ vì ntfy giới hạn số lần gửi theo IP. Đổi lại, cả ba lần gọi đều hỏng thì không có báo động, phải tự xem GitHub Actions hoặc nhật ký Cloudflare.
 
 **Đã bỏ:** `schedule` và công tắc `AUTO_CRON`. Muốn tạm dừng thì sửa `crons` trong `wrangler.jsonc`.
 
