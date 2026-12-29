@@ -555,3 +555,17 @@ Cách mới, dùng chung cho giai đoạn 1, 2, 3 (`working-space/tools/auto/git
 - Nhánh không còn mà status ghi đã có bước xong thì dừng, không chạy tiếp.
 
 Đã giả lập trên máy (remote git giả, R2 giả, `DRY_RUN=1`): push bị từ chối giữa chừng rồi chạy lại, và chạy trọn giai đoạn 2, 3. Chưa chạy trên GitHub. Pha song song của giai đoạn 2 chưa được giả lập.
+
+## 2026-12-29: chuyển hẹn giờ giai đoạn 1 sang Cloudflare
+
+**Vì sao?** Đổi sang phút lẻ là cách giảm trễ, không phải cách chữa. Lịch của GitHub trễ hàng giờ ở cả hai repo: repo này đặt 02:00 thứ 2 28/12, chạy 05:42; repo podcast đặt 00:17 thứ 3 29/12, chạy 08:06.
+
+**Cách làm:** lấy từ repo podcast (`working-space/tools/timer`). Một Cloudflare Worker thức dậy lúc 00:17, 00:32, 00:47 thứ 2 giờ Việt Nam: gọi `workflow_dispatch`, gọi lại nếu chưa có lượt, rồi nhắn kết quả vào điện thoại. Cài đặt và cách dùng: [tools/timer/README.md](../../tools/timer/README.md).
+
+**Khác với repo podcast:**
+- Thêm ô `cron_run` cho `stage-1-script`. Trước đây `CRON_RUN` nhận biết qua sự kiện `schedule`; lượt Cloudflare gọi là `workflow_dispatch`, không có ô này thì gặp tập chưa xong sẽ báo đỏ thay vì bỏ qua êm.
+- Lịch là `SUN` theo UTC (rạng sáng thứ 2 ở Việt Nam), tin nhắn có chữ "Kênh đồng hồ" để phân biệt hai kênh.
+
+**Đã bỏ:** `schedule` và công tắc `AUTO_CRON`. Muốn tạm dừng thì sửa `crons` trong `wrangler.jsonc`.
+
+**Trạng thái:** code và test xong, chưa deploy. Bản của repo podcast đã chạy thử được: đặt 10:17 ngày 29/12, GitHub tạo lượt lúc 10:17:44.

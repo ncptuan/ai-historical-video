@@ -62,7 +62,7 @@ Các giai đoạn dưới đây viết theo các đề xuất trên.
 - [ ] Settings > Actions: yêu cầu duyệt workflow cho mọi người đóng góp bên ngoài; token mặc định chỉ đọc; cho phép Actions tạo PR. **→ hiện token mặc định đang là `write`** **→ đã bật duyệt cho mọi người ngoài; token mặc định vẫn `write`, cần đổi sang read**
 - [ ] Chạy `preflight`, rồi `stage-3-publish` với `dry_run`.
 - [ ] Sau vài lần chạy, xem Billing: compute tính tiền phải bằng $0.
-- [ ] Lưu ý: repo public không hoạt động 60 ngày thì cron tự tắt.
+- [x] Lưu ý: repo public không hoạt động 60 ngày thì cron tự tắt. **→ không còn áp dụng từ 2026-12-29: hẹn giờ chuyển sang Cloudflare, repo không còn `schedule`**
 
 ## Hai repo còn lại
 

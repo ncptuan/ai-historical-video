@@ -25,3 +25,7 @@ working-space/publish/module/**/*.mp4
 working-space/publish/module/**/*.mp3
 # file dựng dở
 *.part.mp4
+
+# Cloudflare Worker hẹn giờ (tools/timer)
+working-space/**/.dev.vars
+working-space/**/.wrangler/
